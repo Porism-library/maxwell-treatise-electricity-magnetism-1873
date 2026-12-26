@@ -1,0 +1,10 @@
+entry: part1-ch7
+decisions:
+  - pdf_page: 189
+    where: "Art. 123, paragraph 'After the equipotential surfaces and lines of force have been constructed', line 5"
+    reviewers: [claude]
+    severity: minor
+    verdict: fixed
+    cause: mended
+    note: "Zoomed at 300 dpi, the page prints 'equpotential': e-q-u-p, with no i stem and no room for one, and a stray dot over the u. The transcription had quietly set it right to 'equipotential'. Now kept as printed, with a comment that marks it as a misprint for 'equipotential'."
+summary: "The only finding is right: the misprint 'equpotential' on p. 149 had been quietly corrected. It is now kept as printed, with a comment. I made no other changes."
