@@ -2,7 +2,540 @@
 <!-- Original: III. Systems of conductors -->
 <chapter xml:id="part1-ch3" xmlns:xi="http://www.w3.org/2001/XInclude">
     <title>Systems of conductors</title>
-    <p>
-        Not yet transcribed (printed pages 88-97).
-    </p>
+    <!-- page 88 (PDF 126) -->
+    <!-- Each numbered article ("84.]") is a section with the article's number in its Original comment, as in part1-ch1 and part1-ch2.  An italic subheading printed just before an article is that article's title; one printed inside an article is a titled paragraphs. -->
+    <!-- Equations (1) to (16) run once through the chapter, so number="yes" keeps their order (PreTeXt prints 3.1 to 3.16); each printed label is in an Original comment, and references to them are xref text="custom" with the printed label. -->
+
+    <!-- Original: Art. 84, under the subheading "On the Superposition of Electrical Systems." -->
+    <section xml:id="part1-ch3-art-84">
+        <title>On the Superposition of Electrical Systems</title>
+        <p>
+            Let <m>E_1</m> be a given electrified system of which the potential at a point <m>P</m> is <m>V_1</m>, and let <m>E_2</m> be another electrified system of which the potential at the same point would be <m>V_2</m> if <m>E_1</m> did not exist.
+            Then, if <m>E_1</m> and <m>E_2</m> exist together, the potential of the combined system will be <m>V_1 + V_2</m>.
+        </p>
+        <p>
+            Hence, if <m>V</m> be the potential of an electrified system <m>E</m>, if the electrification of every part of <m>E</m> be increased in the ratio of <m>n</m> to 1, the potential of the new system <m>nE</m> will be <m>nV</m>.
+        </p>
+    </section>
+
+    <!-- Original: Art. 85, under the subheading "Energy of an Electrified System." -->
+    <section xml:id="part1-ch3-art-85">
+        <title>Energy of an Electrified System</title>
+        <p>
+            Let the system be divided into parts, <m>A_1</m>, <m>A_2</m>, &amp;c. so small that the potential in each part may be considered constant throughout its extent.
+            Let <m>e_1</m>, <m>e_2</m>, &amp;c. be the quantities of electricity in each of these parts, and let <m>V_1</m>, <m>V_2</m>, &amp;c. be their potentials.
+        </p>
+        <p>
+            If now <m>e_1</m> is altered to <m>ne_1</m>, <m>e_2</m> to <m>ne_2</m>, &amp;c., then the potentials will become <m>nV_1</m>, <m>nV_2</m>, &amp;c.
+        </p>
+        <p>
+            Let us consider the effect of changing <m>n</m> into <m>n + dn</m> in all these expressions.
+            It will be equivalent to charging <m>A_1</m> with a quantity of electricity <m>e_1\, dn</m>, <m>A_2</m> with <m>e_2\, dn</m>, &amp;c.
+            These charges must be supposed to be brought from a distance at which the electrical action of the system is insensible.
+            The work done in bringing <m>e_1\, dn</m> of electricity to <m>A_1</m>, whose potential before the charge is <m>nV_1</m>, and after the charge <m>(n + dn) V_1</m>, must lie between
+            <md>
+                <mrow>nV_1 e_1\, dn \quad\text{and}\quad (n + dn) V_1 e_1\, dn.</mrow>
+            </md>
+        </p>
+        <p>
+            In the limit we may neglect the square of <m>dn</m>, and write the expression
+            <md>
+                <mrow>V_1 e_1 n\, dn.</mrow>
+            </md>
+        </p>
+        <!-- page 89 (PDF 127) -->
+        <p>
+            Similarly the work required to increase the charge of <m>A_2</m> is <m>V_2 e_2 n\, dn</m>, so that the whole work done in increasing the charge of the system is
+            <md>
+                <mrow>(V_1 e_1 + V_2 e_2 + \text{\&amp;c.})\, n\, dn.</mrow>
+            </md>
+        </p>
+        <p>
+            If we suppose this process repeated an indefinitely great number of times, each charge being indefinitely small, till the total effect becomes sensible, the work done will be
+            <md>
+                <mrow>\Sigma (Ve) \int n\, dn = \tfrac{1}{2} \Sigma (Ve) ({n_1}^2 - {n_0}^2);</mrow>
+            </md>
+            where <m>\Sigma (Ve)</m> means the sum of all the products of the potential of each element into the quantity of electricity in that element when <m>n = 1</m>, and <m>n_0</m> is the initial and <m>n_1</m> the final value of <m>n</m>.
+        </p>
+        <p>
+            If we make <m>n_0 = 0</m> and <m>n_1 = 1</m>, we find for the work required to charge an unelectrified system so that the electricity is <m>e</m> and the potential <m>V</m> in each element,
+            <md>
+                <mrow>Q = \tfrac{1}{2} \Sigma (Ve).</mrow>
+            </md>
+        </p>
+    </section>
+
+    <!-- Original: Art. 86, under the subheading "General Theory of a System of Conductors." -->
+    <section xml:id="part1-ch3-art-86">
+        <title>General Theory of a System of Conductors</title>
+        <p>
+            Let <m>A_1</m>, <m>A_2</m>, <m>\dots</m> <m>A_n</m> be any number of conductors of any form.
+            Let the charge or total quantity of electricity on each of these be <m>E_1</m>, <m>E_2</m>, <m>\dots</m> <m>E_n</m>, and let their potentials be <m>V_1</m>, <m>V_2</m>, <m>\dots</m> <m>V_n</m><!-- The V of this V_n is broken in the print (it shows as I_n); read V from the series. --> respectively.
+        </p>
+        <p>
+            Let us suppose the conductors to be all insulated and originally free of charge, and at potential zero.
+        </p>
+        <p>
+            Now let <m>A_1</m> be charged with unit of electricity, the other bodies being without charge.
+            The effect of this charge on <m>A_1</m> will be to raise the potential of <m>A_1</m> to <m>p_{11}</m>, that of <m>A_2</m> to <m>p_{12}</m>, and that of <m>A_n</m> to <m>p_{1n}</m>, where <m>p_{11}</m>, &amp;c. are quantities depending on the form and relative position of the conductors.
+            The quantity <m>p_{11}</m> may be called the Potential Coefficient of <m>A_1</m> on itself, and <m>p_{12}</m> may be called the Potential Coefficient of <m>A_1</m> on <m>A_2</m>, and so on.
+        </p>
+        <p>
+            If the charge upon <m>A_1</m> is now made <m>E_1</m>, then, by the principle of superposition, we shall have
+            <md>
+                <mrow>V_1 = p_{11} E_1 \;\dots\dots\; V_n = p_{1n} E_1.</mrow>
+            </md>
+        </p>
+        <p>
+            Now let <m>A_1</m> be discharged, and <m>A_2</m> charged with unit of electricity, and let the potentials of <m>A_1</m>, <m>A_2</m>, <m>\dots</m> <m>A_n</m> be <m>p_{21}</m>, <m>p_{22}</m>, <m>\dots</m> <m>p_{2n}</m>, then the potentials due to <m>E_2</m> on <m>A_2</m> will be
+            <md>
+                <mrow>V_1 = p_{21} E_2 \;\dots\dots\; V_n = p_{2n} E_2.</mrow>
+            </md>
+        </p>
+        <p>
+            Similarly let us denote the potential of <m>A_s</m> due to a unit charge on <m>A_r</m> by <m>p_{rs}</m>, and let us call <m>p_{rs}</m> the Potential Coefficient of <m>A_r</m> on <m>A_s</m>,
+            <!-- page 90 (PDF 128) -->
+            then we shall have the following equations determining the potentials in terms of the charges:
+            <md>
+                <!-- Original: (1) -->
+                <mrow xml:id="part1-ch3-eq-1" number="yes">\begin{aligned}
+                    V_1 \amp = p_{11} E_1 \dots + p_{r1} E_r \dots + p_{n1} E_n,\\
+                    \amp \text{-}\qquad\text{-}\qquad\text{-}\qquad\text{-}\qquad\text{-}\qquad\text{-}\qquad\text{-}\\
+                    V_s \amp = p_{1s} E_1 \dots + p_{rs} E_r \dots + p_{ns} E_n,\\
+                    \amp \text{-}\qquad\text{-}\qquad\text{-}\qquad\text{-}\qquad\text{-}\qquad\text{-}\qquad\text{-}\\
+                    V_n \amp = p_{1n} E_1 \dots + p_{rn} E_r \dots + p_{nn} E_n.
+                \end{aligned}</mrow>
+            </md>
+            We have here <m>n</m> linear equations containing <m>n^2</m> coefficients of potential.
+        </p>
+    </section>
+
+    <!-- Original: Art. 87 -->
+    <section xml:id="part1-ch3-art-87">
+        <title/>
+        <p>
+            By solving these equations for <m>E_1</m>, <m>E_2</m>, &amp;c. we should obtain <m>n</m> equations of the form
+            <md>
+                <!-- Original: (2) -->
+                <!-- In the last line the V of V_s is broken in the print (it shows as I_s); read V from the other lines. -->
+                <mrow xml:id="part1-ch3-eq-2" number="yes">\begin{aligned}
+                    E_1 \amp = q_{11} V_1 \dots + q_{1s} V_s \dots + q_{1n} V_n,\\
+                    \amp \text{-}\qquad\text{-}\qquad\text{-}\qquad\text{-}\qquad\text{-}\qquad\text{-}\qquad\text{-}\\
+                    E_r \amp = q_{r1} V_1 \dots + q_{rs} V_s \dots + q_{rn} V_n,\\
+                    \amp \text{-}\qquad\text{-}\qquad\text{-}\qquad\text{-}\qquad\text{-}\qquad\text{-}\qquad\text{-}\\
+                    E_n \amp = q_{n1} V_1 \dots + q_{ns} V_s \dots + q_{nn} V_n.
+                \end{aligned}</mrow>
+            </md>
+            The coefficients in these equations may be obtained directly from those in the former equations.
+            They may be called Coefficients of Induction.
+        </p>
+        <p>
+            Of these <m>q_{11}</m> is numerically equal to the quantity of electricity on <m>A_1</m> when <m>A_1</m> is at potential unity and all the other bodies are at potential zero.
+            This is called the Capacity of <m>A_1</m>.
+            It depends on the form and position of all the conductors in the system.
+        </p>
+        <p>
+            Of the rest <m>q_{rs}</m> is the charge induced on <m>A_r</m> when <m>A_s</m> is maintained at potential unity and all the other conductors at potential zero.
+            This is called the Coefficient of Induction of <m>A_s</m> on <m>A_r</m>.
+        </p>
+        <p>
+            The mathematical determination of the coefficients of potential and of capacity from the known forms and positions of the conductors is in general difficult.
+            We shall afterwards prove that they have always determinate values, and we shall determine their values in certain special cases.
+            For the present, however, we may suppose them to be determined by actual experiment.
+        </p>
+        <paragraphs>
+            <title>Dimensions of these Coefficients</title>
+            <p>
+                Since the potential of an electrified point at a distance <m>r</m> is the charge of electricity divided by the distance, the ratio of a quantity of electricity to a potential may be represented by a line.
+                Hence all the coefficients of capacity and induction (<m>q</m>) are of the nature of lines, and the coefficients of potential (<m>p</m>) are of the nature of the reciprocals of lines.
+            </p>
+        </paragraphs>
+    </section>
+
+    <!-- page 91 (PDF 129) -->
+    <!-- Original: Art. 88 -->
+    <section xml:id="part1-ch3-art-88">
+        <title/>
+        <!-- Original: Theorem I. -->
+        <theorem xml:id="part1-ch3-theorem-1">
+            <title>I</title>
+            <statement>
+                <p>
+                    The coefficients of <m>A_r</m> relative to <m>A_s</m> are equal to those of <m>A_s</m> relative to <m>A_r</m>.
+                </p>
+            </statement>
+        </theorem>
+        <p>
+            If <m>E_r</m>, the charge on <m>A_r</m>, is increased by <m>\delta E_r</m>, the work spent in bringing <m>\delta E_r</m> from an infinite distance to the conductor <m>A_r</m> whose potential is <m>V_r</m>, is by the definition of potential in <xref ref="part1-ch2-art-70" text="custom">Art. 70</xref>,
+            <md>
+                <mrow>V_r\, \delta E_r,</mrow>
+            </md>
+            and this expresses the increment of the electric energy caused by this increment of charge.
+        </p>
+        <p>
+            If the charges of the different conductors are increased by <m>\delta E_1</m>, &amp;c., the increment of the electric energy of the system will be
+            <md>
+                <mrow>\delta Q = V_1\, \delta E_1 + \text{\&amp;c.} + V_r\, \delta E_r + \text{\&amp;c.}</mrow>
+            </md>
+        </p>
+        <p>
+            If, therefore, the electric energy <m>Q</m> is expressed as a function of the charges <m>E_1</m>, <m>E_2</m>, &amp;c., the potential of any conductor may be expressed as the partial differential coefficient of this function with respect to the charge on that conductor, or
+            <md>
+                <mrow>V_r = \left(\frac{dQ}{dE_r}\right) \;\dots\dots\; V_s = \left(\frac{dQ}{dE_s}\right).</mrow>
+            </md>
+        </p>
+        <p>
+            Since the potentials are linear functions of the charges, the energy must be a quadratic function of the charges.
+            If we put
+            <md>
+                <mrow>C E_r E_s</mrow>
+            </md>
+            for the term in the expansion of <m>Q</m> which involves the product <m>E_r E_s</m>, then, by differentiating with respect to <m>E_s</m>, we find the term of the expansion of <m>V_s</m> which involves <m>E_r</m> to be <m>CE_r</m>.
+        </p>
+        <p>
+            Differentiating with respect to <m>E_r</m>, we find the term in the expansion of <m>V_r</m> which involves <m>E_s</m> to be <m>CE_s</m>.
+        </p>
+        <p>
+            Comparing these results with equations <xref ref="part1-ch3-eq-1" text="custom">(1)</xref>, <xref ref="part1-ch3-art-86" text="custom">Art. 86</xref>, we find
+            <md>
+                <mrow>p_{rs} = C = p_{sr},</mrow>
+            </md>
+            or, interpreting the symbols <m>p_{rs}</m> and <m>p_{sr}</m>:<mdash/>
+        </p>
+        <p>
+            The potential of <m>A_s</m> due to a unit charge on <m>A_r</m> is equal to the potential of <m>A_r</m> due to a unit charge on <m>A_s</m>.
+        </p>
+        <p>
+            This reciprocal property of the electrical action of one conductor on another was established by Helmholtz and Sir W. Thomson.
+        </p>
+        <p>
+            If we suppose the conductors <m>A_r</m> and <m>A_s</m> to be indefinitely small, we have the following reciprocal property of any two points:<mdash/>
+        </p>
+        <p>
+            The potential at any point <m>A_s</m>, due to unit of electricity placed at <m>A_r</m> in presence of any system of conductors, is a function of the positions of <m>A_r</m> and <m>A_s</m> in which the coordinates of <m>A_r</m> and of <m>A_s</m> enter in the same manner, so that the value of the function is unchanged if we exchange <m>A_r</m> and <m>A_s</m>.
+        </p>
+        <!-- page 92 (PDF 130) -->
+        <p>
+            This function is known by the name of Green's Function.
+        </p>
+        <p>
+            The coefficients of induction <m>q_{rs}</m> and <m>q_{sr}</m> are also equal.
+            This is easily seen from the process by which these coefficients are obtained from the coefficients of potential.
+            For, in the expression for <m>q_{rs}</m>, <m>p_{rs}</m> and <m>p_{sr}</m> enter in the same way as <m>p_{sr}</m> and <m>p_{rs}</m> do in the expression for <m>q_{sr}</m>.
+            Hence if all pairs of coefficients <m>p_{rs}</m> and <m>p_{sr}</m> are equal, the pairs <m>q_{rs}</m> and <m>q_{sr}</m> are also equal.
+        </p>
+    </section>
+
+    <!-- Original: Art. 89 -->
+    <section xml:id="part1-ch3-art-89">
+        <title/>
+        <!-- Original: Theorem II. -->
+        <theorem xml:id="part1-ch3-theorem-2">
+            <title>II</title>
+            <statement>
+                <p>
+                    Let a charge <m>E_r</m> be placed on <m>A_r</m>, and let all the other conductors be at potential zero, and let the charge induced on <m>A_s</m> be <m>-n_{rs} E_r</m>, then if <m>A_r</m> is discharged and insulated, and <m>A_s</m> brought to potential <m>V_s</m>, the other conductors being at potential zero, then the potential of <m>A_r</m> will be <m>+n_{rs} V_s</m>.
+                </p>
+            </statement>
+        </theorem>
+        <p>
+            For, in the first case, if <m>V_r</m> is the potential of <m>A_r</m>, we find by equations <xref ref="part1-ch3-eq-2" text="custom">(2)</xref>,
+            <md>
+                <mrow>E_s = q_{rs} V_r, \quad\text{and}\quad E_r = q_{rr} V_r.</mrow>
+            </md>
+            Hence
+            <md>
+                <mrow>E_s = \frac{q_{rs}}{q_{rr}} E_r, \quad\text{and}\quad n_{rs} = -\frac{q_{rs}}{q_{rr}}.</mrow>
+            </md>
+        </p>
+        <p>
+            In the second case, we have
+            <md>
+                <mrow>E_r = 0 = q_{rr} V_r + q_{rs} V_s.</mrow>
+            </md>
+            Hence
+            <md>
+                <mrow>V_r = -\frac{q_{rs}}{q_{rr}} V_s = n_{rs} V_s.</mrow>
+            </md>
+        </p>
+        <p>
+            From this follows the important theorem, due to Green:<mdash/>
+        </p>
+        <!-- Original: unheaded statement, set in roman as an ordinary paragraph, introduced as "the important theorem, due to Green", PDF 130 -->
+        <theorem xml:id="part1-ch3-theorem-green">
+            <statement>
+                <p>
+                    If a charge unity, placed on the conductor <m>A_0</m> in presence of conductors <m>A_1</m>, <m>A_2</m>, &amp;c. at potential zero induces charges <m>-n_1</m>, <m>-n_2</m>, &amp;c. in these conductors, then, if <m>A_0</m> is discharged and insulated, and these conductors are maintained at potentials <m>V_1</m>, <m>V_2</m>, &amp;c., the potential of <m>A_0</m> will be
+                    <md>
+                        <mrow>n_1 V_1 + n_2 V_2 + \text{\&amp;c.}</mrow>
+                    </md>
+                </p>
+            </statement>
+        </theorem>
+        <p>
+            The quantities (<m>n</m>) are evidently numerical quantities, or ratios.
+        </p>
+        <p>
+            The conductor <m>A_0</m> may be supposed reduced to a point, and <m>A_1</m>, <m>A_2</m>, &amp;c. need not be insulated from each other, but may be different elementary portions of the surface of the same conductor.
+            We shall see the application of this principle when we investigate Green's Functions.
+        </p>
+    </section>
+
+    <!-- Original: Art. 90 -->
+    <section xml:id="part1-ch3-art-90">
+        <title/>
+        <!-- Original: Theorem III. -->
+        <theorem xml:id="part1-ch3-theorem-3">
+            <title>III</title>
+            <statement>
+                <p>
+                    The coefficients of potential are all positive, but none of the coefficients <m>p_{rs}</m> is greater than <m>p_{rr}</m> or <m>p_{ss}</m>.
+                </p>
+            </statement>
+        </theorem>
+        <p>
+            For let a charge unity be communicated to <m>A_r</m>, the other conductors being uncharged.
+            A system of equipotential surfaces will
+            <!-- page 93 (PDF 131) -->
+            be formed.
+            Of these one will be the surface of <m>A_r</m>, and its potential will be <m>p_{rr}</m>.
+            If <m>A_s</m> is placed in a hollow excavated in <m>A_r</m> so as to be completely enclosed by it, then the potential of <m>A_s</m> will also be <m>p_{rr}</m>.
+        </p>
+        <p>
+            If, however, <m>A_s</m> is outside of <m>A_r</m> its potential <m>p_{rs}</m> will lie between <m>p_{rr}</m> and zero.
+        </p>
+        <p>
+            For consider the lines of force issuing from the charged conductor <m>A_r</m>.
+            The charge is measured by the excess of the number of lines which issue from it over those which terminate in it.
+            Hence, if the conductor has no charge, the number of lines which enter the conductor must be equal to the number which issue from it.
+            The lines which enter the conductor come from places of greater potential, and those which issue from it go to places of less potential.
+            Hence the potential of an uncharged conductor must be intermediate between the highest and lowest potentials in the field, and therefore the highest and lowest potentials cannot belong to any of the uncharged bodies.
+        </p>
+        <p>
+            The highest potential must therefore be <m>p_{rr}</m>, that of the charged body <m>A_r</m>, and the lowest must be that of space at an infinite distance, which is zero, and all the other potentials such as <m>p_{rs}</m> must lie between <m>p_{rr}</m> and zero.
+        </p>
+        <p>
+            If <m>A_s</m> completely surrounds <m>A_t</m>, then <m>p_{rs} = p_{rt}</m>.
+        </p>
+    </section>
+
+    <!-- Original: Art. 91 -->
+    <section xml:id="part1-ch3-art-91">
+        <title/>
+        <!-- Original: Theorem IV. -->
+        <theorem xml:id="part1-ch3-theorem-4">
+            <title>IV</title>
+            <statement>
+                <p>
+                    None of the coefficients of induction are positive, and the sum of all those belonging to a single conductor is not numerically greater than the coefficient of capacity of that conductor, which is always positive.
+                </p>
+            </statement>
+        </theorem>
+        <p>
+            For let <m>A_r</m> be maintained at potential unity while all the other conductors are kept at potential zero, then the charge on <m>A_r</m> is <m>q_{rr}</m>, and that on any other conductor <m>A_s</m> is <m>q_{rs}</m>.
+        </p>
+        <p>
+            The number of lines of force which issue from <m>A_r</m> is <m>p_{rr}</m><!-- As printed: p_rr (the charge just named is q_rr). -->.
+            Of these some terminate in the other conductors, and some may proceed to infinity, but no lines of force can pass between any of the other conductors or from them to infinity, because they are all at potential zero.
+        </p>
+        <p>
+            No line of force can issue from any of the other conductors such as <m>A_s</m>, because no part of the field has a lower potential than <m>A_s</m>.
+            If <m>A_s</m> is completely cut off from <m>A_r</m> by the closed surface of one of the conductors, then <m>q_{rs}</m> is zero.
+            If <m>A_s</m> is not thus cut off, <m>q_{rs}</m> is a negative quantity.
+        </p>
+        <p>
+            If one of the conductors <m>A_t</m> completely surrounds <m>A_r</m>, then all the lines of force from <m>A_r</m> fall on <m>A_t</m> and the conductors within it,
+            <!-- page 94 (PDF 132) -->
+            and the sum of the coefficients of induction of these conductors with respect to <m>A_r</m> will be equal to <m>q_{rr}</m> with its sign changed.
+            But if <m>A_r</m> is not completely surrounded by a conductor the arithmetical sum of the coefficients of induction <m>q_{rs}</m>, &amp;c. will be less than <m>q_{rr}</m>.
+        </p>
+        <p>
+            We have deduced these two theorems independently by means of electrical considerations.
+            We may leave it to the mathematical student to determine whether one is a mathematical consequence of the other.
+        </p>
+    </section>
+
+    <!-- Original: Art. 92, under the subheading "Resultant Mechanical Force on any Conductor in terms of the Charges." -->
+    <section xml:id="part1-ch3-art-92">
+        <title>Resultant Mechanical Force on any Conductor in terms of the Charges</title>
+        <p>
+            Let <m>\delta\phi</m> be any mechanical displacement of the conductor, and let <m>\Phi</m> be the the component of the force tending to produce that displacement, then <m>\Phi\, \delta\phi</m> is the work done by the force during the displacement.
+            If this work is derived from the electrification of the system, then if <m>Q</m> is the electric energy of the system,
+            <md>
+                <!-- Original: (3) -->
+                <mrow xml:id="part1-ch3-eq-3" number="yes">\Phi\, \delta\phi + \delta Q = 0,</mrow>
+            </md>
+            or
+            <md>
+                <!-- Original: (4) -->
+                <mrow xml:id="part1-ch3-eq-4" number="yes">\Phi = -\frac{\delta Q}{\delta\phi}.</mrow>
+            </md>
+            Here
+            <md>
+                <!-- Original: (5) -->
+                <mrow xml:id="part1-ch3-eq-5" number="yes">Q = \tfrac{1}{2} (E_1 V_1 + E_2 V_2 + \text{\&amp;c.})</mrow>
+            </md>
+            If the bodies are insulated, the variation of <m>Q</m> must be such that <m>E_1</m>, <m>E_2</m>, &amp;c. remain constant.
+            Substituting therefore for the values of the potentials, we have
+            <md>
+                <!-- Original: (6) -->
+                <mrow xml:id="part1-ch3-eq-6" number="yes">Q = \tfrac{1}{2} \Sigma_r \Sigma_s (E_r E_s p_{rs}),</mrow>
+            </md>
+            where the symbol of summation <m>\Sigma</m> includes all terms of the form within the brackets, and <m>r</m> and <m>s</m> may each have any values from 1 to <m>n</m>.
+            From this we find
+            <md>
+                <!-- Original: (7) -->
+                <mrow xml:id="part1-ch3-eq-7" number="yes">\Phi = -\frac{dQ}{d\phi} = -\tfrac{1}{2} \Sigma_r \Sigma_s \left(E_r E_s \frac{dp_{rs}}{d\phi}\right)</mrow>
+            </md>
+            as the expression for the component of the force which produces variation of the generalized coordinate <m>\phi</m>.
+        </p>
+    </section>
+
+    <!-- Original: Art. 93, under the subheading "Resultant Mechanical Force in terms of the Potentials." -->
+    <section xml:id="part1-ch3-art-93">
+        <title>Resultant Mechanical Force in terms of the Potentials</title>
+        <p>
+            The expression for <m>\Phi</m> in terms of the charges is
+            <md>
+                <!-- Original: (8) -->
+                <mrow xml:id="part1-ch3-eq-8" number="yes">\Phi = -\tfrac{1}{2} \Sigma_r \Sigma_s \left(E_r E_s \frac{dp_{rs}}{d\phi}\right),</mrow>
+            </md>
+            where in the summation <m>r</m> and <m>s</m> have each every value in succession from 1 to <m>n</m>.
+        </p>
+        <p>
+            Now <m>E_r = \Sigma_1^t (V_t q_{rt})</m> where <m>t</m> may have any value from 1 to <m>n</m>, so that
+            <!-- page 95 (PDF 133) -->
+            <md>
+                <!-- Original: (9) -->
+                <mrow xml:id="part1-ch3-eq-9" number="yes">\Phi = -\tfrac{1}{2} \Sigma_r \Sigma_s \Sigma_t \left(E_s V_t q_{rt} \frac{dp_{rs}}{d\phi}\right).</mrow>
+            </md>
+        </p>
+        <p>
+            Now the coefficients of potential are connected with those of induction by <m>n</m> equations of the form
+            <md>
+                <!-- Original: (10) -->
+                <mrow xml:id="part1-ch3-eq-10" number="yes">\Sigma_r (p_{ar} q_{ar}) = 1,</mrow>
+            </md>
+            and <m>\tfrac{1}{2} n (n - 1)</m> of the form
+            <md>
+                <!-- Original: (11) -->
+                <mrow xml:id="part1-ch3-eq-11" number="yes">\Sigma_r (p_{ar} q_{br}) = 0.</mrow>
+            </md>
+        </p>
+        <p>
+            Differentiating with respect to <m>\phi</m> we get <m>\tfrac{1}{2} n (n + 1)</m> equations of the form
+            <md>
+                <!-- Original: (12) -->
+                <mrow xml:id="part1-ch3-eq-12" number="yes">\Sigma_r \left(p_{ar} \frac{dq_{br}}{d\phi}\right) + \Sigma_r \left(q_{br} \frac{dp_{ar}}{d\phi}\right) = 0,</mrow>
+            </md>
+            where <m>a</m> and <m>b</m> may be the same or different.
+        </p>
+        <p>
+            Hence, putting <m>a</m> and <m>b</m> equal to <m>r</m> and <m>s</m>,
+            <md>
+                <!-- Original: (13) -->
+                <mrow xml:id="part1-ch3-eq-13" number="yes">\Phi = \tfrac{1}{2} \Sigma_r \Sigma_s \Sigma_t \left(E_s V_t p_{rs} \frac{dq_{rt}}{d\phi}\right),</mrow>
+            </md>
+            but <m>\Sigma_s (E_s p_{rs}) = V_r</m>, so that we may write
+            <md>
+                <!-- Original: (14) -->
+                <mrow xml:id="part1-ch3-eq-14" number="yes">\Phi = \tfrac{1}{2} \Sigma_r \Sigma_t \left(V_r V_t \frac{dq_{rt}}{d\phi}\right),</mrow>
+            </md>
+            where <m>r</m> and <m>t</m> may have each every value in succession from 1 to <m>n</m>.
+            This expression gives the resultant force in terms of the potentials.
+        </p>
+        <p>
+            If each conductor is connected with a battery or other contrivance by which its potential is maintained constant during the displacement, then this expression is simply
+            <md>
+                <!-- Original: (15) -->
+                <mrow xml:id="part1-ch3-eq-15" number="yes">\Phi = \frac{dQ}{d\phi},</mrow>
+            </md>
+            under the condition that all the potentials are constant.
+        </p>
+        <p>
+            The work done in this case during the displacement <m>\delta\phi</m> is <m>\Phi\, \delta\phi</m>, and the electrical energy of the system of conductors is increased by <m>\delta Q</m>; hence the energy spent by the batteries during the displacement is
+            <md>
+                <!-- Original: (16) -->
+                <mrow xml:id="part1-ch3-eq-16" number="yes">\Phi\, \delta\phi + \delta Q = 2\Phi\, \delta\phi = 2\, \delta Q.</mrow>
+            </md>
+            It appears from <xref ref="part1-ch3-art-92" text="custom">Art. 92</xref>, that the resultant force <m>\Phi</m> is equal to <m>-\frac{dQ}{d\phi}</m>, under the condition that the charges of the conductors are constant.
+            It is also, by <xref ref="part1-ch3-art-93" text="custom">Art. 93</xref>, equal to <m>\frac{dQ}{d\phi}</m>, under the condition that the potentials of the conductors are constant.
+            If the conductors are insulated, they tend to move so that their energy is diminished, and the work done by the electrical forces during the displacement is equal to the diminution of energy.
+        </p>
+        <p>
+            If the conductors are connected with batteries, so that their
+            <!-- page 96 (PDF 134) -->
+            potentials are maintained constant, they tend to move so that the energy of the system is increased, and the work done by the electrical forces during the displacement is equal to the increment of the energy of the system.
+            The energy spent by the batteries is equal to double of either of these quantities, and is spent half in mechanical, and half in electrical work.
+        </p>
+    </section>
+
+    <!-- Original: Art. 94, under the subheading "On the Comparison of Similar Electrified Systems." -->
+    <section xml:id="part1-ch3-art-94">
+        <title>On the Comparison of Similar Electrified Systems</title>
+        <p>
+            If two electrified systems are similar in a geometrical sense, so that the lengths of corresponding lines in the two systems are as <m>L</m> to <m>L'</m>, then if the dielectric which separates the conducting bodies is the same in both systems, the coefficients of induction and of capacity will be in the proportion of <m>L</m> to <m>L'</m>.
+            For if we consider corresponding portions, <m>A</m> and <m>A'</m>, of the two systems, and suppose the quantity of electricity on <m>A</m> to be <m>E</m>, and that on <m>A'</m> to be <m>E'</m>, then the potentials <m>V</m> and <m>V'</m> at corresponding points <m>B</m> and <m>B'</m>, due to this electrification, will be
+            <md>
+                <mrow>V = \frac{E}{AB}, \quad\text{and}\quad V' = \frac{E'}{A'B'}.</mrow>
+            </md>
+            But <m>AB</m> is to <m>A'B'</m> as <m>L</m> to <m>L'</m>, so that we must have
+            <md>
+                <mrow>E : E' :: LV : L'V'.</mrow>
+            </md>
+        </p>
+        <p>
+            But if the inductive capacity of the dielectric is different in the two systems, being <m>K</m> in the first and <m>K'</m> in the second, then if the potential at any point of the first system is to that at the corresponding point of the second as <m>V</m> to <m>V'</m>, and if the quantities of electricity on corresponding parts are as <m>E</m> to <m>E'</m>, we shall have
+            <md>
+                <mrow>E : E' :: LVK : L'V'K'.</mrow>
+            </md>
+        </p>
+        <p>
+            By this proportion we may find the relation between the total electrification of corresponding parts of two systems, which are in the first place geometrically similar, in the second place composed of dielectric media of which the dielectric inductive capacity at corresponding points is in the proportion of <m>K</m> to <m>K'</m>, and in the third place so electrified that the potentials of corresponding points are as <m>V</m> to <m>V'</m>.
+        </p>
+        <p>
+            From this it appears that if <m>q</m> be any coefficient of capacity or induction in the first system, and <m>q'</m> the corresponding one in the second,
+            <md>
+                <mrow>q : q' :: LK : L'K';</mrow>
+            </md>
+            and if <m>p</m> and <m>p'</m> denote corresponding coefficients of potential in the two systems,
+            <md>
+                <mrow>p : p' :: \frac{1}{LK} : \frac{1}{L'K'}.</mrow>
+            </md>
+        </p>
+        <!-- page 97 (PDF 135) -->
+        <p>
+            If one of the bodies be displaced in the first system, and the corresponding body in the second system receive a similar displacement, then these displacements are in the proportion of <m>L</m> to <m>L'</m>, and if the forces acting on the two bodies are as <m>F</m> to <m>F'</m>, then the work done in the two systems will be as <m>FL</m> to <m>F'L'</m>.
+        </p>
+        <p>
+            But the total electrical energy is half the sum of the quantities of electricity multiplied each by the potential of the electrified body, so that in the similar systems, if <m>Q</m> and <m>Q'</m> be the total electrical energy,
+            <md>
+                <mrow>Q : Q' :: EV : E'V',</mrow>
+            </md>
+            and the difference of energy after similar displacements in the two systems will be in the same proportion.
+            Hence, since <m>FL</m> is proportional to the electrical work done during the displacement,
+            <md>
+                <mrow>FL : F'L' :: EV : E'V'.</mrow>
+            </md>
+        </p>
+        <p>
+            Combining these proportions, we find that the ratio of the resultant force on any body of the first system to that on the corresponding body of the second system is
+            <md>
+                <mrow>F : F' \amp :: V^2 K : V'^2 K',</mrow>
+                <mrow>\text{or}\qquad F : F' \amp :: \frac{E^2}{L^2 K} : \frac{E'^2}{L'^2 K'}.</mrow>
+            </md>
+        </p>
+        <p>
+            The first of these proportions shews that in similar systems the force is proportional to the square of the electromotive force and to the inductive capacity of the dielectric, but is independent of the actual dimensions of the system.
+        </p>
+        <p>
+            Hence two conductors placed in a liquid whose inductive capacity is greater than that of air, and electrified to given potentials, will attract each other more than if they had been electrified to the same potentials in air.
+        </p>
+        <p>
+            The second proportion shews that if the quantity of electricity on each body is given, the forces are proportional to the squares of the electrifications and inversely to the squares of the distances, and also inversely to the inductive capacities of the media.
+        </p>
+        <p>
+            Hence, if two conductors with given charges are placed in a liquid whose inductive capacity is greater than that of air, they will attract each other less than if they had been surrounded with air and electrified with the same charges of electricity.
+        </p>
+    </section>
 </chapter>
