@@ -1,0 +1,10 @@
+entry: part1-ch8
+decisions:
+  - pdf_page: 192
+    where: "Art. 124, \"The total energy will be\" and \"The force between the surfaces will be\""
+    reviewers: [claude]
+    severity: minor
+    verdict: fixed
+    cause: paragraph
+    note: "Both lines are indented on the page as new paragraphs (unlike the flush-left \"or\" before the E_1 display); each now opens its own p."
+summary: "The single finding, a paragraph slip on PDF 192, was confirmed on the page and fixed by splitting the paragraph into three. Nothing else was reported or found."
