@@ -2,7 +2,295 @@
 <!-- Original: VI. On points and lines of equilibrium -->
 <chapter xml:id="part1-ch6" xmlns:xi="http://www.w3.org/2001/XInclude">
     <title>On points and lines of equilibrium</title>
-    <p>
-        Not yet transcribed (printed pages 135-141).
-    </p>
+    <!-- page 135 (PDF 173) -->
+    <!-- Each numbered article ("112.]") is a section with an empty title and the article's number in its Original comment, as in the book's other chapters.  The italic subheading printed before Art. 116 is that article's title. -->
+
+    <!-- Original: Art. 112 -->
+    <section xml:id="part1-ch6-art-112">
+        <title/>
+        <p>
+            If at any point of the electric field the resultant force is zero, the point is called a Point of equilibrium.
+        </p>
+        <p>
+            If every point on a certain line is a point of equilibrium, the line is called a Line of equilibrium.
+        </p>
+        <p>
+            The conditions that a point shall be a point of equilibrium are that at that point
+            <md>
+                <mrow>\frac{dV}{dx} = 0, \quad \frac{dV}{dy} = 0, \quad \frac{dV}{dz} = 0.</mrow>
+            </md>
+        </p>
+        <p>
+            At such a point, therefore, the value of <m>V</m> is a maximum, or a minimum, or is stationary, with respect to variations of the coordinates.
+            The potential, however, can have a maximum or a minimum value only at a point charged with positive or with negative electricity, or throughout a finite space bounded by a surface electrified positively or negatively.
+            If, therefore, a point of equilibrium occurs in an unelectrified part of the field it must be a stationary point, and not a maximum or a minimum.
+        </p>
+        <p>
+            In fact, the first condition of a maximum or minimum is that
+            <md>
+                <mrow>\frac{d^2V}{dx^2}, \quad \frac{d^2V}{dy^2}, \quad \text{and} \quad \frac{d^2V}{dz^2}</mrow>
+            </md>
+            must be all negative or all positive, if they have finite values.
+        </p>
+        <p>
+            Now, by Laplace's equation, at a point where there is no electrification, the sum of these three quantities is zero, and therefore this condition cannot be fulfilled.
+        </p>
+        <p>
+            Instead of investigating the analytical conditions for the cases in which the components of the force simultaneously vanish, we shall give a general proof by means of the equipotential surfaces.
+        </p>
+        <p>
+            If at any point, <m>P</m>, there is a true maximum value of <m>V</m>, then, at all other points in the immediate neighbourhood of <m>P</m>, the value of <m>V</m> is less than at <m>P</m>.
+            Hence <m>P</m> will be surrounded by a series of
+            <!-- page 136 (PDF 174) -->
+            closed equipotential surfaces, each outside the one before it, and at all points of any one of these surfaces the electrical force will be directed outwards.
+            But we have proved, in <xref ref="part1-ch2-art-76" text="custom">Art. 76</xref>, that the surface-integral of the electrical force taken over any closed surface gives the total electrification within that surface multiplied by <m>4\pi</m>.
+            Now, in this case the force is everywhere outwards, so that the surface-integral is necessarily positive, and therefore there is positive electrification within the surface, and, since we may take the surface as near to <m>P</m> as we please, there is positive electrification at the point <m>P</m>.
+        </p>
+        <p>
+            In the same way we may prove that if <m>V</m> is a minimum at <m>P</m>, then <m>P</m> is negatively electrified.
+        </p>
+        <p>
+            Next, let <m>P</m> be a point of equilibrium in a region devoid of electrification, and let us describe a very small closed surface round <m>P</m>, then, as we have seen, the potential at this surface cannot be everywhere greater or everywhere less than at <m>P</m>.
+            It must therefore be greater at some parts of the surface and less at others.
+            These portions of the surface are bounded by lines in which the potential is equal to that at <m>P</m>.
+            Along lines drawn from <m>P</m> to points at which the potential is less than that at <m>P</m> the electrical force is from <m>P</m>, and along lines drawn to points of greater potential the force is towards <m>P</m>.
+            Hence the point <m>P</m> is a point of stable equilibrium for some displacements, and of unstable equilibrium for other displacements.
+        </p>
+    </section>
+
+    <!-- Original: Art. 113 -->
+    <section xml:id="part1-ch6-art-113">
+        <title/>
+        <p>
+            To determine the number of the points and lines of equilibrium, let us consider the surface or surfaces for which the potential is equal to <m>C</m>, a given quantity.
+            Let us call the regions in which the potential is less than <m>C</m> the negative regions, and those in which it is greater than <m>C</m> the positive regions.
+            Let <m>V_0</m> be the lowest, and <m>V_1</m> the highest potential existing in the electric field.
+            If we make <m>C = V_0</m>, the negative region will include only the electrified point or conductor of lowest potential, and this is necessarily electrified negatively.
+            The positive region consists of the rest of space, and since it surrounds the negative region it is periphractic.
+            See <xref ref="preliminary-measurement-art-18" text="custom">Art. 18</xref>.
+        </p>
+        <p>
+            If we now increase the value of <m>C</m> the negative region will expand, and new negative regions will be formed round negatively electrified bodies.
+            For every negative region thus formed the surrounding positive region acquires one degree of periphraxy.
+        </p>
+        <p>
+            As the different negative regions expand, two or more of them may meet in a point or a line.
+            If <m>n+1</m> negative regions meet, the positive region loses <m>n</m> degrees of periphraxy, and the point
+            <!-- page 137 (PDF 175) -->
+            or the line in which they meet is a point or line of equilibrium of the <m>n</m>th degree.
+        </p>
+        <p>
+            When <m>C</m> becomes equal to <m>V_1</m> the positive region is reduced to the electrified point or conductor of highest potential, and has therefore lost all its periphraxy.
+            <!-- The page shows a small stray mark after "potential," (PDF 175, line 2): not a character, left out. -->
+            Hence, if each point or line of equilibrium counts for one, two, or <m>n</m> according to its degree, the number so made up by the points or lines now considered will be one less than the number of negatively electrified bodies.
+        </p>
+        <p>
+            There are other points or lines of equilibrium which occur where the positive regions become separated from each other, and the negative region acquires periphraxy.
+            The number of these, reckoned according to their degrees, is one less than the number of positively electrified bodies.
+        </p>
+        <p>
+            If we call a point or line of equilibrium positive when it is the meeting-place of two or more positive regions, and negative when the regions which unite there are negative, then, if there are <m>p</m> bodies positively and <m>n</m> bodies negatively electrified, the sum of the degrees of the positive points and lines of equilibrium will be <m>p-1</m>, and that of the negative ones <m>n-1</m>.
+        </p>
+        <p>
+            But, besides this definite number of points and lines of equilibrium arising from the junction of different regions, there may be others, of which we can only affirm that their number must be even.
+            For if, as the negative region expands, it meets itself, it becomes a cyclic region, and it may acquire, by repeatedly meeting itself, any number of degrees of cyclosis, each of which corresponds to the point or line of equilibrium at which the cyclosis was established.
+            As the negative region continues to expand till it fills all space, it loses every degree of cyclosis it has acquired, and becomes at last acyclic.
+            Hence there is a set of points or lines of equilibrium at which cyclosis is lost, and these are equal in number of degrees to those at which it is acquired.
+        </p>
+        <p>
+            If the form of the electrified bodies or conductors is arbitrary, we can only assert that the number of these additional points or lines is even, but if they are electrified points or spherical conductors, the number arising in this way cannot exceed <m>(n-1)(n-2)</m>, where <m>n</m> is the number of bodies.
+        </p>
+    </section>
+
+    <!-- Original: Art. 114 -->
+    <section xml:id="part1-ch6-art-114">
+        <title/>
+        <p>
+            The potential close to any point <m>P</m> may be expanded in the series
+            <md>
+                <mrow>V = V_0 + H_1 + H_2 + \&amp;\text{c.};</mrow>
+            </md>
+            where <m>H_1</m>, <m>H_2</m>, &amp;c. are homogeneous functions of <m>x</m>, <m>y</m>, <m>z</m>, whose dimensions are 1, 2, &amp;c. respectively.
+        </p>
+        <!-- page 138 (PDF 176) -->
+        <p>
+            Since the first derivatives of <m>V</m> vanish at a point of equilibrium, <m>H_1 = 0</m>, if <m>P</m> be a point of equilibrium.
+        </p>
+        <p>
+            Let <m>H_i</m> be the first function which does not vanish, then close to the point <m>P</m> we may neglect all functions of higher degrees as compared with <m>H_i</m>.
+        </p>
+        <p>
+            Now
+            <md>
+                <mrow>H_i = 0</mrow>
+            </md>
+            is the equation of a cone of the degree <m>i</m>, and this cone is the cone of closest contact with the equipotential surface at <m>P</m>.
+        </p>
+        <p>
+            It appears, therefore, that the equipotential surface passing through <m>P</m> has, at that point, a conical point touched by a cone of the second or of a higher degree.
+        </p>
+        <p>
+            If the point <m>P</m> is not on a line of equilibrium this cone does not intersect itself, but consists of <m>i</m> sheets or some smaller number.
+        </p>
+        <p>
+            If the nodal line intersects itself, then the point <m>P</m> is on a line of equilibrium, and the equipotential surface through <m>P</m> cuts itself in that line.
+        </p>
+        <p>
+            If there are intersections of the nodal line not on opposite points of the sphere, then <m>P</m> is at the intersection of three or more lines of equilibrium.
+            For the equipotential surface through <m>P</m> must cut itself in each line of equilibrium.
+        </p>
+    </section>
+
+    <!-- Original: Art. 115 -->
+    <section xml:id="part1-ch6-art-115">
+        <title/>
+        <p>
+            If two sheets of the same equipotential surface intersect, they must intersect at right angles.
+        </p>
+        <p>
+            For let the tangent to the line of intersection be taken as the axis of <m>z</m>, then <m>\dfrac{d^2V}{dz^2} = 0</m>.
+            Also let the axis of <m>x</m> be a tangent to one of the sheets, then <m>\dfrac{d^2V}{dx^2} = 0</m>.
+            It follows from this, by Laplace's equation, that <m>\dfrac{d^2V}{dy^2} = 0</m>, or the axis of <m>y</m> is a tangent to the other sheet.
+        </p>
+        <p>
+            This investigation assumes that <m>H_2</m> is finite.
+            If <m>H_2</m> vanishes, let the tangent to the line of intersection be taken as the axis of <m>z</m>, and let <m>x = r\cos\theta</m>, and <m>y = r\sin\theta</m>, then, since
+            <md>
+                <mrow>\frac{d^2V}{dz^2} = 0, \quad \frac{d^2V}{dx^2} + \frac{d^2V}{dy^2} = 0;</mrow>
+            </md>
+            or
+            <md>
+                <mrow>\frac{d^2V}{dr^2} + \frac{1}{r}\frac{dV}{dr} + \frac{1}{r^2}\frac{d^2V}{d\theta^2} = 0;</mrow>
+            </md>
+            the solution of which equation in ascending powers of <m>r</m> is
+            <!-- The first phase constant is printed alpha with no subscript, against alpha_2 and alpha_i after it: kept as printed. -->
+            <md>
+                <mrow>V = V_0 + A_1 r\cos(\theta + \alpha) + A_2 r^2\cos(2\theta + \alpha_2) + \&amp;\text{c.} + A_i r^i\cos(i\theta + \alpha_i).</mrow>
+            </md>
+            <!-- page 139 (PDF 177) -->
+            At a point of equilibrium <m>A_1</m> is zero.
+            If the first term that does not vanish is that in <m>r^i</m>, then
+            <md>
+                <mrow>V - V_0 = A_i r^i\cos(i\theta + \alpha_i) + \text{terms in higher powers of } r.</mrow>
+            </md>
+        </p>
+        <p>
+            This gives <m>i</m> sheets of the equipotential surface <m>V = V_0</m>, intersecting at angles each equal to <m>\dfrac{\pi}{i}</m>.
+            This theorem was given by Rankine<!-- Original: footnote * --><fn xml:id="part1-ch6-fn-rankine"><sq>Summary of the Properties of certain Stream Lines,</sq> <pubtitle>Phil. Mag.</pubtitle>, Oct. 1864. See also, Thomson and Tait's <pubtitle>Natural Philosophy</pubtitle>, § 780; and Rankine and Stokes, in the <pubtitle>Proc. R. S.</pubtitle>, 1867, p. 468; also W. R. Smith, <pubtitle>Proc. R. S. Edin.</pubtitle>, 1869<ndash/>70, p. 79.</fn>.
+        </p>
+        <p>
+            It is only under certain conditions that a line of equilibrium can exist in free space, but there must be a line of equilibrium on the surface of a conductor whenever the electrification of the conductor is positive in one portion and negative in another.
+        </p>
+        <p>
+            In order that a conductor may be oppositely electrified in different portions of its surface, there must be in the field some places where the potential is higher than that of the body and others where it is lower.
+            We must remember that at an infinite distance the potential is zero.
+        </p>
+        <p>
+            Let us begin with two conductors electrified positively to the same potential.
+            There will be a point of equilibrium between the two bodies.
+            Let the potential of the first body be gradually raised.
+            The point of equilibrium will approach the other body, and as the process goes on it will coincide with a point on its surface.
+            If the potential of the first body be now increased, the equipotential surface round the first body which has the same potential as the second body will cut the surface of the second body at right angles in a closed curve, which is a line of equilibrium.
+        </p>
+    </section>
+
+    <!-- Original: Art. 116, under the italic subheading "Earnshaw's Theorem." -->
+    <section xml:id="part1-ch6-art-116">
+        <title>Earnshaw's Theorem</title>
+        <!-- Original: the article's first sentence, set in roman as an ordinary paragraph under the subheading "Earnshaw's Theorem."; unnumbered.  The argument after it is plain paragraphs, since no "Proof" is printed. -->
+        <theorem xml:id="part1-ch6-theorem-earnshaw">
+            <statement>
+                <p>
+                    An electrified body placed in a field of electric force cannot be in stable equilibrium.
+                </p>
+            </statement>
+        </theorem>
+        <p>
+            First, let us suppose the electricity of the moveable body (<m>A</m>), and also that of the system of surrounding bodies (<m>B</m>), to be fixed in those bodies.
+        </p>
+        <p>
+            Let <m>V</m> be the potential at any point of the moveable body due to the action of the surrounding bodies (<m>B</m>), and let <m>e</m> be the electricity on a small portion of the moveable body <m>A</m> surrounding this point.
+            Then the potential energy of <m>A</m> with respect to <m>B</m> will be
+            <md>
+                <mrow>M = \Sigma(Ve),</mrow>
+            </md>
+            where the summation is to be extended to every electrified portion of <m>A</m>.
+        </p>
+        <!-- page 140 (PDF 178) -->
+        <p>
+            Let <m>a</m>, <m>b</m>, <m>c</m> be the coordinates of any electrified part of <m>A</m> with respect to axes fixed in <m>A</m>, and parallel to those of <m>x</m>, <m>y</m>, <m>z</m>.
+            Let the coordinates of the point fixed in the body through which these axes pass be <m>\xi</m>, <m>\eta</m>, <m>\zeta</m>.
+        </p>
+        <p>
+            Let us suppose for the present that the body <m>A</m> is constrained to move parallel to itself, then the absolute coordinates of the point <m>a</m>, <m>b</m>, <m>c</m> will be
+            <md>
+                <mrow>x = \xi + a, \qquad y = \eta + b, \qquad z = \zeta + c.</mrow>
+            </md>
+        </p>
+        <p>
+            The potential of the body <m>A</m> with respect to <m>B</m> may now be expressed as the sum of a number of terms, in each of which <m>V</m> is expressed in terms of <m>a</m>, <m>b</m>, <m>c</m> and <m>\xi</m>, <m>\eta</m>, <m>\zeta</m>, and the sum of these terms is a function of the quantities <m>a</m>, <m>b</m>, <m>c</m>, which are constant for each point of the body, and of <m>\xi</m>, <m>\eta</m>, <m>\zeta</m>, which vary when the body is moved.
+        </p>
+        <p>
+            Since Laplace's equation is satisfied by each of these terms it is satisfied by their sum, or
+            <md>
+                <mrow>\frac{d^2M}{d\xi^2} + \frac{d^2M}{d\eta^2} + \frac{d^2M}{d\zeta^2} = 0.</mrow>
+            </md>
+        </p>
+        <p>
+            Now let a small displacement be given to <m>A</m>, so that
+            <md>
+                <mrow>d\xi = l\,dr, \qquad d\eta = m\,dr, \qquad d\zeta = n\,dr;</mrow>
+            </md>
+            then <m>\dfrac{dM}{dr}\,dr</m> will be the increment of the potential of <m>A</m> with respect to the surrounding system <m>B</m>.
+        </p>
+        <p>
+            If this be positive, work will have to be done to increase <m>r</m>, and there will be a force <m>\dfrac{dM}{dr}</m> tending to diminish <m>r</m> and to restore <m>A</m> to its former position, and for this displacement therefore the equilibrium will be stable.
+            If, on the other hand, this quantity is negative, the force will tend to increase <m>r</m>, and the equilibrium will be unstable.
+        </p>
+        <p>
+            Now consider a sphere whose centre is the origin and whose radius is <m>r</m>, and so small that when the point fixed in the body lies within this sphere no part of the moveable body <m>A</m> can coincide with any part of the external system <m>B</m>.
+            Then, since within the sphere <m>\nabla^2 M = 0</m>, the surface-integral
+            <md>
+                <mrow>\iint \frac{dM}{dr}\, dS = 0,</mrow>
+            </md>
+            taken over the surface of the sphere.
+        </p>
+        <p>
+            Hence, if at any part of the surface of the sphere <m>\dfrac{dM}{dr}</m> is positive, there must be some other part of the surface where it is negative,
+            <!-- page 141 (PDF 179) -->
+            and if the body <m>A</m> be displaced in a direction in which <m>\dfrac{dM}{dr}</m> is negative, it will tend to move from its original position, and its equilibrium is therefore necessarily unstable.
+        </p>
+        <p>
+            The body therefore is unstable even when constrained to move parallel to itself, <em>à fortiori</em> it is unstable when altogether free.
+        </p>
+        <p>
+            Now let us suppose that the body <m>A</m> is a conductor.
+            We might treat this as a case of equilibrium of a system of bodies, the moveable electricity being considered as part of that system, and we might argue that as the system is unstable when deprived of so many degrees of freedom by the fixture of its electricity, it must <em>à fortiori</em> be unstable when this freedom is restored to it.
+        </p>
+        <p>
+            But we may consider this case in a more particular way, thus<mdash/>
+        </p>
+        <p>
+            First, let the electricity be fixed in <m>A</m>, and let it move through the small distance <m>dr</m>.
+            The increment of the potential of <m>A</m> due to this cause is <m>\dfrac{dM}{dr}\,dr</m>.
+        </p>
+        <p>
+            Next, let the electricity be allowed to move within <m>A</m> into its position of equilibrium, which is always stable.
+            During this motion the potential will necessarily be <em>diminished</em> by a quantity which we may call <m>C\,dr</m>.
+        </p>
+        <p>
+            Hence the total increment of the potential when the electricity is free to move will be
+            <md>
+                <mrow>\left(\frac{dM}{dr} - C\right) dr;</mrow>
+            </md>
+            and the force tending to bring <m>A</m> back towards its original position will be
+            <md>
+                <mrow>\frac{dM}{dr} - C,</mrow>
+            </md>
+            where <m>C</m> is always positive.
+        </p>
+        <p>
+            Now we have shewn that <m>\dfrac{dM}{dr}</m> is negative for certain directions of <m>r</m>, hence when the electricity is free to move the instability in these directions will be increased.
+        </p>
+    </section>
 </chapter>
