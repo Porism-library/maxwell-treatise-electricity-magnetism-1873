@@ -2,7 +2,699 @@
 <!-- Original: VIII. Resistance and conductivity in three dimensions -->
 <chapter xml:id="part2-ch8" xmlns:xi="http://www.w3.org/2001/XInclude">
     <title>Resistance and conductivity in three dimensions</title>
-    <p>
-        Not yet transcribed (printed pages 345-359).
-    </p>
+    <!-- page 345 (PDF 385) -->
+    <!-- The page opens with "CHAPTER VIII." and "RESISTANCE AND CONDUCTIVITY IN THREE DIMENSIONS." -->
+    <!-- Each numbered article ("297.]") is a section with the article's number in its Original comment, as in part2-ch5.  An italic subheading printed just before an article is that article's title. -->
+    <!-- The equations are numbered in two runs as printed: (1) to (29) in Arts. 297-304, and again from (1) to (22) in Arts. 306-309.  PreTeXt numbers them in one chapter-prefixed run; the printed label is in the Original comment of each. -->
+
+    <!-- Original: Art. 297 -->
+    <section xml:id="part2-ch8-art-297">
+        <title>On the most General Relations between Current and Electromotive Force</title>
+        <p>
+            Let the components of the current at any point be <m>u</m>, <m>v</m>, <m>w</m>.
+        </p>
+        <p>
+            Let the components of the electromotive force be <m>X</m>, <m>Y</m>, <m>Z</m>.
+        </p>
+        <p>
+            The electromotive force at any point is the resultant force on a unit of positive electricity placed at that point.
+            It may arise (1) from electrostatic action, in which case if <m>V</m> is the potential,
+            <md>
+                <!-- Original: (1) -->
+                <mrow xml:id="part2-ch8-eq-297-1" number="yes">X = -\frac{dV}{dx}, \quad Y = -\frac{dV}{dy}, \quad Z = -\frac{dV}{dz};</mrow>
+            </md>
+            or (2) from electromagnetic induction, the laws of which we shall afterwards examine; or (3) from thermoelectric or electrochemical action at the point itself, tending to produce a current in a given direction.
+        </p>
+        <p>
+            We shall in general suppose that <m>X</m>, <m>Y</m>, <m>Z</m> represent the components of the actual electromotive force at the point, whatever be the origin of the force, but we shall occasionally examine the result of supposing it entirely due to variation of potential.
+        </p>
+        <p>
+            By Ohm's Law the current is proportional to the electromotive force.
+            Hence <m>X</m>, <m>Y</m>, <m>Z</m> must be linear functions of <m>u</m>, <m>v</m>, <m>w</m>.
+            We may therefore assume as the equations of Resistance,
+            <md>
+                <!-- Original: (2) -->
+                <mrow xml:id="part2-ch8-eq-297-2" number="yes">\left.\begin{aligned} X \amp = R_1 u + Q_3 v + P_2 w,\\ Y \amp = P_3 u + R_2 v + Q_1 w,\\ Z \amp = Q_2 u + P_1 v + R_3 w. \end{aligned}\right\}</mrow>
+            </md>
+        </p>
+        <p>
+            We may call the coefficients <m>R</m> the coefficients of longitudinal resistance in the directions of the axes of coordinates.
+        </p>
+        <p>
+            The coefficients <m>P</m> and <m>Q</m> may be called the coefficients of transverse resistance.
+            They indicate the electromotive force in one direction required to produce a current in a different direction.
+        </p>
+        <!-- page 346 (PDF 386) -->
+        <p>
+            If we were at liberty to assume that a solid body may be treated as a system of linear conductors, then, from the reciprocal property (Art. 281<!-- XREF: part2-ch6, Art. 281 -->) of any two conductors of a linear system, we might shew that the electromotive force along <m>z</m> required to produce a unit current parallel to <m>y</m> must be equal to the electromotive force along <m>y</m> required to produce a unit current parallel to <m>z</m>.
+            This would shew that <m>P_1 = Q_1</m>, and similarly we should find <m>P_2 = Q_2</m>, and <m>P_3 = Q_3</m>.
+            When these conditions are satisfied the system of coefficients is said to be Symmetrical.
+            When they are not satisfied it is called a Skew system.
+        </p>
+        <p>
+            We have great reason to believe that in every actual case the system is symmetrical, but we shall examine some of the consequences of admitting the possibility of a skew system.
+        </p>
+    </section>
+
+    <!-- Original: Art. 298 -->
+    <section xml:id="part2-ch8-art-298">
+        <title/>
+        <p>
+            The quantities <m>u</m>, <m>v</m>, <m>w</m> may be expressed as linear functions of <m>X</m>, <m>Y</m>, <m>Z</m> by a system of equations, which we may call Equations of Conductivity,
+            <md>
+                <!-- Original: (3) -->
+                <mrow xml:id="part2-ch8-eq-297-3" number="yes">\left.\begin{aligned} u \amp = r_1 X + p_3 Y + q_2 Z,\\ v \amp = q_3 X + r_2 Y + p_1 Z,\\ w \amp = p_2 X + q_1 Y + r_3 Z; \end{aligned}\right\}</mrow>
+            </md>
+            we may call the coefficients <m>r</m> the coefficients of Longitudinal conductivity, and <m>p</m> and <m>q</m> those of Transverse conductivity.
+        </p>
+        <p>
+            The coefficients of resistance are inverse to those of conductivity.
+            This relation may be defined as follows :
+        </p>
+        <p>
+            Let <m>[PQR]</m> be the determinant of the coefficients of resistance, and <m>[pqr]</m> that of the coefficients of conductivity, then
+            <md>
+                <!-- Original: (4) -->
+                <mrow xml:id="part2-ch8-eq-297-4" number="yes">[PQR] = P_1 P_2 P_3 + Q_1 Q_2 Q_3 + R_1 R_2 R_3 - P_1 Q_1 R_1 - P_2 Q_2 R_2 - P_3 Q_3 R_3,</mrow>
+                <!-- Original: (5) -->
+                <mrow xml:id="part2-ch8-eq-297-5" number="yes">[pqr] = p_1 p_2 p_3 + q_1 q_2 q_3 + r_1 r_2 r_3 - p_1 q_1 r_1 - p_2 q_2 r_2 - p_3 q_3 r_3,</mrow>
+                <!-- Original: (6) -->
+                <mrow xml:id="part2-ch8-eq-297-6" number="yes">[PQR]\,[pqr] = 1,</mrow>
+                <!-- Original: (7).  The opening bracket of [PQR] is broken at its top in the print.  "&c." is printed under each of the two equations. -->
+                <mrow xml:id="part2-ch8-eq-297-7" number="yes">[PQR]\,p_1 = (P_2 P_3 - Q_1 R_1), \qquad [pqr]\,P_1 = (p_2 p_3 - q_1 r_1),</mrow>
+                <mrow>\text{\&amp;c.} \qquad\qquad\qquad\qquad \text{\&amp;c.}</mrow>
+            </md>
+        </p>
+        <p>
+            The other equations may be formed by altering the symbols <m>P</m>, <m>Q</m>, <m>R</m>, <m>p</m>, <m>q</m>, <m>r</m>, and the suffixes 1, 2, 3 in cyclical order.
+        </p>
+    </section>
+
+    <!-- Original: Art. 299 -->
+    <section xml:id="part2-ch8-art-299">
+        <title>Rate of Generation of Heat</title>
+        <p>
+            To find the work done by the current in unit of time in overcoming resistance, and so generating heat, we multiply the components of the current by the corresponding components of the electromotive force.
+            We thus obtain the following expressions for <m>W</m>, the quantity of work expended in unit of time :
+            <!-- page 347 (PDF 387) -->
+            <md>
+                <!-- Original: (8) -->
+                <mrow xml:id="part2-ch8-eq-297-8" number="yes">W \amp = Xu + Yv + Zw;</mrow>
+                <!-- Original: (9) -->
+                <mrow xml:id="part2-ch8-eq-297-9" number="yes">\amp = R_1 u^2 + R_2 v^2 + R_3 w^2 + (P_1 + Q_1) vw + (P_2 + Q_2) wu + (P_3 + Q_3) uv;</mrow>
+                <!-- Original: (10) -->
+                <mrow xml:id="part2-ch8-eq-297-10" number="yes">\amp = r_1 X^2 + r_2 Y^2 + r_3 Z^2 + (p_1 + q_1) YZ + (p_2 + q_2) ZX + (p_3 + q_3) XY.</mrow>
+            </md>
+        </p>
+        <p>
+            By a proper choice of axes, either of the two latter equations may be deprived of the terms involving the products of <m>u</m>, <m>v</m>, <m>w</m> or of <m>X</m>, <m>Y</m>, <m>Z</m>.
+            The system of axes, however, which reduces <m>W</m> to the form
+            <md>
+                <mrow>R_1 u^2 + R_2 v^2 + R_3 w^2</mrow>
+            </md>
+            is not in general the same as that which reduces it to the form
+            <md>
+                <mrow>r_1 X^2 + r_2 Y^2 + r_3 Z^2.</mrow>
+            </md>
+            It is only when the coefficients <m>P_1</m>, <m>P_2</m>, <m>P_3</m> are equal respectively to <m>Q_1</m>, <m>Q_2</m>, <m>Q_3</m> that the two systems of axes coincide.
+        </p>
+        <p>
+            If with Thomson<!-- Original: footnote * --><fn><pubtitle>Trans. R. S. Edin.</pubtitle>, 1853<ndash/>4, p. 165.</fn> we write
+            <md>
+                <!-- Original: (11).  "and" is printed in the left margin before the second line. -->
+                <mrow xml:id="part2-ch8-eq-297-11" number="yes">\left.\begin{aligned} \amp P = S + T, \amp\quad Q \amp = S - T;\\ \text{and}\quad \amp p = s + t, \amp\quad q \amp = s - t; \end{aligned}\right\}</mrow>
+            </md>
+            then we have
+            <md>
+                <!-- Original: (12) -->
+                <mrow xml:id="part2-ch8-eq-297-12" number="yes">\left.\begin{aligned} [PQR] \amp = R_1 R_2 R_3 + 2 S_1 S_2 S_3 - S_1^2 R_1 - S_2^2 R_2 - S_3^2 R_3\\ \amp \qquad {} + 2 (S_1 T_2 T_3 + S_2 T_3 T_1 + S_3 T_1 T_2) + R_1 T_1^2 + R_2 T_2^2 + R_3 T_3^2; \end{aligned}\right\}</mrow>
+            </md>
+            and
+            <md>
+                <!-- Original: (13) -->
+                <mrow xml:id="part2-ch8-eq-297-13" number="yes">\left.\begin{aligned} [PQR]\,r_1 \amp = R_2 R_3 - S_1^2 + T_1^2,\\ [PQR]\,s_1 \amp = T_2 T_3 + S_2 S_3 - R_1 S_1,\\ [PQR]\,t_1 \amp = -R_1 T_1 + S_2 T_3 + S_3 T_2. \end{aligned}\right\}</mrow>
+            </md>
+            If therefore we cause <m>S_1</m>, <m>S_2</m>, <m>S_3</m> to disappear, <m>s_1</m> will not also disappear unless the coefficients <m>T</m> are zero.
+        </p>
+    </section>
+
+    <!-- Original: Art. 300 -->
+    <section xml:id="part2-ch8-art-300">
+        <title>Condition of Stability</title>
+        <p>
+            Since the equilibrium of electricity is stable, the work spent in maintaining the current must always be positive.
+            The conditions that <m>W</m> must be positive are that the three coefficients <m>R_1</m>, <m>R_2</m>, <m>R_3</m>, and the three expressions
+            <md>
+                <!-- Original: (14) -->
+                <mrow xml:id="part2-ch8-eq-297-14" number="yes">\left.\begin{aligned} \amp 4 R_2 R_3 - (P_1 + Q_1)^2,\\ \amp 4 R_3 R_1 - (P_2 + Q_2)^2,\\ \amp 4 R_1 R_2 - (P_3 + Q_3)^2, \end{aligned}\right\}</mrow>
+            </md>
+            must all be positive.
+        </p>
+        <p>
+            There are similar conditions for the coefficients of conductivity.
+        </p>
+    </section>
+
+    <!-- page 348 (PDF 388) -->
+    <!-- Original: Art. 301 -->
+    <section xml:id="part2-ch8-art-301">
+        <title>Equation of Continuity in a Homogeneous Medium</title>
+        <p>
+            If we express the components of the electromotive force as the derivatives of the potential <m>V</m>, the equation of continuity
+            <md>
+                <!-- Original: (15) -->
+                <mrow xml:id="part2-ch8-eq-297-15" number="yes">\frac{du}{dx} + \frac{dv}{dy} + \frac{dw}{dz} = 0</mrow>
+            </md>
+            becomes in a homogeneous medium
+            <md>
+                <!-- Original: (16) -->
+                <mrow xml:id="part2-ch8-eq-297-16" number="yes">r_1 \frac{d^2V}{dx^2} + r_2 \frac{d^2V}{dy^2} + r_3 \frac{d^2V}{dz^2} + 2 s_1 \frac{d^2V}{dy\, dz} + 2 s_2 \frac{d^2V}{dz\, dx} + 2 s_3 \frac{d^2V}{dx\, dy} = 0.</mrow>
+            </md>
+        </p>
+        <p>
+            If the medium is not homogeneous there will be terms arising from the variation of the coefficients of conductivity in passing from one point to another.
+        </p>
+        <p>
+            This equation corresponds to Laplace's equation in an isotropic medium.
+        </p>
+    </section>
+
+    <!-- Original: Art. 302 -->
+    <section xml:id="part2-ch8-art-302">
+        <title/>
+        <p>
+            If we put
+            <md>
+                <!-- Original: (17) -->
+                <mrow xml:id="part2-ch8-eq-297-17" number="yes">[rs] \amp = r_1 r_2 r_3 + 2 s_1 s_2 s_3 - r_1 s_1^2 - r_2 s_2^2 - r_3 s_3^2,</mrow>
+                <!-- Original: (18) -->
+                <mrow xml:id="part2-ch8-eq-297-18" number="yes">\text{and}\quad [AB] \amp = A_1 A_2 A_3 + 2 B_1 B_2 B_3 - A_1 B_1^2 - A_2 B_2^2 - A_3 B_3^2,</mrow>
+            </md>
+            where
+            <md>
+                <!-- Original: (19).  The third line is printed as a row of short dashes. -->
+                <mrow xml:id="part2-ch8-eq-297-19" number="yes">\left.\begin{aligned} [rs]\,A_1 \amp = r_2 r_3 - s_1^2,\\ [rs]\,B_1 \amp = s_2 s_3 - r_1 s_1,\\ \amp \cdots\cdots\cdots \end{aligned}\right\}</mrow>
+            </md>
+            and so on, the system <m>A</m>, <m>B</m> will be inverse to the system <m>r</m>, <m>s</m>, and if we make
+            <md>
+                <!-- Original: (20) -->
+                <mrow xml:id="part2-ch8-eq-297-20" number="yes">A_1 x^2 + A_2 y^2 + A_3 z^2 + 2 B_1 yz + 2 B_2 zx + 2 B_3 xy = [AB]\,\rho^2,</mrow>
+            </md>
+            we shall find that
+            <md>
+                <!-- Original: (21) -->
+                <mrow xml:id="part2-ch8-eq-297-21" number="yes">V = \frac{c}{4\pi} \frac{1}{\rho}</mrow>
+            </md>
+            is a solution of the equation.
+        </p>
+        <p>
+            In the case in which the coefficients <m>T</m> are zero, the coefficients <m>A</m> and <m>B</m> become identical with <m>R</m> and <m>S</m>.
+            When <m>T</m> exists this is not the case.
+        </p>
+        <p>
+            In the case therefore of electricity flowing out from a centre in an infinite homogeneous, but not isotropic, medium, the equipotential surfaces are ellipsoids, for each of which <m>\rho</m> is constant.
+            The axes of these ellipsoids are in the directions of the principal axes of conductivity, and these do not coincide with the principal axes of resistance unless the system is symmetrical.
+        </p>
+        <p>
+            By a transformation of this equation we may take for the axes of <m>x</m>, <m>y</m>, <m>z</m> the principal axes of conductivity.
+            The coefficients of the forms <m>s</m> and <m>B</m> will then be reduced to zero, and each coefficient
+            <!-- page 349 (PDF 389) -->
+            of the form <m>A</m> will be the reciprocal of the corresponding coefficient of the form <m>r</m>.
+            The expression for <m>\rho</m> will be
+            <md>
+                <!-- Original: (22) -->
+                <mrow xml:id="part2-ch8-eq-297-22" number="yes">\frac{x^2}{r_1} + \frac{y^2}{r_2} + \frac{z^2}{r_3} = \frac{\rho^2}{r_1 r_2 r_3}.</mrow>
+            </md>
+        </p>
+    </section>
+
+    <!-- Original: Art. 303 -->
+    <section xml:id="part2-ch8-art-303">
+        <title/>
+        <p>
+            The theory of the complete system of equations of resistance and of conductivity is that of linear functions of three variables, and it is exemplified in the theory of Strains<!-- Original: footnote * --><fn>See Thomson and Tait's <pubtitle>Natural Philosophy</pubtitle>. § 154<!-- XREF: Thomson and Tait, Natural Philosophy, § 154, not in this book -->.</fn>, and in other parts of physics.
+            The most appropriate method of treating it is that by which Hamilton and Tait treat a linear and vector function of a vector.
+            We shall not, however, expressly introduce Quaternion notation.
+        </p>
+        <p>
+            The coefficients <m>T_1</m>, <m>T_2</m>, <m>T_3</m> may be regarded as the rectangular components of a vector <m>T</m>, the absolute magnitude and direction of which are fixed in the body, and independent of the direction of the axes of reference.
+            The same is true of <m>t_1</m>, <m>t_2</m>, <m>t_3</m>, which are the components of another vector <m>t</m>.
+        </p>
+        <p>
+            The vectors <m>T</m> and <m>t</m> do not in general coincide in direction.
+        </p>
+        <p>
+            Let us now take the axis of <m>z</m> so as to coincide with the vector <m>T</m>, and transform the equations of resistance accordingly.
+            They will then have the form
+            <md>
+                <!-- Original: (23) -->
+                <mrow xml:id="part2-ch8-eq-297-23" number="yes">\left.\begin{aligned} X \amp = R_1 u + S_3 v + S_2 w - Tv,\\ Y \amp = S_3 u + R_2 v + S_1 w + Tu,\\ Z \amp = S_2 u + S_1 v + R_3 w. \end{aligned}\right\}</mrow>
+            </md>
+        </p>
+        <p>
+            It appears from these equations that we may consider the electromotive force as the resultant of two forces, one of them depending only on the coefficients <m>R</m> and <m>S</m>, and the other depending on <m>T</m> alone.
+            The part depending on <m>R</m> and <m>S</m> is related to the current in the same way that the perpendicular on the tangent plane of an ellipsoid is related to the radius vector.
+            The other part, depending on <m>T</m>, is equal to the product of <m>T</m> into the resolved part of the current perpendicular to the axis of <m>T</m>, and its direction is perpendicular to <m>T</m> and to the current, being always in the direction in which the resolved part of the current would lie if turned <m>90^\circ</m> in the positive direction round <m>T</m>.
+        </p>
+        <p>
+            Considering the current and <m>T</m> as vectors, the part of the electromotive force due to <m>T</m> is the vector part of the product, <m>T \times \text{current}</m>.
+        </p>
+        <p>
+            The coefficient <m>T</m> may be called the Rotatory coefficient.
+            We
+            <!-- page 350 (PDF 390) -->
+            have reason to believe that it does not exist in any known substance.
+            It should be found, if anywhere, in magnets, which have a polarization in one direction, probably due to a rotational phenomenon in the substance.
+        </p>
+    </section>
+
+    <!-- Original: Art. 304 -->
+    <section xml:id="part2-ch8-art-304">
+        <title/>
+        <p>
+            Let us next consider the general characteristic equation of <m>V</m>,
+            <md>
+                <mrow>\frac{d}{dx}\left(r_1 \frac{dV}{dx} + p_3 \frac{dV}{dy} + q_2 \frac{dV}{dz}\right) + \frac{d}{dy}\left(q_3 \frac{dV}{dx} + r_2 \frac{dV}{dy} + p_1 \frac{dV}{dz}\right)</mrow>
+                <!-- Original: (24) -->
+                <mrow xml:id="part2-ch8-eq-297-24" number="yes">\qquad {} + \frac{d}{dz}\left(p_2 \frac{dV}{dx} + q_1 \frac{dV}{dy} + r_3 \frac{dV}{dz}\right) + 4\pi\rho = 0,</mrow>
+            </md>
+            where the coefficients of conductivity <m>p</m>, <m>q</m>, <m>r</m> may have any positive values, continuous or discontinuous, at any point of space, and <m>V</m> vanishes at infinity.
+        </p>
+        <p>
+            Also, let <m>a</m>, <m>b</m>, <m>c</m> be three functions of <m>x</m>, <m>y</m>, <m>z</m> satisfying the condition
+            <md>
+                <!-- Original: (25) -->
+                <mrow xml:id="part2-ch8-eq-297-25" number="yes">\frac{da}{dx} + \frac{db}{dy} + \frac{dc}{dz} + 4\pi\rho = 0;</mrow>
+            </md>
+            and let
+            <md>
+                <!-- Original: (26) -->
+                <mrow xml:id="part2-ch8-eq-297-26" number="yes">\left.\begin{aligned} a \amp = r_1 \frac{dV}{dx} + p_3 \frac{dV}{dy} + q_2 \frac{dV}{dz} + u,\\ b \amp = q_3 \frac{dV}{dx} + r_2 \frac{dV}{dy} + p_1 \frac{dV}{dz} + v,\\ c \amp = p_2 \frac{dV}{dx} + q_1 \frac{dV}{dy} + r_3 \frac{dV}{dz} + w. \end{aligned}\right\}</mrow>
+            </md>
+        </p>
+        <p>
+            Finally, let the triple-integral
+            <md>
+                <mrow>W = \iiint \{ R_1 a^2 + R_2 b^2 + R_3 c^2</mrow>
+                <!-- Original: (27) -->
+                <mrow xml:id="part2-ch8-eq-297-27" number="yes">\qquad {} + (P_1 + Q_1)\, bc + (P_2 + Q_2)\, ca + (P_3 + Q_3)\, ab \}\, dx\, dy\, dz</mrow>
+            </md>
+            be extended over spaces bounded as in the enunciation of <xref ref="part1-ch4-art-97" text="custom">Art. 97</xref>, where the coefficients <m>P</m>, <m>Q</m>, <m>R</m> are the coefficients of resistance.
+        </p>
+        <p>
+            Then <m>W</m> will have a unique minimum value when <m>a</m>, <m>b</m>, <m>c</m> are such that <m>u</m>, <m>v</m>, <m>w</m> are each everywhere zero, and the characteristic equation <xref ref="part2-ch8-eq-297-24" text="custom">(24)</xref> will therefore, as shewn in <xref ref="part1-ch4-art-98" text="custom">Art. 98</xref>, have one and only one solution.
+        </p>
+        <p>
+            In this case <m>W</m> represents the mechanical equivalent of the heat generated by the current in the system in unit of time, and we have to prove that there is one way, and one only, of making this heat a minimum, and that the distribution of currents <m>(abc)</m> in that case is that which arises from the solution of the characteristic equation of the potential <m>V</m>.
+        </p>
+        <p>
+            The quantity <m>W</m> may be written in terms of equations <xref ref="part2-ch8-eq-297-25" text="custom">(25)</xref> and <xref ref="part2-ch8-eq-297-26" text="custom">(26)</xref>,
+            <!-- page 351 (PDF 391) -->
+            <md>
+                <!-- Original: (28).  The squares of the first line are printed with the old vinculum (a bar over each fraction and a rule at its right), written here with parentheses as in part1-ch2. -->
+                <mrow>W = \iiint \left\{ r_1 \left(\frac{dV}{dx}\right)^2 + r_2 \left(\frac{dV}{dy}\right)^2 + r_3 \left(\frac{dV}{dz}\right)^2 \right.</mrow>
+                <mrow>\qquad \left. {} + (p_1 + q_1) \frac{dV}{dy} \frac{dV}{dz} + (p_2 + q_2) \frac{dV}{dz} \frac{dV}{dx} + (p_3 + q_3) \frac{dV}{dx} \frac{dV}{dy} \right\} dx\, dy\, dz</mrow>
+                <mrow>\qquad {} + \iiint \{ R_1^2 u^2 + R_2^2 v^2 + R_3^2 w^2</mrow>
+                <mrow>\qquad\qquad {} + (P_1 + Q_1)\, vw + (P_2 + Q_2)\, wu + (P_3 + Q_3)\, uv \}\, dx\, dy\, dz</mrow>
+                <mrow xml:id="part2-ch8-eq-297-28" number="yes">\qquad {} + \iiint \left(u \frac{dV}{dx} + v \frac{dV}{dy} + w \frac{dV}{dz}\right) dx\, dy\, dz.</mrow>
+            </md>
+            Since
+            <md>
+                <!-- Original: (29) -->
+                <mrow xml:id="part2-ch8-eq-297-29" number="yes">\frac{du}{dx} + \frac{dv}{dy} + \frac{dw}{dz} = 0,</mrow>
+            </md>
+            the third term of <m>W</m> vanishes within the limits.
+        </p>
+        <p>
+            The second term, being the rate of conversion of electrical energy into heat, is also essentially positive.
+            Its minimum value is zero, and this is attained only when <m>u</m>, <m>v</m>, and <m>w</m> are everywhere zero.
+        </p>
+        <p>
+            The value of <m>W</m> is in this case reduced to the first term, and is then a minimum and a unique minimum.
+        </p>
+    </section>
+
+    <!-- Original: Art. 305 -->
+    <!-- The propositions (1) to (7) are printed as run-in numbered paragraphs, each followed by its reasoning in ordinary paragraphs; kept so. -->
+    <section xml:id="part2-ch8-art-305">
+        <title/>
+        <p>
+            As this proposition is of great importance in the theory of electricity, it may be useful to present the following proof of the most general case in a form free from analytical operations.
+        </p>
+        <p>
+            Let us consider the propagation of electricity through a conductor of any form, homogeneous or heterogeneous.
+            <!-- A speck after "homogeneous" on PDF 391 is not a mark of the text. -->
+        </p>
+        <p>
+            Then we know that
+        </p>
+        <p>
+            (1) If we draw a line along the path and in the direction of the electric current, the line must pass from places of high potential to places of low potential.
+        </p>
+        <p>
+            (2) If the potential at every point of the system be altered in a given uniform ratio, the currents will be altered in the same ratio, according to Ohm's Law.
+        </p>
+        <p>
+            (3) If a certain distribution of potential gives rise to a certain distribution of currents, and a second distribution of potential gives rise to a second distribution of currents, then a third distribution in which the potential is the sum or difference of those in the first and second will give rise to a third distribution of currents, such that the total current passing through a given finite surface in the third case is the sum or difference of the currents passing through it in the first and second cases.
+            For, by Ohm's Law, the additional current due to an alteration of potentials is independent of the original current due to the original distribution of potentials.
+        </p>
+        <p>
+            (4) If the potential is constant over the whole of a closed surface,
+            <!-- page 352 (PDF 392) -->
+            and if there are no electrodes or intrinsic electromotive forces within it, then there will be no currents within the closed surface, and the potential at any point within it will be equal to that at the surface.
+        </p>
+        <p>
+            If there are currents within the closed surface they must either be closed curves, or they must begin and end either within the closed surface or at the surface itself.
+        </p>
+        <p>
+            But since the current must pass from places of high to places of low potential, it cannot flow in a closed curve.
+        </p>
+        <p>
+            Since there are no electrodes within the surface the current cannot begin or end within the closed surface, and since the potential at all points of the surface is the same, there can be no current along lines passing from one point of the surface to another.
+        </p>
+        <p>
+            Hence there are no currents within the surface, and therefore there can be no difference of potential, as such a difference would produce currents, and therefore the potential within the closed surface is everywhere the same as at the surface.
+        </p>
+        <p>
+            (5) If there is no electric current through any part of a closed surface, and no electrodes or intrinsic electromotive forces within the surface, there will be no currents within the surface, and the potential will be uniform.
+        </p>
+        <p>
+            We have seen that the currents cannot form closed curves, or begin or terminate within the surface, and since by the hypothesis they do not pass through the surface, there can be no currents, and therefore the potential is constant.
+        </p>
+        <p xml:id="part2-ch8-art-305-prop-6">
+            (6) If the potential is uniform over part of a closed surface, and if there is no current through the remainder of the surface, the potential within the surface will be uniform for the same reasons.
+        </p>
+        <p>
+            (7) If over part of the surface of a body the potential of every point is known, and if over the rest of the surface of the body the current passing through the surface at each point is known, then only one distribution of potentials at points within the body can exist.
+        </p>
+        <p>
+            For if there were two different values of the potential at any point within the body, let these be <m>V_1</m> in the first case and <m>V_2</m> in the second case, and let us imagine a third case in which the potential of every point of the body is the excess of potential in the first case over that in the second.
+            Then on that part of the surface for which the potential is known the potential in the third case will be zero, and on that part of the surface through which the currents
+            <!-- page 353 (PDF 393) -->
+            are known the currents in the third case will be zero, so that by <xref ref="part2-ch8-art-305-prop-6" text="custom">(6)</xref> the potential everywhere within the surface will be zero, or there is no excess of <m>V_1</m> over <m>V_2</m>, or the reverse.
+            Hence there is only one possible distribution of potentials.
+            This proposition is true whether the solid be bounded by one closed surface or by several.
+        </p>
+    </section>
+
+    <!-- Original: Art. 306 -->
+    <section xml:id="part2-ch8-art-306">
+        <title>On the Approximate Calculation of the Resistance of a Conductor of a given Form</title>
+        <p>
+            The conductor here considered has its surface divided into three portions.
+            Over one of these portions the potential is maintained at a constant value.
+            Over a second portion the potential has a constant value different from the first.
+            The whole of the remainder of the surface is impervious to electricity.
+            We may suppose the conditions of the first and second portions to be fulfilled by applying to the conductor two electrodes of perfectly conducting material, and that of the remainder of the surface by coating it with perfectly non-conducting material.
+        </p>
+        <p>
+            Under these circumstances the current in every part of the conductor is simply proportional to the difference between the potentials of the electrodes.
+            Calling this difference the electromotive force, the total current from the one electrode to the other is the product of the electromotive force by the conductivity of the conductor as a whole, and the resistance of the conductor is the reciprocal of the conductivity.
+        </p>
+        <p>
+            It is only when a conductor is approximately in the circumstances above defined that it can be said to have a definite resistance, or conductivity as a whole.
+            A resistance coil, consisting of a thin wire terminating in large masses of copper, approximately satisfies these conditions, for the potential in the massive electrodes is nearly constant, and any differences of potential in different points of the same electrode may be neglected in comparison with the difference of the potentials of the two electrodes.
+        </p>
+        <p>
+            A very useful method of calculating the resistance of such conductors has been given, so far as I know, for the first time, by the Hon. J. W. Strutt, in a paper on the Theory of Resonance<!-- Original: footnote * --><fn><pubtitle>Phil. Trans.</pubtitle>, 1871, p. 77. See <xref ref="part1-ch4-art-102" text="custom">Art. 102</xref>.</fn>.
+        </p>
+        <p>
+            It is founded on the following considerations.
+        </p>
+        <p>
+            If the specific resistance of any portion of the conductor be changed, that of the remainder being unchanged, the resistance of
+            <!-- page 354 (PDF 394) -->
+            the whole conductor will be increased if that of the portion is increased, and diminished if that of the portion be diminished.
+        </p>
+        <p>
+            This principle may be regarded as self-evident, but it may easily be shewn that the value of the expression for the resistance of a system of conductors between two points selected as electrodes, increases as the resistance of each member of the system increases.
+        </p>
+        <p>
+            It follows from this that if a surface of any form be described in the substance of the conductor, and if we further suppose this surface to be an infinitely thin sheet of a perfectly conducting substance, the resistance of the conductor as a whole will be diminished unless the surface is one of the equipotential surfaces in the natural state of the conductor, in which case no effect will be produced by making it a perfect conductor, as it is already in electrical equilibrium.
+        </p>
+        <p>
+            If therefore we draw within the conductor a series of surfaces, the first of which coincides with the first electrode, and the last with the second, while the intermediate surfaces are bounded by the non-conducting surface and do not intersect each other, and if we suppose each of these surfaces to be an infinitely thin sheet of perfectly conducting matter, we shall have obtained a system the resistance of which is certainly not greater than that of the original conductor, and is equal to it only when the surfaces we have chosen are the natural equipotential surfaces.
+        </p>
+        <p>
+            To calculate the resistance of the artificial system is an operation of much less difficulty than the original problem.
+            For the resistance of the whole is the sum of the resistances of all the strata contained between the consecutive surfaces, and the resistance of each stratum can be found thus :
+        </p>
+        <p>
+            Let <m>dS</m> be an element of the surface of the stratum, <m>\nu</m> the thickness of the stratum perpendicular to the element, <m>\rho</m> the specific resistance, <m>E</m> the difference of potential of the perfectly conducting surfaces, and <m>dC</m> the current through <m>dS</m>, then
+            <md>
+                <!-- Original: (1) -->
+                <mrow xml:id="part2-ch8-eq-306-1" number="yes">dC = E \frac{1}{\rho\nu}\, dS,</mrow>
+            </md>
+            and the whole current through the stratum is
+            <md>
+                <!-- Original: (2) -->
+                <mrow xml:id="part2-ch8-eq-306-2" number="yes">C = E \iint \frac{1}{\rho\nu}\, dS,</mrow>
+            </md>
+            the integration being extended over the whole stratum bounded by the non-conducting surface of the conductor.
+        </p>
+        <!-- page 355 (PDF 395) -->
+        <p>
+            Hence the conductivity of the stratum is
+            <md>
+                <!-- Original: (3) -->
+                <mrow xml:id="part2-ch8-eq-306-3" number="yes">\frac{C}{E} = \iint \frac{1}{\rho\nu}\, dS,</mrow>
+            </md>
+            and the resistance of the stratum is the reciprocal of this quantity.
+        </p>
+        <p>
+            If the stratum be that bounded by the two surfaces for which the function <m>F</m> has the values <m>F</m> and <m>F + dF</m> respectively, then
+            <md>
+                <!-- Original: (4) -->
+                <mrow xml:id="part2-ch8-eq-306-4" number="yes">\frac{dF}{\nu} = \nabla F = \left[\left(\frac{dF}{dx}\right)^2 + \left(\frac{dF}{dy}\right)^2 + \left(\frac{dF}{dz}\right)^2\right]^{\frac{1}{2}},</mrow>
+            </md>
+            and the resistance of the stratum is
+            <md>
+                <!-- Original: (5) -->
+                <mrow xml:id="part2-ch8-eq-306-5" number="yes">\frac{dF}{\displaystyle\iint \frac{1}{\rho} \nabla F\, dS}.</mrow>
+            </md>
+        </p>
+        <p>
+            To find the resistance of the whole artificial conductor, we have only to integrate with respect to <m>F</m>, and we find
+            <md>
+                <!-- Original: (6) -->
+                <mrow xml:id="part2-ch8-eq-306-6" number="yes">R_1 = \int \frac{dF}{\displaystyle\iint \frac{1}{\rho} \nabla F\, dS}.</mrow>
+            </md>
+        </p>
+        <p>
+            The resistance <m>R</m> of the conductor in its natural state is greater than the value thus obtained, unless all the surfaces we have chosen are the natural equipotential surfaces.
+            Also, since the true value of <m>R</m> is the absolute maximum of the values of <m>R_1</m> which can thus be obtained, a small deviation of the chosen surfaces from the true equipotential surfaces will produce an error of <m>R</m> which is comparatively small.
+        </p>
+        <p>
+            This method of determining a lower limit of the value of the resistance is evidently perfectly general, and may be applied to conductors of any form, even when <m>\rho</m>, the specific resistance, varies in any manner within the conductor.
+        </p>
+        <p>
+            The most familiar example is the ordinary method of determining the resistance of a straight wire of variable section.
+            In this case the surfaces chosen are planes perpendicular to the axis of the wire, the strata have parallel faces, and the resistance of a stratum of section <m>S</m> and thickness <m>ds</m> is
+            <md>
+                <!-- Original: (7) -->
+                <mrow xml:id="part2-ch8-eq-306-7" number="yes">dR_1 = \frac{\rho\, ds}{S},</mrow>
+            </md>
+            and that of the whole wire of length <m>s</m> is
+            <md>
+                <!-- Original: (8).  "dR_1" on the left, as printed (compare (6) and (7)). -->
+                <mrow xml:id="part2-ch8-eq-306-8" number="yes">dR_1 = \int \frac{\rho\, ds}{S},</mrow>
+            </md>
+            where <m>S'</m> is the transverse section and is a function of <m>s</m>.
+        </p>
+        <!-- page 356 (PDF 396) -->
+        <p>
+            This method in the case of wires whose section varies slowly with the length gives a result very near the truth, but it is really only a lower limit, for the true resistance is always greater than this, except in the case where the section is perfectly uniform.
+        </p>
+    </section>
+
+    <!-- Original: Art. 307 -->
+    <section xml:id="part2-ch8-art-307">
+        <title/>
+        <p>
+            To find the higher limit of the resistance, let us suppose a surface drawn in the conductor to be rendered impermeable to electricity.
+            The effect of this must be to increase the resistance of the conductor unless the surface is one of the natural surfaces of flow.
+            By means of two systems of surfaces we can form a set of tubes which will completely regulate the flow, and the effect, if there is any, of this system of impermeable surfaces must be to increase the resistance above its natural value.
+        </p>
+        <p>
+            The resistance of each of the tubes may be calculated by the method already given for a fine wire, and the resistance of the whole conductor is the reciprocal of the sum of the reciprocals of the resistances of all the tubes.
+            The resistance thus found is greater than the natural resistance, except when the tubes follow the natural lines of flow.
+        </p>
+        <p>
+            In the case already considered, where the conductor is in the form of an elongated solid of revolution, let us measure <m>x</m> along the axis, and let the radius of the section at any point be <m>b</m>.
+            Let one set of impermeable surfaces be the planes through the axis for each of which <m>\phi</m> is constant, and let the other set be surfaces of revolution for which
+            <md>
+                <!-- Original: (9) -->
+                <mrow xml:id="part2-ch8-eq-306-9" number="yes">y^2 = \psi b^2,</mrow>
+            </md>
+            where <m>\psi</m> is a numerical quantity between 0 and 1.
+        </p>
+        <p>
+            Let us consider a portion of one of the tubes bounded by the surfaces <m>\phi</m> and <m>\phi + d\phi</m>, <m>\psi</m> and <m>\psi + d\psi</m>, <m>x</m> and <m>x + dx</m>.
+        </p>
+        <p>
+            The section of the tube taken perpendicular to the axis is
+            <md>
+                <!-- Original: (10) -->
+                <mrow xml:id="part2-ch8-eq-306-10" number="yes">y\, dy\, d\phi = \tfrac{1}{2} b^2\, d\psi\, d\phi.</mrow>
+            </md>
+        </p>
+        <p>
+            If <m>\theta</m> be the angle which the tube makes with the axis
+            <md>
+                <!-- Original: (11) -->
+                <mrow xml:id="part2-ch8-eq-306-11" number="yes">\tan\theta = \psi^{\frac{1}{2}} \frac{db}{dx}.</mrow>
+            </md>
+        </p>
+        <p>
+            The true length of the element of the tube is <m>dx \sec\theta</m>, and its true section is
+            <md>
+                <mrow>\tfrac{1}{2} b^2\, d\psi\, d\phi \cos\theta,</mrow>
+            </md>
+            so that its resistance is
+            <md>
+                <!-- Original: (12).  The square is printed with the old vinculum and rule, written here with parentheses.  The denominator of the fraction inside the brackets is printed "d" alone (compare (13)); kept as printed. -->
+                <mrow xml:id="part2-ch8-eq-306-12" number="yes">2\rho \frac{dx}{b^2\, d\psi\, d\phi} \sec^2\theta = 2\rho \frac{dx}{b^2\, d\psi\, d\phi} \left(1 + \psi \left(\frac{db}{d}\right)^2\right).</mrow>
+            </md>
+        </p>
+        <p>
+            Let
+            <md>
+                <!-- Original: (13).  The square is printed with the old vinculum and rule, written here with parentheses. -->
+                <mrow xml:id="part2-ch8-eq-306-13" number="yes">A = \int \rho \frac{dx}{b^2}, \quad \text{and} \quad B = \int \rho \frac{dx}{b^2} \left(\frac{db}{dx}\right)^2,</mrow>
+            </md>
+            <!-- page 357 (PDF 397) -->
+            the integration being extended over the whole length, <m>x</m>, of the conductor, then the resistance of the tube <m>d\psi\, d\phi</m> is
+            <md>
+                <mrow>\frac{2}{d\psi\, d\phi} (A + \psi B),</mrow>
+            </md>
+            and its conductivity is
+            <md>
+                <mrow>\frac{d\psi\, d\phi}{2 (A + \psi B)}.</mrow>
+            </md>
+        </p>
+        <p>
+            To find the conductivity of the whole conductor, which is the sum of the conductivities of the separate tubes, we must integrate this expression between <m>\phi = 0</m> and <m>\phi = 2\pi</m>, and between <m>\psi = 0</m> and <m>\psi = 1</m>.
+            The result is
+            <md>
+                <!-- Original: (14) -->
+                <mrow xml:id="part2-ch8-eq-306-14" number="yes">\frac{1}{R'} = \frac{\pi}{B} \log\left(1 + \frac{B}{A}\right),</mrow>
+            </md>
+            which may be less, but cannot be greater, than the true conductivity of the conductor.
+        </p>
+        <p>
+            When <m>\dfrac{db}{dx}</m> is always a small quantity <m>\dfrac{B}{A}</m> will also be small, and we may expand the expression for the conductivity, thus
+            <md>
+                <!-- Original: (15) -->
+                <mrow xml:id="part2-ch8-eq-306-15" number="yes">\frac{1}{R'} = \frac{\pi}{A} \left(1 - \tfrac{1}{2} \frac{B}{A} + \tfrac{1}{3} \frac{B^2}{A^2} - \tfrac{1}{4} \frac{B^3}{A^3} + \text{\&amp;c.}\right).</mrow>
+            </md>
+        </p>
+        <p>
+            The first term of this expression, <m>\dfrac{\pi}{A}</m>, is that which we should have found by the former method as the superior limit of the conductivity.
+            Hence the true conductivity is less than the first term but greater than the whole series.
+            The superior value of the resistance is the reciprocal of this, or
+            <md>
+                <!-- Original: (16) -->
+                <mrow xml:id="part2-ch8-eq-306-16" number="yes">R' = \frac{A}{\pi} \left(1 + \tfrac{1}{2} \frac{B}{A} - \frac{1}{12} \frac{B^2}{A^2} + \frac{1}{24} \frac{B^3}{A^3} - \text{\&amp;c.}\right).</mrow>
+            </md>
+        </p>
+        <p>
+            If, besides supposing the flow to be guided by the surfaces <m>\phi</m> and <m>\psi</m>, we had assumed that the flow through each tube is proportional to <m>d\psi\, d\phi</m>, we should have obtained as the value of the resistance under this additional constraint
+            <md>
+                <!-- Original: (17) -->
+                <mrow xml:id="part2-ch8-eq-306-17" number="yes">R'' = \frac{1}{\pi} (A + \tfrac{1}{2} B),</mrow>
+            </md>
+            which is evidently greater than the former value, as it ought to be, on account of the additional constraint.
+            In Mr. Strutt's paper this is the supposition made, and the superior limit of the resistance there given has the value <xref ref="part2-ch8-eq-306-17" text="custom">(17)</xref>, which is a little greater than that which we have obtained in <xref ref="part2-ch8-eq-306-16" text="custom">(16)</xref>.
+        </p>
+    </section>
+
+    <!-- page 358 (PDF 398) -->
+    <!-- Original: Art. 308 -->
+    <section xml:id="part2-ch8-art-308">
+        <title/>
+        <p>
+            We shall now apply the same method to find the correction which must be applied to the length of a cylindrical conductor of radius <m>a</m> when its extremity is placed in metallic contact with a massive electrode, which we may suppose of a different metal.
+        </p>
+        <p>
+            For the lower limit of the resistance we shall suppose that an infinitely thin disk of perfectly conducting matter is placed between the end of the cylinder and the massive electrode, so as to bring the end of the cylinder to one and the same potential throughout.
+            The potential within the cylinder will then be a function of its length only, and if we suppose the surface of the electrode where the cylinder meets it to be approximately plane, and all its dimensions to be large compared with the diameter of the cylinder, the distribution of potential will be that due to a conductor in the form of a disk placed in an infinite medium.
+            See Arts. <xref ref="part1-ch10-art-152" text="custom">152</xref>, <xref ref="part1-ch11-art-177" text="custom">177</xref>.
+        </p>
+        <p>
+            If <m>E</m> is the difference of the potential of the disk from that of the distant parts of the electrode, <m>C</m> the current issuing from the surface of the disk into the electrode, and <m>\rho'</m> the specific resistance of the electrode,
+            <md>
+                <!-- Original: (18) -->
+                <mrow xml:id="part2-ch8-eq-306-18" number="yes">\rho' C = 4aE.</mrow>
+            </md>
+        </p>
+        <p>
+            Hence, if the length of the wire from a given point to the electrode is <m>L</m>, and its specific resistance <m>\rho</m>, the resistance from that point to any point of the electrode not near the junction is
+            <md>
+                <mrow>R = \rho \frac{L}{\pi a^2} + \frac{\rho'}{4a},</mrow>
+            </md>
+            and this may be written
+            <md>
+                <!-- Original: (19) -->
+                <mrow xml:id="part2-ch8-eq-306-19" number="yes">R = \frac{\rho}{\pi a^2} \left(L + \frac{\rho'}{\rho} \frac{\pi a}{4}\right),</mrow>
+            </md>
+            where the second term within brackets is a quantity which must be added to the length of the cylinder or wire in calculating its resistance, and this is certainly too small a correction.
+        </p>
+        <p>
+            To understand the nature of the outstanding error we may observe, that whereas we have supposed the flow in the wire up to the disk to be uniform throughout the section, the flow from the disk to the electrode is not uniform, but is at any point inversely proportional to the minimum chord through that point.
+            In the actual case the flow through the disk will not be uniform, but it will not vary so much from point to point as in this supposed case.
+            The potential of the disk in the actual case will not be uniform, but will diminish from the middle to the edge.
+        </p>
+    </section>
+
+    <!-- Original: Art. 309 -->
+    <section xml:id="part2-ch8-art-309">
+        <title/>
+        <p>
+            We shall next determine a quantity greater than the true resistance by constraining the flow through the disk to be uniform
+            <!-- page 359 (PDF 399) -->
+            at every point.
+            We may suppose electromotive forces introduced for this purpose acting perpendicular to the surface of the disk.
+        </p>
+        <p>
+            The resistance within the wire will be the same as before, but in the electrode the rate of generation of heat will be the surface-integral of the product of the flow into the potential.
+            The rate of flow at any point is <m>\dfrac{C}{\pi a^2}</m>, and the potential is the same as that of an electrified surface whose surface-density is <m>\sigma</m>, where
+            <md>
+                <!-- Original: (20) -->
+                <mrow xml:id="part2-ch8-eq-306-20" number="yes">2\pi\sigma = \frac{C\rho'}{\pi a^2},</mrow>
+            </md>
+            <m>\rho'</m> being the specific resistance.
+        </p>
+        <p>
+            We have therefore to determine the potential energy of the electrification of the disk with the uniform surface-density <m>\sigma</m>.
+        </p>
+        <p>
+            The potential at the edge of a disk of uniform density <m>\sigma</m> is easily found to be <m>4a\sigma</m>.
+            The work done in adding a strip of breadth <m>da</m> at the circumference of the disk is <m>2\pi a\sigma\, da \,.\, 4a\sigma</m>, and the whole potential energy of the disk is the integral of this,
+            or
+            <md>
+                <!-- Original: (21).  "or" is printed on the line of the display, at its left. -->
+                <mrow xml:id="part2-ch8-eq-306-21" number="yes">P = \frac{8\pi}{3} a^3 \sigma^2.</mrow>
+            </md>
+        </p>
+        <p>
+            In the case of electrical conduction the rate at which work is done in the electrode whose resistance is <m>R'</m> is
+            <md>
+                <!-- Original: (22) -->
+                <mrow xml:id="part2-ch8-eq-306-22" number="yes">C^2 R' = \frac{4\pi}{\rho'} P,</mrow>
+            </md>
+            whence, by <xref ref="part2-ch8-eq-306-20" text="custom">(20)</xref> and <xref ref="part2-ch8-eq-306-21" text="custom">(21)</xref>,
+            <md>
+                <mrow>R' = \frac{8\rho'}{3\pi^2 a},</mrow>
+            </md>
+            and the correction to be added to the length of the cylinder is
+            <md>
+                <mrow>\frac{\rho'}{\rho} \frac{8}{3\pi} a,</mrow>
+            </md>
+            this correction being greater than the true value.
+            The true correction to be added to the length is therefore <m>\dfrac{\rho'}{\rho} an</m>, where <m>n</m> is a number lying between <m>\dfrac{\pi}{4}</m> and <m>\dfrac{8}{3\pi}</m>, or between 0.785 and 0.849.
+        </p>
+        <p>
+            Mr. Strutt, by a second approximation, has reduced the superior limit of <m>n</m> to 0.8282.
+        </p>
+    </section>
 </chapter>
