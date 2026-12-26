@@ -2,7 +2,1013 @@
 <!-- Original: IV. General theorems -->
 <chapter xml:id="part1-ch4" xmlns:xi="http://www.w3.org/2001/XInclude">
     <title>General theorems</title>
-    <p>
-        Not yet transcribed (printed pages 98-118).
-    </p>
+    <!-- page 98 (PDF 136) -->
+    <!-- Each numbered article ("95.]") is a section with the article's number in its Original comment, as in part1-ch1 and part1-ch2.  An italic subheading printed just before an article is that article's title; a subheading printed inside an article is a titled paragraphs.  -->
+    <!-- Equations: the printed numbers (1), (2), ... restart in Arts. 100, 101 and 102; PreTeXt's chapter-prefixed numbering is used, with each printed label in an Original comment and references written as xref text="custom" with the printed label.  A restatement printed with its label at the left of the formula keeps that label as text in the display. -->
+
+    <!-- Original: Art. 95 -->
+    <section xml:id="part1-ch4-art-95">
+        <title/>
+        <p>
+            In the preceding chapter we have calculated the potential function and investigated its properties on the hypothesis that there is a direct action at a distance between electrified bodies, which is the resultant of the direct actions between the various electrified parts of the bodies.
+        </p>
+        <p>
+            If we call this the direct method of investigation, the inverse method will consist in assuming that the potential is a function characterised by properties the same as those which we have already established, and investigating the form of the function.
+        </p>
+        <p>
+            In the direct method the potential is calculated from the distribution of electricity by a process of integration, and is found to satisfy certain partial differential equations.
+            In the inverse method the partial differential equations are supposed given, and we have to find the potential and the distribution of electricity.
+        </p>
+        <p>
+            It is only in problems in which the distribution of electricity is given that the direct method can be used.
+            When we have to find the distribution on a conductor we must make use of the inverse method.
+        </p>
+        <p>
+            We have now to shew that the inverse method leads in every case to a determinate result, and to establish certain general theorems deduced from Poisson's partial differential equation
+            <md>
+                <mrow>\frac{d^2 V}{dx^2} + \frac{d^2 V}{dy^2} + \frac{d^2 V}{dz^2} + 4\pi\rho = 0.</mrow>
+            </md>
+        </p>
+        <p>
+            The mathematical ideas expressed by this equation are of a different kind from those expressed by the equation
+            <md>
+                <mrow>V = \int_{-\infty}^{+\infty}\int_{-\infty}^{+\infty}\int_{-\infty}^{+\infty} \frac{\rho}{r}\, dx'\, dy'\, dz'.</mrow>
+            </md>
+        </p>
+        <p>
+            In the differential equation we express that the values of the second derivatives of <m>V</m> in the neighbourhood of any point, and
+            <!-- page 99 (PDF 137) -->
+            the density at that point are related to each other in a certain manner, and no relation is expressed between the value of <m>V</m> at that point and the value of <m>\rho</m> at any point at a sensible distance from it.
+        </p>
+        <p>
+            In the second expression, on the other hand, the distance between the point <m>(x', y', z')</m> at which <m>\rho</m> exists from the point <m>(x, y, z)</m> at which <m>V</m> exists is denoted by <m>r</m>, and is distinctly recognised in the expression to be integrated.
+        </p>
+        <p>
+            The integral, therefore, is the appropriate mathematical expression for a theory of action between particles at a distance, whereas the differential equation is the appropriate expression for a theory of action exerted between contiguous parts of a medium.
+        </p>
+        <p>
+            We have seen that the result of the integration satisfies the differential equation.
+            We have now to shew that it is the only solution of that equation fulfilling certain conditions.
+        </p>
+        <p>
+            We shall in this way not only establish the mathematical equivalence of the two expressions, but prepare our minds to pass from the theory of direct action at a distance to that of action between contiguous parts of a medium.
+        </p>
+    </section>
+
+    <!-- Original: Art. 96, under the italic subheading "Characteristics of the Potential Function." -->
+    <section xml:id="part1-ch4-art-96">
+        <title>Characteristics of the Potential Function</title>
+        <p>
+            The potential function <m>V</m>, considered as derived by integration from a known distribution of electricity either in the substance of bodies with the volume-density <m>\rho</m> or on certain surfaces with the surface-density <m>\sigma</m>, <m>\rho</m> and <m>\sigma</m> being everywhere finite, has been shewn to have the following characteristics:<mdash/>
+            <ol marker="(1)">
+                <li>
+                    <p>
+                        <m>V</m> is finite and continuous throughout all space.
+                    </p>
+                </li>
+                <li>
+                    <p>
+                        <m>V</m> vanishes at an infinite distance from the electrified system.
+                    </p>
+                </li>
+                <li>
+                    <p>
+                        The first derivatives of <m>V</m> are finite throughout all space, and continuous except at the electrified surfaces.
+                    </p>
+                </li>
+                <li>
+                    <p>
+                        At every point of space, except on the electrified surfaces, the equation of Poisson
+                        <md>
+                            <mrow>\frac{d^2 V}{dx^2} + \frac{d^2 V}{dy^2} + \frac{d^2 V}{dz^2} + 4\pi\rho = 0</mrow>
+                        </md>
+                        is satisfied.
+                        We shall refer to this equation as the General Characteristic equation.
+                    </p>
+                    <p>
+                        At every point where there is no electrification this equation becomes the equation of Laplace,
+                        <md>
+                            <mrow>\frac{d^2 V}{dx^2} + \frac{d^2 V}{dy^2} + \frac{d^2 V}{dz^2} = 0.</mrow>
+                        </md>
+                    </p>
+                </li>
+                <li>
+                    <p>
+                        <!-- page 100 (PDF 138) -->
+                        At any point of an electrified surface at which the surface-density is <m>\sigma</m>, the first derivative of <m>V</m>, taken with respect to the normal to the surface, changes its value abruptly at the surface, so that
+                        <md>
+                            <mrow>\frac{dV'}{d\nu'} + \frac{dV}{d\nu} + 4\pi\sigma = 0,</mrow>
+                        </md>
+                        where <m>\nu</m> and <m>\nu'</m> are the normals on either side of the surface, and <m>V</m> and <m>V'</m> are the corresponding potentials.
+                        We shall refer to this equation as the Superficial Characteristic equation.
+                    </p>
+                </li>
+                <li>
+                    <p>
+                        If <m>V</m> denote the potential at a point whose distance from any fixed point in a finite electrical system is <m>r</m>, then the product <m>Vr</m>, when <m>r</m> increases indefinitely, is ultimately equal to <m>E</m>, the total charge in the finite system.
+                    </p>
+                </li>
+            </ol>
+        </p>
+    </section>
+
+    <!-- Original: Art. 97 -->
+    <section xml:id="part1-ch4-art-97">
+        <title/>
+        <!-- Original: run-in italic "Lemma.", unnumbered -->
+        <lemma xml:id="part1-ch4-lemma-97">
+            <statement>
+                <p>
+                    Let <m>V</m> be any continuous function of <m>x, y, z</m>, and let <m>u, v, w</m> be functions of <m>x, y, z</m>, subject to the general solenoidal condition
+                    <md>
+                        <!-- Original: (1) -->
+                        <mrow xml:id="part1-ch4-eq-97-1" number="yes">\frac{du}{dx} + \frac{dv}{dy} + \frac{dw}{dz} = 0,</mrow>
+                    </md>
+                    where these functions are continuous, and to the superficial solenoidal condition
+                    <md>
+                        <!-- Original: (2) -->
+                        <mrow xml:id="part1-ch4-eq-97-2" number="yes">l(u_1 - u_2) + m(v_1 - v_2) + n(w_1 - w_2) = 0,</mrow>
+                    </md>
+                    at any surface at which these functions become discontinuous, <m>l, m, n</m> being the direction-cosines of the normal to the surface, and <m>u_1, v_1, w_1</m> and <m>u_2, v_2, w_2</m> the values of the functions on opposite sides of the surface, then the triple integral
+                    <md>
+                        <!-- Original: (3) -->
+                        <mrow xml:id="part1-ch4-eq-97-3" number="yes">M = \iiint\left(u\frac{dV}{dx} + v\frac{dV}{dy} + w\frac{dV}{dz}\right) dx\, dy\, dz</mrow>
+                    </md>
+                    vanishes when the integration is extended over a space bounded by surfaces at which either <m>V</m> is constant, or
+                    <md>
+                        <!-- Original: (4) -->
+                        <mrow xml:id="part1-ch4-eq-97-4" number="yes">lu + mv + nw = 0,</mrow>
+                    </md>
+                    <m>l, m, n</m>, being the direction-cosines of the surface.
+                </p>
+            </statement>
+        </lemma>
+        <p>
+            Before proceeding to prove this theorem analytically we may observe, that if <m>u, v, w</m> be taken to represent the components of the velocity of a homogeneous incompressible fluid of density unity, and if <m>V</m> be taken to represent the potential at any point of space of forces acting on the fluid, then the general and superficial equations of continuity (<xref ref="part1-ch4-eq-97-1" text="custom">(1)</xref> and <xref ref="part1-ch4-eq-97-2" text="custom">(2)</xref>) indicate that every part of the space is, and continues to be, full of the fluid, and equation <xref ref="part1-ch4-eq-97-4" text="custom">(4)</xref> is the condition to be fulfilled at a surface through which the fluid does not pass.
+        </p>
+        <p>
+            The integral <m>M</m> represents the work done by the fluid against the forces acting on it in unit of time.
+        </p>
+        <p>
+            <!-- page 101 (PDF 139) -->
+            Now, since the forces which act on the fluid are derived from the potential function <m>V</m>, the work which they do is subject to the law of conservation of energy, and the work done on the whole fluid within a certain space may be found if we know the potential at the points where each line of flow enters the space and where it issues from it.
+            The excess of the second of these potentials over the first, multiplied by the quantity of fluid which is transmitted along each line of flow, will give the work done by that portion of the fluid, and the sum of all such products will give the whole work.
+        </p>
+        <p>
+            Now, if the space be bounded by a surface for which <m>V = C</m>, a constant quantity, the potential will be the same at the place where any line of flow enters the space and where it issues from it, so that in this case no work will be done by the forces on the fluid within the space, and <m>M = 0</m>.
+        </p>
+        <p>
+            Secondly, if the space be bounded in whole or in part by a surface satisfying equation <xref ref="part1-ch4-eq-97-4" text="custom">(4)</xref>, no fluid will enter or leave the space through this surface, so that no part of the value of <m>M</m> can depend on this part of the surface.
+        </p>
+        <p>
+            The quantity <m>M</m> is therefore zero for a space bounded externally by the closed surface <m>V = C</m>, and it remains zero though any part of this space be cut off from the rest by surfaces fulfilling the condition <xref ref="part1-ch4-eq-97-4" text="custom">(4)</xref>.
+        </p>
+        <p>
+            The analytical expression of the process by which we deduce the work done in the interior of the space from that which takes place at the bounding surface is contained in the following method of integration by parts.
+        </p>
+        <p>
+            Taking the first term of the integral <m>M</m>,
+            <md>
+                <mrow>\iiint u\frac{dV}{dx}\, dx\, dy\, dz = \iint \Sigma(uV)\, dy\, dz - \iiint V\frac{du}{dx}\, dx\, dy\, dz,</mrow>
+            </md>
+            where
+            <md>
+                <mrow>\Sigma(uV) = u_1 V_1 - u_2 V_2 + u_3 V_3 - u_4 V_4 + \text{\&amp;c.};</mrow>
+            </md>
+            <!-- As printed: "the values of u and v" (lower-case italic v), where the sense wants V. -->
+            and where <m>u_1 V_1</m>, <m>u_2 V_2</m>, &amp;c. are the values of <m>u</m> and <m>v</m> at the points whose coordinates are <m>(x_1, y, z)</m>, <m>(x_2, y, z)</m>, &amp;c., <m>x_1</m>, <m>x_2</m>, &amp;c. being the values of <m>x</m> where the ordinate cuts the bounding surface or surfaces, arranged in descending order of magnitude.
+        </p>
+        <p>
+            Adding the two other terms of the integral <m>M</m>, we find
+            <md>
+                <mrow>M \amp = \iint \Sigma(uV)\, dy\, dz + \iint \Sigma(vV)\, dz\, dx + \iint \Sigma(wV)\, dx\, dy</mrow>
+                <mrow>\amp \qquad - \iiint V\left(\frac{du}{dx} + \frac{dv}{dy} + \frac{dw}{dz}\right) dx\, dy\, dz.</mrow>
+            </md>
+        </p>
+        <p>
+            <!-- page 102 (PDF 140) -->
+            If <m>l, m, n</m> are the direction-cosines of the normal drawn inwards from the bounding surface at any point, and <m>dS</m> an element of that surface, then we may write
+            <md>
+                <mrow>M = -\iint V(lu + mv + nw)\, dS - \iiint V\left(\frac{du}{dx} + \frac{dv}{dy} + \frac{dw}{dz}\right) dx\, dy\, dz;</mrow>
+            </md>
+            the integration of the first term being extended over the bounding surface, and that of the second throughout the entire space.
+        </p>
+        <p>
+            For all spaces within which <m>u, v, w</m> are continuous, the second term vanishes in virtue of equation <xref ref="part1-ch4-eq-97-1" text="custom">(1)</xref>.
+            If for any surface within the space <m>u, v, w</m> are discontinuous but subject to equation <xref ref="part1-ch4-eq-97-2" text="custom">(2)</xref>, we find for the part of <m>M</m> depending on this surface,
+            <md>
+                <mrow>M_1 \amp = -\iint V_1 (l_1 u_1 + m_1 v_1 + n_1 w_1)\, dS_1,</mrow>
+                <mrow>M_2 \amp = -\iint V_2 (l_2 u_2 + m_2 v_2 + n_2 w_2)\, dS_2;</mrow>
+            </md>
+            where the suffixes <m>{}_1</m> and <m>{}_2</m>, applied to any symbol, indicate to which of the two spaces separated by the surface the symbol belongs.
+        </p>
+        <p>
+            Now, since <m>V</m> is continuous, we have at every point of the surface,
+            <md>
+                <mrow>V_1 = V_2 = V;</mrow>
+            </md>
+            we have also
+            <md>
+                <mrow>dS_1 = dS_2 = dS;</mrow>
+            </md>
+            but since the normals are drawn in opposite directions, we have
+            <md>
+                <mrow>l_1 = -l_2 = l, \qquad m_1 = -m_2 = m, \qquad n_1 = -n_2 = n;</mrow>
+            </md>
+            so that the total value of <m>M</m>, so far as it depends on the surface of discontinuity, is
+            <md>
+                <mrow>M_1 + M_2 = -\iint V\bigl(l(u_1 - u_2) + m(v_1 - v_2) + n(w_1 - w_2)\bigr)\, dS.</mrow>
+            </md>
+        </p>
+        <p>
+            The quantity under the integral sign vanishes at every point in virtue of the superficial solenoidal condition or characteristic <xref ref="part1-ch4-eq-97-2" text="custom">(2)</xref>.
+        </p>
+        <p>
+            Hence, in determining the value of <m>M</m>, we have only to consider the surface-integral over the actual bounding surface of the space considered, or
+            <md>
+                <mrow>M = -\iint V(lu + mv + nw)\, dS.</mrow>
+            </md>
+        </p>
+        <!-- Original: run-in italic "Case 1." -->
+        <paragraphs xml:id="part1-ch4-art-97-case-1">
+            <title>Case 1</title>
+            <p>
+                If <m>V</m> is constant over the whole surface and equal to <m>C</m>,
+                <md>
+                    <mrow>M = -C\iint (lu + mv + nw)\, dS.</mrow>
+                </md>
+            </p>
+            <p>
+                The part of this expression under the sign of double integration represents the surface-integral of the flux whose components are <m>u, v, w</m>, and by Art. <xref ref="preliminary-measurement-art-21" text="custom">21</xref> this surface-integral is zero for the closed surface in virtue of the general and superficial solenoidal conditions <xref ref="part1-ch4-eq-97-1" text="custom">(1)</xref> and <xref ref="part1-ch4-eq-97-2" text="custom">(2)</xref>.
+                <!-- page 103 (PDF 141) -->
+                Hence <m>M = 0</m> for a space bounded by a single equipotential surface.
+            </p>
+            <p>
+                If the space is bounded externally by the surface <m>V = C</m>, and internally by the surfaces <m>V = C_1</m>, <m>V = C_2</m>, &amp;c., then the total value of <m>M</m> for the space so bounded will be
+                <md>
+                    <mrow>M - M_1 - M_2\ \text{\&amp;c.},</mrow>
+                </md>
+                where <m>M</m> is the value of the integral for the whole space within the surface <m>V = C</m>, and <m>M_1</m>, <m>M_2</m> are the values of the integral for the spaces within the internal surfaces.
+                But we have seen that <m>M</m>, <m>M_1</m>, <m>M_2</m>, &amp;c. are each of them zero, so that the integral is zero also for the periphractic region between the surfaces.
+            </p>
+        </paragraphs>
+        <!-- Original: run-in italic "Case 2." -->
+        <paragraphs xml:id="part1-ch4-art-97-case-2">
+            <title>Case 2</title>
+            <p>
+                If <m>lu + mv + nw</m> is zero over any part of the bounding surface, that part of the surface can contribute nothing to the value of <m>M</m>, because the quantity under the integral sign is everywhere zero.
+                Hence <m>M</m> will remain zero if a surface fulfilling this condition is substituted for any part of the bounding surface, provided that the remainder of the surface is all at the same potential.
+            </p>
+        </paragraphs>
+    </section>
+
+    <!-- Original: Art. 98 -->
+    <section xml:id="part1-ch4-art-98">
+        <title/>
+        <p>
+            We are now prepared to prove a theorem which we owe to Sir William Thomson<!-- Original: footnote * --><fn><pubtitle>Cambridge and Dublin Mathematical Journal</pubtitle>, February, 1848.</fn>.
+        </p>
+        <p>
+            As we shall require this theorem in various parts of our subject, I shall put it in a form capable of the necessary modifications.
+        </p>
+        <!-- Original: unheaded statement (roman type) of the theorem "which we owe to Sir William Thomson", followed by a centred italic "Proof."; the running heads call it "Thomson's Theorem" and Art. 102 cites it as "Thomson's theorem". -->
+        <theorem xml:id="part1-ch4-theorem-thomson">
+            <statement>
+                <p>
+                    Let <m>a, b, c</m> be any functions of <m>x, y, z</m> (we may call them the components of a flux) subject only to the condition
+                    <md>
+                        <!-- Original: (5) -->
+                        <mrow xml:id="part1-ch4-eq-98-5" number="yes">\frac{da}{dx} + \frac{db}{dy} + \frac{dc}{dz} + 4\pi\rho = 0,</mrow>
+                    </md>
+                    where <m>\rho</m> has given values within a certain space.
+                    This is the general characteristic of <m>a, b, c</m>.
+                </p>
+                <p>
+                    Let us also suppose that at certain surfaces <m>(S)</m> <m>a</m>, <m>b</m>, and <m>c</m> are discontinuous, but satisfy the condition
+                    <md>
+                        <!-- Original: (6) -->
+                        <mrow xml:id="part1-ch4-eq-98-6" number="yes">l(a_1 - a_2) + m(b_1 - b_2) + n(c_1 - c_2) + 4\pi\sigma = 0;</mrow>
+                    </md>
+                    where <m>l, m, n</m> are the direction-cosines of the normal to the surface, <m>a_1, b_1, c_1</m> the values of <m>a, b, c</m> on the positive side of the surface, and <m>a_2, b_2, c_2</m> those on the negative side, and <m>\sigma</m> a quantity given for every point of the surface.
+                    This condition is the superficial characteristic of <m>a, b, c</m>.
+                </p>
+                <p>
+                    Next, let us suppose that <m>V</m> is a continuous function of <m>x, y, z</m>, which either vanishes at infinity or whose value at a certain point is given, and let <m>V</m> satisfy the general characteristic equation
+                    <!-- page 104 (PDF 142) -->
+                    <md>
+                        <!-- Original: (7) -->
+                        <mrow xml:id="part1-ch4-eq-98-7" number="yes">\frac{d}{dx}K\frac{dV}{dx} + \frac{d}{dy}K\frac{dV}{dy} + \frac{d}{dz}K\frac{dV}{dz} + 4\pi\rho = 0;</mrow>
+                    </md>
+                    and the superficial characteristic at the surfaces <m>(S)</m>,
+                    <md>
+                        <mrow>\amp l\left(K_1\frac{dV_1}{dx} - K_2\frac{dV_2}{dx}\right) + m\left(K_1\frac{dV_1}{dy} - K_2\frac{dV_2}{dy}\right)</mrow>
+                        <!-- Original: (8) -->
+                        <mrow xml:id="part1-ch4-eq-98-8" number="yes">\amp \qquad + n\left(K_1\frac{dV_1}{dz} - K_2\frac{dV_2}{dz}\right) + 4\pi\sigma = 0,</mrow>
+                    </md>
+                    <m>K</m> being a quantity which may be positive or zero but not negative, given at every point of space.
+                </p>
+                <p>
+                    Finally, let <m>8\pi Q</m> represent the triple integral
+                    <md>
+                        <!-- Original: (9) -->
+                        <mrow xml:id="part1-ch4-eq-98-9" number="yes">8\pi Q = \iiint \frac{1}{K}(a^2 + b^2 + c^2)\, dx\, dy\, dz,</mrow>
+                    </md>
+                    extended over a space bounded by surfaces, for each of which either
+                    <md>
+                        <mrow>V = \text{constant},</mrow>
+                    </md>
+                    or
+                    <md>
+                        <!-- Original: (10) -->
+                        <mrow xml:id="part1-ch4-eq-98-10" number="yes">la + mb + nc = Kl\frac{dV}{dx} + Km\frac{dV}{dy} + Kn\frac{dV}{dz} = q,</mrow>
+                    </md>
+                    where the value of <m>q</m> is given at every point of the surface; then, if <m>a, b, c</m> be supposed to vary in any manner, subject to the above conditions, the value of <m>Q</m> will be a <em>unique minimum</em>, when
+                    <md>
+                        <!-- Original: (11) -->
+                        <mrow xml:id="part1-ch4-eq-98-11" number="yes">a = K\frac{dV}{dx}, \qquad b = K\frac{dV}{dy}, \qquad c = K\frac{dV}{dz}.</mrow>
+                    </md>
+                </p>
+            </statement>
+            <!-- Original: centred italic heading "Proof." -->
+            <proof>
+                <p>
+                    If we put for the general values of <m>a, b, c</m>,
+                    <md>
+                        <!-- Original: (12) -->
+                        <mrow xml:id="part1-ch4-eq-98-12" number="yes">a = K\frac{dV}{dx} + u, \qquad b = K\frac{dV}{dy} + v, \qquad c = K\frac{dV}{dz} + w;</mrow>
+                    </md>
+                    then, by substituting these values in equations <xref ref="part1-ch4-eq-98-5" text="custom">(5)</xref> and <xref ref="part1-ch4-eq-98-7" text="custom">(7)</xref>, we find that <m>u, v, w</m> satisfy the general solenoidal condition
+                    <md>
+                        <!-- Original: restatement of (1), with the label "(1)" printed at the left of the formula -->
+                        <mrow>\text{(1)}\quad \frac{du}{dx} + \frac{dv}{dy} + \frac{dw}{dz} = 0.</mrow>
+                    </md>
+                </p>
+                <p>
+                    We also find, by equations <xref ref="part1-ch4-eq-98-6" text="custom">(6)</xref> and <xref ref="part1-ch4-eq-98-8" text="custom">(8)</xref>, that at the surfaces of discontinuity the values of <m>u_1, v_1, w_1</m> and <m>u_2, v_2, w_2</m> satisfy the superficial solenoidal condition
+                    <md>
+                        <!-- Original: restatement of (2), with the label "(2)" printed at the left of the formula -->
+                        <mrow>\text{(2)}\quad l(u_1 - u_2) + m(v_1 - v_2) + n(w_1 - w_2) = 0.</mrow>
+                    </md>
+                </p>
+                <p>
+                    The quantities <m>u, v, w</m>, therefore, satisfy at every point the solenoidal conditions as stated in the preceding lemma.
+                </p>
+                <p>
+                    <!-- page 105 (PDF 143) -->
+                    We may now express <m>Q</m> in terms of <m>u, v, w</m> and <m>V</m>,
+                    <md>
+                        <!-- UNREADABLE: PDF page 143, eq. (13): only a trace of the "8" of "8 pi Q" is left at the edge of the page; supplied from (9). -->
+                        <mrow>8\pi Q \amp = \iiint K\left(\left(\frac{dV}{dx}\right)^2 + \left(\frac{dV}{dy}\right)^2 + \left(\frac{dV}{dz}\right)^2\right) dx\, dy\, dz</mrow>
+                        <mrow>\amp \qquad + \iiint \frac{1}{K}(u^2 + v^2 + w^2)\, dx\, dy\, dz</mrow>
+                        <!-- Original: (13).  The squares are printed with the old vinculum (a bar over each fraction and a rule at its right); written with parentheses. The printed first line holds the first two integrals. -->
+                        <mrow xml:id="part1-ch4-eq-98-13" number="yes">\amp \qquad + 2\iiint\left(u\frac{dV}{dx} + v\frac{dV}{dy} + w\frac{dV}{dz}\right) dx\, dy\, dz.</mrow>
+                    </md>
+                </p>
+                <p>
+                    The last term of <m>Q</m> may be written <m>2M</m>, where <m>M</m> is the quantity considered in the lemma, and which we proved to be zero when the space is bounded by surfaces, each of which is either equipotential or satisfies the condition of equation <xref ref="part1-ch4-eq-98-10" text="custom">(10)</xref>, which may be written
+                    <md>
+                        <!-- Original: restatement of (4), with the label "(4)" printed at the left of the formula -->
+                        <mrow>\text{(4)}\quad lu + mv + nw = 0.</mrow>
+                    </md>
+                    <m>Q</m> is therefore reduced to the sum of the first and second terms.
+                </p>
+                <p>
+                    In each of these terms the quantity under the sign of integration consists of the sum of three squares, and is therefore essentially positive or zero.
+                    Hence the result of integration can only be positive or zero.
+                </p>
+                <p>
+                    Let us suppose the function <m>V</m> known, and let us find what values of <m>u, v, w</m> will make <m>Q</m> a minimum.
+                </p>
+                <p>
+                    If we assume that at every point <m>u = 0</m>, <m>v = 0</m>, and <m>w = 0</m>, these values fulfil the solenoidal conditions, and the second term of <m>Q</m> is zero, and <m>Q</m> is then a minimum as regards the variation of <m>u, v, w</m>.
+                </p>
+                <p>
+                    For if any of these quantities had at any point values differing from zero, the second term of <m>Q</m> would have a positive value, and <m>Q</m> would be greater than in the case which we have assumed.
+                </p>
+                <p>
+                    But if <m>u = 0</m>, <m>v = 0</m>, and <m>w = 0</m>, then
+                    <md>
+                        <!-- Original: restatement of (11), with the label "(11)" printed at the left of the formula -->
+                        <mrow>\text{(11)}\quad a = K\frac{dV}{dx}, \qquad b = K\frac{dV}{dy}, \qquad c = K\frac{dV}{dz}.</mrow>
+                    </md>
+                    Hence these values of <m>a, b, c</m> make <m>Q</m> a minimum.
+                </p>
+                <p>
+                    But the values of <m>a, b, c</m>, as expressed in equations <xref ref="part1-ch4-eq-98-12" text="custom">(12)</xref>, are perfectly general, and include all values of these quantities consistent with the conditions of the theorem.
+                    Hence, no other values of <m>a, b, c</m> can make <m>Q</m> a minimum.
+                </p>
+                <p>
+                    Again, <m>Q</m> is a quantity essentially positive, and therefore <m>Q</m> is always capable of a minimum value by the variation of <m>a, b, c</m>.
+                    Hence the values of <m>a, b, c</m> which make <m>Q</m> a minimum must have a real existence.
+                    It does not follow that our mathematical methods are sufficiently powerful to determine them.
+                </p>
+            </proof>
+        </theorem>
+        <!-- Original: run-in italic "Corollary I." -->
+        <corollary xml:id="part1-ch4-corollary-98-1">
+            <statement>
+                <p>
+                    If <m>a, b, c</m> and <m>K</m> are given at every point of space, and if we write
+                    <!-- page 106 (PDF 144) -->
+                    <md>
+                        <!-- Original: restatement of (12), with the label "(12)" printed at the left of the formula -->
+                        <mrow>\text{(12)}\quad a = K\frac{dV}{dx} + u, \qquad b = K\frac{dV}{dy} + v, \qquad c = K\frac{dV}{dz} + w,</mrow>
+                    </md>
+                    with the condition <xref ref="part1-ch4-eq-97-1" text="custom">(1)</xref>
+                    <md>
+                        <mrow>\frac{du}{dx} + \frac{dv}{dy} + \frac{dw}{dz} = 0,</mrow>
+                    </md>
+                    then <m>V, u, v, w</m> can be found without ambiguity from these four equations.
+                </p>
+            </statement>
+        </corollary>
+        <!-- Original: run-in italic "Corollary II." -->
+        <corollary xml:id="part1-ch4-corollary-98-2">
+            <statement>
+                <p>
+                    The general characteristic equation
+                    <md>
+                        <mrow>\frac{d}{dx}K\frac{dV}{dx} + \frac{d}{dy}K\frac{dV}{dy} + \frac{d}{dz}K\frac{dV}{dz} + 4\pi\rho = 0,</mrow>
+                    </md>
+                    where <m>V</m> is a finite quantity of single value whose first derivatives are finite and continuous except at the surface <m>S</m>, and at that surface fulfil the superficial characteristic
+                    <md>
+                        <mrow>\amp l\left(K_1\frac{dV_1}{dx} - K_2\frac{dV_2}{dx}\right) + m\left(K_1\frac{dV_1}{dy} - K_2\frac{dV_2}{dy}\right)</mrow>
+                        <mrow>\amp \qquad + n\left(K_1\frac{dV_1}{dz} - K_2\frac{dV_2}{dz}\right) + 4\pi\sigma = 0,</mrow>
+                    </md>
+                    can be satisfied by one value of <m>V</m>, and by one only, in the following cases.
+                </p>
+            </statement>
+        </corollary>
+        <!-- Original: run-in italic "Case 1." -->
+        <paragraphs xml:id="part1-ch4-art-98-case-1">
+            <title>Case 1</title>
+            <p>
+                When the equations apply to the space within any closed surface at every point of which <m>V = C</m>.
+            </p>
+            <p>
+                For we have proved that in this case <m>a, b, c</m> have real and unique values which determine the first derivatives of <m>V</m>, and hence, if different values of <m>V</m> exist, they can only differ by a constant.
+                But at the surface <m>V</m> is given equal to <m>C</m>, and therefore <m>V</m> is determinate throughout the space.
+            </p>
+            <p>
+                As a particular case, let us suppose a space within which <m>\rho = 0</m> bounded by a closed surface at which <m>V = C</m>.
+                The characteristic equations are satisfied by making <m>V = C</m> for every point within the space, and therefore <m>V = C</m> is the only solution of the equations.
+            </p>
+        </paragraphs>
+        <!-- Original: run-in italic "Case 2." -->
+        <paragraphs xml:id="part1-ch4-art-98-case-2">
+            <title>Case 2</title>
+            <p>
+                When the equations apply to the space within any closed surface at every point of which <m>V</m> is given.
+            </p>
+            <p>
+                For if in this case the characteristic equations could be satisfied by two different values of <m>V</m>, say <m>V</m> and <m>V'</m>, put <m>U = V - V'</m>, then subtracting the characteristic equation in <m>V'</m> from that in <m>V</m>, we find a characteristic equation in <m>U</m>.
+                At the closed surface <m>U = 0</m> because at the surface <m>V = V'</m>, and within the surface the density is zero because <m>\rho = \rho'</m>.
+                Hence, by <xref ref="part1-ch4-art-98-case-1" text="custom">Case 1</xref>, <m>U = 0</m> throughout the enclosed space, and therefore <m>V = V'</m> throughout this space.
+            </p>
+        </paragraphs>
+        <!-- page 107 (PDF 145) -->
+        <!-- Original: run-in italic "Case 3." -->
+        <paragraphs xml:id="part1-ch4-art-98-case-3">
+            <title>Case 3</title>
+            <p>
+                When the equations apply to a space bounded by a closed surface consisting of two parts, in one of which <m>V</m> is given at every point, and in the other
+                <md>
+                    <mrow>Kl\frac{dV}{dx} + Km\frac{dV}{dy} + Kn\frac{dV}{dz} = q,</mrow>
+                </md>
+                where <m>q</m> is given at every point.
+            </p>
+            <p>
+                For if there are two values of <m>V</m>, let <m>U'</m> represent, as before, their difference, then we shall have the equation fulfilled within a closed surface consisting of two parts, in one of which <m>U' = 0</m>, and in the other
+                <md>
+                    <mrow>l\frac{dU'}{dx} + m\frac{dU'}{dy} + n\frac{dU'}{dz} = 0;</mrow>
+                </md>
+                and since <m>U' = 0</m> satisfies the equation it is the only solution, and therefore there is but one value of <m>V</m> possible.
+            </p>
+        </paragraphs>
+        <!-- Original: run-in italic "Note.—" -->
+        <note xml:id="part1-ch4-note-98">
+            <p>
+                The function <m>V</m> in this theorem is restricted to one value at each point of space.
+                If multiple values are admitted, then, if the space considered is a cyclic space, the equations may be satisfied by values of <m>V</m> containing terms with multiple values.
+                Examples of this will occur in Electromagnetism.
+            </p>
+        </note>
+    </section>
+
+    <!-- Original: Art. 99 -->
+    <section xml:id="part1-ch4-art-99">
+        <title/>
+        <p>
+            To apply this theorem to determine the distribution of electricity in an electrified system, we must make <m>K = 1</m> throughout the space occupied by air, and <m>K = \infty</m> throughout the space occupied by conductors.
+            If any part of the space is occupied by dielectrics whose inductive capacity differs from that of air, we must make <m>K</m> in that part of the space equal to the specific inductive capacity.
+        </p>
+        <p>
+            The value of <m>V</m>, determined so as to fulfil these conditions, will be the only possible value of the potential in the given system.
+        </p>
+        <p>
+            Green's Theorem shews that the quantity <m>Q</m>, when it has its minimum value corresponding to a given distribution of electricity, represents the potential energy of that distribution of electricity.
+            See Art. <xref ref="part1-ch4-art-100" text="custom">100</xref>, equation <xref ref="part1-ch4-eq-100-11" text="custom">(11)</xref>.
+        </p>
+        <p>
+            In the form in which <m>Q</m> is expressed as the result of integration over every part of the field, it indicates that the energy due to the electrification of the bodies in the field may be considered as the result of the summation of a certain quantity which exists in every part of the field where electrical force is in action, whether electrification be present or not in that part of the field.
+        </p>
+        <p>
+            The mathematical method, therefore, in which <m>Q</m>, the symbol of electrical energy, is made an object of study, instead of <m>\rho</m>, the symbol of electricity itself, corresponds to the method of physical speculation, in which we look for the seat of electrical action in
+            <!-- page 108 (PDF 146) -->
+            every part of the field, instead of confining our attention to the electrified bodies.
+        </p>
+        <p>
+            The fact that <m>Q</m> attains a minimum value when the components of the electric force are expressed in terms of the first derivatives of a potential, shews that, if it were possible for the electric force to be distributed in any other manner, a mechanical force would be brought into play tending to bring the distribution of force into its actual state.
+            The actual state of the electric field is therefore a state of stable equilibrium, considered with reference to all variations of that state consistent with the actual distribution of free electricity.
+        </p>
+    </section>
+
+    <!-- Original: Art. 100, under the italic subheading "Green's Theorem." -->
+    <section xml:id="part1-ch4-art-100">
+        <title>Green's Theorem</title>
+        <p>
+            The following remarkable theorem was given by George Green in his essay <sq>On the Application of Mathematics to Electricity and Magnetism.</sq>
+        </p>
+        <p>
+            I have made use of the coefficient <m>K</m>, introduced by Thomson, to give greater generality to the statement, and we shall find as we proceed that the theorem may be modified so as to apply to the most general constitution of crystallized media.
+        </p>
+        <p>
+            We shall suppose that <m>U</m> and <m>V</m> are two functions of <m>x, y, z</m>, which, with their first derivatives, are finite and continuous within the space bounded by the closed surface <m>S</m>.
+        </p>
+        <p>
+            We shall also put for conciseness
+            <md>
+                <!-- Original: (1) -->
+                <mrow xml:id="part1-ch4-eq-100-1" number="yes">\frac{d}{dx}K\frac{dU}{dx} + \frac{d}{dy}K\frac{dU}{dy} + \frac{d}{dz}K\frac{dU}{dz} = -4\pi\rho,</mrow>
+            </md>
+            and
+            <md>
+                <!-- Original: (2).  As printed: the first operator is d/dy (d/dx in (1)). -->
+                <mrow xml:id="part1-ch4-eq-100-2" number="yes">\frac{d}{dy}K\frac{dV}{dx} + \frac{d}{dy}K\frac{dV}{dy} + \frac{d}{dz}K\frac{dV}{dz} = -4\pi\rho',</mrow>
+            </md>
+            where <m>K</m> is a real quantity, given for each point of space, which may be positive or zero but not negative.
+            The quantities <m>\rho</m> and <m>\rho'</m> correspond to volume-densities in the theory of potentials, but in this investigation they are to be considered simply as abbreviations for the functions of <m>U</m> and <m>V</m> to which they are here equated.
+        </p>
+        <p>
+            In the same way we may put
+            <md>
+                <!-- Original: (3) -->
+                <mrow xml:id="part1-ch4-eq-100-3" number="yes">lK\frac{dU}{dx} + mK\frac{dU}{dy} + nK\frac{dU}{dz} = 4\pi\sigma,</mrow>
+            </md>
+            and
+            <md>
+                <!-- Original: (4) -->
+                <mrow xml:id="part1-ch4-eq-100-4" number="yes">lK\frac{dV}{dx} + mK\frac{dV}{dy} + nK\frac{dV}{dz} = 4\pi\sigma',</mrow>
+            </md>
+            where <m>l, m, n</m> are the direction-cosines of the normal drawn inwards
+            <!-- page 109 (PDF 147) -->
+            from the surface <m>S</m>.
+            The quantities <m>\sigma</m> and <m>\sigma'</m> correspond to superficial densities, but at present we must consider them as defined by the above equations.
+        </p>
+        <p>
+            Green's Theorem is obtained by integrating by parts the expression
+            <md>
+                <!-- Original: (5) -->
+                <mrow xml:id="part1-ch4-eq-100-5" number="yes">4\pi M = \iiint K\left(\frac{dU}{dx}\frac{dV}{dx} + \frac{dU}{dy}\frac{dV}{dy} + \frac{dU}{dz}\frac{dV}{dz}\right) dx\, dy\, dz</mrow>
+            </md>
+            throughout the space within the surface <m>S</m>.
+        </p>
+        <p>
+            If we consider <m>\frac{dV}{dx}</m> as a component of a force whose potential is <m>V</m>, and <m>K\frac{dU}{dx}</m> as a component of a flux, the expression will give the work done by the force on the flux.
+        </p>
+        <p>
+            If we apply the method of integration by parts, we find
+            <md>
+                <mrow>4\pi M \amp = \iint VK\left(l\frac{dU}{dx} + m\frac{dU}{dy} + n\frac{dU}{dz}\right) dS</mrow>
+                <!-- Original: (6) -->
+                <mrow xml:id="part1-ch4-eq-100-6" number="yes">\amp \qquad - \iiint V\left(\frac{d}{dx}K\frac{dU}{dx} + \frac{d}{dy}K\frac{dU}{dy} + \frac{d}{dz}K\frac{dU}{dz}\right) dx\, dy\, dz;</mrow>
+            </md>
+            or
+            <md>
+                <!-- Original: (7) -->
+                <mrow xml:id="part1-ch4-eq-100-7" number="yes">4\pi M = \iint 4\pi\sigma' V\, dS + \iiint 4\pi\rho' V\, dx\, dy\, dz.</mrow>
+            </md>
+        </p>
+        <p>
+            In precisely the same manner by exchanging <m>U</m> and <m>V</m>, we should find
+            <md>
+                <!-- Original: (8) -->
+                <mrow xml:id="part1-ch4-eq-100-8" number="yes">4\pi M = +\iint 4\pi\sigma U\, dS + \iiint 4\pi\rho U\, dx\, dy\, dz.</mrow>
+            </md>
+        </p>
+        <p>
+            The statement of Green's Theorem is that these three expressions for <m>M</m> are identical, or that
+            <md>
+                <mrow>M \amp = \iint \sigma' V\, dS + \iiint \rho' V\, dx\, dy\, dz = \iint \sigma U\, dS + \iiint \rho U\, dx\, dy\, dz</mrow>
+                <!-- Original: (9) -->
+                <mrow xml:id="part1-ch4-eq-100-9" number="yes">\amp = \frac{1}{4\pi}\iiint K\left(\frac{dU}{dx}\frac{dV}{dx} + \frac{dU}{dy}\frac{dV}{dy} + \frac{dU}{dz}\frac{dV}{dz}\right) dx\, dy\, dz.</mrow>
+            </md>
+        </p>
+        <!-- Original: italic subheading "Correction of Green's Theorem for Cyclosis." -->
+        <paragraphs>
+            <title>Correction of Green's Theorem for Cyclosis</title>
+            <p>
+                There are cases in which the resultant force at any point of a certain region fulfils the ordinary condition of having a potential, while the potential itself is a many-valued function of the coordinates.
+                For instance, if
+                <md>
+                    <!-- A short stroke stands just left of the fraction bar of X, touching its level; read as the end of the bar, not a minus sign (Y's minus stands clear of its fraction). -->
+                    <mrow>X = \frac{y}{x^2 + y^2}, \qquad Y = -\frac{x}{x^2 + y^2}, \qquad Z = 0,</mrow>
+                </md>
+                we find <m>V = \tan^{-1}\frac{y}{x}</m>, a many-valued function of <m>x</m> and <m>y</m>, the values of <m>V</m> forming an arithmetical series whose common difference
+                <!-- page 110 (PDF 148) -->
+                is <m>2\pi</m>, and in order to define which of these is to be taken in any particular case we must make some restriction as to the line along which we are to integrate the force from the point where <m>V = 0</m> to the required point.
+            </p>
+            <p>
+                In this case the region in which the condition of having a potential is fulfilled is the cyclic region surrounding the axis of <m>z</m>, this axis being a line in which the forces are infinite and therefore not itself included in the region.
+            </p>
+            <p>
+                The part of the infinite plane of <m>xz</m> for which <m>x</m> is positive may be taken as a diaphragm of this cyclic region.
+                If we begin at a point close to the positive side of this diaphragm, and integrate along a line which is restricted from passing through the diaphragm, the line-integral will be restricted to that value of <m>V</m> which is positive but less than <m>2\pi</m>.
+            </p>
+            <p>
+                Let us now suppose that the region bounded by the closed surface <m>S</m> in Green's Theorem is a cyclic region of any number of cycles, and that the function <m>V</m> is a many-valued function having any number of cyclic constants.
+            </p>
+            <p>
+                The quantities <m>\frac{dV}{dx}</m>, <m>\frac{dV}{dy}</m>, and <m>\frac{dV}{dz}</m> will have definite values at all points within <m>S</m>, so that the volume-integral
+                <md>
+                    <mrow>\iiint K\left(\frac{dU}{dx}\frac{dV}{dx} + \frac{dU}{dy}\frac{dV}{dy} + \frac{dU}{dz}\frac{dV}{dz}\right)</mrow>
+                </md>
+                has a definite value, <m>\sigma</m> and <m>\rho</m> have also definite values, so that if <m>U</m> is a single valued function, the expression
+                <md>
+                    <mrow>\iint \sigma U\, dS + \iiint \rho U\, dx\, dy\, dz</mrow>
+                </md>
+                has also a definite value.
+            </p>
+            <p>
+                The expression involving <m>V</m> has no definite value as it stands, for <m>V</m> is a many-valued function, and any expression containing it is many-valued unless some rule be given whereby we are directed to select one of the many values of <m>V</m> at each point of the region.
+            </p>
+            <p>
+                To make the value of <m>V</m> definite in a region of <m>n</m> cycles, we must conceive <m>n</m> diaphragms or surfaces, each of which completely shuts one of the channels of communication between the parts of the cyclic region.
+                Each of these diaphragms reduces the number of cycles by unity, and when <m>n</m> of them are drawn the region is still a connected region but acyclic, so that we can pass from any one point to any other without cutting a surface, but only by reconcileable paths.
+            </p>
+            <p>
+                <!-- page 111 (PDF 149) -->
+                Let <m>S_1</m> be the first of these diaphragms, and let the line-integral of the force for a line drawn in the acyclic space from a point on the positive side of this surface to the contiguous point on the negative side be <m>\kappa_1</m>, then <m>\kappa_1</m> is the first cyclic constant.
+            </p>
+            <p>
+                Let the other diaphragms, and their corresponding cyclic constants, be distinguished by suffixes from 1 to <m>n</m>, then, since the region is rendered acyclic by these diaphragms, we may apply to it the theorem in its original form.
+            </p>
+            <p>
+                We thus obtain for the complete expression for the first member of the equation
+                <md>
+                    <mrow>\iiint \rho' V\, dx\, dy\, dz + \iint \sigma' V\, dS + \iint \sigma_1' \kappa_1\, dS_1 + \iint \sigma_2' \kappa_2\, dS_2 + \text{\&amp;c.} + \iint \sigma_n' \kappa_n\, dS_n.</mrow>
+                </md>
+            </p>
+            <p>
+                The addition of these terms to the expression of Green's Theorem, in the case of many-valued functions, was first shewn to be necessary by Helmholtz<!-- Original: footnote * --><fn><sq>Ueber Integrale der Hydrodynamischen Gleichungen welche den Wirbelbewegungen entsprechen,</sq> <pubtitle>Crelle</pubtitle>, 1858. Translated by Tait in <pubtitle>Phil. Mag.</pubtitle>, 1867, (<em>i</em>).</fn>, and was first applied to the theorem by Thomson<!-- Original: footnote dagger.  The page prints no dagger in the text (zoomed: none after "Thomson"); the note, on Thomson's paper "On Vortex Motion", is hung on his name. --><fn><sq>On Vortex Motion,</sq> <pubtitle>Trans. R. S. Edin.</pubtitle>, xxv. part i. p. 241 (1868).</fn>.
+            </p>
+        </paragraphs>
+        <!-- Original: italic subheading "Physical Interpretation of Green's Theorem." -->
+        <paragraphs>
+            <title>Physical Interpretation of Green's Theorem</title>
+            <p>
+                The expressions <m>\sigma\, dS</m> and <m>\rho\, dx\, dy\, dz</m> denote the quantities of electricity existing on an element of the surface <m>S</m> and in an element of volume respectively.
+                We may therefore write for either of these quantities the symbol <m>e</m>, denoting a quantity of electricity.
+                We shall then express Green's Theorem as follows<mdash/>
+                <md>
+                    <mrow>M = \Sigma(Ve') = \Sigma(V'e);</mrow>
+                </md>
+                where we have two systems of electrified bodies, <m>e</m> standing in succession for <m>e_1</m>, <m>e_2</m>, &amp;c., any portions of the electrification of the first system, and <m>V</m> denoting the potential at any point due to all these portions, while <m>e'</m> stands in succession for <m>e_1'</m>, <m>e_2'</m>, &amp;c., portions of the second system, and <m>V'</m> denotes the potential at any point due to the second system.
+            </p>
+            <p>
+                Hence <m>Ve'</m> denotes the product of a quantity of electricity at a point belonging to the second system into the potential at that point due to the first system, and <m>\Sigma(Ve')</m> denotes the sum of all such quantities, or in other words, <m>\Sigma(Ve')</m> represents that part of the energy of the whole electrified system which is due to the action of the second system on the first.
+            </p>
+            <p>
+                In the same way <m>\Sigma(V'e)</m> represents that part of the energy of
+                <!-- page 112 (PDF 150) -->
+                the whole system which is due to the action of the first system on the second.
+            </p>
+            <p>
+                If we define <m>V</m> as <m>\Sigma\left(\frac{e}{r}\right)</m>, where <m>r</m> is the distance of the quantity <m>e</m> of electricity from the given point, then the equality between these two values of <m>M</m> may be obtained as follows, without Green's Theorem<mdash/>
+                <md>
+                    <mrow>\Sigma'(Ve') = \Sigma'\left(\Sigma\left(\frac{e}{r}\right)e'\right) = \Sigma\Sigma\left(\frac{ee'}{r}\right) = \Sigma\left(\Sigma'\left(\frac{e'}{r}\right)e\right) = \Sigma(V'e).</mrow>
+                </md>
+            </p>
+            <p>
+                This mode of regarding the question belongs to what we have called the direct method, in which we begin by considering certain portions of electricity, placed at certain points of space, and acting on one another in a way depending on the distances between these points, no account being taken of any intervening medium, or of any action supposed to take place in the intervening space.
+            </p>
+            <p>
+                Green's Theorem, on the other hand, belongs essentially to what we have called the inverse method.
+                The potential is not supposed to arise from the electrification by a process of summation, but the electrification is supposed to be deduced from a perfectly arbitrary function called the potential by a process of differentiation.
+            </p>
+            <p>
+                In the direct method, the equation is a simple extension of the law that when any force acts directly between two bodies, action and reaction are equal and opposite.
+            </p>
+            <p>
+                In the inverse method the two quantities are not proved directly to be equal, but each is proved equal to a third quantity, a triple integral which we must endeavour to interpret.
+            </p>
+            <p>
+                If we write <m>R</m> for the resultant electromotive force due to the potential <m>V</m>, and <m>l, m, n</m> for the direction-cosines of <m>R</m>, then, by Art. <xref ref="part1-ch2-art-71" text="custom">71</xref>,
+                <md>
+                    <mrow>-\frac{dV}{dx} = Rl, \qquad -\frac{dV}{dy} = Rm, \qquad -\frac{dV}{dz} = Rn.</mrow>
+                </md>
+            </p>
+            <p>
+                If we also write <m>R'</m> for the force due to the second system, and <m>l', m', n'</m> for its direction-cosines,
+                <md>
+                    <mrow>-\frac{dV'}{dx} = R'l', \qquad -\frac{dV'}{dy} = R'm', \qquad -\frac{dV'}{dz} = R'n';</mrow>
+                </md>
+                and the quantity <m>M</m> may be written
+                <md>
+                    <!-- Original: (10) -->
+                    <mrow xml:id="part1-ch4-eq-100-10" number="yes">M = \frac{1}{4\pi}\iiint (KRR'\cos\epsilon)\, dx\, dy\, dz,</mrow>
+                </md>
+                <!-- page 113 (PDF 151) -->
+                where
+                <md>
+                    <mrow>\cos\epsilon = ll' + mm' + nn',</mrow>
+                </md>
+                <m>\epsilon</m> being the angle between the directions of <m>R</m> and <m>R'</m>.
+            </p>
+            <p>
+                <!-- A reader's pencil marks on this page (carets before KR and KRR' cos e, "1/4 pi" in the margin) are not transcribed. -->
+                Now if <m>K</m> is what we have called the coefficient of electric inductive capacity, then <m>KR</m> will be the electric displacement due to the electromotive force <m>R</m>, and the product <m>KRR'\cos\epsilon</m> will represent the work done by the force <m>R'</m> on account of the displacement caused by the force <m>R</m>, or in other words, the amount of intrinsic energy in that part of the field due to the mutual action of <m>R</m> and <m>R'</m>.
+            </p>
+            <p>
+                We therefore conclude that the physical interpretation of Green's theorem is as follows:
+            </p>
+            <p>
+                If the energy which is known to exist in an electrified system is due to actions which take place in all parts of the field, and not to direct action at a distance between the electrified bodies, then that part of the intrinsic energy of any part of the field upon which the mutual action of two electrified systems depends is <m>KRR'\cos\epsilon</m> per unit of volume.
+            </p>
+            <p>
+                The energy of an electrified system due to its action on itself is, by Art. 85<!-- XREF: part1-ch3, Art. 85 -->,
+                <md>
+                    <mrow>\tfrac{1}{2}\Sigma(eV),</mrow>
+                </md>
+                which is by Green's theorem, putting <m>U = V</m>,
+                <md>
+                    <!-- Original: (11).  The squares are printed with the old vinculum; written with parentheses. -->
+                    <mrow xml:id="part1-ch4-eq-100-11" number="yes">Q = \frac{1}{8\pi}\iiint K\left(\left(\frac{dV}{dx}\right)^2 + \left(\frac{dV}{dy}\right)^2 + \left(\frac{dV}{dz}\right)^2\right) dx\, dy\, dz;</mrow>
+                </md>
+                and this is the unique minimum value of the integral considered in Thomson's theorem.
+            </p>
+        </paragraphs>
+    </section>
+
+    <!-- Original: Art. 101, under the italic subheading "Green's Function." -->
+    <section xml:id="part1-ch4-art-101">
+        <title>Green's Function</title>
+        <p>
+            Let a closed surface <m>S</m> be maintained at potential zero.
+            Let <m>P</m> and <m>Q</m> be two points on the positive side of the surface <m>S</m> (we may suppose either the inside or the outside positive), and let a small body charged with unit of electricity be placed at <m>P</m>; the potential at the point <m>Q</m> will consist of two parts, of which one is due to the direct action of the electricity on <m>P</m>, while the other is due to the action of the electricity induced on <m>S</m> by <m>P</m>.
+            The latter part of the potential is called Green's Function, and is denoted by <m>G_{pq}</m>.
+        </p>
+        <p>
+            This quantity is a function of the positions of the two points <m>P</m> and <m>Q</m>, the form of which depends on that of the surface <m>S</m>.
+            It has been determined in the case in which <m>S</m> is a sphere, and in a very few other cases.
+            It denotes the potential at <m>Q</m> due to the electricity induced on <m>S</m> by unit of electricity at <m>P</m>.
+        </p>
+        <p>
+            <!-- page 114 (PDF 152) -->
+            The actual potential at any point <m>Q</m> due to the electricity at <m>P</m> and on <m>S</m> is
+            <md>
+                <mrow>\frac{1}{r_{pq}} + G_{pq},</mrow>
+            </md>
+            where <m>r_{pq}</m> denotes the distance between <m>P</m> and <m>Q</m>.
+        </p>
+        <p>
+            At the surface <m>S</m> and at all points on the negative side of <m>S</m>, the potential is zero, therefore
+            <md>
+                <!-- Original: (1) -->
+                <mrow xml:id="part1-ch4-eq-101-1" number="yes">G_{pa} = -\frac{1}{r_{pa}},</mrow>
+            </md>
+            where the suffix <m>{}_a</m> indicates that a point <m>A</m> on the surface <m>S</m> is taken instead of <m>Q</m>.
+        </p>
+        <p>
+            Let <m>\sigma_{pa'}</m> denote the surface-density induced by <m>P</m> at a point <m>A'</m> of the surface <m>S</m>, then, since <m>G_{pq}</m> is the potential at <m>Q</m> due to the superficial distribution,
+            <md>
+                <!-- Original: (2) -->
+                <mrow xml:id="part1-ch4-eq-101-2" number="yes">G_{pq} = \iint \frac{\sigma_{pa'}}{r_{qa'}}\, dS',</mrow>
+            </md>
+            where <m>dS'</m> is an element of the surface <m>S</m> at <m>A'</m>, and the integration is to be extended over the whole surface <m>S</m>.
+        </p>
+        <p>
+            But if unit of electricity had been placed at <m>Q</m>, we should have had by equation <xref ref="part1-ch4-eq-101-1" text="custom">(1)</xref>,
+            <md>
+                <!-- Original: (3) -->
+                <mrow xml:id="part1-ch4-eq-101-3" number="yes">\frac{1}{r_{qa'}} \amp = -G_{qa'}</mrow>
+                <!-- Original: (4) -->
+                <mrow xml:id="part1-ch4-eq-101-4" number="yes">\amp = -\iint \frac{\sigma_{qa}}{r_{aa'}}\, dS;</mrow>
+            </md>
+            where <m>\sigma_{qa}</m> is the density induced by <m>Q</m> on an element <m>dS</m> at <m>A</m>, and <m>r_{aa'}</m> is the distance between <m>A</m> and <m>A'</m>.
+            Substituting this value of <m>\frac{1}{r_{qa'}}</m> in the expression for <m>G_{pq}</m>, we find
+            <md>
+                <!-- Original: (5) -->
+                <mrow xml:id="part1-ch4-eq-101-5" number="yes">G_{pq} = -\iiiint \frac{\sigma_{qa}\,\sigma_{pa'}}{r_{aa'}}\, dS\, dS'.</mrow>
+            </md>
+        </p>
+        <p>
+            Since this expression is not altered by changing <m>{}_p</m> into <m>{}_q</m> and <m>{}_q</m> into <m>{}_p</m>, we find that
+            <md>
+                <!-- Original: (6) -->
+                <mrow xml:id="part1-ch4-eq-101-6" number="yes">G_{pq} = G_{qp};</mrow>
+            </md>
+            a result which we have already shewn to be necessary in Art. 88<!-- XREF: part1-ch3, Art. 88 -->, but which we now see to be deducible from the mathematical process by which Green's function may be calculated.
+        </p>
+        <p>
+            If we assume any distribution of electricity whatever, and place in the field a point charged with unit of electricity, and if the surface of potential zero completely separates the point from the assumed distribution, then if we take this surface for the surface <m>S</m>, and the point for <m>P</m>, Green's function, for any point on the same side of the surface as <m>P</m>, will be the potential of the assumed distribution on the other side of the surface.
+            In this way we may construct any number of cases in which Green's function can be
+            <!-- page 115 (PDF 153) -->
+            found for a particular position of <m>P</m>.
+            To find the form of the function when the form of the surface is given and the position of <m>P</m> is arbitrary, is a problem of far greater difficulty, though, as we have proved, it is mathematically possible.
+        </p>
+        <p>
+            Let us suppose the problem solved, and that the point <m>P</m> is taken within the surface.
+            Then for all external points the potential of the superficial distribution is equal and opposite to that of <m>P</m>.
+            The superficial distribution is therefore <em>centrobaric</em><!-- Original: footnote * --><fn>Thomson and Tait's <pubtitle>Natural Philosophy</pubtitle>, § 526.</fn>, and its action on all external points is the same as that of a unit of negative electricity placed at <m>P</m>.
+        </p>
+    </section>
+
+    <!-- Original: Art. 102, under the italic subheading "Method of Approximating to the Values of Coefficients of Capacity, &c." -->
+    <section xml:id="part1-ch4-art-102">
+        <title>Method of Approximating to the Values of Coefficients of Capacity, &amp;c.</title>
+        <p>
+            Let a region be completely bounded by a number of surfaces <m>S_0</m>, <m>S_1</m>, <m>S_2</m>, &amp;c., and let <m>K</m> be a quantity, positive or zero but not negative, given at every point of this region.
+            Let <m>V</m> be a function subject to the conditions that its values at the surfaces <m>S_1</m>, <m>S_2</m>, &amp;c. are the constant quantities <m>C_1</m>, <m>C_2</m>, &amp;c., and that at the surface <m>S_0</m>
+            <md>
+                <!-- Original: (1).  A speck after the 0 is not a mark of the text. -->
+                <mrow xml:id="part1-ch4-eq-102-1" number="yes">\frac{dV}{d\nu} = 0,</mrow>
+            </md>
+            where <m>\nu</m> is a normal to the surface <m>S_0</m>.
+            Then the integral
+            <md>
+                <!-- Original: (2).  The squares are printed with the old vinculum; written with parentheses. -->
+                <mrow xml:id="part1-ch4-eq-102-2" number="yes">Q = \frac{1}{8\pi}\iiint K\left(\left(\frac{dV}{dx}\right)^2 + \left(\frac{dV}{dy}\right)^2 + \left(\frac{dV}{dz}\right)^2\right) dx\, dy\, dz,</mrow>
+            </md>
+            taken over the whole region, has a unique minimum when <m>V</m> satisfies the equation
+            <md>
+                <!-- Original: (3) -->
+                <mrow xml:id="part1-ch4-eq-102-3" number="yes">\frac{d}{dx}K\frac{dV}{dx} + \frac{d}{dy}K\frac{dV}{dy} + \frac{d}{dz}K\frac{dV}{dz} = 0</mrow>
+            </md>
+            throughout the region, as well as the original conditions.
+        </p>
+        <p>
+            We have already shewn that a function <m>V</m> exists which fulfils the conditions <xref ref="part1-ch4-eq-102-1" text="custom">(1)</xref> and <xref ref="part1-ch4-eq-102-3" text="custom">(3)</xref>, and that it is determinate in value.
+            We have next to shew that of all functions fulfilling the surface-conditions it makes <m>Q</m> a minimum.
+        </p>
+        <p>
+            Let <m>V_0</m> be the function which satisfies <xref ref="part1-ch4-eq-102-1" text="custom">(1)</xref> and <xref ref="part1-ch4-eq-102-3" text="custom">(3)</xref>, and let
+            <md>
+                <!-- Original: (4) -->
+                <mrow xml:id="part1-ch4-eq-102-4" number="yes">V = V_0 + U</mrow>
+            </md>
+            be a function which satisfies <xref ref="part1-ch4-eq-102-1" text="custom">(1)</xref>.
+        </p>
+        <p>
+            It follows from this that at the surfaces <m>S_1</m>, <m>S_2</m>, &amp;c. <m>U = 0</m>.
+        </p>
+        <p>
+            The value of <m>Q</m> becomes
+            <md>
+                <mrow>Q = \frac{1}{8\pi}\iiint \biggl\{ \amp K\left(\left(\frac{dV_0}{dx}\right)^2 + \text{\&amp;c.}\right) + K\left(\left(\frac{dU}{dx}\right)^2 + \text{\&amp;c.}\right)</mrow>
+                <!-- Original: (5).  The squares are printed with the old vinculum; written with parentheses. -->
+                <mrow xml:id="part1-ch4-eq-102-5" number="yes">\amp + 2K\left(\frac{dV_0}{dx}\frac{dU}{dx} + \text{\&amp;c.}\right)\biggr\}\, dx\, dy\, dz.</mrow>
+            </md>
+        </p>
+        <p>
+            <!-- page 116 (PDF 154) -->
+            Let us confine our attention to the last of these three groups of terms, merely observing that the other groups are essentially positive.
+            By Green's theorem
+            <md>
+                <mrow>\amp \iiint K\left(\frac{dV_0}{dx}\frac{dU}{dx} + \frac{dV_0}{dy}\frac{dU}{dy} + \frac{dV_0}{dz}\frac{dU}{dz}\right) dx\, dy\, dz = \iint KU\frac{dV_0}{d\nu}\, dS</mrow>
+                <!-- Original: (6) -->
+                <mrow xml:id="part1-ch4-eq-102-6" number="yes">\amp \qquad - \iiint U\left(\frac{d}{dx}K\frac{dV_0}{dx} + \frac{d}{dy}K\frac{dV_0}{dy} + \frac{d}{dz}K\frac{dV_0}{dz}\right) dx\, dy\, dz;</mrow>
+            </md>
+            the first integral of the second member being extended over the surface of the region and the second throughout the enclosed space.
+            But on the surfaces <m>S_1</m>, <m>S_2</m>, &amp;c. <m>U = 0</m>, so that these contribute nothing to the surface-integral.
+        </p>
+        <p>
+            Again, on the surface <m>S_0</m>, <m>\frac{dV_0}{d\nu} = 0</m>, so that this surface contributes nothing to the integral.
+            Hence the surface-integral is zero.
+        </p>
+        <p>
+            The quantity within brackets in the volume-integral also disappears by equation <xref ref="part1-ch4-eq-102-3" text="custom">(3)</xref>, so that the volume-integral is also zero.
+            Hence <m>Q</m> is reduced to
+            <md>
+                <!-- Original: (7).  The squares are printed with the old vinculum; written with parentheses. The page prints the two integrals on one line. -->
+                <mrow>Q = \frac{1}{8\pi}\iiint K\left(\left(\frac{dV_0}{dx}\right)^2 + \text{\&amp;c.}\right) dx\, dy\, dz</mrow>
+                <mrow xml:id="part1-ch4-eq-102-7" number="yes">{} + \frac{1}{8\pi}\iiint K\left(\left(\frac{dU}{dx}\right)^2 + \text{\&amp;c.}\right) dx\, dy\, dz.</mrow>
+            </md>
+        </p>
+        <p>
+            Both these quantities are essentially positive, and therefore the minimum value of <m>Q</m> is when
+            <md>
+                <!-- Original: (8) -->
+                <mrow xml:id="part1-ch4-eq-102-8" number="yes">\frac{dU}{dx} = \frac{dU}{dy} = \frac{dU}{dz} = 0,</mrow>
+            </md>
+            or when <m>U</m> is a constant.
+            But at the surfaces <m>S</m>, &amp;c. <m>U = 0</m>.
+            Hence <m>U = 0</m> everywhere, and <m>V_0</m> gives the unique minimum value of <m>Q</m>.
+        </p>
+        <!-- Original: italic subheading "Calculation of a Superior Limit of the Coefficients of Capacity." -->
+        <paragraphs>
+            <title>Calculation of a Superior Limit of the Coefficients of Capacity</title>
+            <p>
+                The quantity <m>Q</m> in its minimum form can be expressed by means of Green's theorem in terms of <m>V_1</m>, <m>V_2</m>, &amp;c., the potentials of <m>S_1</m>, <m>S_2</m>, and <m>E_1</m>, <m>E_2</m>, &amp;c., the charges of these surfaces,
+                <md>
+                    <!-- Original: (9) -->
+                    <mrow xml:id="part1-ch4-eq-102-9" number="yes">Q = \tfrac{1}{2}(V_1 E_1 + V_2 E_2 + \text{\&amp;c.});</mrow>
+                </md>
+                or, making use of the coefficients of capacity and induction as defined in Article 87<!-- XREF: part1-ch3, Art. 87 -->,
+                <md>
+                    <!-- Original: (10) -->
+                    <mrow xml:id="part1-ch4-eq-102-10" number="yes">Q = \tfrac{1}{2}(V_1^2 q_{11} + V_2^2 q_{22} + \text{\&amp;c.}) + V_1 V_2 q_{12} + \text{\&amp;c.}</mrow>
+                </md>
+            </p>
+            <p>
+                The accurate determination of the coefficients <m>q</m> is in general difficult, involving the solution of the general equation of statical electricity, but we make use of the theorem we have proved to determine a superior limit to the value of any of these coefficients.
+            </p>
+            <p>
+                <!-- page 117 (PDF 155) -->
+                To determine a superior limit to the coefficient of capacity <m>q_{11}</m>, make <m>V_1 = 1</m>, and <m>V_2</m>, <m>V_3</m>, &amp;c. each equal to zero, and then take any function <m>V</m> which shall have the value 1 at <m>S_1</m>, and the value 0 at the other surfaces.
+            </p>
+            <p>
+                From this trial value of <m>V</m> calculate <m>Q</m> by direct integration, and let the value thus found be <m>Q'</m>.
+                We know that <m>Q'</m> is not less than the absolute minimum value <m>Q</m>, which in this case is <m>\tfrac{1}{2}q_{11}</m>.
+            </p>
+            <p>
+                Hence
+                <md>
+                    <!-- Original: (11) -->
+                    <mrow xml:id="part1-ch4-eq-102-11" number="yes">q_{11} \text{ is not greater than } 2Q'.</mrow>
+                </md>
+            </p>
+            <p>
+                If we happen to have chosen the right value of the function <m>V</m>, then <m>q_{11} = 2Q'</m>, but if the function we have chosen differs slightly from the true form, then, since <m>Q</m> is a minimum, <m>Q'</m> will still be a close approximation to the true value.
+            </p>
+        </paragraphs>
+        <!-- Original: italic subheading "Superior Limit of the Coefficients of Potential." -->
+        <paragraphs>
+            <title>Superior Limit of the Coefficients of Potential</title>
+            <p>
+                We may also determine a superior limit to the coefficients of potential defined in Article 86<!-- XREF: part1-ch3, Art. 86 --> by means of the minimum value of the quantity <m>Q</m> in Article <xref ref="part1-ch4-art-98" text="custom">98</xref>, expressed in terms of <m>a, b, c</m>.
+            </p>
+            <p>
+                By Thomson's theorem, if within a certain region bounded by the surfaces <m>S_0</m>, <m>S_1</m>, &amp;c. the quantities <m>a, b, c</m> are subject to the condition
+                <md>
+                    <!-- Original: (12) -->
+                    <mrow xml:id="part1-ch4-eq-102-12" number="yes">\frac{da}{dx} + \frac{db}{dy} + \frac{dc}{dz} = 0;</mrow>
+                </md>
+                and if
+                <md>
+                    <!-- Original: (13) -->
+                    <mrow xml:id="part1-ch4-eq-102-13" number="yes">la + mb + nc = q</mrow>
+                </md>
+                be given all over the surface, where <m>l, m, n</m> are the direction-cosines of the normal, then the integral
+                <md>
+                    <!-- Original: (14) -->
+                    <mrow xml:id="part1-ch4-eq-102-14" number="yes">Q = \frac{1}{8\pi}\iiint \frac{1}{K}(a^2 + b^2 + c^2)\, dx\, dy\, dz</mrow>
+                </md>
+                is an absolute and unique minimum when
+                <md>
+                    <!-- Original: (15) -->
+                    <mrow xml:id="part1-ch4-eq-102-15" number="yes">a = K\frac{dV}{dx}, \qquad b = K\frac{dV}{dy}, \qquad c = K\frac{dV}{dz}.</mrow>
+                </md>
+            </p>
+            <p>
+                When the minimum is attained <m>Q</m> is evidently the same quantity which we had before.
+            </p>
+            <p>
+                If therefore we can find any form for <m>a, b, c</m> which satisfies the condition <xref ref="part1-ch4-eq-102-12" text="custom">(12)</xref> and at the same time makes
+                <md>
+                    <!-- Original: (16) -->
+                    <mrow xml:id="part1-ch4-eq-102-16" number="yes">\iint q\, dS_1 = E_1, \qquad \iint q\, dS_2 = E_2\ \text{\&amp;c.};</mrow>
+                </md>
+                and if <m>Q''</m> be the value of <m>Q</m> calculated by <xref ref="part1-ch4-eq-102-14" text="custom">(14)</xref> from these values of <m>a, b, c</m>, then <m>Q''</m> is not less than
+                <md>
+                    <!-- Original: (17) -->
+                    <mrow xml:id="part1-ch4-eq-102-17" number="yes">\tfrac{1}{2}(E_1^2 p_{11} + E_2^2 p_{22}) + E_1 E_2 p_{12}.</mrow>
+                </md>
+            </p>
+            <p>
+                <!-- page 118 (PDF 156) -->
+                If we take the case in which one of the surfaces, say <m>S_2</m>, surrounds the rest at an infinite distance, we have the ordinary case of conductors in an infinite region; and if we make <m>E_2 = -E_1</m>, and <m>E = 0</m> for all the other surfaces, we have <m>V_2 = 0</m> at infinity, and <m>p_{11}</m> is not greater than <m>\frac{2Q''}{E_1}</m>.
+            </p>
+            <p>
+                In the very important case in which the electrical action is entirely between two conducting surfaces <m>S_1</m> and <m>S_2</m>, of which <m>S_2</m> completely surrounds <m>S_1</m> and is kept at potential zero, we have <m>E_1 = -E_2</m> and <m>q_{11}p_{11} = 1</m>.
+            </p>
+            <p>
+                Hence in this case we have
+                <md>
+                    <!-- Original: (18) -->
+                    <mrow xml:id="part1-ch4-eq-102-18" number="yes">q_{11} \text{ not less than } \frac{E_1}{2Q''};</mrow>
+                </md>
+                and we had before
+                <md>
+                    <!-- Original: (19) -->
+                    <mrow xml:id="part1-ch4-eq-102-19" number="yes">q_{11} \text{ not greater than } 2Q';</mrow>
+                </md>
+                so that we conclude that the true value of <m>q_{11}</m>, the capacity of the internal conductor, lies between these values.
+            </p>
+            <p>
+                This method of finding superior and inferior limits to the values of these coefficients was suggested by a memoir <sq>On the Theory of Resonance,</sq> by the Hon. J. W. Strutt, <pubtitle>Phil. Trans.</pubtitle>, 1871.
+                See Art. 308<!-- XREF: part2-ch8, Art. 308 -->.
+            </p>
+        </paragraphs>
+    </section>
 </chapter>
