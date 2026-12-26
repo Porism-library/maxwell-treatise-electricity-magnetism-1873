@@ -2,7 +2,787 @@
 <!-- Original: IX. Conduction through heterogeneous media -->
 <chapter xml:id="part2-ch9" xmlns:xi="http://www.w3.org/2001/XInclude">
     <title>Conduction through heterogeneous media</title>
-    <p>
-        Not yet transcribed (printed pages 360-373).
-    </p>
+    <!-- page 360 (PDF 400) -->
+    <!-- Each numbered article ("310.]") is a section with an empty title and the article's number in its Original comment, as in the book's other chapters.  An italic subheading printed before an article is that article's title.  Equations are numbered in runs that restart with a new subject: (1)-(15) in Art. 310, (1)-(17) in Arts. 311-314, (1)-(17) in Arts. 315-318; each equation's xml:id names the article where its run begins, and its printed number is in its Original comment. -->
+
+    <!-- Original: Art. 310, with the italic subheading "On the Conditions to be Fulfilled at the Surface of Separation between Two Conducting Media." printed before it -->
+    <section xml:id="part2-ch9-art-310">
+        <title>On the Conditions to be Fulfilled at the Surface of Separation between Two Conducting Media</title>
+        <p>
+            There are two conditions which the distribution of currents must fulfil in general, the condition that the potential must be continuous, and the condition of <sq>continuity</sq> of the electric currents.
+        </p>
+        <p>
+            At the surface of separation between two media the first of these conditions requires that the potentials at two points on opposite sides of the surface, but infinitely near each other, shall be equal.
+            The potentials are here understood to be measured by an electrometer put in connexion with the given point by means of an electrode of a given metal.
+            If the potentials are measured by the method described in Arts. <xref ref="part1-ch13-art-222" text="custom">222</xref>, <xref ref="part2-ch3-art-246" text="custom">246</xref>, where the electrode terminates in a cavity of the conductor filled with air, then the potentials at contiguous points of different metals measured in this way will differ by a quantity depending on the temperature and on the nature of the two metals.
+        </p>
+        <p>
+            The other condition at the surface is that the current through any element of the surface is the same when measured in either medium.
+        </p>
+        <p>
+            Thus, if <m>V_1</m> and <m>V_2</m> are the potentials in the two media, then at any point in the surface of separation
+            <md>
+                <!-- Original: (1) -->
+                <mrow xml:id="part2-ch9-eq-310-1" number="yes">V_1 = V_2,</mrow>
+            </md>
+            and if <m>u_1</m>, <m>v_1</m>, <m>w_1</m> and <m>u_2</m>, <m>v_2</m>, <m>w_2</m> are the components of currents in the two media, and <m>l</m>, <m>m</m>, <m>n</m> the direction-cosines of the normal to the surface of separation,
+            <md>
+                <!-- Original: (2) -->
+                <mrow xml:id="part2-ch9-eq-310-2" number="yes">u_1 l + v_1 m + w_1 n = u_2 l + v_2 m + w_2 n.</mrow>
+            </md>
+        </p>
+        <p>
+            In the most general case the components <m>u</m>, <m>v</m>, <m>w</m> are linear
+            <!-- page 361 (PDF 401) -->
+            functions of the derivatives of <m>V</m>, the forms of which are given in the equations
+            <md>
+                <!-- Original: (3) -->
+                <mrow xml:id="part2-ch9-eq-310-3" number="yes">\left.\begin{aligned} u &amp;= r_1 X + p_3 Y + q_2 Z, \\ v &amp;= q_3 X + r_2 Y + p_1 Z, \\ w &amp;= p_2 X + q_1 Y + r_3 Z, \end{aligned}\right\}</mrow>
+            </md>
+            where <m>X</m>, <m>Y</m>, <m>Z</m> are the derivatives of <m>V</m> with respect to <m>x</m>, <m>y</m>, <m>z</m> respectively.
+        </p>
+        <p>
+            Let us take the case of the surface which separates a medium having these coefficients of conduction from an isotropic medium having a coefficient of conduction equal to <m>r</m>.
+        </p>
+        <p>
+            Let <m>X'</m>, <m>Y'</m>, <m>Z'</m> be the values of <m>X</m>, <m>Y</m>, <m>Z</m> in the isotropic medium, then we have at the surface
+            <md>
+                <!-- Original: (4) -->
+                <mrow xml:id="part2-ch9-eq-310-4" number="yes">V = V',</mrow>
+            </md>
+            or
+            <md>
+                <!-- Original: (5) -->
+                <mrow xml:id="part2-ch9-eq-310-5" number="yes">X\,dx + Y\,dy + Z\,dz = X'dx + Y'dy + Z'dz,</mrow>
+            </md>
+            when
+            <md>
+                <!-- Original: (6) -->
+                <mrow xml:id="part2-ch9-eq-310-6" number="yes">l\,dx + m\,dy + n\,dz = 0.</mrow>
+            </md>
+        </p>
+        <p>
+            This condition gives
+            <md>
+                <!-- Original: (7) -->
+                <mrow xml:id="part2-ch9-eq-310-7" number="yes">X' = X + 4\pi\sigma l, \qquad Y' = Y + 4\pi\sigma m, \qquad Z' = Z + 4\pi\sigma n,</mrow>
+            </md>
+            where <m>\sigma</m> is the surface-density.
+        </p>
+        <p>
+            We have also in the isotropic medium
+            <md>
+                <!-- Original: (8) -->
+                <mrow xml:id="part2-ch9-eq-310-8" number="yes">u' = rX', \qquad v' = rY', \qquad w' = rZ',</mrow>
+            </md>
+            and at the boundary the condition of flow is
+            <md>
+                <!-- Original: (9) -->
+                <mrow xml:id="part2-ch9-eq-310-9" number="yes">u'l + v'm + w'n = ul + vm + wn,</mrow>
+            </md>
+            or
+            <md>
+                <mrow>r(lX + mY + nZ + 4\pi\sigma)</mrow>
+                <!-- Original: (10) -->
+                <mrow xml:id="part2-ch9-eq-310-10" number="yes">= l(r_1 X + p_3 Y + q_2 Z) + m(q_3 X + r_2 Y + p_1 Z) + n(p_2 X + q_1 Y + r_3 Z),</mrow>
+            </md>
+            whence
+            <md>
+                <mrow>4\pi\sigma r = (l(r_1 - r) + mq_3 + np_2)X + (lp_3 + m(r_2 - r) + nq_1)Y</mrow>
+                <!-- Original: (11) -->
+                <mrow xml:id="part2-ch9-eq-310-11" number="yes">\qquad + (lq_2 + mp_1 + n(r_3 - r))Z.</mrow>
+            </md>
+        </p>
+        <p>
+            The quantity <m>\sigma</m> represents the surface-density of the charge on the surface of separation.
+            In crystallized and organized substances it depends on the direction of the surface as well as on the force perpendicular to it.
+            In isotropic substances the coefficients <m>p</m> and <m>q</m> are zero, and the coefficients <m>r</m> are all equal, so that
+            <md>
+                <!-- Original: (12) -->
+                <mrow xml:id="part2-ch9-eq-310-12" number="yes">4\pi\sigma = \left(\frac{r_1}{r} - 1\right)(lX + mY + nZ),</mrow>
+            </md>
+            where <m>r_1</m> is the conductivity of the substance, <m>r</m> that of the external medium, and <m>l</m>, <m>m</m>, <m>n</m> the direction-cosines of the normal drawn towards the medium whose conductivity is <m>r</m>.
+        </p>
+        <p>
+            When both media are isotropic the conditions may be greatly
+            <!-- page 362 (PDF 402) -->
+            simplified, for if <m>k</m> is the specific resistance per unit of volume, then
+            <md>
+                <!-- Original: (13) -->
+                <mrow xml:id="part2-ch9-eq-310-13" number="yes">u = -\frac{1}{k}\frac{dV}{dx}, \qquad v = -\frac{1}{k}\frac{dV}{dy}, \qquad w = -\frac{1}{k}\frac{dV}{dz},</mrow>
+            </md>
+            and if <m>\nu</m> is the normal drawn at any point of the surface of separation from the first medium towards the second, the conduction of continuity is
+            <md>
+                <!-- Original: (14) -->
+                <mrow xml:id="part2-ch9-eq-310-14" number="yes">\frac{1}{k_1}\frac{dV_1}{d\nu} = \frac{1}{k_2}\frac{dV_2}{d\nu}.</mrow>
+            </md>
+        </p>
+        <p>
+            If <m>\theta_1</m> and <m>\theta_2</m> are the angles which the lines of flow in the first and second media respectively make with the normal to the surface of separation, then the tangents to these lines of flow are in the same plane with the normal and on opposite sides of it, and
+            <md>
+                <!-- Original: (15) -->
+                <mrow xml:id="part2-ch9-eq-310-15" number="yes">k_1\tan\theta_1 = k_2\tan\theta_2.</mrow>
+            </md>
+            This may be called the law of refraction of lines of flow.
+        </p>
+    </section>
+
+    <!-- Original: Art. 311 -->
+    <section xml:id="part2-ch9-art-311">
+        <title/>
+        <p>
+            As an example of the conditions which must be fulfilled when electricity crosses the surface of separation of two media, let us suppose the surface spherical and of radius <m>a</m>, the specific resistance being <m>k_1</m> within and <m>k_2</m> without the surface.
+        </p>
+        <p>
+            Let the potential, both within and without the surface, be expanded in solid harmonics, and let the part which depends on the surface harmonic <m>S_i</m> be
+            <md>
+                <!-- Original: (1) -->
+                <mrow xml:id="part2-ch9-eq-311-1" number="yes">V_1 = (A_1 r^i + B_1 r^{-(i+1)})S_i,</mrow>
+                <!-- Original: (2) -->
+                <mrow xml:id="part2-ch9-eq-311-2" number="yes">V_2 = (A_2 r^i + B_2 r^{-(i+1)})S_i</mrow>
+            </md>
+            within and without the sphere respectively.
+        </p>
+        <p>
+            At the surface of separation where <m>r = a</m> we must have
+            <md>
+                <!-- Original: (3) -->
+                <mrow xml:id="part2-ch9-eq-311-3" number="yes">V_1 = V_2 \quad\text{and}\quad \frac{1}{k_1}\frac{dV_1}{dr} = \frac{1}{k_2}\frac{dV_2}{dr}.</mrow>
+            </md>
+        </p>
+        <p>
+            From these conditions we get the equations
+            <md>
+                <!-- Original: (4) -->
+                <mrow xml:id="part2-ch9-eq-311-4" number="yes">\left.\begin{gathered} (A_1 - A_2)a^{2i+1} + B_1 - B_2 = 0, \\ \left(\frac{1}{k_1}A_1 - \frac{1}{k_2}A_2\right)ia^{2i+1} - \left(\frac{1}{k_1}B_1 - \frac{1}{k_2}B_2\right)(i+1) = 0. \end{gathered}\right\}</mrow>
+            </md>
+        </p>
+        <p>
+            These equations are sufficient, when we know two of the four quantities <m>A_1</m>, <m>A_2</m>, <m>B_1</m>, <m>B_2</m>, to deduce the other two.
+        </p>
+        <p>
+            Let us suppose <m>A_1</m> and <m>B_1</m> known, then we find the following expressions for <m>A_2</m> and <m>B_2</m>,
+            <md>
+                <!-- Original: (5) -->
+                <mrow xml:id="part2-ch9-eq-311-5" number="yes">\left.\begin{aligned} A_2 &amp;= \frac{(k_1(i+1) + k_2 i)A_1 + (k_1 - k_2)(i+1)B_1 a^{-(2i+1)}}{k_1(2i+1)}, \\ B_2 &amp;= \frac{(k_1 - k_2)iA_1 a^{2i+1} + (k_1 i + k_2(i+1))B_1}{k_1(2i+1)}. \end{aligned}\right\}</mrow>
+            </md>
+        </p>
+        <!-- page 363 (PDF 403) -->
+        <p>
+            In this way we can find the conditions which each term of the harmonic expansion of the potential must satisfy for any number of strata bounded by concentric spherical surfaces.
+        </p>
+    </section>
+
+    <!-- Original: Art. 312 -->
+    <section xml:id="part2-ch9-art-312">
+        <title/>
+        <p>
+            Let us suppose the radius of the first spherical surface to be <m>a_1</m>, and let there be a second spherical surface of radius <m>a_2</m> greater than <m>a_1</m>, beyond which the specific resistance is <m>k_3</m>.
+            If there are no sources or sinks of electricity within these spheres there will be no infinite values of <m>V</m>, and we shall have <m>B_1 = 0</m>.
+        </p>
+        <p>
+            We then find for <m>A_3</m> and <m>B_3</m>, the coefficients for the outer medium,
+            <md>
+                <!-- Original: (6) -->
+                <!-- PDF 403: a small speck over the k_2 of the B_3 line; not part of the formula. -->
+                <mrow xml:id="part2-ch9-eq-311-6" number="yes">\left.\begin{aligned} A_3 k_1 k_2 (2i+1)^2 &amp;= \Bigl[\{k_1(i+1) + k_2 i\}\{k_2(i+1) + k_3 i\} \\ &amp;\qquad + i(i+1)(k_1 - k_2)(k_2 - k_3)\left(\frac{a_1}{a_2}\right)^{2i+1}\Bigr]A_1, \\ B_3 k_1 k_2 (2i+1)^2 &amp;= [i\{k_1(i+1) + k_2 i\}(k_2 - k_3)a_2^{2i+1} \\ &amp;\qquad + i(k_1 - k_2)\{k_2 i + k_3(i+1)\}a_1^{2i+1}]A_1. \end{aligned}\right\}</mrow>
+            </md>
+        </p>
+        <p>
+            The value of the potential in the outer medium depends partly on the external sources of electricity, which produce currents independently of the existence of the sphere of heterogeneous matter within, and partly on the disturbance caused by the introduction of the heterogeneous sphere.
+        </p>
+        <p>
+            The first part must depend on solid harmonics of positive degrees only, because it cannot have infinite values within the sphere.
+            The second part must depend on harmonics of negative degrees, because it must vanish at an infinite distance from the centre of the sphere.
+        </p>
+        <p>
+            Hence the potential due to the external electromotive forces must be expanded in a series of solid harmonics of positive degree.
+            Let <m>A_3</m> be the coefficient of one these, of the form
+            <md>
+                <mrow>A_3 S_i r^i.</mrow>
+            </md>
+            Then we can find <m>A_1</m>, the corresponding coefficient for the inner sphere by equation <xref ref="part2-ch9-eq-311-6" text="custom">(6)</xref>, and from this deduce <m>A_2</m>, <m>B_2</m>, and <m>B_3</m>.
+            Of these <m>B_3</m> represents the effect on the potential in the outer medium due to the introduction of the heterogeneous spheres.
+        </p>
+        <p>
+            Let us now suppose <m>k_3 = k_1</m>, so that the case is that of a hollow shell for which <m>k = k_2</m>, separating an inner from an outer portion of the same medium for which <m>k = k_1</m>.
+        </p>
+        <p>
+            If we put
+            <md>
+                <mrow>C = \frac{1}{(2i+1)^2 k_1 k_2 + i(i+1)(k_2 - k_1)^2\left(1 - \left(\frac{a_1}{a_2}\right)^{2i+1}\right)},</mrow>
+            </md>
+            <!-- page 364 (PDF 404) -->
+            then
+            <md>
+                <!-- Original: (7) -->
+                <mrow xml:id="part2-ch9-eq-311-7" number="yes">\left.\begin{aligned} A_1 &amp;= k_1 k_2 (2i+1)^2 CA_3, \\ A_2 &amp;= k_2 (2i+1)(k_1(i+1) + k_2 i)CA_3, \\ B_2 &amp;= k_2 i(2i+1)(k_1 - k_2)a_1^{2i+1}CA_3, \\ B_3 &amp;= i(k_2 - k_1)(k_1(i+1) + k_2 i)(a_2^{2i+1} - a_1^{2i+1})CA_3. \end{aligned}\right\}</mrow>
+            </md>
+        </p>
+        <p>
+            The difference between <m>A_3</m> the undisturbed coefficient, and <m>A_1</m> its value in the hollow within the spherical shell, is
+            <md>
+                <!-- Original: (8) -->
+                <mrow xml:id="part2-ch9-eq-311-8" number="yes">A_3 - A_1 = (k_2 - k_1)^2 i(i+1)\left(1 - \left(\frac{a_1}{a_2}\right)^{2i+1}\right)CA_3.</mrow>
+            </md>
+        </p>
+        <p>
+            Since this quantity is always positive whatever be the values of <m>k_1</m> and <m>k_2</m>, it follows that, whether the spherical shell conducts better or worse than the rest of the medium, the electrical action within the shell is less than it would otherwise be.
+            If the shell is a better conductor than the rest of the medium it tends to equalize the potential all round the inner sphere.
+            If it is a worse conductor, it tends to prevent the electrical currents from reaching the inner sphere at all.
+        </p>
+        <p>
+            The case of a solid sphere may be deduced from this by making <m>a_1 = 0</m>, or it may be worked out independently.
+        </p>
+    </section>
+
+    <!-- Original: Art. 313 -->
+    <section xml:id="part2-ch9-art-313">
+        <title/>
+        <p>
+            The most important term in the harmonic expansion is that in which <m>i = 1</m>, for which
+            <md>
+                <!-- Original: (9) -->
+                <mrow xml:id="part2-ch9-eq-311-9" number="yes">\left.\begin{gathered} C = \frac{1}{9k_1 k_2 + 2(k_1 - k_2)^2\left(1 - \left(\frac{a_1}{a_2}\right)^3\right)}, \\ A_1 = 9k_1 k_2 CA_3, \qquad A_2 = 3k_2(2k_1 + k_2)CA_3, \\ B_2 = 3k_2(k_1 - k_2)a_1^3 CA_3, \quad B_3 = (k_2 - k_1)(2k_1 + k_2)(a_2^3 - a_1^3)CA_3. \end{gathered}\right\}</mrow>
+            </md>
+        </p>
+        <p>
+            The case of a solid sphere of resistance <m>k_2</m> may be deduced from this by making <m>a_1 = 0</m>.
+            We then have
+            <md>
+                <!-- Original: (10) -->
+                <mrow xml:id="part2-ch9-eq-311-10" number="yes">\left.\begin{aligned} A_2 &amp;= \frac{3k_2}{k_1 + 2k_2}A_3, \quad B_2 = 0, \\ B_3 &amp;= \frac{k_2 - k_1}{k_1 + 2k_2}a_2^3 A_3. \end{aligned}\right\}</mrow>
+            </md>
+        </p>
+        <p>
+            It is easy to shew from the general expressions that the value of <m>B_3</m> in the case of a hollow sphere having a nucleus of resistance <m>k_1</m>, surrounded by a shell of resistance <m>k_2</m>, is the same as that of a uniform solid sphere of the radius of the outer surface, and of resistance <m>K</m>, where
+            <md>
+                <!-- Original: (11) -->
+                <mrow xml:id="part2-ch9-eq-311-11" number="yes">K = \frac{(2k_1 + k_2)a_2^3 + (k_1 - k_2)a_1^3}{(2k_1 + k_2)a_2^3 - 2(k_1 - k_2)a_1^3}k_2.</mrow>
+            </md>
+        </p>
+    </section>
+
+    <!-- page 365 (PDF 405) -->
+    <!-- Original: Art. 314 -->
+    <section xml:id="part2-ch9-art-314">
+        <title/>
+        <p>
+            If there are <m>n</m> spheres of radius <m>a_1</m> and resistance <m>k_1</m>, placed in a medium whose resistance is <m>k_2</m>, at such distances from each other that their effects in disturbing the course of the current may be taken as independent of each other, then if these spheres are all contained within a sphere of radius <m>a_2</m>, the potential at a great distance from the centre of this sphere will be of the form
+            <md>
+                <!-- Original: (12) -->
+                <mrow xml:id="part2-ch9-eq-311-12" number="yes">V = \left(A + nB\frac{1}{r^2}\right)\cos\theta,</mrow>
+            </md>
+            where the value of <m>B</m> is
+            <md>
+                <!-- Original: (13) -->
+                <mrow xml:id="part2-ch9-eq-311-13" number="yes">B = \frac{k_1 - k_2}{2k_1 + k_2}a_1^3 A.</mrow>
+            </md>
+        </p>
+        <p>
+            The ratio of the volume of the <m>n</m> small spheres to that of the sphere which contains them is
+            <md>
+                <!-- Original: (14) -->
+                <mrow xml:id="part2-ch9-eq-311-14" number="yes">p = \frac{na_1^3}{a_2^3}.</mrow>
+            </md>
+        </p>
+        <p>
+            The value of the potential at a great distance from the sphere may therefore be written
+            <md>
+                <!-- Original: (15) -->
+                <mrow xml:id="part2-ch9-eq-311-15" number="yes">V = \left(A + pa_2^3\frac{k_1 - k_2}{2k_1 + k_2}\frac{1}{r^2}\right)\cos\theta.</mrow>
+            </md>
+        </p>
+        <p>
+            Now if the whole sphere of radius <m>a_2</m> had been made of a material of specific resistance <m>K</m>, we should have had
+            <md>
+                <!-- Original: (16) -->
+                <mrow xml:id="part2-ch9-eq-311-16" number="yes">V = \left\{A + a_2^3\frac{K - k_2}{2K + k_2}\frac{1}{r^2}\right\}\cos\theta.</mrow>
+            </md>
+        </p>
+        <p>
+            That the one expression should be equivalent to the other,
+            <md>
+                <!-- Original: (17) -->
+                <mrow xml:id="part2-ch9-eq-311-17" number="yes">K = \frac{2k_1 + k_2 + p(k_1 - k_2)}{2k_1 + k_2 - 2p(k_1 - k_2)}k_2.</mrow>
+            </md>
+            This, therefore, is the specific resistance of a compound medium consisting of a substance of specific resistance <m>k_2</m>, in which are disseminated small spheres of specific resistance <m>k_1</m>, the ratio of the volume of all the small spheres to that of the whole being <m>p</m>.
+            In order that the action of these spheres may not produce effects depending on their interference, their radii must be small compared with their distances, and therefore <m>p</m> must be a small fraction.
+        </p>
+        <p>
+            This result may be obtained in other ways, but that here given involves only the repetition of the result already obtained for a single sphere.
+        </p>
+        <p>
+            When the distance between the spheres is not great compared with their radii, and when <m>\frac{k_1 - k_2}{2k_1 + k_2}</m> is considerable, then other terms enter into the result, which we shall not now consider.
+            In consequence of these terms certain systems of arrangement of
+            <!-- page 366 (PDF 406) -->
+            the spheres cause the resistance of the compound medium to be different in different directions.
+        </p>
+    </section>
+
+    <!-- Original: Art. 315, with the italic subheading "Application of the Principle of Images." printed before it -->
+    <section xml:id="part2-ch9-art-315">
+        <title>Application of the Principle of Images</title>
+        <p>
+            Let us take as an example the case of two media separated by a plane surface, and let us suppose that there is a source <m>S</m> of electricity at a distance <m>a</m> from the plane surface in the first medium, the quantity of electricity flowing from the source in unit of time being <m>S</m>.
+        </p>
+        <p>
+            If the first medium had been infinitely extended the current at any point <m>P</m> would have been in the direction <m>SP</m>, and the potential at <m>P</m> would have been <m>\frac{E}{r_1}</m> where <m>E = \frac{Sk_1}{4\pi}</m> and <m>r_1 = SP</m>.
+        </p>
+        <p>
+            In the actual case the conditions may be satisfied by taking a point <m>I</m>, the image of <m>S</m> in the second medium, such that <m>IS</m> is normal to the plane of separation and is bisected by it.
+            Let <m>r_2</m> be the distance of any point from <m>I</m>, then at the surface of separation
+            <md>
+                <!-- Original: (1) -->
+                <mrow xml:id="part2-ch9-eq-315-1" number="yes">r_1 = r_2,</mrow>
+                <!-- Original: (2) -->
+                <mrow xml:id="part2-ch9-eq-315-2" number="yes">\frac{dr_1}{d\nu} = -\frac{dr_2}{d\nu}.</mrow>
+            </md>
+        </p>
+        <p>
+            Let the potential <m>V_1</m> at any point in the first medium be that due to a quantity of electricity <m>E</m> placed at <m>S</m>, together with an imaginary quantity <m>E_2</m> at <m>I</m>, and let the potential <m>V_2</m> at any point of the second medium be that due to an imaginary quantity <m>E_1</m> at <m>S</m>, then if
+            <md>
+                <!-- Original: (3) -->
+                <mrow xml:id="part2-ch9-eq-315-3" number="yes">V_1 = \frac{E}{r_1} + \frac{E_2}{r_1} \quad\text{and}\quad V_2 = \frac{E_1}{r_1},</mrow>
+            </md>
+            the superficial condition <m>V_1 = V_2</m> gives
+            <md>
+                <!-- Original: (4) -->
+                <mrow xml:id="part2-ch9-eq-315-4" number="yes">E + E_2 = E_1,</mrow>
+            </md>
+            and the condition
+            <md>
+                <!-- Original: (5) -->
+                <mrow xml:id="part2-ch9-eq-315-5" number="yes">\frac{1}{k_1}\frac{dV_1}{d\nu} = \frac{1}{k_2}\frac{dV_2}{d\nu}</mrow>
+            </md>
+            gives
+            <md>
+                <!-- Original: (6) -->
+                <mrow xml:id="part2-ch9-eq-315-6" number="yes">\frac{1}{k_1}(E - E_2) = \frac{1}{k_2}E_1,</mrow>
+            </md>
+            whence
+            <md>
+                <!-- Original: (7) -->
+                <mrow xml:id="part2-ch9-eq-315-7" number="yes">E_1 = \frac{2k_2}{k_1 + k_2}E, \qquad E_2 = \frac{k_2 - k_1}{k_1 + k_2}E.</mrow>
+            </md>
+        </p>
+        <p>
+            The potential in the first medium is therefore the same as would be produced in air by a charge <m>E</m> placed at <m>S</m>, and a charge <m>E_1</m> at <m>I</m> on the electrostatic theory, and the potential in the second medium is the same as that which would be produced in air by a charge <m>E_1</m> at <m>S</m>.
+        </p>
+        <!-- page 367 (PDF 407) -->
+        <p>
+            The current at any point of the first medium is the same as would have been produced by the source <m>S</m> together with a source <m>\frac{k_2 - k_1}{k_1 + k_2}S</m> placed at <m>I</m> if the first medium had been infinite, and the current at any point of the second medium is the same as would have been produced by a source <m>\frac{2k_1 S}{(k_1 + k_2)}</m> placed at <m>S</m> if the second medium had been infinite.
+        </p>
+        <p>
+            We have thus a complete theory of electrical images in the case of two media separated by a plane boundary.
+            Whatever be the nature of the electromotive forces in the first medium, the potential they produce in the first medium may be found by combining their direct effect with the effect of their image.
+        </p>
+        <p>
+            If we suppose the second medium a perfect conductor, then <m>k_2 = 0</m>, and the image at <m>I</m> is equal and opposite to the course at <m>S</m>.
+            This is the case of electric images, as in Thomson's theory in electrostatics.
+        </p>
+        <p>
+            If we suppose the second medium a perfect insulator, then <m>k_2 = \infty</m>, and the image at <m>I</m> is equal to the source at <m>S</m> and of the same sign.
+            This is the case of images in hydrokinetics when the fluid is bounded by a rigid plane surface.
+        </p>
+    </section>
+
+    <!-- Original: Art. 316 -->
+    <section xml:id="part2-ch9-art-316">
+        <title/>
+        <p>
+            The method of inversion, which is of so much use in electrostatics when the bounding surface is supposed to be that of a perfect conductor, is not applicable to the more general case of the surface separating two conductors of unequal electric resistance.
+            The method of inversion in two dimensions is, however, applicable, as well as the more general method of transformation in two dimensions given in Art. <xref ref="part1-ch12-art-190" text="custom">190</xref><!-- Original: footnote * --><fn>See Kirchhoff, <pubtitle>Pogg. Ann.</pubtitle> lxiv. 497, and lxvii. 344; Quincke, <pubtitle>Pogg.</pubtitle> xcvii. 382; and Smith, <pubtitle>Proc. R. S. Edin.</pubtitle>, 1869<ndash/>70, p. 79.</fn>.
+        </p>
+    </section>
+
+    <!-- Original: Art. 317, with the italic subheading "Conduction through a Plate separating Two Media." printed before it -->
+    <section xml:id="part2-ch9-art-317">
+        <title>Conduction through a Plate separating Two Media</title>
+        <p>
+            Let us next consider the effect of a plate of thickness <m>AB</m> of a medium whose resistance is <m>k_2</m>, and separating two media whose resistances are <m>k_1</m> and <m>k_3</m>, in altering the potential due to a source <m>S</m> in the first medium.
+        </p>
+        <!-- Original: Fig. 23, set to the right of the text of Art. 317 (PDF 407) -->
+        <figure xml:id="part2-ch9-figure-23">
+            <caption/>
+            <image source="part2-ch9-figure-1" width="55%">
+                <description>
+                    <p>
+                        A horizontal line with tick marks at eight points, labelled from left to right I sub 2, I sub 1, I, B, A, S, J sub 1, J sub 2.
+                        Two vertical lines cross the horizontal line at B and at A, and the narrow strip between them is the plate.
+                        Above the line, k sub 3 is written to the left of the plate, k sub 2 within the plate, and k sub 1 to the right of it.
+                        The points I, I sub 1, I sub 2 lie at equal steps to the left of the plate, and S, J sub 1, J sub 2 at equal steps to the right of it.
+                    </p>
+                </description>
+            </image>
+        </figure>
+        <p>
+            The potential will be
+            <!-- page 368 (PDF 408) -->
+            equal to that due to a system of charges placed in air at certain points along the normal to the plate through <m>S</m>.
+        </p>
+        <p>
+            Make
+            <md>
+                <mrow>AI = SA, \quad BI_1 = SB, \quad AJ_1 = I_1 A, \quad BI_2 = J_1 B, \quad AJ_2 = I_2 A, \text{ \&amp;c.};</mrow>
+            </md>
+            then we have two series of points at distances from each other equal to twice the thickness of the plate.
+        </p>
+    </section>
+
+    <!-- Original: Art. 318 -->
+    <section xml:id="part2-ch9-art-318">
+        <title/>
+        <p>
+            The potential in the first medium at any point <m>P</m> is equal to
+            <md>
+                <!-- Original: (8) -->
+                <mrow xml:id="part2-ch9-eq-315-8" number="yes">\frac{E}{PS} + \frac{I}{PI} + \frac{I_1}{PI_1} + \frac{I_2}{PI_2} + \text{\&amp;c.},</mrow>
+            </md>
+            that at a point <m>P'</m> in the second
+            <md>
+                <mrow>\frac{E'}{P'S} + \frac{I'}{P'I} + \frac{I_1'}{P'I_1} + \frac{I_2'}{P'I_2} + \text{\&amp;c.}</mrow>
+                <!-- Original: (9) -->
+                <mrow xml:id="part2-ch9-eq-315-9" number="yes">\qquad + \frac{J_1'}{P'J_1} + \frac{J_2'}{P'J_2} + \text{\&amp;c.},</mrow>
+            </md>
+            and that at a point <m>P''</m> in the third
+            <md>
+                <!-- Original: (10) -->
+                <mrow xml:id="part2-ch9-eq-315-10" number="yes">\frac{E''}{P''S} + \frac{J_1}{P''J_1} + \frac{J_2}{P''J_2} + \text{\&amp;c.},</mrow>
+            </md>
+            where <m>I</m>, <m>I'</m>, &amp;c. represent the imaginary charges placed at the points <m>I</m>, &amp;c., and the accents denote that the potential is to be taken within the plate.
+        </p>
+        <p>
+            Then, by the last Article, for the surface through <m>A</m> we have,
+            <md>
+                <!-- Original: (11) -->
+                <mrow xml:id="part2-ch9-eq-315-11" number="yes">I = \frac{k_2 - k_1}{k_2 + k_1}E, \qquad E' = \frac{2k_2}{k_2 + k_1}E.</mrow>
+            </md>
+        </p>
+        <p>
+            For the surface through <m>B</m> we find
+            <md>
+                <!-- Original: (12) -->
+                <mrow xml:id="part2-ch9-eq-315-12" number="yes">I_1' = \frac{k_3 - k_2}{k_3 + k_2}E', \qquad E'' = \frac{2k_3}{k_2 + k_1}E'.</mrow>
+            </md>
+        </p>
+        <p>
+            Similarly for the surface through <m>A</m> again,
+            <md>
+                <!-- Original: (13) -->
+                <mrow xml:id="part2-ch9-eq-315-13" number="yes">J_1' = \frac{k_1 - k_2}{k_1 + k_2}I_1', \qquad I_1 = \frac{2k_1}{k_1 + k_2}I_1',</mrow>
+            </md>
+            and for the surface through <m>B</m>,
+            <md>
+                <!-- Original: (14) -->
+                <mrow xml:id="part2-ch9-eq-315-14" number="yes">J_2' = \frac{k_3 - k_2}{k_3 + k_2}J_1', \qquad J_1 = \frac{2k_3}{k_3 + k_2}J_1'.</mrow>
+            </md>
+        </p>
+        <p>
+            If we make
+            <md>
+                <mrow>\rho = \frac{k_1 - k_2}{k_1 + k_2} \quad\text{and}\quad \rho' = \frac{k_3 - k_2}{k_3 + k_2},</mrow>
+            </md>
+            we find for the potential in the first medium,
+            <md>
+                <mrow>V = \frac{E}{PS} - \rho\frac{E}{PI} + (1 - \rho^2)\rho'\frac{E}{PI_1} + \rho'(1 - \rho^2)\rho\rho'\frac{E}{PI_2} + \text{\&amp;c.}</mrow>
+                <!-- Original: (15) -->
+                <mrow xml:id="part2-ch9-eq-315-15" number="yes">\qquad + \rho'(1 - \rho^2)(\rho\rho')^{n-1}\frac{E}{PI_n}.</mrow>
+            </md>
+        </p>
+        <!-- page 369 (PDF 409) -->
+        <p>
+            For the potential in the third medium we find
+            <md>
+                <!-- Original: (16) -->
+                <mrow xml:id="part2-ch9-eq-315-16" number="yes">V = (1 + \rho')(1 - \rho)E\left\{\frac{1}{PS} + \frac{\rho\rho'}{PJ_1} + \text{\&amp;c.} + \frac{(\rho\rho')^n}{PJ_n}\right\}.</mrow>
+            </md>
+        </p>
+        <p>
+            If the first medium is the same as the third, then <m>k_1 = k_3</m> and <m>\rho = \rho'</m>, and the potential on the other side of the plate will be
+            <md>
+                <!-- Original: (17) -->
+                <mrow xml:id="part2-ch9-eq-315-17" number="yes">V = (1 - \rho^2)E\left\{\frac{1}{PS} + \frac{\rho^2}{PJ_1} + \text{\&amp;c.} + \frac{\rho^{2n}}{PJ_n}\right\}.</mrow>
+            </md>
+        </p>
+        <p>
+            If the plate is a very much better conductor than the rest of the medium, <m>\rho</m> is very nearly equal to 1.
+            If the plate is a nearly perfect insulator, <m>\rho</m> is nearly equal to <m>-1</m>, and if the plate differs little in conducting power from the rest of the medium, <m>\rho</m> is a small quantity positive or negative.
+        </p>
+        <p>
+            The theory of this case was first stated by Green in his <sq>Theory of Magnetic Induction</sq> (<pubtitle>Essay</pubtitle>, p. 65).
+            His result, however, is correct only when <m>\rho</m> is nearly equal to 1<!-- Original: footnote * --><fn>See Sir W. Thomson's <sq>Note on Induced Magnetism in a Plate,</sq> <pubtitle>Camb. and Dub. Math. Journ.</pubtitle>, Nov. 1845, or <pubtitle>Reprint</pubtitle>, art. ix. § 156.</fn>.
+            The quantity <m>g</m> which he uses is connected with <m>\rho</m> by the equations
+            <md>
+                <mrow>g = \frac{2\rho}{3 - \rho} = \frac{k_1 - k_2}{k_1 + 2k_2}, \qquad \rho = \frac{3g}{2 + g} = \frac{k_1 - k_2}{k_1 + k_2}.</mrow>
+            </md>
+        </p>
+        <p>
+            If we put <m>\rho = \frac{2\pi\kappa}{1 + 2\pi\kappa}</m>, we shall have a solution of the problem of the magnetic induction excited by a magnetic pole in an infinite plate whose coefficient of magnetization is <m>\kappa</m>.
+        </p>
+    </section>
+
+    <!-- Original: Art. 319, with the italic subheading "On Stratified Conductors." printed before it -->
+    <section xml:id="part2-ch9-art-319">
+        <title>On Stratified Conductors</title>
+        <p>
+            Let a conductor be composed of alternate strata of thickness <m>c</m> and <m>c'</m> of two substances whose coefficients of conductivity are different.
+            Required the coefficients of resistance and conductivity of the compound conductor.
+        </p>
+        <p>
+            Let the plane of the strata be normal to <m>Z</m>.
+            Let every symbol relating to the strata of the second kind be accented, and let every symbol relating to the compound conductor be marked with a bar thus, <m>\overline{X}</m>.
+            Then
+            <md>
+                <mrow>\overline{X} \amp = X = X', \amp (c + c')\overline{u} \amp = cu + c'u',</mrow>
+                <mrow>\overline{Y} \amp = Y = Y', \amp (c + c')\overline{v} \amp = cv + c'v';</mrow>
+                <mrow>(c + c')\overline{Z} \amp = cZ + c'Z', \amp \overline{w} \amp = w = w'.</mrow>
+            </md>
+        </p>
+        <p>
+            We must first determine <m>u</m>, <m>u'</m>, <m>v</m>, <m>v'</m>, <m>Z</m> and <m>Z'</m> in terms of <m>\overline{X}</m>, <m>\overline{Y}</m> and <m>\overline{w}</m> from the equations of resistance, Art. 297<!-- XREF: part2-ch8, Art. 297 -->, or those
+            <!-- page 370 (PDF 410) -->
+            of conductivity, Art. 298<!-- XREF: part2-ch8, Art. 298 -->.
+            If we put <m>D</m> for the determinant of the coefficients of resistance, we find
+            <md>
+                <mrow>u r_3 D \amp = R_2\overline{X} - Q_3\overline{Y} + \overline{w}q_2 D,</mrow>
+                <mrow>v r_3 D \amp = R_1\overline{Y} - P_3\overline{X} + \overline{w}p_1 D,</mrow>
+                <mrow>Z r_3 \amp = -p_2\overline{X} - q_1\overline{Y} + \overline{w}.</mrow>
+            </md>
+        </p>
+        <p>
+            Similar equations with the symbols accented give the values of <m>u'</m>, <m>v'</m> and <m>z'</m>.
+            Having found <m>\overline{u}</m>, <m>\overline{v}</m> and <m>\overline{w}</m> in terms of <m>\overline{X}</m>, <m>\overline{Y}</m> and <m>\overline{Z}</m>, we may write down the equations of conductivity of the stratified conductor.
+            If we make <m>h = \frac{c}{r_3}</m> and <m>h' = \frac{c'}{r_3'}</m>, we find
+            <md>
+                <mrow>\overline{p}_1 \amp = \frac{hp_1 + h'p_1'}{h + h'}, \amp \overline{q}_1 \amp = \frac{hq_1 + h'q_1'}{h + h'},</mrow>
+                <mrow>\overline{p}_2 \amp = \frac{hp_2 + h'p_2'}{h + h'}, \amp \overline{q}_2 \amp = \frac{hq_2 + h'q_2'}{h + h'},</mrow>
+                <mrow>\overline{p}_3 \amp = \frac{cp_3 + c'p_3'}{c + c'} - \frac{hh'(q_1 - q_1')(q_2 - q_2')}{(h + h')(c + c')},</mrow>
+                <mrow>\overline{q}_3 \amp = \frac{cq_3 + c'q_3'}{c + c'} - \frac{hh'(p_1 - p_1')(p_2 - p_2')}{(h + h')(c + c')},</mrow>
+                <mrow>\overline{r}_1 \amp = \frac{cr_1 + c'r_1'}{c + c'} - \frac{hh'(p_2 - p_2')(q_2 - q_2')}{(h + h')(c + c')},</mrow>
+                <mrow>\overline{r}_2 \amp = \frac{cr_2 + c'r_2'}{c + c'} - \frac{hh'(p_1 - p_1')(q_1 - q_1')}{(h + h')(c + c')},</mrow>
+                <mrow>\overline{r}_3 \amp = \frac{c + c'}{h + h'}.</mrow>
+            </md>
+        </p>
+    </section>
+
+    <!-- Original: Art. 320 -->
+    <section xml:id="part2-ch9-art-320">
+        <title/>
+        <p>
+            If neither of the two substances of which the strata are formed has the rotatory property of Art. 303<!-- XREF: part2-ch8, Art. 303 -->, the value of any <m>P</m> or <m>p</m> will be equal to that of its corresponding <m>Q</m> or <m>q</m>.
+            From this it follows that in the stratified conductor also
+            <md>
+                <mrow>\overline{p}_1 = \overline{q}_1, \qquad \overline{p}_2 = \overline{q}_2, \qquad \overline{p}_3 = \overline{q}_3,</mrow>
+            </md>
+            or there is no rotatory property developed by stratification, unless it exists in the materials.
+        </p>
+    </section>
+
+    <!-- Original: Art. 321 -->
+    <section xml:id="part2-ch9-art-321">
+        <title/>
+        <p>
+            If we now suppose that there is no rotatory property, and also that the axes of <m>x</m>, <m>y</m> and <m>z</m> are the principal axes, then the <m>p</m> and <m>q</m> coefficients vanish, and
+            <md>
+                <mrow>\overline{r}_1 = \frac{cr_1 + c'r_1'}{c + c'}, \qquad \overline{r}_2 = \frac{cr_2 + c'r_2'}{c + c'}, \qquad \overline{r}_3 = \frac{c + c'}{\dfrac{c}{r_3} + \dfrac{c'}{r_3'}}.</mrow>
+            </md>
+        </p>
+        <!-- page 371 (PDF 411) -->
+        <p>
+            If we begin with both substances isotropic, but of different conductivities, then the result of stratification will be to make the resistance greatest in the direction of a normal to the strata, and the resistance in all directions in the plane of the strata will be equal.
+        </p>
+    </section>
+
+    <!-- Original: Art. 322 -->
+    <section xml:id="part2-ch9-art-322">
+        <title/>
+        <p>
+            Take an isotropic substance of conductivity <m>r</m>, cut it into exceedingly thin slices of thickness <m>a</m>, and place them alternately with slices of a substance whose conductivity is <m>s</m>, and thickness <m>k_1 a</m>.
+        </p>
+        <p>
+            Let these slices be normal to <m>x</m>.
+            Then cut this compound conductor into thicker slices, of thickness <m>b</m>, normal to <m>y</m>, and alternate these with slices whose conductivity is <m>s</m> and thickness <m>k_2 b</m>.
+        </p>
+        <p>
+            Lastly, cut the new conductor into still thicker slices, of thickness <m>c</m>, normal to <m>z</m>, and alternate them with slices whose conductivity is <m>s</m> and thickness <m>k_3 c</m>.
+        </p>
+        <p>
+            The result of the three operations will be to cut the substance whose conductivity is <m>r</m> into rectangular parallelepipeds whose dimensions are <m>a</m>, <m>b</m> and <m>c</m>, where <m>b</m> is exceedingly small compared with <m>c</m>, and <m>a</m> is exceedingly small compared with <m>b</m>, and to embed these parallelepipeds in the substance whose conductivity is <m>s</m>, so that they are separated from each other <m>k_1 a</m> in the direction of <m>x</m>, <m>k_2 b</m> in that of <m>y</m>, and <m>k_3 c</m> in that of <m>z</m>.
+            The conductivities of the conductor so formed in the directions of <m>x</m>, <m>y</m> and <m>z</m> are
+            <md>
+                <mrow>r_1 \amp = \frac{\{1 + k_1(1 + k_2)(1 + k_3)\}r + (k_2 + k_3 + k_2 k_3)s}{(1 + k_2)(1 + k_3)(k_1 r + s)}s,</mrow>
+                <mrow>r_2 \amp = \frac{(1 + k_2 + k_2 k_3)r + (k_1 + k_3 + k_1 k_2 + k_1 k_3 + k_1 k_2 k_3)s}{(1 + k_3)\{k_2 r + (1 + k_1 + k_1 k_2)s\}}s,</mrow>
+                <mrow>r_3 \amp = \frac{(1 + k_3)(r + (k_1 + k_2 + k_1 k_2)s)}{k_3 r + (1 + k_1 + k_2 + k_2 k_3 + k_3 k_1 + k_1 k_2 + k_1 k_2 k_3)s}s.</mrow>
+            </md>
+        </p>
+        <p>
+            The accuracy of this investigation depends upon the three dimensions of the parallelepipeds being of different orders of magnitude, so that we may neglect the conditions to be fulfilled at their edges and angles.
+            If we make <m>k_1</m>, <m>k_2</m> and <m>k_3</m> each unity, then
+            <md>
+                <mrow>r_1 = \frac{5r + 3s}{4r + 4s}s, \qquad r_2 = \frac{3r + 5s}{2r + 6s}s, \qquad r_3 = \frac{2r + 6s}{r + 7s}s.</mrow>
+            </md>
+        </p>
+        <p>
+            If <m>r = 0</m>, that is, if the medium of which the parallelepipeds are made is a perfect insulator, then
+            <md>
+                <mrow>r_1 = \tfrac{3}{4}s, \qquad r_2 = \tfrac{5}{6}s, \qquad r_3 = \tfrac{6}{7}s.</mrow>
+            </md>
+        </p>
+        <!-- page 372 (PDF 412) -->
+        <p>
+            If <m>r = \infty</m>, that is, if the parallelepipeds are perfect conductors,
+            <md>
+                <mrow>r_1 = \tfrac{5}{4}s, \qquad r_2 = \tfrac{3}{2}s, \qquad r_3 = 2s.</mrow>
+            </md>
+        </p>
+        <p>
+            In every case, provided <m>k_1 = k_2 = k_3</m>, it may be shewn that <m>r_1</m>, <m>r_2</m> and <m>r_3</m> are in ascending order of magnitude, so that the greatest conductivity is in the direction of the longest dimensions of the parallelepipeds, and the greatest resistance in the direction of their shortest dimensions.
+        </p>
+    </section>
+
+    <!-- Original: Art. 323 -->
+    <section xml:id="part2-ch9-art-323">
+        <title/>
+        <p>
+            In a rectangular parallelepiped of a conducting solid, let there be a conducting channel made from one angle to the opposite, the channel being a wire covered with insulating material, and let the lateral dimensions of the channel be so small that the conductivity of the solid is not affected except on account of the current conveyed along the wire.
+        </p>
+        <p>
+            Let the dimensions of the parallelepiped in the directions of the coordinate axes be <m>a</m>, <m>b</m>, <m>c</m>, and let the conductivity of the channel, extending from the origin to the point <m>(abc)</m>, be <m>abcK</m>.
+        </p>
+        <p>
+            The electromotive force acting between the extremities of the channel is
+            <md>
+                <mrow>aX + bY + cZ,</mrow>
+            </md>
+            and if <m>C'</m> be the current along the channel
+            <md>
+                <mrow>C' = Kabc(aX + bY + cZ).</mrow>
+            </md>
+        </p>
+        <p>
+            The current across the face <m>bc</m> of the parallelepiped is <m>bcu</m>, and this is made up of that due to the conductivity of the solid and of that due to the conductivity of the channel, or
+            <md>
+                <mrow>bcu \amp = bc(r_1 X + p_3 Y + q_2 Z) + Kabc(aX + bY + cZ),</mrow>
+                <mrow>\text{or} \qquad u \amp = (r_1 + Ka^2)X + (p_3 + Kab)Y + (q_2 + Kca)Z.</mrow>
+            </md>
+        </p>
+        <p>
+            In the same way we may find the values of <m>v</m> and <m>w</m>.
+            The coefficients of conductivity as altered by the effect of the channel will be
+            <md>
+                <mrow>r_1 + Ka^2, \amp\qquad r_2 + Kb^2, \amp\qquad r_3 + Kc^2,</mrow>
+                <mrow>p_1 + Kbc, \amp\qquad p_2 + Kca, \amp\qquad p_3 + Kab,</mrow>
+                <mrow>q_1 + Kbc, \amp\qquad q_2 + Kca, \amp\qquad q_3 + Kab.</mrow>
+            </md>
+        </p>
+        <p>
+            In these expressions, the additions to the values of <m>p_1</m>, &amp;c., due to the effect of the channel, are equal to the additions to the values of <m>q_1</m>, &amp;c.
+            Hence the values of <m>p_1</m> and <m>q_1</m> cannot be rendered unequal by the introduction of linear channels into every element of volume of the solid, and therefore the rotatory property of Art. 303<!-- XREF: part2-ch8, Art. 303 -->, if it does not exist previously in a solid, cannot be introduced by such means.
+        </p>
+    </section>
+
+    <!-- page 373 (PDF 413) -->
+    <!-- Original: Art. 324 -->
+    <section xml:id="part2-ch9-art-324">
+        <title/>
+        <!-- Original: unnumbered italic statement of a problem without a heading, PDF 413 -->
+        <problem xml:id="part2-ch9-problem-framework">
+            <statement>
+                <p>
+                    To construct a framework of linear conductors which shall have any given coefficients of conductivity forming a symmetrical system.
+                </p>
+            </statement>
+        </problem>
+        <p>
+            Let the space be divided into equal small cubes, of which let the figure represent one.
+            Let the coordinates of the points <m>O</m>, <m>L</m>, <m>M</m>, <m>N</m>, and their potentials be as follows:
+        </p>
+        <!-- Original: Fig. 24, set to the right of the text of Art. 324 (PDF 413) -->
+        <figure xml:id="part2-ch9-figure-24">
+            <caption/>
+            <image source="part2-ch9-figure-2" width="25%">
+                <description>
+                    <p>
+                        A cube drawn in oblique perspective.
+                        Its corners are labelled M prime at the top left and N at the top right of the back face, L at the left and L prime at the right of the middle level, O at the hidden corner inside the cube, and N prime at the bottom left and M at the bottom right.
+                        Straight lines join N to L, to O and to M, and further lines join L to O and to M, and O to M, so that the four points O, L, M, N, each pair joined, form a tetrahedron inside the cube.
+                    </p>
+                </description>
+            </image>
+        </figure>
+        <!-- Original: a small table of coordinates and potentials, the column heads x, y, z in italic and "Potential." in italic -->
+        <tabular halign="left">
+            <row>
+                <cell/>
+                <cell><m>x</m></cell>
+                <cell><m>y</m></cell>
+                <cell><m>z</m></cell>
+                <cell><em>Potential.</em></cell>
+            </row>
+            <row>
+                <cell><m>O</m></cell>
+                <cell>0</cell>
+                <cell>0</cell>
+                <cell>0</cell>
+                <cell><m>0</m></cell>
+            </row>
+            <row>
+                <cell><m>L</m></cell>
+                <cell>0</cell>
+                <cell>1</cell>
+                <cell>1</cell>
+                <cell><m>0 + Y + Z,</m></cell>
+            </row>
+            <row>
+                <cell><m>M</m></cell>
+                <cell>1</cell>
+                <cell>0</cell>
+                <cell>1</cell>
+                <cell><m>0 + Z + X,</m></cell>
+            </row>
+            <row>
+                <cell><m>N</m></cell>
+                <cell>1</cell>
+                <cell>1</cell>
+                <cell>0</cell>
+                <cell><m>0 + X + Y.</m></cell>
+            </row>
+        </tabular>
+        <p>
+            Let these four points be connected by six conductors,
+            <md>
+                <mrow>OL, \qquad OM, \qquad ON, \qquad MN, \qquad NL, \qquad LM,</mrow>
+            </md>
+            of which the conductivities are respectively
+            <md>
+                <mrow>A, \qquad B, \qquad C, \qquad P, \qquad Q, \qquad R.</mrow>
+            </md>
+        </p>
+        <p>
+            The electromotive forces along these conductors will be
+            <md>
+                <mrow>Y + Z, \quad Z + X, \quad X + Y, \quad Y - Z, \quad Z - X, \quad X - Y,</mrow>
+            </md>
+            and the currents
+            <md>
+                <mrow>A(Y + Z), \quad B(Z + X), \quad C(X + Y), \quad P(Y - Z), \quad Q(Z - X), \quad R(X - Y).</mrow>
+            </md>
+            Of these currents, those which convey electricity in the positive direction of <m>x</m> are those along <m>LM</m>, <m>LN</m>, <m>OM</m> and <m>ON</m>, and the quantity conveyed is
+            <md>
+                <mrow>u = (B + C + Q + R)X + (C - R)Y + (B - Q)Z.</mrow>
+            </md>
+            Similarly
+            <md>
+                <mrow>v \amp = (C - R)X \amp \amp + (C + A + R + P)Y \amp \amp + (A - P)Z,</mrow>
+                <mrow>w \amp = (B - Q)X \amp \amp + (A - P)Y \amp \amp + (A + B + P + Q)Z;</mrow>
+            </md>
+            whence we find by comparison with the equations of conduction, Art. 298<!-- XREF: part2-ch8, Art. 298 -->,
+            <md>
+                <mrow>4A \amp = r_2 + r_3 - r_1 + 2p_1, \amp 4P \amp = r_2 + r_3 - r_1 - 2p_1,</mrow>
+                <mrow>4B \amp = r_3 + r_1 - r_2 + 2p_2, \amp 4Q \amp = r_3 + r_1 - r_2 - 2p_2,</mrow>
+                <mrow>4C \amp = r_1 + r_2 - r_3 + 2p_3, \amp 4R \amp = r_1 + r_2 - r_3 - 2p_3.</mrow>
+            </md>
+        </p>
+    </section>
 </chapter>
