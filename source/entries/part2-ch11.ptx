@@ -1147,7 +1147,7 @@
         <p>
             In this way we find
             <md>
-                <mrow>\frac{y_0 - y_1}{y} = \frac{\alpha}{\gamma}\,\frac{c\gamma - a\alpha}{(c + a)(\alpha + \gamma)},</mrow>
+                <mrow>\frac{y_0 - y_1}{y} = \frac{\alpha}{\gamma}\,\frac{c\gamma - a\alpha}{(c + \alpha)(\alpha + \gamma)},</mrow>
             </md>
             where <m>y_0</m> and <m>y_1</m> are supposed to be so nearly equal that we may, when their difference is not in question, put either of them equal to <m>y</m>, the value of the current when the adjustment is perfect.
         </p>
