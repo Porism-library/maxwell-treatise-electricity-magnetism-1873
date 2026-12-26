@@ -2,7 +2,1307 @@
 <!-- Original: XI. The measurement of electric resistance -->
 <chapter xml:id="part2-ch11" xmlns:xi="http://www.w3.org/2001/XInclude">
     <title>The measurement of electric resistance</title>
-    <p>
-        Not yet transcribed (printed pages 388-414).
-    </p>
+    <!-- page 388 (PDF 428) -->
+    <!-- Each numbered article ("335.]") is a section with the article's number in its Original comment, as in the book's other chapters.  An italic subheading printed just before an article is that article's title (Arts. 341, 345, 350, 351, 353, 356, 357, 358); the others have an empty title.  The figures print no caption beyond "Fig. N.", which is kept in each crop. -->
+
+    <!-- Original: Art. 335 -->
+    <section xml:id="part2-ch11-art-335">
+        <title/>
+        <p>
+            In the present state of electrical science, the determination of the electric resistance of a conductor may be considered as the cardinal operation in electricity, in the same sense that the determination of weight is the cardinal operation in chemistry.
+        </p>
+        <p>
+            The reason of this is that the determination in absolute measure of other electrical magnitudes, such as quantities of electricity, electromotive forces, currents, &amp;c., requires in each case a complicated series of operations, involving generally observations of time, measurements of distances, and determinations of moments of inertia, and these operations, or at least some of them, must be repeated for every new determination, because it is impossible to preserve a unit of electricity, or of electromotive force, or of current, in an unchangeable state, so as to be available for direct comparison.
+        </p>
+        <p>
+            But when the electric resistance of a properly shaped conductor of a properly chosen material has been once determined, it is found that it always remains the same for the same temperature, so that the conductor may be used as a standard of resistance, with which that of other conductors can be compared, and the comparison of two resistances is an operation which admits of extreme accuracy.
+        </p>
+        <p>
+            When the unit of electrical resistance has been fixed on, material copies of this unit, in the form of <sq>Resistance Coils,</sq> are prepared for the use of electricians, so that in every part of the world electrical resistances may be expressed in terms of the same unit.
+            These unit resistance coils are at present the only examples of material electric standards which can be preserved, copied, and used for the purpose of measurement.
+            Measures of electrical capacity, which are also of great importance, are still defective, on account of the disturbing influence of electric absorption.
+        </p>
+    </section>
+
+    <!-- Original: Art. 336 -->
+    <section xml:id="part2-ch11-art-336">
+        <title/>
+        <p>
+            The unit of resistance may be an entirely arbitrary one, as in the case of Jacobi's Étalon<!-- The accent over the E is worn to a dot; read as the acute of "Étalon". -->, which was a certain copper wire of 22.4932 grammes weight, 7.61975 metres length, and 0.667
+            <!-- page 389 (PDF 429) -->
+            millimetres diameter.
+            Copies of this have been made by Leyser of Leipsig, and are to be found in different places.
+        </p>
+        <p>
+            According to another method the unit may be defined as the resistance of a portion of a definite substance of definite dimensions.
+            Thus, Siemens' unit is defined as the resistance of a column of mercury of one metre long, and one square millimetre section, at the temperature 0<degree/>C.
+        </p>
+    </section>
+
+    <!-- Original: Art. 337 -->
+    <section xml:id="part2-ch11-art-337">
+        <title/>
+        <p>
+            Finally, the unit may be defined with reference to the electrostatic or the electromagnetic system of units.
+            In practice the electromagnetic system is used in all telegraphic operations, and therefore the only systematic units actually in use are those of this system.
+        </p>
+        <p>
+            In the electromagnetic system, as we shall shew at the proper place, a resistance is a quantity homogeneous with a velocity, and may therefore be expressed as a velocity.
+            See Art. 628<!-- XREF: Volume II, Art. 628, not in this book -->.
+        </p>
+    </section>
+
+    <!-- Original: Art. 338 -->
+    <section xml:id="part2-ch11-art-338">
+        <title/>
+        <p>
+            The first actual measurements on this system were made by Weber, who employed as his unit one millimetre per second.
+            Sir W. Thomson afterwards used one foot per second as a unit, but a large number of electricians have now agreed to use the unit of the British Association, which professes to represent a resistance which, expressed as a velocity, is ten millions of metres per second.
+            The magnitude of this unit is more convenient than that of Weber's unit, which is too small.
+            It is sometimes referred to as the B.A. unit, but in order to connect it with the name of the discoverer of the laws of resistance, it is called the Ohm.
+        </p>
+    </section>
+
+    <!-- Original: Art. 339 -->
+    <section xml:id="part2-ch11-art-339">
+        <title/>
+        <p>
+            To recollect its value in absolute measure it is useful to know that ten millions of metres is professedly the distance from the pole to the equator, measured along the meridian of Paris.
+            A body, therefore, which in one second travels along a meridian from the pole to the equator would have a velocity which, on the electromagnetic system, is professedly represented by an Ohm.
+        </p>
+        <p>
+            I say professedly, because, if more accurate researches should prove that the Ohm, as constructed from the British Association's material standards, is not really represented by this velocity, electricians would not alter their standards, but would apply a correction.
+            In the same way the metre is professedly one ten-millionth of a certain quadrantal arc, but though this is found not to be exactly true, the length of the metre has not been altered, but the dimensions of the earth are expressed by a less simple number.
+        </p>
+        <p>
+            According to the system of the British Association, the absolute value of the unit is <em>originally chosen</em> so as to represent as nearly
+            <!-- page 390 (PDF 430) -->
+            as possible a quantity derived from the electromagnetic absolute system.
+        </p>
+    </section>
+
+    <!-- Original: Art. 340 -->
+    <section xml:id="part2-ch11-art-340">
+        <title/>
+        <p>
+            When a material unit representing this abstract quantity has been made, other standards are constructed by copying this unit, a process capable of extreme accuracy<mdash/>of much greater accuracy than, for instance, the copying of foot-rules from a standard foot.
+        </p>
+        <p>
+            These copies, made of the most permanent materials, are distributed over all parts of the world, so that it is not likely that any difficulty will be found in obtaining copies of them if the original standards should be lost.
+        </p>
+        <p>
+            But such units as that of Siemens can without very great labour be reconstructed with considerable accuracy, so that as the relation of the Ohm to Siemens unit<!-- "Siemens unit" is printed without an apostrophe here (compare "Siemens' unit", PDF 429); kept. --> is known, the Ohm can be reproduced even without having a standard to copy, though the labour is much greater and the accuracy much less than by the method of copying.
+        </p>
+        <!-- Original: Fig. 27, set at the left of the text, without a caption -->
+        <figure xml:id="part2-ch11-figure-27">
+            <caption/>
+            <image source="part2-ch11-figure-27" width="30%">
+                <description>
+                    <p>
+                        A standard resistance coil in section.
+                        Two stout copper electrodes, bent over at the top into a crossbar, run down side by side into a vessel of water, drawn with short dashes.
+                        The vessel is a wide cup at the top, narrowing below into a tube with an inner tube inside it, so that the water reaches both the inside and the outside of the coil.
+                        Near the bottom of the wide cup each electrode passes through a dark plug, and below it the doubled wire of the coil is wound in a spiral round the inner tube and ends in a loop near the bottom.
+                    </p>
+                </description>
+            </image>
+        </figure>
+        <p>
+            Finally, the Ohm may be reproduced by the electromagnetic method by which it was originally determined.
+            This method, which is considerably more laborious than the determination of a foot from the seconds pendulum, is probably inferior in accuracy to that last mentioned.
+            On the other hand, the determination of the electromagnetic unit in terms of the Ohm with an amount of accuracy corresponding to the progress of electrical science, is a most important physical research and well worthy of being repeated.
+        </p>
+        <p>
+            The actual resistance coils constructed to represent the Ohm were made of an alloy of two parts of silver and one of platinum in the form of wires from .5 millimetres to .8 millimetres diameter, and from one to two metres in length.
+            These wires were soldered to stout copper electrodes.
+            The wire itself was covered with two layers of silk, imbedded in solid paraffin, and enclosed in a thin brass case, so that it can be easily brought to a temperature at which its resistance is accurately one Ohm.
+            This temperature is marked on the insulating support of the coil.
+            (See <xref ref="part2-ch11-figure-27" text="custom">Fig. 27</xref>.)
+        </p>
+    </section>
+
+    <!-- page 391 (PDF 431) -->
+    <!-- Original: Art. 341, under the subheading "On the Forms of Resistance Coils." -->
+    <section xml:id="part2-ch11-art-341">
+        <title>On the Forms of Resistance Coils</title>
+        <p>
+            A Resistance Coil is a conductor capable of being easily placed in the voltaic circuit, so as to introduce into the circuit a known resistance.
+        </p>
+        <p>
+            The electrodes or ends of the coil must be such that no appreciable error may arise from the mode of making the connexions.
+            For resistances of considerable magnitude it is sufficient that the electrodes should be made of stout copper wire or rod well amalgamated with mercury at the ends, and that the ends should be made to press on flat amalgamated copper surfaces placed in mercury cups.
+        </p>
+        <p>
+            For very great resistances it is sufficient that the electrodes should be thick pieces of brass, and that the connexions should be made by inserting a wedge of brass or copper into the interval between them.
+            This method is found very convenient.
+        </p>
+        <p>
+            The resistance coil itself consists of a wire well covered with silk, the ends of which are soldered permanently to the electrodes.
+        </p>
+        <p>
+            The coil must be so arranged that its temperature may be easily observed.
+            For this purpose the wire is coiled on a tube and covered with another tube, so that it may be placed in a vessel of water, and that the water may have access to the inside and the outside of the coil.
+        </p>
+        <p>
+            To avoid the electromagnetic effects of the current in the coil the wire is first doubled back on itself and then coiled on the tube, so that at every part of the coil there are equal and opposite currents in the adjacent parts of the wire.
+        </p>
+        <p>
+            When it is desired to keep two coils at the same temperature the wires are sometimes placed side by side and coiled up together.
+            This method is especially useful when it is more important to secure equality of resistance than to know the absolute value of the resistance, as in the case of the equal arms of Wheatstone's Bridge, (<xref ref="part2-ch11-art-347" text="custom">Art. 347</xref>).
+        </p>
+        <p>
+            When measurements of resistance were first attempted, a resistance coil, consisting of an uncovered wire coiled in a spiral groove round a cylinder of insulating material, was much used.
+            It was called a Rheostat.
+            The accuracy with which it was found possible to compare resistances was soon found to be inconsistent with the use of any instrument in which the contacts are not more perfect than can be obtained in the rheostat.
+            The rheostat, however, is
+            <!-- page 392 (PDF 432) -->
+            still used for adjusting the resistance where accurate measurement is not required.
+        </p>
+        <p>
+            Resistance coils are generally made of those metals whose resistance is greatest and which vary least with temperature.
+            German silver fulfils these conditions very well, but some specimens are found to change their properties during the lapse of years.
+            Hence for standard coils, several pure metals, and also an alloy of platinum and silver, have been employed, and the relative resistance of these during several years has been found constant up to the limits of modern accuracy.
+        </p>
+    </section>
+
+    <!-- Original: Art. 342 -->
+    <section xml:id="part2-ch11-art-342">
+        <title/>
+        <p>
+            For very great resistances, such as several millions of Ohms, the wire must be either very long or very thin, and the construction of the coil is expensive and difficult.
+            Hence tellurium and selenium have been proposed as materials for constructing standards of great resistance.
+            A very ingenious and easy method of construction has been lately proposed by Phillips<!-- Original: footnote * --><fn><pubtitle>Phil. Mag.</pubtitle>, July, 1870.</fn>.
+            On a piece of ebonite or ground glass a fine pencil-line is drawn.
+            The ends of this filament of plumbago are connected to metallic electrodes, and the whole is then covered with insulating varnish.
+            If it should be found that the resistance of such a pencil-line remains constant, this will be the best method of obtaining a resistance of several millions of Ohms.
+        </p>
+    </section>
+
+    <!-- Original: Art. 343 -->
+    <section xml:id="part2-ch11-art-343">
+        <title/>
+        <p>
+            There are various arrangements by which resistance coils may beeasily<!-- Printed "beeasily", with no space between the words; kept. --> introduced into a circuit.
+        </p>
+        <p>
+            For instance, a series of coils of which the resistances are 1, 2, 4, 8, 16, &amp;c., arranged according to the powers of 2, may be placed in a box in series.
+        </p>
+        <!-- Original: Fig. 28, centred, without a caption -->
+        <figure xml:id="part2-ch11-figure-28">
+            <caption/>
+            <image source="part2-ch11-figure-28" width="55%">
+                <description>
+                    <p>
+                        A resistance box in perspective.
+                        A row of eight brass plates lies end to end, with a binding screw on each of the two end plates.
+                        Between each pair of neighbouring plates is a hole for a plug, and below the row hang seven coils, numbered from left to right 64, 32, 16, 8, 4, 2 and 1, each joined by two wires to the plates on either side of its gap.
+                        Two plugs are shown inserted, in the gaps over the coils 16 and 4; five more plugs, taken out, are drawn above the box.
+                    </p>
+                </description>
+            </image>
+        </figure>
+        <p>
+            The electrodes consist of stout brass plates, so arranged on the outside of the box that by inserting a brass plug or wedge between
+            <!-- page 393 (PDF 433) -->
+            two of them as a shunt, the resistance of the corresponding coil may be put out of the circuit.
+            This arrangement was introduced by Siemens.
+        </p>
+        <p>
+            Each interval between the electrodes is marked with the resistance of the corresponding coil, so that if we wish to make the resistance box equal to 107 we express 107 in the binary scale as <m>64 + 32 + 8 + 2 + 1</m> or 1101011.
+            We then take the plugs out of the holes corresponding to 64, 32, 8, 2 and 1, and leave the plugs in 16 and 4.
+        </p>
+        <p>
+            This method, founded on the binary scale, is that in which the smallest number of separate coils is needed, and it is also that which can be most readily tested.
+            For if we have another coil equal to 1 we can test the equality of 1 and <m>1'</m>, then that of <m>1 + 1'</m> and 2, then that of <m>1 + 1' + 2</m> and 4, and so on.
+        </p>
+        <p>
+            The only disadvantage of the arrangement is that it requires a familiarity with the binary scale of notation, which is not generally possessed by those accustomed to express every number in the decimal scale.
+        </p>
+    </section>
+
+    <!-- Original: Art. 344 -->
+    <section xml:id="part2-ch11-art-344">
+        <title/>
+        <p>
+            A box of resistance coils may be arranged in a different way for the purpose of measuring conductivities instead of resistances.
+        </p>
+        <!-- Original: Fig. 29, set at the right of the text, without a caption -->
+        <figure xml:id="part2-ch11-figure-29">
+            <caption/>
+            <image source="part2-ch11-figure-29" width="45%">
+                <description>
+                    <p>
+                        A box of coils arranged for conductivities, seen from the front.
+                        A long bar runs along the bottom and another along the top, each ending at the right in a terminal.
+                        Between them stand six coils, numbered from left to right 32, 16, 8, 4, 2 and 1; the lower end of each coil stands on the bottom bar, and its upper end carries a small plate just below the top bar.
+                        Plugs are inserted between the top bar and the plates of the coils 8 and 2.
+                    </p>
+                </description>
+            </image>
+        </figure>
+        <p>
+            The coils are placed so that one end of each is connected with a long thick piece of metal which forms one electrode of the box, and the other end is connected with a stout piece of brass plate as in the former case.
+        </p>
+        <p>
+            The other electrode of the box is a long brass plate, such that by inserting brass plugs between it and the electrodes of the coils it may be connected to the first electrode through any given set of coils.
+            The conductivity of the box is then the sum of the conductivities of the coils.
+        </p>
+        <p>
+            In the figure, in which the resistances of the coils are 1, 2, 4, &amp;c., and the plugs are inserted at 2 and 8, the conductivity of the box is <m>\frac{1}{2} + \frac{1}{8} = \frac{5}{8}</m>, and the resistance of the box is therefore <m>\frac{8}{5}</m> or 1.6.
+        </p>
+        <p>
+            This method of combining resistance coils for the measurement of fractional resistances was introduced by Sir W. Thomson under the name of the method of multiple arcs.
+            See Art. 276<!-- XREF: part2-ch6, Art. 276 -->.
+        </p>
+    </section>
+
+    <!-- page 394 (PDF 434) -->
+    <!-- Original: Art. 345, under the subheading "On the Comparison of Resistances." -->
+    <section xml:id="part2-ch11-art-345">
+        <title>On the Comparison of Resistances</title>
+        <p>
+            If <m>E</m> is the electromotive force of a battery, and <m>R</m> the resistance of the battery and its connexions, including the galvanometer used in measuring the current, and if the strength of the current is <m>I</m> when the battery connexions are closed, and <m>I_1</m>, <m>I_2</m> when additional resistances <m>r_1</m>, <m>r_2</m> are introduced into the circuit, then, by Ohm's Law,
+            <md>
+                <mrow>E = IR = I_1(R + r_1) = I_2(R + r_2).</mrow>
+            </md>
+        </p>
+        <p>
+            Eliminating <m>E</m>, the electromotive force of the battery, and <m>R</m> the resistance of the battery and its connexions, we get Ohm's formula
+            <md>
+                <mrow>\frac{r_1}{r_2} = \frac{(I - I_1)I_2}{(I - I_2)I_1}.</mrow>
+            </md>
+            This method requires a measurement of the ratios of <m>I</m>, <m>I_1</m> and <m>I_2</m>, and this implies a galvanometer graduated for absolute measurements.
+        </p>
+        <p>
+            If the resistances <m>r_1</m> and <m>r_2</m> are equal, then <m>I_1</m> and <m>I_2</m> are equal, and we can test the equality of currents by a galvanometer which is not capable of determining their ratios.
+        </p>
+        <p>
+            But this is rather to be taken as an example of a faulty method than as a practical method of determining resistance.
+            The electromotive force <m>E</m> cannot be maintained rigorously constant, and the internal resistance of the battery is also exceedingly variable, so that any methods in which these are assumed to be even for a short time constant are not to be depended on.
+        </p>
+    </section>
+
+    <!-- Original: Art. 346 -->
+    <section xml:id="part2-ch11-art-346">
+        <title/>
+        <p>
+            The comparison of resistances can be made with extreme accuracy by either of two methods, in which the result is independent of variations of <m>R</m> and <m>E</m>.
+        </p>
+        <!-- Original: Fig. 30, centred, without a caption -->
+        <figure xml:id="part2-ch11-figure-30">
+            <caption/>
+            <image source="part2-ch11-figure-30" width="50%">
+                <description>
+                    <p>
+                        The differential galvanometer.
+                        At the top is the galvanometer, a dial with a needle, labelled <m>C</m> above it, with four terminals below it.
+                        Two coils lie on their sides, coil <m>A</m> at the left and coil <m>B</m> at the right; the outer terminals of the galvanometer are wired to one end of each coil.
+                        The two middle terminals join at <m>D</m>, from which a wire runs down to a battery drawn as two parallel plates, with <m>E</m> below them.
+                        From the battery a wire marked <m>I</m> runs straight down to a point <m>C</m> at the bottom, and the other ends of the coils <m>A</m> and <m>B</m> are joined to the same point by wires marked <m>I_1</m> and <m>I_2</m>.
+                    </p>
+                </description>
+            </image>
+        </figure>
+        <!-- page 395 (PDF 435) -->
+        <p>
+            The first of these methods depends on the use of the differential galvanometer, an instrument in which there are two coils, the currents in which are independent of each other, so that when the currents are made to flow in opposite directions they act in opposite directions on the needle, and when the ratio of these currents is that of <m>m</m> to <m>n</m> they have no resultant effect on the galvanometer needle.
+        </p>
+        <p>
+            Let <m>I_1</m>, <m>I_2</m> be the currents through the two coils of the galvanometer, then the deflexion of the needle may be written
+            <md>
+                <mrow>\delta = mI_1 - nI_2.</mrow>
+            </md>
+        </p>
+        <p>
+            Now let the battery current <m>I</m> be divided between the coils of the galvanometer, and let resistances <m>A</m> and <m>B</m> be introduced into the first and second coils respectively.
+            Let the remainder of the resistance of their coils and their connexions be <m>\alpha</m> and <m>\beta</m> respectively, and let the resistance of the battery and its connexions between <m>C</m> and <m>D</m> be <m>r</m>, and its electromotive force <m>E</m>.
+        </p>
+        <p>
+            Then we find, by Ohm's Law, for the difference of potentials between <m>C</m> and <m>D</m>,
+            <md>
+                <mrow>C - D = I_1(A + \alpha) = I_2(B + \beta) = E - Ir,</mrow>
+            </md>
+            and since
+            <md>
+                <mrow>I_1 + I_2 = I,</mrow>
+            </md>
+            <md>
+                <mrow>I_1 = E\,\frac{B + \beta}{D}, \qquad I_2 = E\,\frac{A + \alpha}{D}, \qquad I = E\,\frac{A + \alpha + B + \beta}{D},</mrow>
+            </md>
+            where
+            <md>
+                <mrow>D = (A + \alpha)(B + \beta) + r(A + \alpha + B + \beta).</mrow>
+            </md>
+        </p>
+        <p>
+            The deflexion of the galvanometer needle is therefore
+            <md>
+                <mrow>\delta = \frac{E}{D}\{m(B + \beta) - n(A + \alpha)\},</mrow>
+            </md>
+            and if there is no observable deflexion, then we know that the quantity enclosed in brackets cannot differ from zero by more than a certain small quantity, depending on the power of the battery, the suitableness of the arrangement, the delicacy of the galvanometer, and the accuracy of the observer.
+        </p>
+        <p>
+            Suppose that <m>B</m> has been adjusted so that there is no apparent deflexion.
+        </p>
+        <p>
+            Now let another conductor <m>A'</m> be substituted for <m>A</m>, and let <m>A'</m> be adjusted till there is no apparent deflexion.
+            Then evidently to a first approximation <m>A' = A</m>.
+        </p>
+        <p>
+            To ascertain the degree of accuracy of this estimate, let the altered quantities in the second observation be accented, then
+            <!-- page 396 (PDF 436) -->
+            <md>
+                <mrow>m(B + \beta) - n(A + \alpha) \amp = \frac{D}{E}\,\delta,</mrow>
+                <mrow>m(B + \beta) - n(A' + \alpha) \amp = \frac{D'}{E'}\,\delta'.</mrow>
+            </md>
+            Hence
+            <md>
+                <mrow>n(A' - A) = \frac{D}{E}\,\delta - \frac{D'}{E'}\,\delta'.</mrow>
+            </md>
+        </p>
+        <p>
+            If <m>\delta</m> and <m>\delta'</m>, instead of being both apparently zero, had been only observed to be equal, then, unless we also could assert that <m>E = E'</m>, the right-hand side of the equation might not be zero.
+            In fact, the method would be a mere modification of that already described.
+        </p>
+        <p>
+            The merit of the method consists in the fact that the thing observed is the absence of any deflexion, or in other words, the method is a Null method, one in which the non-existence of a force is asserted from an observation in which the force, if it had been different from zero by more than a certain small amount, would have produced an observable effect.
+        </p>
+        <p>
+            Null methods are of great value where they can be employed, but they can only be employed where we can cause two equal and opposite quantities of the same kind to enter into the experiment together.
+        </p>
+        <p>
+            In the case before us both <m>\delta</m> and <m>\delta'</m> are quantities too small to be observed, and therefore any change in the value of <m>E</m> will not affect the accuracy of the result.
+        </p>
+        <p>
+            The actual degree of accuracy of this method might be ascertained by taking a number of observations in each of which <m>A'</m> is separately adjusted, and comparing the result of each observation with the mean of the whole series.
+        </p>
+        <p>
+            But by putting <m>A'</m> out of adjustment by a known quantity, as, for instance, by inserting at <m>A</m> or at <m>B</m> an additional resistance equal to a hundredth part of <m>A</m> or of <m>B</m>, and then observing the resulting deviation of the galvanometer needle, we can estimate the number of degrees corresponding to an error of one per cent.
+            To find the actual degree of precision we must estimate the smallest deflexion which could not escape observation, and compare it with the deflexion due to an error of one per cent.
+        </p>
+        <p>
+            <!-- The footnote mark * is printed at the head of the paragraph, before "If". --><!-- Original: footnote * --><fn>This investigation is taken from Weber's treatise on Galvanometry.  <pubtitle>Göttingen Transactions</pubtitle>, x. p. 65.</fn>If the comparison is to be made between <m>A</m> and <m>B</m>, and if the positions of <m>A</m> and <m>B</m> are exchanged, then the second equation becomes
+            <!-- page 397 (PDF 437) -->
+            <md>
+                <mrow>m(A + \beta) - n(B + \alpha) = \frac{D'}{E}\,\delta',</mrow>
+            </md>
+            <!-- The denominator is printed E, without the accent it has in the corresponding equation on PDF 436 and in the next line; kept. -->
+            whence
+            <md>
+                <mrow>(m + n)(B - A) = \frac{D}{E}\,\delta - \frac{D'}{E'}\,\delta'.</mrow>
+            </md>
+        </p>
+        <p>
+            If <m>m</m> and <m>n</m>, <m>A</m> and <m>B</m>, <m>\alpha</m> and <m>\beta</m> are approximately equal, then
+            <md>
+                <mrow>B - A = \frac{1}{2nE}(A + \alpha)(A + \alpha + 2r)(\delta - \delta').</mrow>
+            </md>
+            Here <m>\delta - \delta'</m> may be taken to be the smallest observable deflexion of the galvanometer.
+        </p>
+        <p>
+            If the galvanometer wire be made longer and thinner, retaining the same total mass, then <m>n</m> will vary as the length of the wire and <m>\alpha</m> as the square of the length.
+            Hence there will be a minimum value of <m>\dfrac{(A + \alpha)(A + \alpha + 2r)}{n}</m> when
+            <md>
+                <mrow>\alpha = \tfrac{1}{3}(A + r)\left\{2\sqrt{1 - \frac{3}{4}\,\frac{r^2}{(A + r)^2}} - 1\right\}.</mrow>
+            </md>
+        </p>
+        <p>
+            If we suppose <m>r</m>, the battery resistance, small compared with <m>A</m>, this gives
+            <md>
+                <mrow>\alpha = \tfrac{1}{3}A;</mrow>
+            </md>
+            or, <em>the resistance of each coil of the galvanometer should be one-third of the resistance to be measured.</em>
+        </p>
+        <p>
+            We then find
+            <md>
+                <mrow>B - A = \frac{8}{9}\,\frac{A^2}{nE}(\delta - \delta').</mrow>
+            </md>
+        </p>
+        <p>
+            If we allow the current to flow through one only of the coils of the galvanometer, and if the deflexion thereby produced is <m>\Delta</m> (supposing the deflexion strictly proportional to the deflecting force), then
+            <md>
+                <mrow>\Delta = \frac{mE}{A + \alpha + r} = \frac{3}{4}\,\frac{nE}{A} \text{ if } r = 0 \text{ and } \alpha = \frac{1}{3}A.</mrow>
+            </md>
+            Hence
+            <md>
+                <mrow>\frac{B - A}{A} = \frac{2}{3}\,\frac{\delta - \delta'}{\Delta}.</mrow>
+            </md>
+        </p>
+        <p>
+            In the differential galvanometer two currents are made to produce equal and opposite effects on the suspended needle.
+            The force with which either current acts on the needle depends not only on the strength of the current, but on the position of the windings of the wire with respect to the needle.
+            Hence, unless the coil is very carefully wound, the ratio of <m>m</m> to <m>n</m> may change when the position of the needle is changed, and therefore it is necessary to determine this ratio by proper methods during each
+            <!-- page 398 (PDF 438) -->
+            course of experiments if any alteration of the position of the needle is suspected.
+        </p>
+        <p>
+            The other null method, in which Wheatstone's Bridge is used, requires only an ordinary galvanometer, and the observed zero deflexion of the needle is due, not to the opposing action of two currents, but to the non-existence of a current in the wire.
+            Hence we have not merely a null deflexion, but a null current as the phenomenon observed, and no errors can arise from want of regularity or change of any kind in the coils of the galvanometer.
+            The galvanometer is only required to be sensitive enough to detect the existence and direction of a current, without in any way determining its value or comparing its value with that of another current.
+        </p>
+    </section>
+
+    <!-- Original: Art. 347 -->
+    <section xml:id="part2-ch11-art-347">
+        <title/>
+        <!-- Original: Fig. 31, set at the left of the text, without a caption -->
+        <figure xml:id="part2-ch11-figure-31">
+            <caption/>
+            <image source="part2-ch11-figure-31" width="32%">
+                <description>
+                    <p>
+                        Wheatstone's Bridge drawn as a triangle <m>ABC</m>, with <m>A</m> at the top, <m>B</m> at the lower left and <m>C</m> at the lower right, and a point <m>O</m> inside it joined to the three corners.
+                        Each of the six conductors is marked with its resistance and its current, with an arrow for the direction of the current: <m>BC</m> with <m>a</m> and <m>x</m>, from <m>B</m> towards <m>C</m>; <m>CA</m> with <m>b</m> and <m>y</m>, towards <m>A</m>; <m>AB</m> with <m>c</m> and <m>z</m>, towards <m>B</m>; <m>OA</m> with <m>\alpha</m> and <m>\xi</m>, towards <m>A</m>; <m>OB</m> with <m>\beta</m> and <m>\eta</m>, towards <m>B</m>; <m>OC</m> with <m>\gamma</m> and <m>\zeta</m>, towards <m>C</m>.
+                        A battery, drawn as two short parallel strokes across <m>BC</m> near <m>B</m>, is marked <m>E</m>, with an arrow pointing towards <m>C</m>.
+                    </p>
+                </description>
+            </image>
+        </figure>
+        <p>
+            Wheatstone's Bridge consists essentially of six conductors connecting four points.
+            An electromotive force <m>E</m> is made to act between two of the points by means of a voltaic battery introduced between <m>B</m> and <m>C</m>.
+            The current between the other two points <m>O</m> and <m>A</m> is measured by a galvanometer.
+        </p>
+        <p>
+            Under certain circumstances this current becomes zero.
+            The conductors <m>BC</m> and <m>OA</m> are then said to be <em>conjugate</em> to each other, which implies a certain relation between the resistances of the other four conductors, and this relation is made use of in measuring resistances.
+        </p>
+        <p>
+            If the current in <m>OA</m> is zero, the potential at <m>O</m> must be equal to that at <m>A</m>.
+            Now when we know the potentials at <m>B</m> and <m>C</m> we can determine those at <m>O</m> and <m>A</m> by the rule given at Art. 274<!-- XREF: part2-ch6, Art. 274 -->, provided there is no current in <m>OA</m>,
+            <md>
+                <mrow>O = \frac{B\gamma + C\beta}{\beta + \gamma}, \quad A = \frac{Bb + Cc}{b + c},</mrow>
+            </md>
+            whence the condition is
+            <md>
+                <mrow>b\beta = c\gamma,</mrow>
+            </md>
+            where <m>b</m>, <m>c</m>, <m>\beta</m>, <m>\gamma</m> are the resistances in <m>CA</m>, <m>AB</m>, <m>BO</m> and <m>OC</m> respectively.
+        </p>
+        <p>
+            To determine the degree of accuracy attainable by this method we must ascertain the strength of the current in <m>OA</m> when this condition is not fulfilled exactly.
+        </p>
+        <p>
+            Let <m>A</m>, <m>B</m>, <m>C</m> and <m>O</m> be the four points.
+            Let the currents along <m>BC</m>, <m>CA</m> and <m>AB</m> be <m>x</m>, <m>y</m> and <m>z</m>, and the resistances of these
+            <!-- page 399 (PDF 439) -->
+            conductors <m>a</m>, <m>b</m> and <m>c</m>.
+            Let the currents along <m>OA</m>, <m>OB</m> and <m>OC</m> be <m>\xi</m>, <m>\eta</m>, <m>\zeta</m>, and the resistances <m>\alpha</m>, <m>\beta</m> and <m>\gamma</m>.
+            Let an electromotive force <m>E</m> act along <m>BC</m>.
+            Required the current <m>\xi</m> along <m>OA</m>.
+        </p>
+        <p>
+            Let the potentials at the points <m>A</m>, <m>B</m>, <m>C</m> and <m>O</m> be denoted by the symbols <m>A</m>, <m>B</m>, <m>C</m> and <m>O</m>.
+            The equations of conduction are
+            <md>
+                <mrow>ax \amp = B - C + E, \amp \alpha\xi \amp = O - A,</mrow>
+                <mrow>by \amp = C - A, \amp \beta\eta \amp = O - B,</mrow>
+                <mrow>cz \amp = A - B, \amp \gamma\zeta \amp = O - C;</mrow>
+            </md>
+            with the equations of continuity
+            <md>
+                <mrow>\xi + y - z \amp = 0,</mrow>
+                <mrow>\eta + z - x \amp = 0,</mrow>
+                <mrow>\zeta + x - y \amp = 0.</mrow>
+            </md>
+        </p>
+        <p>
+            By considering the system as made up of three circuits <m>OBC</m>, <m>OCA</m> and <m>OAB</m> in which the currents are <m>x</m>, <m>y</m>, <m>z</m> respectively, and applying Kirchhoff's rule to each cycle, we eliminate the values of the potentials <m>O</m>, <m>A</m>, <m>B</m>, <m>C</m>, and the currents <m>\xi</m>, <m>\eta</m>, <m>\zeta</m>, and obtain the following equations for <m>x</m>, <m>y</m> and <m>z</m>,
+            <md>
+                <mrow>(a + \beta + \gamma)x \amp {}- \gamma y \amp \amp {}- \beta z \amp \amp = E,</mrow>
+                <mrow>-\gamma x \amp {}+ (b + \gamma + \alpha)y \amp \amp {}- \alpha z \amp \amp = 0,</mrow>
+                <mrow>-\beta x \amp {}- \alpha y \amp \amp {}+ (c + \alpha + \beta)z \amp \amp = 0.</mrow>
+            </md>
+        </p>
+        <p>
+            Hence, if we put
+            <md>
+                <mrow>D = \begin{vmatrix} a + \beta + \gamma \amp -\gamma \amp -\beta \\ -\gamma \amp b + \gamma + \alpha \amp -\alpha \\ -\beta \amp -\alpha \amp c + \alpha + \beta \end{vmatrix},</mrow>
+            </md>
+            we find
+            <md>
+                <mrow>\xi = \frac{E}{D}(b\beta - c\gamma),</mrow>
+            </md>
+            and
+            <md>
+                <mrow>x = \frac{E}{D}\{(b + \gamma)(c + \beta) + \alpha(b + c + \beta + \gamma)\}.</mrow>
+            </md>
+        </p>
+    </section>
+
+    <!-- Original: Art. 348 -->
+    <section xml:id="part2-ch11-art-348">
+        <title/>
+        <p>
+            The value of <m>D</m> may be expressed in the symmetrical form,
+            <md>
+                <mrow>D = abc + bc(\beta + \gamma) + ca(\gamma + \alpha) + ab(\alpha + \beta) + (a + b + c)(\beta\gamma + \gamma\alpha + \alpha\beta)</mrow>
+            </md>
+            or, since we suppose the battery in the conductor <m>a</m> and the galvanometer in <m>\alpha</m>, we may put <m>B</m> the battery resistance for <m>a</m> and <m>G</m> the galvanometer resistance for <m>\alpha</m>.
+            We then find
+            <md>
+                <mrow>D = BG(b + c + \beta + \gamma) + B(b + \gamma)(c + \beta)</mrow>
+                <mrow>\qquad + G(b + c)(\beta + \gamma) + bc(\beta + \gamma) + \beta\gamma(b + c).</mrow>
+            </md>
+        </p>
+        <p>
+            If the electromotive force <m>E</m> were made to act along <m>OA</m>, the resistance of <m>OA</m> being still <m>\alpha</m>, and if the galvanometer were placed
+            <!-- page 400 (PDF 440) -->
+            in <m>BC</m>, the resistance of <m>BC</m> being still <m>a</m>, then the value of <m>D</m> would remain the same, and the current in <m>BC</m> due to the electromotive force <m>E</m> acting along <m>OA</m> would be equal to the current in <m>OA</m> due to the electromotive force <m>E</m> acting in <m>BC</m>.
+        </p>
+        <p>
+            But if we simply disconnect the battery and the galvanometer, and without altering their respective resistances connect the battery to <m>O</m> and <m>A</m> and the galvanometer to <m>B</m> and <m>C</m>, then in the value of <m>D</m> we must exchange the values of <m>B</m> and <m>G</m>.
+            If <m>D'</m> be the value of <m>D</m> after this exchange, we find
+            <md>
+                <mrow>D' - D \amp = (G - B)\{(b + c)(\beta + \gamma) - (b + \gamma)(\beta + c)\},</mrow>
+                <mrow>\amp = (B - G)\{(b - \beta)(c - \gamma)\}.</mrow>
+            </md>
+        </p>
+        <p>
+            Let us suppose that the resistance of the galvanometer is greater than that of the battery.
+        </p>
+        <p>
+            Let us also suppose that in its original position the galvanometer connects the junction of the two conductors of least resistance <m>\beta</m>, <m>\gamma</m> with the junction of the two conductors of greatest resistance <m>b</m>, <m>c</m>, or, in other words, we shall suppose that if the quantities <m>b</m>, <m>c</m>, <m>\gamma</m>, <m>\beta</m> are arranged in order of magnitude, <m>b</m> and <m>c</m> stand together, and <m>\gamma</m> and <m>\beta</m> stand together.
+            Hence the quantities <m>b - \beta</m> and <m>c - \gamma</m> are of the same sign, so that their product is positive, and therefore <m>D' - D</m> is of the same sign as <m>B - G</m>.
+        </p>
+        <p>
+            If therefore the galvanometer is made to connect the junction of the two greatest resistances with that of the two least, and if the galvanometer resistance is greater than that of the battery, then the value of <m>D</m> will be less, and the value of the deflexion of the galvanometer greater, than if the connexions are exchanged.
+        </p>
+        <p>
+            The rule therefore for obtaining the greatest galvanometer deflexion in a given system is as follows:
+        </p>
+        <p>
+            Of the two resistances, that of the battery and that of the galvanometer, connect the greater resistance so as to join the two greatest to the two least of the four other resistances.
+        </p>
+    </section>
+
+    <!-- Original: Art. 349 -->
+    <section xml:id="part2-ch11-art-349">
+        <title/>
+        <p>
+            We shall suppose that we have to determine the ratio of the resistances of the conductors <m>AB</m> and <m>AC</m>, and that this is to be done by finding a point <m>O</m> on the conductor <m>BOC</m>, such that when the points <m>A</m> and <m>O</m> are connected by a wire, in the course of which a galvanometer is inserted, no sensible deflexion of the galvanometer needle occurs when the battery is made to act between <m>B</m> and <m>C</m>.
+        </p>
+        <p>
+            The conductor <m>BOC</m> may be supposed to be a wire of uniform resistance divided into equal parts, so that the ratio of the resistances of <m>BO</m> and <m>OC</m> may be read off at once.
+        </p>
+        <!-- page 401 (PDF 441) -->
+        <p>
+            Instead of the whole conductor being a uniform wire, we may make the part near <m>O</m> of such a wire, and the parts on each side may be coils of any form, the resistance of which is accurately known.
+        </p>
+        <p>
+            We shall now use a different notation instead of the symmetrical notation with which we commenced.
+        </p>
+        <p>
+            Let the whole resistance of <m>BAC</m> be <m>R</m>.
+        </p>
+        <p>
+            Let <m>c = mR</m> and <m>b = (1 - m)R</m>.
+        </p>
+        <p>
+            Let the whole resistance of <m>BOC</m> be <m>S</m>.
+        </p>
+        <p>
+            Let <m>\beta = nS</m> and <m>\gamma = (1 - n)S</m>.
+        </p>
+        <p>
+            The value of <m>n</m> is read off directly, and that of <m>m</m> is deduced from it when there is no sensible deviation of the galvanometer.
+        </p>
+        <p>
+            Let the resistance of the battery and its connexions be <m>B</m>, and that of the galvanometer and its connexions <m>G</m>.
+        </p>
+        <p>
+            We find as before
+            <md>
+                <mrow>D = G\{BR + BS + RS\} + m(1 - m)R^2(B + S) + n(1 - n)S^2(B + R)</mrow>
+                <mrow>\qquad + (m + n - 2mn)BRS,</mrow>
+            </md>
+            and if <m>\xi</m> is the current in the galvanometer wire
+            <md>
+                <mrow>\xi = \frac{ERS}{D}(n - m).</mrow>
+            </md>
+        </p>
+        <p>
+            In order to obtain the most accurate results we must make the deviation of the needle as great as possible compared with the value of <m>(n - m)</m>.
+            This may be done by properly<!-- A speck after "properly" is not a stop. --> choosing the dimensions of the galvanometer and the standard resistance wire.
+        </p>
+        <p>
+            It will be shewn, when we come to Galvanometry, Art. 716<!-- XREF: Volume II, Art. 716, not in this book -->, that when the form of a galvanometer wire is changed while its mass remains constant, the deviation of the needle for unit current is proportional to the length, but the resistance increases as the square of the length.
+            Hence the maximum deflexion is shewn to occur when the resistance of the galvanometer wire is equal to the constant resistance of the rest of the circuit.
+        </p>
+        <p>
+            In the present case, if <m>\delta</m> is the deviation,
+            <md>
+                <mrow>\delta = C\sqrt{G}\,\xi,</mrow>
+            </md>
+            where <m>C</m> is some constant, and <m>G</m> is the galvanometer resistance which varies as the square of the length of the wire.
+            Hence we find that in the value of <m>D</m>, when <m>\delta</m> is a maximum, the part involving <m>G</m> must be made equal to the rest of the expression.
+        </p>
+        <p>
+            If we also put <m>m = n</m>, as is the case if we have made a correct observation, we find the best value of <m>G</m> to be
+            <md>
+                <mrow>G = n(1 - n)(R + S).</mrow>
+            </md>
+        </p>
+        <!-- page 402 (PDF 442) -->
+        <p>
+            This result is easily obtained by considering the resistance from <m>A</m> to <m>O</m> through the system, remembering that <m>BC</m>, being conjugate to <m>AO</m>, has no effect on this resistance.
+        </p>
+        <p>
+            In the same way we should find that if the total area of the acting surfaces of the battery is given, the most advantageous arrangement of the battery is when
+            <md>
+                <mrow>B = \frac{RS}{R + S}.</mrow>
+            </md>
+        </p>
+        <p>
+            Finally, we shall determine the value of <m>S</m> such that a given change in the value of <m>n</m> may produce the greatest galvanometer deflexion.
+            By differentiating the expression for <m>\xi</m> we find
+            <md>
+                <mrow>S^2 = \frac{BR}{B + R}\left(R + \frac{G}{n(1 - n)}\right).</mrow>
+            </md>
+        </p>
+        <p>
+            If we have a great many determinations of resistance to make in which the actual resistance has nearly the same value, then it may be worth while to prepare a galvanometer and a battery for this purpose.
+            In this case we find that the best arrangement is
+            <md>
+                <mrow>S = R, \qquad B = \tfrac{1}{2}R, \qquad G = 2n(1 - n)R,</mrow>
+            </md>
+            and if <m>n = \frac{1}{2}</m>, <m>G = \frac{1}{2}R</m>.
+        </p>
+    </section>
+
+    <!-- Original: Art. 350, under the subheading "On the Use of Wheatstone's Bridge." -->
+    <section xml:id="part2-ch11-art-350">
+        <title>On the Use of Wheatstone's Bridge</title>
+        <p>
+            We have already explained the general theory of Wheatstone's Bridge, we shall now consider some of its applications.
+        </p>
+        <!-- Original: Fig. 32, centred, without a caption -->
+        <figure xml:id="part2-ch11-figure-32">
+            <caption/>
+            <image source="part2-ch11-figure-32" width="50%">
+                <description>
+                    <p>
+                        The use of Wheatstone's Bridge, drawn as apparatus.
+                        At the top a battery, two parallel plates marked <m>B</m> and <m>E</m>, sits in a long loop of wire marked <m>a</m>.
+                        Below it a horizontal bar joins two upper coils, <m>\beta</m> at the left and <m>\gamma</m> at the right.
+                        Below these stand two lower coils, <m>c</m> at the left and <m>b</m> at the right, whose outer ends are joined to the ends <m>P</m> and <m>R</m> of a straight wire with a scale of equal parts beneath it.
+                        The loop of the battery wire meets the left and right sides of the apparatus between the upper and lower coils.
+                        From the middle of the bar between <m>\beta</m> and <m>\gamma</m> a wavy wire runs down through the galvanometer, marked <m>G</m>, and on, marked <m>\alpha</m>, to the sliding contact <m>Q</m> on the scale wire.
+                    </p>
+                </description>
+            </image>
+        </figure>
+        <p>
+            The comparison which can be effected with the greatest exactness is that of two equal resistances.
+        </p>
+        <!-- page 403 (PDF 443) -->
+        <p>
+            Let us suppose that <m>\beta</m> is a standard resistance coil, and that we wish to adjust <m>\gamma</m> to be equal in resistance to <m>\beta</m>.
+        </p>
+        <p>
+            Two other coils, <m>b</m> and <m>c</m>, are prepared which are equal or nearly equal to each other, and the four coils are placed with their electrodes in mercury cups so that the current of the battery is divided between two branches, one consisting of <m>\beta</m> and <m>\gamma</m> and the other of <m>b</m> and <m>c</m>.
+            The coils <m>b</m> and <m>c</m> are connected by a wire <m>PR</m>, as uniform in its resistance as possible, and furnished with a scale of equal parts.
+        </p>
+        <p>
+            The galvanometer wire connects the junction of <m>\beta</m> and <m>\gamma</m> with a point <m>Q</m> of the wire <m>PR</m>, and the point of contact at <m>Q</m> is made to vary till on closing first the battery circuit and then the galvanometer circuit, no deflexion of the galvanometer needle is observed.
+        </p>
+        <p>
+            The coils <m>\beta</m> and <m>\gamma</m> are then made to change places, and a new position is found for <m>Q</m>.
+            If this new position is the same as the old one, then we know that the exchange of <m>\beta</m> and <m>\gamma</m> has produced no change in the proportions of the resistances, and therefore <m>\gamma</m> is rightly adjusted.
+            If <m>Q</m> has to be moved, the direction and amount of the change will indicate the nature and amount of the alteration of the length of the wire of <m>\gamma</m>, which will make its resistance equal to that of <m>\beta</m>.
+        </p>
+        <p>
+            If the resistances of the coils <m>b</m> and <m>c</m>, each including part of the wire <m>PR</m> up to its zero reading, are equal to that of <m>b</m> and <m>c</m> divisions of the wire respectively, then, if <m>x</m> is the scale reading of <m>Q</m> in the first case, and <m>y</m> that in the second,
+            <md>
+                <mrow>\frac{c + x}{b - x} = \frac{\beta}{\gamma}, \qquad \frac{c + y}{b - y} = \frac{\gamma}{\beta},</mrow>
+            </md>
+            whence
+            <md>
+                <mrow>\frac{\gamma^2}{\beta^2} = 1 + \frac{(b + c)(y - x)}{(c + x)(b - y)}.</mrow>
+            </md>
+        </p>
+        <p>
+            Since <m>b - y</m> is nearly equal to <m>c + x</m>, and both are great with respect to <m>x</m> or <m>y</m>, we may write this
+            <md>
+                <mrow>\frac{\gamma^2}{\beta^2} = 1 + 4\,\frac{y - x}{b + c},</mrow>
+            </md>
+            and
+            <md>
+                <mrow>\gamma = \beta\left(1 + 2\,\frac{y - x}{b + c}\right).</mrow>
+            </md>
+        </p>
+        <p>
+            When <m>\gamma</m> is adjusted as well as we can, we substitute for <m>b</m> and <m>c</m> other coils of (say) ten times greater resistance.
+        </p>
+        <p>
+            The remaining difference between <m>\beta</m> and <m>\gamma</m> will now produce a ten times greater difference in the position of <m>Q</m> than with the
+            <!-- page 404 (PDF 444) -->
+            original coils <m>b</m> and <m>c</m>, and in this way we can continually increase the accuracy of the comparison.
+        </p>
+        <p>
+            The adjustment by means of the wire with sliding contact piece is more quickly made than by means of a resistance box, and it is capable of continuous variation.
+        </p>
+        <p>
+            The battery must never be introduced instead of the galvanometer into the wire with a sliding contact, for the passage of a powerful current at the point of contact would injure the surface of the wire.
+            Hence this arrangement is adapted for the case in which the resistance of the galvanometer is greater than that of the battery.
+        </p>
+    </section>
+
+    <!-- Original: Art. 351, under the subheading "On the Measurement of Small Resistances." -->
+    <section xml:id="part2-ch11-art-351">
+        <title>On the Measurement of Small Resistances</title>
+        <p>
+            When a short and thick conductor is introduced into a circuit its resistance is so small compared with the resistance occasioned by unavoidable faults in the connexions, such as want of contact or imperfect soldering, that no correct value of the resistance can be deduced from experiments made in the way described above.
+        </p>
+        <!-- Original: Fig. 33, set at the left of the text, without a caption -->
+        <figure xml:id="part2-ch11-figure-33">
+            <caption/>
+            <image source="part2-ch11-figure-33" width="32%">
+                <description>
+                    <p>
+                        The skeleton diagram of Thomson's method: a large triangle pointing downwards, with corners <m>S</m> at the upper left, <m>T</m> at the upper right and <m>V</m> at the bottom, its sides marked <m>B</m> along the top, <m>A</m> on the left and <m>C</m> on the right.
+                        Inside it a smaller triangle, also pointing downwards, has corners <m>S'</m>, <m>T'</m> and <m>V'</m>, its sides marked <m>Q</m> along the top, <m>P</m> on the left and <m>R</m> on the right.
+                        <m>S</m> is joined to <m>S'</m> by a line marked <m>H</m>, <m>T</m> to <m>T'</m> by a line marked <m>F</m>, and <m>V'</m> to <m>V</m> by a vertical line marked <m>G</m>.
+                    </p>
+                </description>
+            </image>
+        </figure>
+        <p>
+            The object of such experiments is generally to determine the specific resistance of the substance, and it is resorted to in cases when the substance cannot be obtained in the form of a long thin wire, or when the resistance to transverse as well as to longitudinal conduction has to be measured.
+        </p>
+        <!-- Original: Fig. 34, across the page, without a caption -->
+        <figure xml:id="part2-ch11-figure-34">
+            <caption/>
+            <image source="part2-ch11-figure-34" width="75%">
+                <description>
+                    <p>
+                        Thomson's apparatus for small resistances.
+                        Two rods lie end to end along a straight line, the left one from <m>S</m> to <m>S'</m>, marked <m>H</m>, and the right one from <m>T'</m> to <m>T</m>, marked <m>F</m>; their inner ends <m>S'</m> and <m>T'</m> are joined by a short thick connecting sleeve marked <m>Q</m>.
+                        A battery circuit marked <m>B</m>, with the battery drawn as two parallel strokes, runs in a loop over the top from the outer end of one rod to the outer end of the other.
+                        Below, a long U-shaped wire runs from <m>S</m> down through the branch marked <m>A</m> to <m>V</m> at the bottom and up through the branch marked <m>C</m> to <m>T</m>; a smaller U-shaped wire runs from <m>S'</m> down through the branch marked <m>P</m> to <m>V'</m> and up through the branch marked <m>R</m> to <m>T'</m>.
+                        The galvanometer, marked <m>G</m>, is in the vertical wire joining <m>V'</m> to <m>V</m>.
+                    </p>
+                </description>
+            </image>
+        </figure>
+        <p>
+            Sir W. Thomson<!-- A faint mark below the line before the footnote mark looks like a broken comma; not printed, since a comma does not belong here. --><!-- Original: footnote * --><fn><pubtitle>Proc. R. S.</pubtitle>, June 6, 1861.<!-- The last mark is printed like a comma; read as the full stop. --></fn> has described a method applicable to such cases, which we may take as an example of a system of nine conductors.
+        </p>
+        <!-- page 405 (PDF 445) -->
+        <p>
+            The most important part of the method consists in measuring the resistance, not of the whole length of the conductor, but of the part between two marks on the conductor at some little distance from its ends.
+        </p>
+        <p>
+            The resistance which we wish to measure is that experienced by a current whose intensity is uniform in any section of the conductor, and which flows in a direction parallel to its axis.
+            Now close to the extremities, when the current is introduced by means of electrodes, either soldered, amalgamated, or simply pressed to the ends of the conductor, there is generally a want of uniformity in the distribution of the current in the conductor.
+            At a short distance from the extremities the current becomes sensibly uniform.
+            The student may examine for himself the investigation and the diagrams of <xref ref="part1-ch12-art-193" text="custom">Art. 193</xref>, where a current is introduced into a strip of metal with parallel sides through one of the sides, but soon becomes itself parallel to the sides.
+        </p>
+        <p>
+            The resistance of the conductors between certain marks <m>S</m>, <m>S'</m> and <m>TT'</m> is to be compared.
+        </p>
+        <p>
+            The conductors are placed in series, and with connexions as perfectly conducting as possible, in a battery circuit of small resistance.
+            A wire <m>SVT</m> is made to touch the conductors at <m>S</m> and <m>T</m>, and <m>S'V'T'</m> is another wire touching them at <m>S'</m> and <m>T'</m>.
+        </p>
+        <p>
+            The galvanometer wire connects the points <m>V</m> and <m>V'</m> of these wires.
+        </p>
+        <p>
+            The wires <m>SVT</m> and <m>S'V'T'</m> are of resistance so great that the resistance due to imperfect connexion at <m>S</m>, <m>T</m>, <m>S'</m> or <m>T'</m> may be neglected in comparison with the resistance of the wire, and <m>V</m>, <m>V'</m> are taken so that the resistance in the branches of either wire leading to the two conductors are nearly in the ratio of the resistances of the two conductors.
+        </p>
+        <!-- Each ditto mark (,,) under "Calling" is set as a closing double quote, as in the errata. -->
+        <p>
+            Calling <m>H</m> and <m>F</m> the resistances of the conductors <m>SS'</m> and <m>T'T</m>.
+            <ul marker="">
+                <li><rq/> <m>A</m> and <m>C</m> those of the branches <m>SV</m> and <m>VT</m>.</li>
+                <li><rq/> <m>P</m> and <m>R</m> those of the branches <m>S'V'</m> and <m>V'T'</m>.</li>
+                <li><rq/> <m>Q</m> that of the connecting piece <m>S'T'</m>.</li>
+                <li><rq/> <m>B</m> that of the battery and its connexions.</li>
+                <li><rq/> <m>G</m> that of the galvanometer and its connexions.</li>
+            </ul>
+        </p>
+        <p>
+            The symmetry of the system may be understood from the skeleton diagram.
+            <xref ref="part2-ch11-figure-33" text="custom">Fig. 33</xref>.
+        </p>
+        <p>
+            The condition that <m>B</m> the battery and <m>G</m> the galvanometer may be conjugate conductors is, in this case,
+            <md>
+                <mrow>\frac{F}{C} - \frac{H}{A} + \left(\frac{R}{C} - \frac{P}{A}\right)\frac{Q}{P + Q + R} = 0.</mrow>
+            </md>
+        </p>
+        <!-- page 406 (PDF 446) -->
+        <p>
+            Now the resistance of the connector <m>Q</m> is as small as we can make it.
+            If it were zero this equation would be reduced to
+            <md>
+                <mrow>\frac{F}{C} = \frac{H}{A},</mrow>
+            </md>
+            and the ratio of the resistances of the conductors to be compared would be that of <m>C</m> to <m>A</m>, as in Wheatstone's Bridge in the ordinary form.
+        </p>
+        <p>
+            In the present case the value of <m>Q</m> is small compared with <m>P</m> or with <m>R</m>, so that if we assume the points <m>V</m>, <m>V'</m> so that the ratio of <m>R</m> to <m>C</m> is nearly equal to that of <m>P</m> to <m>A</m>, the last term of the equation will vanish, and we shall have
+            <md>
+                <mrow>F : H :: C : A.</mrow>
+            </md>
+        </p>
+        <p>
+            The success of this method depends in some degree on the perfection of the contact between the wires and the tested conductors at <m>SS'</m>, <m>T'</m> and <m>T</m>.
+            In the following method, employed by Messrs. Matthiessen and Hockin<!-- Original: footnote * --><fn><pubtitle>Laboratory</pubtitle>.  Matthiessen and Hockin on Alloys.</fn>, this condition is dispensed with.
+        </p>
+    </section>
+
+    <!-- Original: Art. 352 -->
+    <section xml:id="part2-ch11-art-352">
+        <title/>
+        <!-- Original: Fig. 35, across the page, without a caption; printed just before the article's number -->
+        <figure xml:id="part2-ch11-figure-35">
+            <caption/>
+            <image source="part2-ch11-figure-35" width="80%">
+                <description>
+                    <p>
+                        Matthiessen and Hockin's apparatus.
+                        Along the top a conductor runs between two end blocks <m>X</m> at the left and <m>Y</m> at the right, with a sleeve in the middle; a battery circuit marked <m>B</m> loops over it from <m>X</m> to <m>Y</m>.
+                        On the left half of the conductor are the marks <m>S</m> and <m>S'</m>, on the right half <m>T'</m> and <m>T</m>, and above each half lies a small block of insulating material carrying two contact points.
+                        Below, a straight wire with a scale runs from <m>P</m> at the left to <m>R</m> at the right, with a sliding contact <m>Q</m> on it; a coil <m>A</m> joins <m>X</m> to <m>P</m> and a coil <m>C</m> joins <m>Y</m> to <m>R</m>.
+                        A long loop of wire runs from one contact point on the left block down through the galvanometer, marked <m>G</m>, to the sliding contact <m>Q</m>.
+                    </p>
+                </description>
+            </image>
+        </figure>
+        <p>
+            The conductors to be tested are arranged in the manner already described, with the connexions as well made as possible, and it is required to compare the resistance between the marks <m>SS'</m> on the first conductor with the resistance between the marks <m>T'T</m> on the second.
+        </p>
+        <p>
+            Two conducting points or sharp edges are fixed in a piece of insulating material so that the distance between them can be accurately measured.
+            This apparatus is laid on the conductor to be tested, and the points of contact with the conductor are then at a known distance <m>SS'</m>.
+            Each of these contact pieces is connected
+            <!-- page 407 (PDF 447) -->
+            with a mercury cup, into which one electrode of the galvanometer may be plunged.
+        </p>
+        <p>
+            The rest of the apparatus is arranged, as in Wheatstone's Bridge, with resistance coils or boxes <m>A</m> and <m>C</m>, and a wire <m>PR</m> with a sliding contact piece <m>Q</m>, to which the other electrode of the galvanometer is connected.
+        </p>
+        <p>
+            Now let the galvanometer be connected to <m>S</m> and <m>Q</m>, and let <m>A_1</m> and <m>C_1</m> be so arranged, and the position of <m>Q</m> so determined, that there is no current in the galvanometer wire.
+        </p>
+        <p>
+            Then we know that
+            <md>
+                <mrow>\frac{XS}{SY} = \frac{A_1 + PQ}{C_1 + QR}</mrow>
+            </md>
+            where <m>XS</m>, <m>PQ</m>, &amp;c. stand for the resistances in these conductors.
+        </p>
+        <p>
+            From this we get
+            <md>
+                <mrow>\frac{XS}{XY} = \frac{A_1 + PQ_1}{A_1 + C_1 + PR}.</mrow>
+            </md>
+        </p>
+        <p>
+            Now let the electrode of the galvanometer be connected to <m>S'</m>, and let resistance be transferred from <m>C</m> to <m>A</m> (by carrying resistance coils from one side to the other) till electric equilibrium of the galvanometer wire can be obtained by placing <m>Q</m> at some point of the wire, say <m>Q_2</m>.
+            Let the values of <m>C</m> and <m>A</m> be now <m>C_2</m> and <m>A_2</m>, and let
+            <md>
+                <mrow>A_2 + C_2 + PR = A_1 + C_1 + PR = R.</mrow>
+            </md>
+        </p>
+        <p>
+            Then we have, as before,
+            <md>
+                <mrow>\frac{XS'}{XY} = \frac{A_2 + PQ_2}{R}.</mrow>
+            </md>
+            Whence
+            <md>
+                <mrow>\frac{SS'}{XY} = \frac{A_2 - A_1 + Q_1Q_2}{R}.</mrow>
+            </md>
+        </p>
+        <p>
+            In the same way, placing the apparatus on the second conductor at <m>TT'</m> and again transferring resistance, we get, when the electrode is in <m>T'</m>,
+            <md>
+                <mrow>\frac{XT'}{XY} = \frac{A_3 + PQ_3}{R},</mrow>
+            </md>
+            and when it is in <m>T</m>,
+            <md>
+                <mrow>\frac{XT}{XY} = \frac{A_4 + PQ_4}{R}.</mrow>
+            </md>
+            Whence
+            <md>
+                <mrow>\frac{T'T}{XY} = \frac{A_4 - A_3 + Q_3Q_4}{R}.</mrow>
+            </md>
+        </p>
+        <p>
+            We can now deduce the ratio of the resistances <m>SS'</m> and <m>T'T</m>, for
+            <md>
+                <mrow>\frac{SS'}{T'T} = \frac{A_2 - A_1 + Q_1Q_2}{A_4 - A_3 + Q_3Q_4}.</mrow>
+            </md>
+        </p>
+        <!-- page 408 (PDF 448) -->
+        <p>
+            When great accuracy is not required we may dispense with the resistance coils <m>A</m> and <m>C</m>, and we then find
+            <md>
+                <mrow>\frac{SS'}{T'T} = \frac{Q_1Q_2}{Q_3Q_4}.</mrow>
+            </md>
+        </p>
+        <p>
+            The readings of the position of <m>Q</m> on a wire of a metre in length cannot be depended on to less than a tenth of a millimetre, and the resistance of the wire may vary considerably in different parts owing to inequality of temperature, friction, &amp;c.
+            Hence, when great accuracy is required, coils of considerable resistance are introduced at <m>A</m> and <m>C</m>, and the ratios of the resistances of these coils can be determined more accurately than the ratio of the resistances of the parts into which the wire is divided at <m>Q</m>.
+        </p>
+        <p>
+            It will be observed that in this method the accuracy of the determination depends in no degree on the perfection of the contacts at <m>SS'</m> or <m>TT'</m>.
+        </p>
+        <p>
+            This method may be called the differential method of using Wheatstone's Bridge, since it depends on the comparison of observations separately made.
+        </p>
+        <p>
+            An essential condition of accuracy in this method is that the resistance of the connexions should continue the same during the course of the four observations required to complete the determination.
+            Hence the series of observations ought always to be repeated in order to detect any change in the resistances.
+        </p>
+    </section>
+
+    <!-- Original: Art. 353, under the subheading "On the Comparison of Great Resistances." -->
+    <section xml:id="part2-ch11-art-353">
+        <title>On the Comparison of Great Resistances</title>
+        <p>
+            When the resistances to be measured are very great, the comparison of the potentials at different points of the system may be made by means of a delicate electrometer, such as the Quadrant Electrometer described in <xref ref="part1-ch13-art-219" text="custom">Art. 219</xref>.
+        </p>
+        <p>
+            If the conductors whose resistance is to be measured are placed in series, and the same current passed through them by means of a battery of great electromotive force, the difference of the potentials at the extremities of each conductor will be proportional to the resistance of that conductor.
+            Hence, by connecting the electrodes of the electrometer with the extremities, first of one conductor and then of the other, the ratio of their resistances may be determined.
+        </p>
+        <p>
+            This is the most direct method of determining resistances.
+            It involves the use of an electrometer whose readings may be depended on, and we must also have some guarantee that the current remains constant during the experiment.
+        </p>
+        <!-- page 409 (PDF 449) -->
+        <p>
+            Four conductors of great resistance may also be arranged as in Wheatstone's Bridge, and the bridge itself may consist of the electrodes of an electrometer instead of those of a galvanometer.
+            The advantage of this method is that no permanent current is required to produce the deviation of the electrometer, whereas the galvanometer cannot be deflected unless a current passes through the wire.
+        </p>
+    </section>
+
+    <!-- Original: Art. 354 -->
+    <section xml:id="part2-ch11-art-354">
+        <title/>
+        <p>
+            When the resistance of a conductor is so great that the current which can be sent through it by any available electromotive force is too small to be directly measured by a galvanometer, a condenser may be used in order to accumulate the electricity for a certain time, and then, by discharging the condenser through a galvanometer, the quantity accumulated may be estimated.
+            This is Messrs. Bright and Clark's method of testing the joints of submarine cables.
+        </p>
+    </section>
+
+    <!-- Original: Art. 355 -->
+    <section xml:id="part2-ch11-art-355">
+        <title/>
+        <p>
+            But the simplest method of measuring the resistance of such a conductor is to charge a condenser of great capacity and to connect its two surfaces with the electrodes of an electrometer and also with the extremities of the conductor.
+            If <m>E</m> is the difference of potentials as shewn by the electrometer, <m>S</m> the capacity of the condenser, and <m>Q</m> the charge on either surface, <m>R</m> the resistance of the conductor and <m>x</m> the current in it, then, by the theory of condensers,
+            <md>
+                <mrow>Q = SE.</mrow>
+            </md>
+        </p>
+        <p>
+            By Ohm's Law,
+            <md>
+                <mrow>E = Rx,</mrow>
+            </md>
+            and by the definition of a current,
+            <md>
+                <mrow>x = -\frac{dQ}{dt}.</mrow>
+            </md>
+        </p>
+        <p>
+            Hence
+            <md>
+                <mrow>Q = RS\,\frac{dQ}{dt},</mrow>
+            </md>
+            and
+            <md>
+                <mrow>Q = Q_0 e^{-\frac{t}{RS}},</mrow>
+            </md>
+            where <m>Q_0</m> is the charge at first when <m>t = 0</m>.
+        </p>
+        <p>
+            Similarly
+            <md>
+                <mrow>E = E_0 e^{-\frac{t}{RS}}</mrow>
+            </md>
+            where <m>E_0</m> is the original reading of the electrometer, and <m>E</m> the same after a time <m>t</m>.
+            From this we find
+            <md>
+                <mrow>R = \frac{t}{S\{\log_e E_0 - \log_e E\}},</mrow>
+            </md>
+            which gives <m>R</m> in absolute measure.
+            In this expression a knowledge of the value of the unit of the electrometer scale is not required.
+        </p>
+        <!-- page 410 (PDF 450) -->
+        <p>
+            If <m>S</m>, the capacity of the condenser, is given in electrostatic measure as a certain number of metres, then <m>R</m> is also given in electrostatic measure as the reciprocal of a velocity.
+        </p>
+        <p>
+            If <m>S</m> is given in electromagnetic measure its dimensions are <m>\dfrac{T^2}{L}</m>, and <m>R</m> is a velocity.
+        </p>
+        <p>
+            Since the condenser itself is not a perfect insulator it is necessary to make two experiments.
+            In the first we determine the resistance of the condenser itself, <m>R_0</m>, and in the second, that of the condenser when the conductor is made to connect its surfaces.
+            Let this be <m>R'</m>.
+            Then the resistance, <m>R</m>, of the conductor is given by the equation
+            <md>
+                <mrow>\frac{1}{R} = \frac{1}{R'} - \frac{1}{R_0}.</mrow>
+            </md>
+            This method has been employed by MM. Siemens.
+        </p>
+    </section>
+
+    <!-- Original: Art. 356, under the subheading "Thomson's * Method for the Determination of the Resistance of the Galvanometer.", with the footnote mark * after "Thomson's".  PreTeXt allows no footnote in a title, so the note hangs on the article's first mention of Sir W. Thomson. -->
+    <section xml:id="part2-ch11-art-356">
+        <title>Thomson's Method for the Determination of the Resistance of the Galvanometer</title>
+        <p>
+            An arrangement similar to Wheatstone's Bridge has been employed with advantage by Sir W. Thomson<!-- Original: footnote *, on the heading --><fn><pubtitle>Proc. R. S.</pubtitle>, Jan. 19, 1871.</fn> in determining the
+            resistance of the galvanometer when in actual use.
+            It was suggested to Sir W. Thomson by Mance's Method.
+            See <xref ref="part2-ch11-art-357" text="custom">Art. 357</xref>.
+        </p>
+        <!-- Original: Fig. 36, centred, printed in the middle of the article's first sentence, without a caption -->
+        <figure xml:id="part2-ch11-figure-36">
+            <caption/>
+            <image source="part2-ch11-figure-36" width="50%">
+                <description>
+                    <p>
+                        Thomson's method for the resistance of a galvanometer, drawn as Wheatstone's Bridge.
+                        Four points form a diamond: <m>A</m> at the top, <m>B</m> at the left, <m>C</m> at the right and <m>O</m> at the bottom.
+                        <m>AB</m> is a coil marked <m>c</m>, with current <m>z</m> towards <m>B</m>; <m>AC</m> passes through the galvanometer, drawn as a dial at the upper right and labelled <q>Galvanometer</q>, and is marked <m>b</m>, with current <m>y</m> towards <m>A</m>.
+                        <m>OB</m> is a coil marked <m>\beta</m>, with current <m>\eta</m> towards <m>B</m>; <m>OC</m> is a coil marked <m>\gamma</m>, with current <m>\zeta</m> towards <m>C</m>.
+                        <m>O</m> and <m>A</m> are joined by a zigzag wire marked <m>\alpha</m>, with current <m>\xi</m> towards <m>A</m>, which can be closed by a key, labelled <q>Key</q>.
+                        Below, a curved wire marked <m>a</m>, with current <m>x</m>, joins <m>B</m> to <m>C</m> through a battery, drawn as two plates in a box and labelled <q>Battery</q>.
+                    </p>
+                </description>
+            </image>
+        </figure>
+        <p>
+            Let the battery be placed, as before, between <m>B</m> and <m>C</m> in the figure of <xref ref="part2-ch11-art-347" text="custom">Article 347</xref>, but let the galvanometer be placed in <m>CA</m> instead of in <m>OA</m>.
+            If <m>b\beta - c\gamma</m> is zero, then the conductor <m>OA</m> is conjugate to <m>BC</m>, and, as there is no current produced in <m>OA</m> by the battery in <m>BC</m>, the strength of the current in any other conductor
+            <!-- page 411 (PDF 451) -->
+            is independent of the resistance in <m>OA</m>.
+            Hence, if the galvanometer is placed in <m>CA</m> its deflexion will remain the same whether the resistance of <m>OA</m> is small or great.
+            We therefore observe whether the deflexion of the galvanometer remains the same when <m>O</m> and <m>A</m> are joined by a conductor of small resistance, as when this connexion is broken, and if, by properly adjusting the resistances of the conductors, we obtain this result, we know that the resistance of the galvanometer is
+            <md>
+                <mrow>b = \frac{c\gamma}{\beta}</mrow>
+            </md>
+            where <m>c</m>, <m>\gamma</m>, and <m>\beta</m> are resistance coils of known resistance.
+        </p>
+        <p>
+            It will be observed that though this is not a null method, in the sense of there being no current in the galvanometer, it is so in the sense of the fact observed being the negative one, that the deflexion of the galvanometer is not changed when a certain contact is made.
+            An observation of this kind is of greater value than an observation of the equality of two different deflexions of the same galvanometer, for in the latter case there is time for alteration in the strength of the battery or the sensitiveness of the galvanometer, whereas when the deflexion remains constant, in spite of certain changes which we can repeat at pleasure, we are sure that the current is quite independent of these changes.
+        </p>
+        <p>
+            The determination of the resistance of the coil of a galvanometer can easily be effected in the ordinary way of using Wheatstone's Bridge by placing another galvanometer in <m>OA</m>.
+            By the method now described the galvanometer itself is employed to measure its own resistance.
+        </p>
+    </section>
+
+    <!-- Original: Art. 357, under the subheading "Mance's* Method of determining the Resistance of the Battery.", with the footnote mark * after "Mance's".  PreTeXt allows no footnote in a title, so the note hangs on the article's first mention of Mance. -->
+    <section xml:id="part2-ch11-art-357">
+        <title>Mance's Method of determining the Resistance of the Battery</title>
+        <p>
+            The measurement of the resistance of a battery when in action is of a much higher order of difficulty, since the resistance of the battery is found to change considerably for some time after the strength of the current through it is changed.
+            In many of the methods commonly used to measure the resistance of a battery such alterations of the strength of the current through it occur in the course of the operations, and therefore the results are rendered doubtful.
+        </p>
+        <p>
+            In Mance's<!-- Original: footnote *, on the heading --><fn><pubtitle>Proc. R. S.</pubtitle>, Jan. 19, 1871.</fn> method, which is free from this objection, the battery is placed in <m>BC</m> and the galvanometer in <m>CA</m>.
+            The connexion between <m>O</m> and <m>B</m> is then alternately made and broken.
+        </p>
+        <!-- page 412 (PDF 452) -->
+        <p>
+            If the deflexion of the galvanometer remains unaltered, we know that <m>OB</m> is conjugate to <m>CA</m>, whence <m>c\gamma = a\alpha</m>, and <m>a</m>, the resistance of the battery, is obtained in terms of known resistances <m>c</m>, <m>\gamma</m>, <m>\alpha</m>.
+        </p>
+        <p>
+            When the condition <m>c\gamma = a\alpha</m> is fulfilled, then the current through the galvanometer is
+            <md>
+                <mrow>y = \frac{E\alpha}{b\alpha + c(b + \alpha + \gamma)},</mrow>
+            </md>
+            and this is independent of the resistance <m>\beta</m> between <m>O</m> and <m>B</m>.
+            To test the sensibility of the method let us suppose that the condition <m>c\gamma = a\alpha</m> is nearly, but not accurately, fulfilled, and that <m>y_0</m> is the
+            current through the galvanometer when <m>O</m> and <m>B</m> are connected by a conductor of no sensible resistance, and <m>y_1</m> the current when <m>O</m> and <m>B</m> are completely disconnected.
+        </p>
+        <!-- Original: Fig. 37, centred, printed in the middle of the sentence, without a caption -->
+        <figure xml:id="part2-ch11-figure-37">
+            <caption/>
+            <image source="part2-ch11-figure-37" width="50%">
+                <description>
+                    <p>
+                        Mance's method for the resistance of a battery, drawn as Wheatstone's Bridge.
+                        Four points form a diamond: <m>B</m> at the top, <m>A</m> at the left, <m>C</m> at the right and <m>O</m> at the bottom.
+                        <m>AB</m> is a coil marked <m>c</m>, with current <m>z</m> towards <m>B</m>; <m>BC</m> passes through the battery, drawn as two plates in a box and labelled <q>Battery</q>, and is marked <m>a</m>, with current <m>x</m> towards <m>C</m>.
+                        <m>OA</m> is a coil marked <m>\alpha</m>, with current <m>\xi</m> towards <m>A</m>; <m>OC</m> is a coil marked <m>\gamma</m>, with current <m>\zeta</m> towards <m>C</m>.
+                        <m>O</m> and <m>B</m> are joined by a zigzag wire marked <m>\beta</m>, with current <m>\eta</m> towards <m>B</m>, which can be closed by a key, labelled <q>Key</q>.
+                        Below, a curved wire marked <m>b</m>, with current <m>y</m> towards <m>A</m>, joins <m>C</m> to <m>A</m> through the galvanometer, drawn as a dial and labelled <q>Galvanometer</q>.
+                    </p>
+                </description>
+            </image>
+        </figure>
+        <p>
+            To find these values we must make <m>\beta</m> equal to 0 and to <m>\infty</m> in the general formula for <m>y</m>, and compare the results.
+        </p>
+        <p>
+            In this way we find
+            <md>
+                <mrow>\frac{y_0 - y_1}{y} = \frac{\alpha}{\gamma}\,\frac{c\gamma - a\alpha}{(c + a)(\alpha + \gamma)},</mrow>
+            </md>
+            where <m>y_0</m> and <m>y_1</m> are supposed to be so nearly equal that we may, when their difference is not in question, put either of them equal to <m>y</m>, the value of the current when the adjustment is perfect.
+        </p>
+        <p>
+            The resistance, <m>c</m>, of the conductor <m>AB</m> should be equal to <m>a</m>, that of the battery, <m>\alpha</m> and <m>\gamma</m>, should be equal and as small as possible, and <m>b</m> should be equal to <m>\alpha + \gamma</m>.
+        </p>
+        <p>
+            Since a galvanometer is most sensitive when its deflexion is small, we should bring the needle nearly to zero by means of fixed magnets before making contact between <m>O</m> and <m>B</m>.
+        </p>
+        <p>
+            In this method of measuring the resistance of the battery, the current in the battery is not in any way interfered with during the operation, so that we may ascertain its resistance for any given
+            <!-- page 413 (PDF 453) -->
+            strength of current, so as to determine how the strength of current effects the resistance.
+        </p>
+        <p>
+            If <m>y</m> is the current in the galvanometer, the actual current through the battery is <m>x_0</m> with the key down and <m>x_1</m> with the key up, where
+            <md>
+                <mrow>x_0 = y\left(1 + \frac{b}{\alpha + \gamma}\right), \qquad x_1 = y\left(1 + \frac{b}{\gamma} + \frac{\alpha c}{\gamma(\alpha + c)}\right),</mrow>
+            </md>
+            the resistance of the battery is
+            <md>
+                <mrow>a = \frac{c\gamma}{\alpha},</mrow>
+            </md>
+            and the electromotive force of the battery is
+            <md>
+                <mrow>E = y\left(b + c + \frac{c}{\alpha}(b + \gamma)\right).</mrow>
+            </md>
+        </p>
+        <p>
+            The method of <xref ref="part2-ch11-art-356" text="custom">Art. 356</xref> for finding the resistance of the galvanometer differs from this only in making and breaking contact between <m>O</m> and <m>A</m> instead of between <m>O</m> and <m>B</m>, and by exchanging <m>\alpha</m> and <m>\beta</m> we obtain for this case
+            <md>
+                <mrow>\frac{y_0 - y_1}{y} = \frac{\beta}{\gamma}\,\frac{c\gamma - b\beta}{(c + \beta)(\beta + \gamma)}.</mrow>
+            </md>
+        </p>
+    </section>
+
+    <!-- Original: Art. 358, under the subheading "On the Comparison of Electromotive Forces." -->
+    <section xml:id="part2-ch11-art-358">
+        <title>On the Comparison of Electromotive Forces</title>
+        <p>
+            The following method of comparing the electromotive forces of voltaic and thermoelectric arrangements, when no current passes through them, requires only a set of resistance coils and a constant battery.
+        </p>
+        <p>
+            Let the electromotive force <m>E</m> of the battery be greater than that of either of the electromotors to be compared, then, if a sufficient
+            resistance, <m>R_1</m>, be interposed between the points <m>A_1</m>, <m>B_1</m> of the primary circuit <m>EB_1A_1E</m>, the electromotive force from <m>B_1</m> to <m>A_1</m>
+            <!-- page 414 (PDF 454) -->
+            may be made equal to that of the electromotor <m>E_1</m>.
+            If the electrodes of this electromotor are now connected with the points <m>A_1</m>, <m>B_1</m> no current will flow through the electromotor.
+            By placing a galvanometer <m>G_1</m> in the circuit of the electromotor <m>E_1</m>, and adjusting the resistance between <m>A_1</m> and <m>B_1</m>, till the galvanometer <m>G_1</m> indicates no current, we obtain the equation
+            <md>
+                <mrow>E_1 = R_1 C,</mrow>
+            </md>
+            where <m>R_1</m> is the resistance between <m>A_1</m> and <m>B_1</m>, and <m>C</m> is the strength of the current in the primary circuit.
+        </p>
+        <!-- Original: Fig. 38, centred, printed in the middle of the sentence, without a caption -->
+        <figure xml:id="part2-ch11-figure-38">
+            <caption/>
+            <image source="part2-ch11-figure-38" width="45%">
+                <description>
+                    <p>
+                        The comparison of electromotive forces.
+                        A rectangular primary circuit has along its bottom a battery of four cells, marked <m>E</m>, with an arrow pointing to the right; arrows on the sides and the top show the current running up the right side, from right to left along the top, and down the left side.
+                        Along the top wire are the points <m>A_1</m> at the left and <m>B_1</m> further right; above them a branch from <m>A_1</m> to <m>B_1</m> contains a cell marked <m>E_1</m> and a galvanometer marked <m>C_1</m>.
+                        Just below, at <m>A_2</m> (at the same place as <m>A_1</m>) and <m>B_2</m> (to the left of <m>B_1</m>), a second branch hangs below the top wire, containing a cell marked <m>E_2</m> and a galvanometer marked <m>C_2</m>.
+                    </p>
+                </description>
+            </image>
+        </figure>
+        <p>
+            In the same way, by taking a second electromotor <m>E_2</m> and placing its electrodes at <m>A_2</m> and <m>B_2</m>, so that no current is indicated by the galvanometer <m>G_2</m>,
+            <md>
+                <mrow>E_2 = R_2 C,</mrow>
+            </md>
+            where <m>R_2</m> is the resistance between <m>A_2</m> and <m>B_2</m>.
+            If the observations of the galvanometers <m>G_1</m> and <m>G_2</m> are simultaneous, the value of <m>C</m>, the current in the primary circuit, is the same in both equations, and we find
+            <md>
+                <mrow>E_1 : E_2 :: R_1 : R_2.</mrow>
+            </md>
+        </p>
+        <p>
+            In this way the electromotive force of two electromotors may be compared.
+            The absolute electromotive force of an electromotor may be measured either electrostatically by means of the electrometer, or electromagnetically by means of an absolute galvanometer.
+        </p>
+        <p>
+            This method, in which, at the time of the comparison, there is no current through either of the electromotors, is a modification of Poggendorff's method, and is due to Mr. Latimer Clark, who has deduced the following values of electromotive forces:
+        </p>
+        <!-- The table has no caption; ditto marks (,,) are set as closing double quotes, as in the errata.  The chemical formulae are printed so (HSO4, CuNO6, HNO6); kept. -->
+        <tabular halign="left">
+            <row bottom="minor">
+                <cell/>
+                <cell/>
+                <cell/>
+                <cell/>
+                <cell halign="center">Concentrated solution of</cell>
+                <cell/>
+                <cell halign="right">Volts.</cell>
+            </row>
+            <row>
+                <cell><em>Daniell</em></cell>
+                <cell>I.</cell>
+                <cell>Amalgamated Zinc</cell>
+                <cell><m>\mathrm{HSO}_4 + 4</m> aq.</cell>
+                <cell halign="center"><m>\mathrm{Cu\,SO}_4</m></cell>
+                <cell>Copper</cell>
+                <cell halign="right"><m>= 1.079</m></cell>
+            </row>
+            <row>
+                <cell/>
+                <cell>II.</cell>
+                <cell halign="center"><rq/></cell>
+                <cell><m>\mathrm{HSO}_4 + 12</m> aq.</cell>
+                <cell halign="center"><m>\mathrm{Cu\,SO}_4</m></cell>
+                <cell>Copper</cell>
+                <cell halign="right"><m>= 0.978</m></cell>
+            </row>
+            <row>
+                <cell/>
+                <cell>III.</cell>
+                <cell halign="center"><rq/></cell>
+                <cell><m>\mathrm{HSO}_4 + 12</m> aq.</cell>
+                <cell halign="center"><m>\mathrm{Cu\,NO}_6</m></cell>
+                <cell>Copper</cell>
+                <cell halign="right"><m>= 1.00</m></cell>
+            </row>
+            <row>
+                <cell><em>Bunsen</em></cell>
+                <cell>I.</cell>
+                <cell halign="center"><rq/></cell>
+                <cell halign="center"><rq/> <rq/></cell>
+                <cell halign="center"><m>\mathrm{H\,NO}_6</m></cell>
+                <cell>Carbon</cell>
+                <cell halign="right"><m>= 1.964</m></cell>
+            </row>
+            <row>
+                <cell/>
+                <cell>II.</cell>
+                <cell halign="center"><rq/></cell>
+                <cell halign="center"><rq/> <rq/></cell>
+                <cell halign="center">sp. g. 1.38</cell>
+                <cell>Carbon</cell>
+                <cell halign="right"><m>= 1.888</m></cell>
+            </row>
+            <row>
+                <cell><em>Grove</em></cell>
+                <cell/>
+                <cell halign="center"><rq/></cell>
+                <cell><m>\mathrm{HSO}_4 + 4</m> aq.</cell>
+                <cell halign="center"><m>\mathrm{H\,NO}_6</m></cell>
+                <cell>Platinum</cell>
+                <cell halign="right"><m>= 1.956</m></cell>
+            </row>
+        </tabular>
+        <!-- The note below is printed in small italic type, with the number upright. -->
+        <p>
+            <em>A Volt is an electromotive force equal to</em> 100,000,000 <em>units of the centimetre-gramme-second system.</em>
+        </p>
+    </section>
 </chapter>
