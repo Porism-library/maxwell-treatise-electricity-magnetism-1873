@@ -1,0 +1,4 @@
+# Which catalog record this repository belongs to.  Written by the catalog; do not edit by hand.
+catalog: porism-library/porism-catalog
+book_id: maxwell-treatise-electricity-magnetism-1873
+scan: {provider: internet-archive, provider_id: "electricandmagne01maxwrich", sha256: b9fb635e1d6335a0da1a77d5d07cb5e01badd7c32a752d54fff894b650bb8514}
