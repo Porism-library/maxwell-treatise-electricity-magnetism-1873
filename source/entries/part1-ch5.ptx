@@ -100,7 +100,7 @@
         </p>
         <p>
             But at any point just outside the electrified surface the resultant force is <m>R</m> in a direction normal to the surface, and reckoned positive when it acts outwards.
-            The resultant inside the surface is zero, therefore, by Art. 79<!-- XREF: part1-ch2, Art. 79 -->, the resultant force acting on the element <m>dS</m> of the electrified surface is <m>\tfrac{1}{2}R\sigma\,dS</m>, where <m>\sigma</m> is the surface-density.
+            The resultant inside the surface is zero, therefore, by <xref ref="part1-ch2-art-79" text="custom">Art. 79</xref>, the resultant force acting on the element <m>dS</m> of the electrified surface is <m>\tfrac{1}{2}R\sigma\,dS</m>, where <m>\sigma</m> is the surface-density.
         </p>
         <p>
             Substituting the value of <m>\sigma</m> in terms of <m>R</m> from equation <xref ref="part1-ch5-eq-103-2" text="custom">(2)</xref>, and denoting by <m>p\,dS</m> the resultant force on the electricity spread over the element <m>dS</m>, we find
@@ -478,7 +478,7 @@
                 </md>
             </p>
             <p>
-                But by Art. 77<!-- XREF: part1-ch2, Art. 77 -->
+                But by <xref ref="part1-ch2-art-77" text="custom">Art. 77</xref>
                 <md>
                     <!-- Original: (9) -->
                     <mrow xml:id="part1-ch5-eq-108-9" number="yes">\left(\frac{dX}{dx} + \frac{dY}{dy} + \frac{dZ}{dz}\right) = 4\pi\rho.</mrow>
@@ -543,7 +543,7 @@
             Hence the supposed state of stress is not inconsistent with the equilibrium of a fluid dielectric.
         </p>
         <p>
-            The quantity <m>Q</m>, which was investigated in Thomson's theorem, Art. 98<!-- XREF: part1-ch4, Art. 98 -->, may be interpreted as the energy in the medium due to the distribution of stress.
+            The quantity <m>Q</m>, which was investigated in Thomson's theorem, <xref ref="part1-ch4-art-98" text="custom">Art. 98</xref>, may be interpreted as the energy in the medium due to the distribution of stress.
             It appears from that theorem that the distribution of stress which satisfies the ordinary conditions also makes <m>Q</m> an absolute minimum.
             Now when the energy is a minimum for any configuration, that configuration is one of equilibrium, and the equilibrium is stable.
             Hence the dielectric, when subjected to the inductive action of electrified bodies, will of itself take up a state of stress distributed in the way we have described.
@@ -574,7 +574,7 @@
             Any increase of this displacement is equivalent, during the time of increase, to a current of positive electricity from within outwards, and any diminution of the displacement is equivalent to a current in the opposite direction.
         </p>
         <p>
-            The whole quantity of electricity displaced through any area of a surface fixed in the dielectric is measured by the quantity which we have already investigated (Art. 75<!-- XREF: part1-ch2, Art. 75 -->) as the surface-integral of induction through that area, multiplied by <m>\dfrac{1}{4\pi}K</m>, where <m>K</m> is the specific inductive capacity of the dielectric.
+            The whole quantity of electricity displaced through any area of a surface fixed in the dielectric is measured by the quantity which we have already investigated (<xref ref="part1-ch2-art-75" text="custom">Art. 75</xref>) as the surface-integral of induction through that area, multiplied by <m>\dfrac{1}{4\pi}K</m>, where <m>K</m> is the specific inductive capacity of the dielectric.
         </p>
         <p>
             II. Superficial Electrification of the Particles of the Dielectric.
@@ -592,7 +592,7 @@
             This polarization exists throughout the interior of the substance, but it is there neutralized by the juxtaposition of oppositely electrified parts, so that it is only at the surface of the dielectric that the effects of the electrification become apparent.
         </p>
         <p>
-            The theory completely accounts for the theorem of Art. 77<!-- XREF: part1-ch2, Art. 77 -->, that
+            The theory completely accounts for the theorem of <xref ref="part1-ch2-art-77" text="custom">Art. 77</xref>, that
             <!-- page 134 (PDF 172) -->
             the total induction through a closed surface is equal to the total quantity of electricity within the surface multiplied by <m>4\pi</m>.
             For what we have called the induction through the surface is simply the electric displacement multiplied by <m>4\pi</m>, and the total displacement outwards is necessarily equal to the total electrification within the surface.

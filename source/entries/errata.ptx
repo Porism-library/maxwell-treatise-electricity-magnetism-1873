@@ -46,23 +46,23 @@
     </blockquote>
     <!-- The substituted passage ends without punctuation: it runs on into the retained words of p. 27, l. 7. -->
     <p>
-        p. 80<!-- XREF: part1-ch2, Art. 78, page 80 (PDF 118) -->, in equations (3)<!-- XREF: part1-ch2, Art. 78, equation (3) -->, (4)<!-- XREF: part1-ch2, Art. 78, equation (4) -->, (6)<!-- XREF: part1-ch2, Art. 78, equation (6) -->, (8)<!-- XREF: part1-ch2, Art. 78, equation (8) -->, (17)<!-- XREF: part1-ch2, Art. 78, equation (17) -->, (18)<!-- XREF: part1-ch2, Art. 78, equation (18) -->, (19)<!-- XREF: part1-ch2, Art. 78, equation (19) -->, (20)<!-- XREF: part1-ch2, Art. 78, equation (20) -->, (21)<!-- XREF: part1-ch2, Art. 78, equation (21) -->, (22)<!-- XREF: part1-ch2, Art. 78, equation (22) -->, <em>for</em> <m>R</m> <em>read</em> <m>N</m>.
+        <xref ref="part1-ch2-art-78" text="custom">p. 80</xref>, in <xref ref="part1-ch2-eq-78-3" text="custom">equations (3)</xref>, <xref ref="part1-ch2-eq-78-4" text="custom">(4)</xref>, <xref ref="part1-ch2-eq-78-6" text="custom">(6)</xref>, <xref ref="part1-ch2-eq-78-8" text="custom">(8)</xref>, <xref ref="part1-ch2-eq-78-17" text="custom">(17)</xref>, <xref ref="part1-ch2-eq-78-18" text="custom">(18)</xref>, <xref ref="part1-ch2-eq-78-19" text="custom">(19)</xref>, <xref ref="part1-ch2-eq-78-20" text="custom">(20)</xref>, <xref ref="part1-ch2-eq-78-21" text="custom">(21)</xref>, <xref ref="part1-ch2-eq-78-22" text="custom">(22)</xref>, <em>for</em> <m>R</m> <em>read</em> <m>N</m>.
     </p>
     <p>
-        p. 82<!-- XREF: part1-ch2, Art. 78, page 82 (PDF 120), line 3 -->, l. 3, <em>for</em> <m>Rl</m> <em>read</em> <m>Nl</m>.
+        <xref ref="part1-ch2-art-78" text="custom">p. 82</xref>, l. 3, <em>for</em> <m>Rl</m> <em>read</em> <m>Nl</m>.
     </p>
     <p>
-        p. 83<!-- XREF: part1-ch2, Art. 79, page 83 (PDF 121) -->, in equations (28)<!-- XREF: part1-ch2, Art. 79, equation (28) -->, (29)<!-- XREF: part1-ch2, Art. 79, equation (29) -->, (30)<!-- XREF: part1-ch2, Art. 79, equation (30) -->, (31)<!-- XREF: part1-ch2, Art. 79, equation (31) -->, <em>for</em> <m>\dfrac{d^2V_1}{dx^2}</m> <em>read</em> <m>\dfrac{d^2V'}{dx\,d\nu}</m>,
+        <xref ref="part1-ch2-art-79" text="custom">p. 83</xref>, in <xref ref="part1-ch2-eq-78-28" text="custom">equations (28)</xref>, <xref ref="part1-ch2-eq-78-29" text="custom">(29)</xref>, <xref ref="part1-ch2-eq-78-30" text="custom">(30)</xref>, <xref ref="part1-ch2-eq-78-31" text="custom">(31)</xref>, <em>for</em> <m>\dfrac{d^2V_1}{dx^2}</m> <em>read</em> <m>\dfrac{d^2V'}{dx\,d\nu}</m>,
     </p>
     <!-- PDF 35: the last letter of "dx dv" has the pointed foot of nu (the normal), as in Art. 79; read as \nu. -->
     <p>
-        <rq/>in equation (29)<!-- XREF: part1-ch2, Art. 79, equation (29) -->, <em>insert</em> <m>-</m> <em>before</em> the second member.
+        <rq/>in <xref ref="part1-ch2-eq-78-29" text="custom">equation (29)</xref>, <em>insert</em> <m>-</m> <em>before</em> the second member.
     </p>
     <p>
-        p. 105<!-- XREF: part1-ch4, Art. 98, page 105 (PDF 143), line 2 -->, l. 2, <em>for</em> <m>Q</m> <em>read</em> <m>8\pi Q</m>.
+        <xref ref="part1-ch4-art-98" text="custom">p. 105</xref>, l. 2, <em>for</em> <m>Q</m> <em>read</em> <m>8\pi Q</m>.
     </p>
     <p>
-        p. 108<!-- XREF: part1-ch4, Art. 100, page 108 (PDF 146) -->, equation (1)<!-- XREF: part1-ch4, Art. 100, equation (1) -->, <em>for</em> <m>\rho</m> <em>read</em> <m>\rho'</m>.
+        <xref ref="part1-ch4-art-100" text="custom">p. 108</xref>, equation (1)<!-- XREF: part1-ch4, Art. 100, equation (1) -->, <em>for</em> <m>\rho</m> <em>read</em> <m>\rho'</m>.
     </p>
     <p>
         <rq/> <rq/> (2)<!-- XREF: part1-ch4, Art. 100, equation (2) -->, <em>for</em> <m>\rho'</m> <em>read</em> <m>\rho</m>.
@@ -74,76 +74,76 @@
         <rq/> <rq/> (4)<!-- XREF: part1-ch4, Art. 100, equation (4) -->, <em>for</em> <m>\sigma'</m> <em>read</em> <m>\sigma</m>.
     </p>
     <p>
-        p. 113<!-- XREF: part1-ch4, Art. 100, page 113 (PDF 151), lines 4 and 5 -->, l. 4, <em>for</em> <m>KR</m> <em>read</em> <m>\dfrac{1}{4\pi}KR</m>.
+        <xref ref="part1-ch4-art-100" text="custom">p. 113</xref>, l. 4, <em>for</em> <m>KR</m> <em>read</em> <m>\dfrac{1}{4\pi}KR</m>.
     </p>
     <p>
         <rq/>l. 5, <em>for</em> <m>KRR'\cos\epsilon</m> <em>read</em> <m>\dfrac{1}{4\pi}KRR'\cos\epsilon</m>.
     </p>
     <p>
-        p. 114<!-- XREF: part1-ch4, Art. 101, page 114 (PDF 152), line 5 -->, l. 5, <em>for</em> <m>S_1</m> <em>read</em> <m>S</m>.
+        <xref ref="part1-ch4-art-101" text="custom">p. 114</xref>, l. 5, <em>for</em> <m>S_1</m> <em>read</em> <m>S</m>.
     </p>
     <p>
-        p. 124<!-- XREF: part1-ch5, Art. 106, page 124 (PDF 162), last line -->, last line, <em>for</em> <m>e_1 + e_1</m> <em>read</em> <m>e_1 + e_2</m>.
+        <xref ref="part1-ch5-art-106" text="custom">p. 124</xref>, last line, <em>for</em> <m>e_1 + e_1</m> <em>read</em> <m>e_1 + e_2</m>.
     </p>
     <p>
-        p. 125<!-- XREF: part1-ch5, Art. 106, page 125 (PDF 163), lines 3, 4, 16, 18 -->, lines 3 and 4, <em>transpose</em> within <em>and</em> without; l. 16, <em>for</em> <m>v</m> <em>read</em> <m>V</m>; and l. 18, <em>for</em> <m>V</m> <em>read</em> <m>v</m>.
+        <xref ref="part1-ch5-art-106" text="custom">p. 125</xref>, lines 3 and 4, <em>transpose</em> within <em>and</em> without; l. 16, <em>for</em> <m>v</m> <em>read</em> <m>V</m>; and l. 18, <em>for</em> <m>V</m> <em>read</em> <m>v</m>.
     </p>
     <p>
-        p. 128<!-- XREF: part1-ch5, Art. 108, page 128 (PDF 166), lines 11, 10, 8 from bottom -->, lines 11, 10, 8 from bottom, <em>for</em> <m>dx</m> <em>read</em> <m>dz</m>.
+        <xref ref="part1-ch5-art-108" text="custom">p. 128</xref>, lines 11, 10, 8 from bottom, <em>for</em> <m>dx</m> <em>read</em> <m>dz</m>.
     </p>
     <p>
-        p. 149<!-- XREF: part1-ch7, Art. 123, page 149 (PDF 189), line 24 -->, l. 24, <em>for</em> equpotential <em>read</em> equipotential.
+        <xref ref="part1-ch7-art-123" text="custom">p. 149</xref>, l. 24, <em>for</em> equpotential <em>read</em> equipotential.
     </p>
 
     <!-- page 2 (PDF 36) -->
     <p>
-        p. 159<!-- XREF: part1-ch9, Art. 129, page 159 (PDF 199), line 3 and line 2 from bottom -->, l. 3, <em>for</em> <m>F</m> <em>read</em> <m>f</m>.
+        <xref ref="part1-ch9-art-129" text="custom">p. 159</xref>, l. 3, <em>for</em> <m>F</m> <em>read</em> <m>f</m>.
     </p>
     <p>
         <rq/>l. 2 from bottom, <em>for</em> <m>M</m> <em>read</em> <m>M_2</m>.
     </p>
     <p>
-        p. 163<!-- XREF: part1-ch9, Art. 132, page 163 (PDF 203), line 20 -->, l. 20, <em>for</em> <m>\lambda_{i-s+1}</m> <em>read</em> <m>\lambda_{i-\sigma+1}</m>.
+        <xref ref="part1-ch9-art-132" text="custom">p. 163</xref>, l. 20, <em>for</em> <m>\lambda_{i-s+1}</m> <em>read</em> <m>\lambda_{i-\sigma+1}</m>.
     </p>
     <p>
-        p. 164<!-- XREF: part1-ch9, Art. 132, page 164 (PDF 204) -->, equation (34)<!-- XREF: part1-ch9, Art. 132, equation (34) -->, <em>for</em> <m>(-1)^{i-s}\dfrac{\underline{|2s}}{2^{2s}\underline{|i}\,\underline{|s}}</m> <em>read</em> <m>(-1)^{i-\sigma}\dfrac{\underline{|2\sigma}}{2^{2\sigma}\underline{|i}\,\underline{|\sigma}}</m>.
+        <xref ref="part1-ch9-art-132" text="custom">p. 164</xref>, <xref ref="part1-ch9-eq-34" text="custom">equation (34)</xref>, <em>for</em> <m>(-1)^{i-s}\dfrac{\underline{|2s}}{2^{2s}\underline{|i}\,\underline{|s}}</m> <em>read</em> <m>(-1)^{i-\sigma}\dfrac{\underline{|2\sigma}}{2^{2\sigma}\underline{|i}\,\underline{|\sigma}}</m>.
     </p>
     <p>
-        p. 179<!-- XREF: part1-ch9, Art. 146, page 179 (PDF 219) -->, equation (76)<!-- XREF: part1-ch9, Art. 146, equation (76) -->, <em>for</em> <m>i+1</m> <em>read</em> <m>2i+1</m>.
+        <xref ref="part1-ch9-art-146" text="custom">p. 179</xref>, <xref ref="part1-ch9-eq-76" text="custom">equation (76)</xref>, <em>for</em> <m>i+1</m> <em>read</em> <m>2i+1</m>.
     </p>
     <p>
-        p. 185<!-- XREF: part1-ch10, Art. 150, page 185 (PDF 225) -->, equation (24)<!-- XREF: part1-ch10, Art. 150, equation (24) -->, <em>for</em> <m>\dfrac{x^2}{b^2} - \dfrac{z^2}{c^2} = 1</m> <em>read</em> <m>\dfrac{x^2}{b^2} - \dfrac{z^2}{c^2 - b^2} = 1</m>.
+        <xref ref="part1-ch10-art-150" text="custom">p. 185</xref>, <xref ref="part1-ch10-eq-24" text="custom">equation (24)</xref>, <em>for</em> <m>\dfrac{x^2}{b^2} - \dfrac{z^2}{c^2} = 1</m> <em>read</em> <m>\dfrac{x^2}{b^2} - \dfrac{z^2}{c^2 - b^2} = 1</m>.
     </p>
     <p>
-        p. 186<!-- XREF: part1-ch10, Art. 150, page 186 (PDF 226), line 5 from bottom -->, l. 5 from bottom, <em>for</em> <sq>The surface-density on the elliptic plate</sq> <em>read</em> The surface-density on either side of the elliptic plate.
+        <xref ref="part1-ch10-art-150" text="custom">p. 186</xref>, l. 5 from bottom, <em>for</em> <sq>The surface-density on the elliptic plate</sq> <em>read</em> The surface-density on either side of the elliptic plate.
     </p>
     <p>
-        p. 186<!-- XREF: part1-ch10, Art. 150, page 186 (PDF 226) -->, equation (30)<!-- XREF: part1-ch10, Art. 150, equation (30) -->, <em>for</em> <m>2\pi</m> <em>read</em> <m>4\pi</m>.
+        <xref ref="part1-ch10-art-150" text="custom">p. 186</xref>, <xref ref="part1-ch10-eq-30" text="custom">equation (30)</xref>, <em>for</em> <m>2\pi</m> <em>read</em> <m>4\pi</m>.
     </p>
     <p>
-        p. 188<!-- XREF: part1-ch10, Art. 151, page 188 (PDF 228) -->, equation (38)<!-- XREF: part1-ch10, Art. 151, equation (38) -->, <em>for</em> <m>\pi^2</m> <em>read</em> <m>2\pi^2</m>.
+        <xref ref="part1-ch10-art-151" text="custom">p. 188</xref>, <xref ref="part1-ch10-eq-38" text="custom">equation (38)</xref>, <em>for</em> <m>\pi^2</m> <em>read</em> <m>2\pi^2</m>.
     </p>
     <p>
-        p. 196<!-- XREF: part1-ch11, Art. 159, page 196 (PDF 236), line 27 -->, l. 27, <em>for</em> <m>e\,..\,e</m> <em>read</em> <m>e_1\,..\,e_2</m>.
+        <xref ref="part1-ch11-art-159" text="custom">p. 196</xref>, l. 27, <em>for</em> <m>e\,..\,e</m> <em>read</em> <m>e_1\,..\,e_2</m>.
     </p>
     <p>
-        p. 197<!-- XREF: part1-ch11, Art. 160, page 197 (PDF 237) -->, equation (10)<!-- XREF: part1-ch11, Art. 160, equation (10) --> should be <m>M = \dfrac{Ee}{f} - \tfrac{1}{2}\dfrac{e^2a^3}{f^2(f^2 - a^2)}</m>.
+        <xref ref="part1-ch11-art-160" text="custom">p. 197</xref>, <xref ref="part1-ch11-eq-160-10" text="custom">equation (10)</xref> should be <m>M = \dfrac{Ee}{f} - \tfrac{1}{2}\dfrac{e^2a^3}{f^2(f^2 - a^2)}</m>.
     </p>
     <p>
-        p. 204<!-- XREF: part1-ch11, Art. 165, page 204 (PDF 244), line 15 from bottom -->, l. 15 from bottom, <em>dele</em> either.
+        <xref ref="part1-ch11-art-165" text="custom">p. 204</xref>, l. 15 from bottom, <em>dele</em> either.
     </p>
     <p>
-        p. 215<!-- XREF: part1-ch11, Art. 172, page 215 (PDF 255), line 4 -->, l. 4, <em>for</em> <m>\sqrt{2k}</m> <em>read</em> <m>\sqrt{2}k</m>.
+        <xref ref="part1-ch11-art-172" text="custom">p. 215</xref>, l. 4, <em>for</em> <m>\sqrt{2k}</m> <em>read</em> <m>\sqrt{2}k</m>.
     </p>
     <!-- PDF 36: the first radical has a bar over 2k; the second is printed short, with no bar, and is read as covering the 2 only. -->
     <p>
-        p. 234<!-- XREF: part1-ch12, Art. 190, page 234 (PDF 274) -->, equation (13)<!-- XREF: part1-ch12, Art. 190, equation (13) -->, <em>for</em> <m>2E</m> <em>read</em> <m>\dfrac{E}{2\pi}</m>.
+        <xref ref="part1-ch12-art-190" text="custom">p. 234</xref>, equation (13)<!-- XREF: part1-ch12, Art. 190, equation (13) -->, <em>for</em> <m>2E</m> <em>read</em> <m>\dfrac{E}{2\pi}</m>.
     </p>
     <p>
-        p. 335<!-- XREF: part2-ch6, Art. 281, page 335 (PDF 375), last 14 lines -->, <em>dele</em> last 14 lines.
+        <xref ref="part2-ch6-art-281" text="custom">p. 335</xref>, <em>dele</em> last 14 lines.
     </p>
     <p>
-        p. 336<!-- XREF: part2-ch6, Art. 281, page 336 (PDF 376), lines 1, 2, 4 -->, l. 1, <em>dele</em> therefore.
+        <xref ref="part2-ch6-art-281" text="custom">p. 336</xref>, l. 1, <em>dele</em> therefore.
     </p>
     <p>
         <rq/>l. 2, <em>for</em> <sq>the potential at <m>C</m> to exceed that at <m>D</m> by <m>P</m>,</sq> <em>read</em> a current, <m>C</m>, from <m>X</m> to <m>Y</m>.
@@ -152,35 +152,35 @@
         <rq/>l. 4, <em>for</em> <sq><m>C</m> to <m>D</m> will cause the potential at <m>A</m> to exceed that at <m>B</m> by the same quantity <m>P</m>,</sq> <em>read</em> <m>X</m> to <m>Y</m> will cause an equal current <m>C</m> from <m>A</m> to <m>B</m>.
     </p>
     <p>
-        p. 351<!-- XREF: part2-ch8, Art. 304, page 351 (PDF 391), lines 3 and 5 -->, l. 3, <em>for</em> <m>R_1^2u^2 + R_2^2v^2 + R_3^2w^2</m> <em>read</em> <m>R_1u^2 + R_2v^2 + R_3w^2</m>.
+        <xref ref="part2-ch8-art-304" text="custom">p. 351</xref>, l. 3, <em>for</em> <m>R_1^2u^2 + R_2^2v^2 + R_3^2w^2</m> <em>read</em> <m>R_1u^2 + R_2v^2 + R_3w^2</m>.
     </p>
     <p>
         <rq/>l. 5, <em>read</em> <m>+2\iiint\left(u\dfrac{dV}{dx} + v\dfrac{dV}{dy} + w\dfrac{dV}{dz}\right) dx\,dy\,dz</m>.
     </p>
     <p>
-        p. 355<!-- XREF: part2-ch8, Art. 306, page 355 (PDF 395), last line -->, last line, <em>for</em> <m>S'</m> <em>read</em> <m>S</m>.
+        <xref ref="part2-ch8-art-306" text="custom">p. 355</xref>, last line, <em>for</em> <m>S'</m> <em>read</em> <m>S</m>.
     </p>
     <!-- PDF 36: the bar over the fraction meets the vertical rule at its right, and the index 2 stands outside at the top. -->
     <p>
-        p. 356<!-- XREF: part2-ch8, Art. 307, page 356 (PDF 396) -->, equation (12)<!-- XREF: part2-ch8, Art. 307, equation (12) -->, <em>for</em> <m>\overline{\left.\dfrac{db}{d}\right|}^{2}</m> <em>read</em> <m>\overline{\left.\dfrac{db}{dx}\right|}^{2}</m>.
+        <xref ref="part2-ch8-art-307" text="custom">p. 356</xref>, equation (12)<!-- XREF: part2-ch8, Art. 307, equation (12) -->, <em>for</em> <m>\overline{\left.\dfrac{db}{d}\right|}^{2}</m> <em>read</em> <m>\overline{\left.\dfrac{db}{dx}\right|}^{2}</m>.
     </p>
     <p>
-        p. 365<!-- XREF: part2-ch9, Art. 314, page 365 (PDF 405) -->, in equations (12)<!-- XREF: part2-ch9, Art. 314, equation (12) -->, (15)<!-- XREF: part2-ch9, Art. 314, equation (15) -->, (16)<!-- XREF: part2-ch9, Art. 314, equation (16) -->, <em>for</em> <m>A</m> <em>read</em> <m>Ar</m>.
+        <xref ref="part2-ch9-art-314" text="custom">p. 365</xref>, in equations (12)<!-- XREF: part2-ch9, Art. 314, equation (12) -->, (15)<!-- XREF: part2-ch9, Art. 314, equation (15) -->, (16)<!-- XREF: part2-ch9, Art. 314, equation (16) -->, <em>for</em> <m>A</m> <em>read</em> <m>Ar</m>.
     </p>
     <p>
-        p. 366<!-- XREF: part2-ch9, Art. 315, page 366 (PDF 406) -->, equation (3)<!-- XREF: part2-ch9, Art. 315, equation (3) -->, <em>for</em> <m>\dfrac{E_2}{r_1}</m> <em>read</em> <m>\dfrac{E_2}{r_2}</m>.
+        <xref ref="part2-ch9-art-315" text="custom">p. 366</xref>, equation (3)<!-- XREF: part2-ch9, Art. 315, equation (3) -->, <em>for</em> <m>\dfrac{E_2}{r_1}</m> <em>read</em> <m>\dfrac{E_2}{r_2}</m>.
     </p>
     <p>
-        p. 367<!-- XREF: part2-ch9, Art. 315, page 367 (PDF 407), line 5 -->, l. 5, <em>for</em> <m>2k_1S</m> <em>read</em> <m>2k_2S</m>.
+        <xref ref="part2-ch9-art-315" text="custom">p. 367</xref>, l. 5, <em>for</em> <m>2k_1S</m> <em>read</em> <m>2k_2S</m>.
     </p>
     <p>
-        p. 368<!-- XREF: part2-ch9, Art. 318, page 368 (PDF 408) -->, equation (14)<!-- XREF: part2-ch9, Art. 318, equation (14) -->, <em>for</em> <m>J_2'</m> <em>read</em> <m>I_2'</m>.
+        <xref ref="part2-ch9-art-318" text="custom">p. 368</xref>, equation (14)<!-- XREF: part2-ch9, Art. 318, equation (14) -->, <em>for</em> <m>J_2'</m> <em>read</em> <m>I_2'</m>.
     </p>
     <p>
-        p. 397<!-- XREF: part2-ch11, Art. 346, page 397 (PDF 437), line 1 -->, l. 1, <em>for</em> <m>\dfrac{D'}{E}\delta'</m> <em>read</em> <m>\dfrac{D'}{E'}\delta'</m>.
+        <xref ref="part2-ch11-art-346" text="custom">p. 397</xref>, l. 1, <em>for</em> <m>\dfrac{D'}{E}\delta'</m> <em>read</em> <m>\dfrac{D'}{E'}\delta'</m>.
     </p>
     <p>
-        p. 404<!-- XREF: part2-ch11, Art. 350, page 404 (PDF 444), end of Art. 350 -->, at the end of Art. 350<!-- XREF: part2-ch11, Art. 350 --> insert as follows:<mdash/>
+        p. 404<!-- XREF: part2-ch11, Art. 350, page 404 (PDF 444), end of Art. 350 -->, at the end of <xref ref="part2-ch11-art-350" text="custom">Art. 350</xref> insert as follows:<mdash/>
     </p>
     <!-- PDF 36: in the text both resistances are printed with the same italic a ("a, the resistance of the battery, and a, the resistance of the galvanometer"); the formula below sets the second as alpha, distinct from a.  Kept as printed; see notes. -->
     <blockquote xml:id="errata-p404-insert">

@@ -492,7 +492,7 @@
             and the distance between them small, a small difference of potential may give rise to a measurable force of attraction.
         </p>
         <p>
-            The mathematical theory of the distribution of electricity over two disks thus arranged is given at Art. 202<!-- XREF: part1-ch12, Art. 202 -->, but since it is impossible to make the case of the apparatus so large that we may suppose the disks insulated in an infinite space, the indications of the instrument in this form are not easily interpreted numerically.
+            The mathematical theory of the distribution of electricity over two disks thus arranged is given at <xref ref="part1-ch12-art-202" text="custom">Art. 202</xref>, but since it is impossible to make the case of the apparatus so large that we may suppose the disks insulated in an infinite space, the indications of the instrument in this form are not easily interpreted numerically.
         </p>
     </section>
 
@@ -573,7 +573,7 @@
             <!-- The footnote mark * is printed in the display, just after "(R^2 + R'^2)" and before the comma; PreTeXt allows no footnote inside a display, so the note hangs here, after it. --><!-- Original: footnote * --><fn>
                 <!-- The footnote prints its formulas as displays (the two values of Q, the two values of alpha on one line, the corrected A, and the column of R, R', D, D', alpha).  PreTeXt allows no display inside a footnote, so each is set as inline mathematics in its place. -->
                 Let us denote the radius of the suspended disk by <m>R</m>, and that of the aperture of the guard-ring by <m>R'</m>, then the breadth of the annular interval between the disk and the ring will be <m>B = R' - R</m>.
-                If the distance between the suspended disk and the large fixed disk is <m>D</m>, and the difference of potentials between these disks is <m>V</m>, then, by the investigation in Art. 201<!-- XREF: part1-ch12, Art. 201 -->, the quantity of electricity on the suspended disk will be
+                If the distance between the suspended disk and the large fixed disk is <m>D</m>, and the difference of potentials between these disks is <m>V</m>, then, by the investigation in <xref ref="part1-ch12-art-201" text="custom">Art. 201</xref>, the quantity of electricity on the suspended disk will be
                 <m>Q = V\left\{\frac{R^2 + R'^2}{8D} - \frac{R'^2 - R^2}{8D}\,\frac{\alpha}{D + \alpha}\right\}</m>,
                 where <m>\alpha = B\,\frac{\log_e 2}{\pi}</m>, or <m>\alpha = 0.220635\,(R' - R)</m>.
                 If the surface of the guard-ring is not exactly in the plane of the surface of the suspended disk, let us suppose that the distance between the fixed disk and the guard-ring is not <m>D</m> but <m>D + z = D'</m>, then it appears from the investigation in <xref ref="part1-ch13-art-225" text="custom">Art. 225</xref> that there will be an additional charge of electricity near the edge of the disk on account of its height <m>z</m> above the general surface of the guard-ring.
@@ -628,7 +628,7 @@
         </p>
         <p>
             The effect of small irregularities of form in the surfaces of the disks and of the interval between them diminish according to the inverse cube and higher inverse powers of the distance, and whatever be the form of a corrugated surface, the eminences of which just reach a plane surface, the electrical effect at any distance which is considerable compared to the breadth of the corrugations, is the same as that of a plane at a certain small distance behind the plane of the tops of the eminences.
-            See Arts. 197, 198<!-- XREF: part1-ch12, Arts. 197, 198 -->.
+            See <xref ref="part1-ch12-art-197" text="custom">Arts. 197</xref>, <xref ref="part1-ch12-art-198" text="custom">198</xref>.
         </p>
         <p>
             By means of the auxiliary electrification, tested by the auxiliary electrometer, a proper interval between the disks is secured.
@@ -687,7 +687,7 @@
             This electrification of <m>C</m>, being independent of the electrification to be measured, places this electrometer in the heterostatic class.
         </p>
         <p>
-            We may apply to this electrometer the general theory of systems of conductors given in Arts. 93<!-- XREF: part1-ch3, Art. 93 -->, 127<!-- XREF: part1-ch8, Art. 127 -->.
+            We may apply to this electrometer the general theory of systems of conductors given in <xref ref="part1-ch3-art-93" text="custom">Arts. 93</xref>, <xref ref="part1-ch8-art-127" text="custom">127</xref>.
         </p>
         <p>
             Let <m>A</m>, <m>B</m>, <m>C</m> denote the potentials of the three conductors respectively.
@@ -922,7 +922,7 @@
             <!-- page 279 (PDF 319) -->
             of the hemisphere so that its surface is a little more than a hemisphere, and meets the surface of the sphere at right angles.
             Then we have a case of which we have already obtained the exact solution.
-            See Art. 168<!-- XREF: part1-ch11, Art. 168 -->.
+            See <xref ref="part1-ch11-art-168" text="custom">Art. 168</xref>.
         </p>
         <p>
             If <m>A</m> and <m>B</m> be the centres of the two spheres cutting each other at right angles, <m>DD'</m> a diameter of the circle of intersection, and <m>C</m> the centre of that circle, then if <m>V</m> is the potential of a conductor whose outer surface coincides with that of the two spheres, the quantity of electricity on the exposed surface of the sphere <m>A</m> is
@@ -956,7 +956,7 @@
             or, when <m>B</m> is very small compared with <m>\alpha</m>, the charge on the hemisphere <m>B</m> is equal to three times that due to a surface-density <m>\sigma</m> extending over an area equal to that of the circular base of the hemisphere.
         </p>
         <p>
-            It appears from Art. 175<!-- XREF: part1-ch11, Art. 175 --> that if a small sphere is made to touch an electrified body, and is then removed to a distance from it, the mean surface-density on the sphere is to the surface-density of the body at the point of contact as <m>\pi^2</m> is to 6, or as 1.645 to 1.
+            It appears from <xref ref="part1-ch11-art-175" text="custom">Art. 175</xref> that if a small sphere is made to touch an electrified body, and is then removed to a distance from it, the mean surface-density on the sphere is to the surface-density of the body at the point of contact as <m>\pi^2</m> is to 6, or as 1.645 to 1.
         </p>
     </section>
 
@@ -1131,7 +1131,7 @@
         </p>
         <p>
             The only difficulty remaining arises from the fact that the planes must necessarily be bounded, and that the distribution of electricity near the boundaries of the planes has not been rigidly calculated.
-            It is true that if we make them equal circular disks, whose radius is large compared with the distance between them, we may treat the edges of the disks as if they were straight lines, and calculate the distribution of electricity by the method due to Helmholtz, and described at Art. 202<!-- XREF: part1-ch12, Art. 202 -->.
+            It is true that if we make them equal circular disks, whose radius is large compared with the distance between them, we may treat the edges of the disks as if they were straight lines, and calculate the distribution of electricity by the method due to Helmholtz, and described at <xref ref="part1-ch12-art-202" text="custom">Art. 202</xref>.
             But it will be noticed that in this case part of the electricity is distributed on the back of each disk, and that in the calculation it has been supposed that there are no conductors in the neighbourhood, which is not and cannot be the case in a small instrument.
         </p>
     </section>
@@ -1178,10 +1178,10 @@
                 Suppose <m>C</m> to be at potential zero, and the disk <m>A</m> and vessel <m>Bb</m> both at potential <m>V</m>.
                 Then there will be no electrification on the back of the disk because the vessel is nearly closed and is all at the same potential.
                 There will be very little electrification on the edges of the disk because <m>BB</m> is at the same potential with the disk.
-                On the face of the disk the electrification will be nearly uniform, and therefore the whole charge on the disk will be almost exactly represented by its area multiplied by the surface-density on a plane, as given at Art. 124<!-- XREF: part1-ch8, Art. 124 -->.
+                On the face of the disk the electrification will be nearly uniform, and therefore the whole charge on the disk will be almost exactly represented by its area multiplied by the surface-density on a plane, as given at <xref ref="part1-ch8-art-124" text="custom">Art. 124</xref>.
             </p>
             <p>
-                In fact, we learn from the investigation at Art. 201<!-- XREF: part1-ch12, Art. 201 --> that the charge on the disk is
+                In fact, we learn from the investigation at <xref ref="part1-ch12-art-201" text="custom">Art. 201</xref> that the charge on the disk is
                 <md>
                     <mrow>V\left\{\frac{R^2 + R'^2}{8A} - \frac{R'^2 - R^2}{8A}\,\frac{\alpha}{A + \alpha}\right\},</mrow>
                 </md>
@@ -1280,7 +1280,7 @@
             </md>
         </p>
         <p>
-            The combination of three cylinders, described in Art. 127<!-- XREF: part1-ch8, Art. 127 -->, has been employed by Sir W. Thomson as an accumulator whose capacity may be increased or diminished by measurable quantities.
+            The combination of three cylinders, described in <xref ref="part1-ch8-art-127" text="custom">Art. 127</xref>, has been employed by Sir W. Thomson as an accumulator whose capacity may be increased or diminished by measurable quantities.
         </p>
         <p>
             The experiments of MM. Gibson and Barclay with this apparatus are described in the <pubtitle>Proceedings of the Royal Society</pubtitle>, Feb. 2, 1871, and <pubtitle>Phil. Trans.</pubtitle>, 1871, p. 573.

@@ -1303,7 +1303,7 @@
         <p>
             We should have found the same value for the effect of the grating in diminishing the electrical influence of the first surface on the second, if we had supposed the grating connected with the second surface.
             This is evident since <m>b_1</m> and <m>b_2</m> enter into the expression in the same way.
-            It is also a direct result of the theorem of Art. 88<!-- XREF: part1-ch3, Art. 88 -->.
+            It is also a direct result of the theorem of <xref ref="part1-ch3-art-88" text="custom">Art. 88</xref>.
         </p>
         <p>
             The induction of the one electrified plane on the other through the grating is the same as if the grating were removed, and the distance between the planes increased from <m>b_1 + b_2</m> to

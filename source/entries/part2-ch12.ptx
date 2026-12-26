@@ -430,7 +430,7 @@
             When the direction of the electromotive force is reversed, the resistance falls as low or lower than at first and then gradually rises.
         </p>
         <p>
-            These phenomena seem to be due to a condition of the gutta-percha, which, for want of a better name, we may call polarization, and which we may compare on the one hand with that of a series of Leyden jars charged by cascade, and, on the other, with Ritter's secondary pile, Art. 271<!-- XREF: part2-ch5, Art. 271 -->.
+            These phenomena seem to be due to a condition of the gutta-percha, which, for want of a better name, we may call polarization, and which we may compare on the one hand with that of a series of Leyden jars charged by cascade, and, on the other, with Ritter's secondary pile, <xref ref="part2-ch5-art-271" text="custom">Art. 271</xref>.
         </p>
         <p>
             If a number of Leyden jars of great capacity are connected in series by means of conductors of great resistance (such as wet cotton threads in the experiments of M. Gaugain), then an electromotive force acting on the series will produce a current, as indicated by a galvanometer, which will gradually diminish till the jars are fully charged.
@@ -521,7 +521,7 @@
     <section xml:id="part2-ch12-art-368">
         <title/>
         <p>
-            The following table, calculated from the experiments of <!-- page 424 (PDF 464) --> M. Buff, described in Art. 271<!-- XREF: part2-ch5, Art. 271 -->, shews the resistance of a cubic metre of glass in Ohms at different temperatures.
+            The following table, calculated from the experiments of <!-- page 424 (PDF 464) --> M. Buff, described in <xref ref="part2-ch5-art-271" text="custom">Art. 271</xref>, shews the resistance of a cubic metre of glass in Ohms at different temperatures.
         </p>
         <!-- Unnumbered table, PDF 464. -->
         <tabular>
@@ -561,7 +561,7 @@
             The law of the current in a rarefied gas is therefore very similar to the law of the current through an electrolyte in which we have to take account of the polarization of the electrodes.
         </p>
         <p>
-            In connexion with this subject we should study Thomson's results, described in Art. 57<!-- XREF: part1-ch1, Art. 57 -->, in which the electromotive force required to produce a spark in air was found to be proportional not to the distance, but to the distance together with a constant quantity.
+            In connexion with this subject we should study Thomson's results, described in <xref ref="part1-ch1-art-57" text="custom">Art. 57</xref>, in which the electromotive force required to produce a spark in air was found to be proportional not to the distance, but to the distance together with a constant quantity.
             The electromotive force corresponding to this constant quantity may be regarded as the intensity of polarization of the electrodes.
         </p>
     </section>
@@ -578,8 +578,8 @@
             It was found that the quantity of electricity in each discharge is independent of the strength of the current and of the material of the electrodes, and that it depends on the nature and density of the gas, and on the distance and form of the electrodes.
         </p>
         <p>
-            These researches confirm the statement of Faraday<!-- Original: footnote * --><fn><pubtitle>Exp. Res.</pubtitle>, 1501.</fn> that the electric tension (see Art. 48<!-- XREF: part1-ch1, Art. 48 -->) required to cause a disruptive discharge to begin at the electrified surface of a conductor is a little less when the electrification is negative than when it is positive, but that when a discharge does take place, much more electricity passes at each discharge when it begins at a positive surface.
-            They also tend to support the hypothesis stated in Art. 57<!-- XREF: part1-ch1, Art. 57 -->, that the stratum of gas condensed on the surface of the electrode plays an important part in the phenomenon, and they indicate that this condensation is greatest at the positive electrode.
+            These researches confirm the statement of Faraday<!-- Original: footnote * --><fn><pubtitle>Exp. Res.</pubtitle>, 1501.</fn> that the electric tension (see <xref ref="part1-ch1-art-48" text="custom">Art. 48</xref>) required to cause a disruptive discharge to begin at the electrified surface of a conductor is a little less when the electrification is negative than when it is positive, but that when a discharge does take place, much more electricity passes at each discharge when it begins at a positive surface.
+            They also tend to support the hypothesis stated in <xref ref="part1-ch1-art-57" text="custom">Art. 57</xref>, that the stratum of gas condensed on the surface of the electrode plays an important part in the phenomenon, and they indicate that this condensation is greatest at the positive electrode.
         </p>
     </section>
 </chapter>

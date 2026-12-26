@@ -82,7 +82,7 @@
     <section xml:id="part2-ch5-art-268">
         <title/>
         <p>
-            We have seen, Art. 262<!-- XREF: part2-ch4, Art. 262 -->, that the electromotive force acting in any electrolytic process is numerically equal to the mechanical equivalent of the result of that process on one electrochemical equivalent of the substance.
+            We have seen, <xref ref="part2-ch4-art-262" text="custom">Art. 262</xref>, that the electromotive force acting in any electrolytic process is numerically equal to the mechanical equivalent of the result of that process on one electrochemical equivalent of the substance.
             If the process involves a diminution of the intrinsic energy of the substances which take part in it, as in the voltaic cell, then the electromotive force is in the direction of the current.
             If the process involves an increase of the intrinsic energy of the substances, as in the case of the electrolytic cell, the electromotive force is in the direction opposite to that of the current, and this electromotive force is called polarization.
         </p>
