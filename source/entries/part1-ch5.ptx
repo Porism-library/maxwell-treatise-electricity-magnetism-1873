@@ -2,7 +2,623 @@
 <!-- Original: V. Mechanical action between electrified bodies -->
 <chapter xml:id="part1-ch5" xmlns:xi="http://www.w3.org/2001/XInclude">
     <title>Mechanical action between electrified bodies</title>
-    <p>
-        Not yet transcribed (printed pages 119-134).
-    </p>
+    <!-- page 119 (PDF 157) -->
+    <!-- Each numbered article ("103.]") is a section with the article's number in its Original comment.  An italic subheading printed just before an article is that article's title; a subheading printed inside an article is a titled paragraphs. -->
+    <!-- Reader's pencil marks on PDF 162, 163 and 166 (corrections matching the errata leaf) are not printed and are not transcribed; the print beneath them is. -->
+
+    <!-- Original: Art. 103 -->
+    <section xml:id="part1-ch5-art-103">
+        <title/>
+        <p>
+            Let <m>V = C</m> be any closed equipotential surface, <m>C</m> being a particular value of a function <m>V</m>, the form of which we suppose known at every point of space.
+            Let the value of <m>V</m> on the outside of this surface be <m>V_1</m>, and on the inside <m>V_2</m>.
+            Then, by Poisson's equation
+            <md>
+                <!-- Original: (1) -->
+                <mrow xml:id="part1-ch5-eq-103-1" number="yes">\frac{d^2V}{dx^2} + \frac{d^2V}{dy^2} + \frac{d^2V}{dz^2} + 4\pi\rho = 0,</mrow>
+            </md>
+            we can determine the density <m>\rho_1</m> at every point on the outside, and the density <m>\rho_2</m> at every point on the inside of the surface.
+            We shall call the whole electrified system thus explored on the outside <m>E_1</m>, and that on the inside <m>E_2</m>.
+            The actual value of <m>V</m> arises from the combined action of both these systems.
+        </p>
+        <p>
+            Let <m>R</m> be the total resultant force at any point arising from the action of <m>E_1</m> and <m>E_2</m>, <m>R</m> is everywhere normal to the equipotential surface passing through the point.
+        </p>
+        <p>
+            Now let us suppose that on the equipotential surface <m>V = C</m> electricity is distributed so that at any point of the surface at which the resultant force due to <m>E_1</m> and <m>E_2</m> reckoned outwards is <m>R</m>, the surface-density is <m>\sigma</m>, with the condition
+            <md>
+                <!-- Original: (2) -->
+                <mrow xml:id="part1-ch5-eq-103-2" number="yes">R = 4\pi\sigma;</mrow>
+            </md>
+            and let us call this superficial distribution the electrified surface <m>S</m>, then we can prove the following theorem relating to the action of this electrified surface.
+        </p>
+        <!-- Original: unnumbered theorem, printed in roman type without a heading, PDF 157-158 -->
+        <theorem xml:id="part1-ch5-theorem-103">
+            <statement>
+                <p>
+                    If any equipotential surface belonging to a given electrified system be coated with electricity, so that at each point the surface-density <m>\sigma = \dfrac{R}{4\pi}</m>, where <m>R</m> is the resultant force, due to the original electrical system, acting outwards from that point of the surface, then the potential due to the electrified surface at any point on
+                    <!-- page 120 (PDF 158) -->
+                    the outside of that surface will be equal to the potential at the same point due to that part of the original system which was on the inside of the surface, and the potential due to the electrified surface at any point on the inside added to that due to the part of the original system on the outside will be equal to <m>C</m>, the potential of the surface.
+                </p>
+            </statement>
+        </theorem>
+        <p>
+            For let us alter the original system as follows:
+        </p>
+        <p>
+            Let us leave everything the same on the outside of the surface, but on the inside let us make <m>V_2</m> everywhere equal to <m>C</m>, and let us do away with the electrified system <m>E_2</m> on the inside of the surface, and substitute for it a surface-density <m>\sigma</m> at every point of the surface <m>S</m>, such that
+            <md>
+                <!-- Original: (3) -->
+                <mrow xml:id="part1-ch5-eq-103-3" number="yes">R = 4\pi\sigma.</mrow>
+            </md>
+            Then this new arrangement will satisfy the characteristics of <m>V</m> at every point.
+        </p>
+        <p>
+            For on the outside of the surface both the distribution of electricity and the value of <m>V</m> are unaltered, therefore, since <m>V</m> originally satisfied Laplace's equation, it will still satisfy it.
+        </p>
+        <p>
+            On the inside <m>V</m> is constant and <m>\rho</m> zero.
+            These values of <m>V</m> and <m>\rho</m> also satisfy the characteristic equations.
+        </p>
+        <p>
+            At the surface itself, if <m>V_1</m> is the potential at any point on the outside and <m>V_2</m> that on the inside, then, if <m>l, m, n</m> are the direction-cosines of the normal to the surface reckoned outwards,
+            <md>
+                <!-- Original: (4) -->
+                <mrow xml:id="part1-ch5-eq-103-4" number="yes">l\frac{dV_1}{dx} + m\frac{dV_1}{dy} + n\frac{dV_1}{dz} = -R = -4\pi\sigma;</mrow>
+            </md>
+            and on the inside the derivatives of <m>V</m> vanish, so that the superficial characteristic
+            <md>
+                <!-- Original: (5) -->
+                <mrow xml:id="part1-ch5-eq-103-5" number="yes">l\left(\frac{dV_1}{dx} - \frac{dV_2}{dx}\right) + m\left(\frac{dV_1}{dy} - \frac{dV_2}{dy}\right) + n\left(\frac{dV_1}{dz} - \frac{dV_2}{dz}\right) + 4\pi\sigma = 0</mrow>
+            </md>
+            is satisfied at every point of the surface.
+        </p>
+        <p>
+            Hence the new distribution of potential, in which it has the old value on the outside of the surface and a constant value on the inside, is consistent with the new distribution of electricity, in which the electricity in the space within the surface is removed and a distribution of electricity on the surface is substituted for it.
+            Also, since the original value of <m>V_1</m> vanishes at infinity, the new value, which is the same outside the surface, also fulfils this condition, and therefore the new value of <m>V</m> is the sole and only value of <m>V</m> belonging to the new arrangement of electricity.
+        </p>
+    </section>
+
+    <!-- page 121 (PDF 159) -->
+    <!-- Original: Art. 104, under the subheading "On the Mechanical Action and Reaction of the Systems E1 and E2." -->
+    <section xml:id="part1-ch5-art-104">
+        <title>On the Mechanical Action and Reaction of the Systems <m>E_1</m> and <m>E_2</m></title>
+        <p>
+            If we now suppose the equipotential surface <m>V = C</m> to become rigid and capable of sustaining the action of forces, we may prove the following theorem<!-- Original: footnote *.  The page prints the footnote but no mark for it in the text (zoomed, PDF 159); it is hung here, on the introduction of the theorem it concerns. --><fn>See Sir W. Thomson <sq>On the Attractions of Conducting and Non-conducting Electrified Bodies,</sq> <pubtitle>Cambridge Mathematical Journal</pubtitle>, May 1843, and Reprint, Art. VII, § 147.</fn>.
+        </p>
+        <!-- Original: unnumbered theorem, printed in roman type without a heading, PDF 159 -->
+        <theorem xml:id="part1-ch5-theorem-104">
+            <statement>
+                <p>
+                    If on every element <m>dS</m> of an equipotential surface a force <m>\dfrac{1}{8\pi}R^2\,dS</m> be made to act in the direction of the normal reckoned outwards, where <m>R</m> is the <sq>electrical resultant force</sq> along the normal, then the total statical effect of these forces on the surface considered as a rigid shell will be the same as the total statical effect of the electrical action of the electrified system <m>E_1</m> outside the shell on the electrified system <m>E_2</m> inside the shell, the parts of the interior system <m>E_2</m> being supposed rigidly connected together.
+                </p>
+            </statement>
+        </theorem>
+        <p>
+            We have seen that the action of the electrified surface in the last theorem on any external point was equal to that of the internal system <m>E_2</m>, and, since action and reaction are equal and opposite, the action of any external electrified body on the electrified surface, considered as a rigid system, is equal to that on the internal system <m>E_2</m>.
+            Hence the statical action of the external system <m>E_1</m> on the electrified surface is equal in all respects to the action of <m>E_1</m> on the internal system <m>E_2</m>.
+        </p>
+        <p>
+            But at any point just outside the electrified surface the resultant force is <m>R</m> in a direction normal to the surface, and reckoned positive when it acts outwards.
+            The resultant inside the surface is zero, therefore, by Art. 79<!-- XREF: part1-ch2, Art. 79 -->, the resultant force acting on the element <m>dS</m> of the electrified surface is <m>\tfrac{1}{2}R\sigma\,dS</m>, where <m>\sigma</m> is the surface-density.
+        </p>
+        <p>
+            Substituting the value of <m>\sigma</m> in terms of <m>R</m> from equation <xref ref="part1-ch5-eq-103-2" text="custom">(2)</xref>, and denoting by <m>p\,dS</m> the resultant force on the electricity spread over the element <m>dS</m>, we find
+            <md>
+                <mrow>p\,dS = \frac{1}{8\pi}R^2\,dS.</mrow>
+            </md>
+        </p>
+        <p>
+            This force always acts along the normal and outwards, whether <m>R</m> be positive or negative, and may be considered as equal to a pressure <m>p = \dfrac{1}{8\pi}R^2</m> acting on the surface from within, or to a tension of the same numerical value acting from without.
+        </p>
+        <!-- page 122 (PDF 160) -->
+        <p>
+            Now <m>R</m> is the resultant due to the combined action of the external system <m>E_1</m> and the electrification of the surface <m>S</m>.
+            Hence the effect of the pressure <m>p</m> on each element of the inside of the surface considered as a rigid body is equivalent to this combined action.
+        </p>
+        <p>
+            But the actions of the different parts of the surface on each other form a system in equilibrium, therefore the effect of the pressure <m>p</m> on the rigid shell is equivalent in all respects to the electric attraction of <m>E_1</m> on the shell, and this, as we have before shewn, is equivalent to the electric attraction of <m>E_1</m> on <m>E_2</m> considered as a rigid system.
+        </p>
+        <p>
+            If we had supposed the pressure <m>p</m> to act on the outside of the shell, the resultant effect would have been equal and opposite, that is, it would have been statically equivalent to the action of the internal system <m>E_2</m> on the external system <m>E_1</m>.
+        </p>
+        <p>
+            Let us now take the case of two electrified systems <m>E_1</m> and <m>E_2</m>, such that two equipotential surfaces <m>V = C_1</m> and <m>V = C_2</m>, which we shall call <m>S_1</m> and <m>S_2</m> respectively, can be described so that <m>E_1</m> is exterior to <m>S_1</m>, and <m>S_1</m> surrounds <m>S_2</m>, and <m>E_2</m> lies within <m>S_2</m>.
+        </p>
+        <p>
+            Then if <m>R_1</m> and <m>R_2</m> represent the resultant force at any point of <m>S_1</m> and <m>S_2</m> respectively, and if we make
+            <md>
+                <mrow>p_1 = \frac{1}{8\pi}R_1^2 \quad\text{and}\quad p_2 = \frac{1}{8\pi}R_2^2,</mrow>
+            </md>
+            the mechanical action between <m>E_1</m> and <m>E_2</m> is equivalent to that between the shells <m>S_1</m> and <m>S_2</m>, supposing every point of <m>S_1</m> pressed inwards, that is, towards <m>S_2</m> with a pressure <m>p_1</m>, and every point of <m>S_2</m> pressed outwards, that is, towards <m>S_1</m> with a pressure <m>p_2</m>.
+        </p>
+    </section>
+
+    <!-- Original: Art. 105 -->
+    <section xml:id="part1-ch5-art-105">
+        <title/>
+        <p>
+            According to the theory of action at a distance the action between <m>E_1</m> and <m>E_2</m> is really made up of a system of forces acting in straight lines between the electricity in <m>E_1</m> and that in <m>E_2</m>, and the actual mechanical effect is in complete accordance with this theory.
+        </p>
+        <p>
+            There is, however, another point of view from which we may examine the action between <m>E_1</m> and <m>E_2</m>.
+            When we see one body acting on another at a distance, before we assume that the one acts directly on the other we generally inquire whether there is any material connexion between the two bodies, and if we find strings, or rods, or framework of any kind, capable of accounting for the observed action between the bodies, we prefer to explain the action by means of the intermediate connexions, rather than admit the notion of direct action at a distance.
+        </p>
+        <p>
+            Thus when two particles are connected by a straight or curved rod, the action between the particles is always along the line joining them, but we account for this action by means of a system of
+            <!-- page 123 (PDF 161) -->
+            internal forces in the substance of the rod.
+            The existence of these internal forces is deduced entirely from observation of the effect of external forces on the rod, and the internal forces themselves are generally assumed to be the resultants of forces which act between particles of the rod.
+            Thus the observed action between two distant particles is, in this instance, removed from the class of direct actions at a distance by referring it to the intervention of the rod; the action of the rod is explained by the existence of internal forces in its substance; and the internal forces are explained by means of forces assumed to act between the particles of which the rod is composed, that is, between bodies at distances which though small must be finite.
+        </p>
+        <p>
+            The observed action at a considerable distance is therefore explained by means of a great number of forces acting between bodies at very small distances, for which we are as little able to account as for the action at any distance however great.
+        </p>
+        <p>
+            Nevertheless, the consideration of the phenomenon, as explained in this way, leads us to investigate the properties of the rod, and to form a theory of elasticity which we should have overlooked if we had been satisfied with the explanation by action at a distance.
+        </p>
+    </section>
+
+    <!-- Original: Art. 106 -->
+    <section xml:id="part1-ch5-art-106">
+        <title/>
+        <p>
+            Let us now examine the consequence of assuming that the action between electrified bodies can be explained by the intermediate action of the medium between them, and let us ascertain what properties of the medium will account for the observed action.
+        </p>
+        <p>
+            We have first to determine the internal forces in the medium, and afterwards to account for them if possible.
+        </p>
+        <p>
+            In order to determine the internal forces in any case we proceed as follows:
+        </p>
+        <p>
+            Let the system <m>M</m> be in equilibrium under the action of the system of external forces <m>F</m>.
+            Divide <m>M</m> by an imaginary surface into two parts, <m>M_1</m> and <m>M_2</m>, and let the systems of external forces acting on these parts respectively be <m>F_1</m> and <m>F_2</m>.
+            Also let the internal forces acting on <m>M_1</m> in consequence of its connexion with <m>M_2</m> be called the system <m>I</m>.
+        </p>
+        <p>
+            Then, since <m>M_1</m> is in equilibrium under the action of <m>F_1</m> and <m>I</m>, it follows that <m>I</m> is statically equivalent to <m>F_1</m> reversed.
+        </p>
+        <p>
+            In the case of the electrical action between two electrified systems <m>E_1</m> and <m>E_2</m>, we described two closed equipotential surfaces entirely surrounding <m>E_2</m> and cutting it off from <m>E_1</m>, and we found that the application of a certain normal pressure at every point of the inner side of the inner surface, and on the outer side of the outer surface,
+            <!-- page 124 (PDF 162) -->
+            would, if these surfaces were each rigid, act on the outer surface with a resultant equal to that of the electrical forces on the outer system <m>E_1</m>, and on the inner surface with a resultant equal to that of the electrical forces on the inner system.
+        </p>
+        <p>
+            Let us now consider the space between the surfaces, and let us suppose that at every point of this space there is a tension in the direction of <m>R</m> and equal to <m>\dfrac{1}{8\pi}R^2</m> per unit of area.
+            This tension will act on the two surfaces in the same way as the pressures on the other side of the surfaces, and will therefore account for the action between <m>E_1</m> and <m>E_2</m>, so far as it depends on the internal force in the space between <m>S_1</m> and <m>S_2</m>.
+        </p>
+        <p>
+            Let us next investigate the equilibrium of a portion of the shell bounded by these surfaces and separated from the rest by a surface everywhere perpendicular to the equipotential surfaces.
+            We may suppose this surface generated by describing any closed curve on <m>S_1</m>, and drawing from every point of this curve lines of force till they meet <m>S_2</m>.
+        </p>
+        <p>
+            The figure we have to consider is therefore bounded by the two equipotential surfaces <m>S_1</m> and <m>S_2</m>, and by a surface through which there is no induction, which we may call <m>S_0</m>.
+        </p>
+        <p>
+            Let us first suppose that the area of the closed curve on <m>S_1</m> is very small, call it <m>dS_1</m>, and that <m>C_2 = C_1 + dV</m>.
+        </p>
+        <p>
+            The portion of space thus bounded may be regarded as an element of volume.
+            If <m>\nu</m> is the normal to the equipotential surface, and <m>dS</m> the element of that surface, then the volume of this element is ultimately <m>dS\,d\nu</m>.
+        </p>
+        <p>
+            The induction through <m>dS_1</m> is <m>R\,dS_1</m>, and since there is no induction through <m>S_0</m>, and no free electricity within the space considered, the induction through the opposite surface <m>dS_2</m> will be equal and opposite, considered with reference to the space within the closed surface.
+        </p>
+        <p>
+            There will therefore be a quantity of electricity
+            <md>
+                <mrow>e_1 = -\frac{1}{4\pi}R_1\,dS_1</mrow>
+            </md>
+            on the first equipotential surface, and a quantity
+            <md>
+                <mrow>e_2 = \frac{1}{4\pi}R_2\,dS_2</mrow>
+            </md>
+            on the second equipotential surface, with the condition
+            <md>
+                <!-- As printed: the second subscript is 1 (zoomed at 600 dpi under a reader's pencil "2"); the errata leaf (PDF 35) reads e_1 + e_2. -->
+                <mrow>e_1 + e_1 = 0.</mrow>
+            </md>
+        </p>
+        <!-- page 125 (PDF 163) -->
+        <p>
+            Let us next consider the resultant force due to the action of the electrified systems on these small electrified surfaces.
+        </p>
+        <p>
+            <!-- As printed: "within" and "without" in the next sentence are circled in pencil by a reader; the errata leaf (PDF 35) transposes them. -->
+            The potential within the surface <m>S_1</m> is constant and equal to <m>C_1</m>, and without the surface <m>S_2</m> it is constant and equal to <m>C_2</m>.
+            In the shell between these surfaces it is continuous from <m>C_1</m> to <m>C_2</m>.
+        </p>
+        <p>
+            Hence the resultant force is zero except within the shell.
+        </p>
+        <p>
+            The electrified surface of the shell itself will be acted on by forces which are the arithmetical means of the forces just within and just without the surface, that is, in this case, since the resultant force outside is zero, the force acting on the superficial electrification is one-half of the resultant force just within the surface.
+        </p>
+        <p>
+            Hence, if <m>X\,dS\,d\nu</m> be the total moving force resolved parallel to <m>x</m>, due to the electrical action on both the electrified surfaces of the element <m>dS\,d\nu</m>,
+            <md>
+                <mrow>X\,dS\,d\nu = -\tfrac{1}{2}\left(e_1\frac{dV_1}{dx} + e_2\frac{dV_2}{dx}\right),</mrow>
+            </md>
+            <!-- As printed: "derivatives of ν" (a small italic ν beneath a reader's pencil V, zoomed at 600 dpi); the errata leaf (PDF 35) reads V. -->
+            where the suffixes denote that the derivatives of <m>\nu</m> are to be taken at <m>dS_1</m> and <m>dS_2</m> respectively.
+        </p>
+        <p>
+            <!-- As printed: "direction-cosines of V" (struck through in pencil by a reader); the errata leaf (PDF 35) reads v, that is ν. -->
+            Let <m>l, m, n</m> be the direction-cosines of <m>V</m>, the normal to the equipotential surface, then making
+            <md>
+                <mrow>dx = l\,d\nu, \quad dy = m\,d\nu, \quad\text{and}\quad dz = n\,d\nu,</mrow>
+            </md>
+            <md>
+                <mrow>\left(\frac{dV}{dx}\right)_2 = \left(\frac{dV}{dx}\right)_1 + \left(l\frac{d^2V}{dx^2} + m\frac{d^2V}{dx\,dy} + n\frac{d^2V}{dx\,dz}\right)d\nu + \&amp;c.;</mrow>
+            </md>
+            and since <m>e_2 = -e_1</m>, we may write the value of <m>X</m>
+            <md>
+                <mrow>X\,dS\,d\nu = \tfrac{1}{2}e_1\frac{d}{dx}\left(l\frac{dV}{dx} + m\frac{dV}{dy} + n\frac{dV}{dz}\right)d\nu.</mrow>
+            </md>
+            But
+            <md>
+                <mrow>e_1 = -\frac{1}{4\pi}R\,dS \quad\text{and}\quad \left(l\frac{dV}{dx} + m\frac{dV}{dy} + n\frac{dV}{dz}\right) = -R;</mrow>
+            </md>
+            therefore
+            <md>
+                <mrow>X\,dS\,d\nu = \frac{1}{8\pi}R\frac{dR}{dx}\,dS\,d\nu;</mrow>
+            </md>
+            or, if we write
+            <md>
+                <mrow>p = \frac{1}{8\pi}R^2 = \frac{1}{8\pi}\left(\left.\overline{\frac{dV}{dx}}\right|^2 + \left.\overline{\frac{dV}{dy}}\right|^2 + \left.\overline{\frac{dV}{dz}}\right|^2\right),</mrow>
+            </md>
+            then
+            <md>
+                <mrow>X = \tfrac{1}{2}\frac{dp}{dx}, \qquad Y = \tfrac{1}{2}\frac{dp}{dy}, \qquad Z = \tfrac{1}{2}\frac{dp}{dz};</mrow>
+            </md>
+            or the force in any direction on the element arising from the action of the electrified system on the two electrified surfaces of the element is equal to half the rate of increase of <m>p</m> in that direction multiplied by the volume of the element.
+        </p>
+        <!-- page 126 (PDF 164) -->
+        <p>
+            This result is the same if we substitute for the forces acting on the electrified surfaces an imaginary force whose potential is <m>-\tfrac{1}{2}p</m>, acting on the whole volume of the element and soliciting it to move so as to increase <m>\tfrac{1}{2}p</m>.
+        </p>
+        <p>
+            If we now return to the case of a figure of finite size, bounded by the equipotential surfaces <m>S_1</m> and <m>S_2</m> and by the surface of no induction <m>S_0</m>, we may divide the whole space into elements by a series of equipotential surfaces and two series of surfaces of no induction.
+            The charges of electricity on those faces of the elements which are in contact will be equal and opposite, so that the total effect will be that due to the electrical forces acting on the charges on the surfaces <m>S_1</m> and <m>S_2</m>, and by what we have proved this will be the same as the action on the whole volume of the figure due to a system of forces whose potential is <m>-\tfrac{1}{2}p</m>.
+        </p>
+        <p>
+            But we have already shewn that these electrical forces are equivalent to a tension <m>p</m> applied at all points of the surfaces <m>S_1</m> and <m>S_2</m>.
+            Hence the effect of this tension is to pull the figure in the direction in which <m>p</m> increases.
+            The figure therefore cannot be in equilibrium unless some other forces act on it.
+        </p>
+        <p>
+            Now we know that if a hydrostatic pressure <m>p</m> is applied at every point of the surface of any closed figure, the effect is equal to that of a system of forces acting on the whole volume of the figure and having a potential <m>p</m>.
+            In this case the figure is pushed in the direction in which <m>p</m> diminishes.
+        </p>
+        <p>
+            We can now arrange matters so that the figure shall be in equilibrium.
+        </p>
+        <p>
+            At every point of the two equipotential surfaces <m>S_1</m> and <m>S_2</m>, let a <em>tension</em> <m>= p</m> be applied, and at every point of the surface of no induction <m>S_0</m> let a <em>pressure</em> <m>= p</m> be applied.
+            These forces will keep the figure in equilibrium.
+        </p>
+        <p>
+            For the tension <m>p</m> may be considered as a pressure <m>p</m> combined with a tension <m>2p</m>.
+            We have then a hydrostatic pressure <m>p</m> acting at every point of the surface, and a tension <m>2p</m> acting on <m>S_1</m> and <m>S_2</m> only.
+        </p>
+        <p>
+            The effect of the tension <m>2p</m> at every point of <m>S_1</m> and <m>S_2</m> is double of that which we have just calculated, that is, it is equal to that of forces whose potential is <m>-p</m> acting on the whole volume of the figure.
+            The effect of the pressure <m>p</m> acting on the whole surface is by hydrostatics equal and opposite to that of this system of forces, and will keep the figure in equilibrium.
+        </p>
+    </section>
+
+    <!-- Original: Art. 107 -->
+    <section xml:id="part1-ch5-art-107">
+        <title/>
+        <p>
+            We have now determined a system of internal forces in
+            <!-- page 127 (PDF 165) -->
+            the medium which is consistent with the phenomena so far as we have examined them.
+            We have found that in order to account for the electric attraction between distant bodies without admitting direct action, we must assume the existence of a <em>tension</em> <m>p</m> at every point of the medium in the direction of the resultant force <m>R</m> at that point.
+            In order to account for the equilibrium of the medium itself we must further suppose that in every direction perpendicular to <m>R</m> there is a <em>pressure</em> <m>p</m><!-- Original: footnote * --><fn>See Faraday, <pubtitle>Exp. Res.</pubtitle> (1224) and (1297).</fn>.
+        </p>
+        <p>
+            By establishing the necessity of assuming these internal forces in the theory of an electric medium, we have advanced a step in that theory which will not be lost though we should fail in accounting for these internal forces, or in explaining the mechanism by which they can be maintained in air, glass, and other dielectric media.
+        </p>
+        <p>
+            We have seen that the internal stresses in solid bodies can be ascertained with precision, though the theories which account for these stresses by means of molecular forces may still be doubtful.
+            In the same way we may estimate these internal electrical forces before we are able to account for them.
+        </p>
+        <p>
+            In order, however, that it may not appear as if we had no explanation of these internal forces, we shall shew that on the ordinary theory they must exist in a shell bounded by two equipotential surfaces, and that the attractions and repulsions of the electricity on the surfaces of the shell are sufficient to account for them.
+        </p>
+        <p>
+            Let the first surface <m>S_1</m> be electrified so that the surface-density is
+            <md>
+                <mrow>\sigma_1 = -\frac{1}{4\pi}R_1,</mrow>
+            </md>
+            and the second surface <m>S_2</m> so that the surface-density is
+            <md>
+                <mrow>\sigma_2 = \frac{1}{4\pi}R_2;</mrow>
+            </md>
+            then, if we suppose that the value of <m>V</m> is <m>C_1</m> at every point within <m>S_1</m>, and <m>C_2</m> at every point outside of <m>S_2</m>, the value of <m>V</m> between these surfaces remaining as before, the characteristic equation of <m>V</m> will be satisfied everywhere, and <m>V</m> is therefore the true value of the potential.
+        </p>
+        <p>
+            We have already shewn that the outer and inner surfaces of the shell will be pulled towards each other with a force the value of which referred to unit of surface is <m>p</m>, or in other words, there is a tension <m>p</m> in the substance of the shell in the direction of the lines of force.
+        </p>
+        <!-- page 128 (PDF 166) -->
+        <p>
+            If we now conceive the shell divided into two segments by a surface of no induction, the two parts will experience electrical forces the resultants of which will tend to separate the parts with a force equivalent to the resultant force due to a pressure <m>p</m> acting on every part of the surface of no induction which divides them.
+        </p>
+        <p>
+            This illustration is to be taken merely as an explanation of what is meant by the tension and pressure, not as a physical theory to account for them.
+        </p>
+    </section>
+
+    <!-- Original: Art. 108 -->
+    <section xml:id="part1-ch5-art-108">
+        <title/>
+        <p>
+            We have next to consider whether these internal forces are capable of accounting for the observed electrical forces in every case, as well as in the case where a closed equipotential surface can be drawn surrounding one of the electrified systems.
+        </p>
+        <p>
+            The statical theory of internal forces has been investigated by writers on the theory of elasticity.
+            At present we shall require only to investigate the effect of an oblique tension or pressure on an element of surface.
+        </p>
+        <p>
+            Let <m>p</m> be the value of a tension referred to unit of a surface to which it is normal, and let there be no tension or pressure in any direction normal to <m>p</m>.
+            Let the direction-cosines of <m>p</m> be <m>l, m, n</m>.
+            Let <m>dy\,dz</m> be an element of surface normal to the axis of <m>x</m>, and let the effect of the internal force be to urge the parts on the positive side of this element with a force whose components are
+            <md>
+                <mrow>p_{xx}\,dy\,dz &amp;\text{ in the direction of } x,</mrow>
+                <mrow>p_{xy}\,dy\,dz &amp;\quad .\quad .\quad .\quad .\quad .\quad .\quad .\quad y, \quad\text{and}</mrow>
+                <mrow>p_{xz}\,dy\,dz &amp;\quad .\quad .\quad .\quad .\quad .\quad .\quad .\quad z.</mrow>
+            </md>
+        </p>
+        <p>
+            From every point of the boundary of the element <m>dy\,dz</m> let lines be drawn parallel to the direction of the tension <m>p</m>, forming a prism whose axis is in the line of tension, and let this prism be cut by a plane normal to its axis.
+        </p>
+        <p>
+            <!-- As printed: "dy dx" three times in this paragraph (each struck through in pencil by a reader); the errata leaf (PDF 35) reads dz. -->
+            The area of this section will be <m>l\,dy\,dx</m>, and the whole tension upon it will be <m>p\,l\,dy\,dx</m>, and since there is no action on the sides of the prism, which are normal to <m>p</m>, the force on the base <m>dy\,dz</m> must be equivalent to the force <m>p\,l\,dy\,dx</m> acting in the direction <m>(l, m, n)</m>.
+            Hence the component in the direction of <m>x</m>,
+            <md>
+                <mrow>p_{xx}\,dy\,dz = pl^2\,dy\,dz; \quad\text{or}</mrow>
+            </md>
+            <md>
+                <mrow>p_{xx} &amp;= pl^2.</mrow>
+                <!-- Original: (1) -->
+                <mrow xml:id="part1-ch5-eq-108-1" number="yes">\text{Similarly}\qquad p_{xy} &amp;= plm,</mrow>
+                <mrow>p_{xz} &amp;= pln.</mrow>
+            </md>
+        </p>
+        <p>
+            If we now combine with this tension two tensions <m>p'</m> and <m>p''</m> in directions <m>(l', m', n')</m> and <m>(l'', m'', n'')</m> respectively, we shall have
+            <!-- page 129 (PDF 167) -->
+            <md>
+                <mrow>p_{xx} &amp;= pl^2 + p'l'^2 + p''l''^2,</mrow>
+                <!-- Original: (2) -->
+                <mrow xml:id="part1-ch5-eq-108-2" number="yes">p_{xy} &amp;= plm + p'l'm' + p''l''m'',</mrow>
+                <mrow>p_{xz} &amp;= pln + p'l'n' + p''l''n''.</mrow>
+            </md>
+        </p>
+        <p>
+            In the case of the electrical tension and pressure the pressures are numerically equal to the tension at every point, and are in directions at right angles to the tension and to each other.
+            Hence, putting
+            <md>
+                <!-- Original: (3) -->
+                <mrow xml:id="part1-ch5-eq-108-3" number="yes">p' = p'' = -p,</mrow>
+                <!-- Original: (4) -->
+                <mrow xml:id="part1-ch5-eq-108-4" number="yes">l^2 + l'^2 + l''^2 = 1, \quad lm + l'm' + l''m'' = 0, \quad ln + l'n' + l''n'' = 0,</mrow>
+            </md>
+            we find
+            <md>
+                <mrow>p_{xx} &amp;= (2l^2 - 1)p,</mrow>
+                <!-- Original: (5) -->
+                <mrow xml:id="part1-ch5-eq-108-5" number="yes">p_{xy} &amp;= 2lmp,</mrow>
+                <mrow>p_{xz} &amp;= 2lnp,</mrow>
+            </md>
+            for the action of the combined tension and pressures.
+        </p>
+        <p>
+            Also, since <m>p = \dfrac{1}{8\pi}R^2</m>, where <m>R</m> denotes the resultant force, and since <m>Rl = X</m>, <m>Rm = Y</m>, <m>Rn = Z</m>,
+            <md>
+                <mrow>p_{xx} &amp;= \frac{1}{8\pi}(X^2 - Y^2 - Z^2),</mrow>
+                <!-- Original: (6) -->
+                <mrow xml:id="part1-ch5-eq-108-6" number="yes">p_{xy} &amp;= \frac{1}{8\pi}2XY = p_{yx},</mrow>
+                <mrow>p_{xz} &amp;= \frac{1}{8\pi}2XZ = p_{zx};</mrow>
+            </md>
+            where <m>X, Y, Z</m> are the components of <m>R</m>, the resultant electromotive force.
+        </p>
+        <p>
+            The expressions for the component internal forces on surfaces normal to <m>y</m> and <m>z</m> may be written down from symmetry.
+        </p>
+        <paragraphs xml:id="part1-ch5-art-108-equilibrium">
+            <title>To determine the conditions of equilibrium of the element <m>dx\,dy\,dz</m></title>
+            <!-- Original: italic subheading inside Art. 108 (PDF 167), the article continuing after it. -->
+            <p>
+                This element is bounded by the six planes perpendicular to the axes of coordinates passing through the points <m>(x, y, z)</m> and <m>(x + dx, y + dy, z + dz)</m>.
+            </p>
+            <p>
+                The force in the direction of <m>x</m> which acts on the first face <m>dy\,dz</m> is <m>-p_{xx}\,dy\,dz</m>, tending to draw the element towards the negative side.
+                On the second face <m>dy\,dz</m>, for which <m>x</m> has the value <m>x + dx</m>, the tension <m>p_{xx}</m> has the value
+                <md>
+                    <mrow>p_{xx}\,dy\,dz + \left(\frac{d}{dx}p_{xx}\right)dx\,dy\,dz,</mrow>
+                </md>
+                and this tension tends to draw the element in the positive direction.
+            </p>
+            <p>
+                If we next consider the two faces <m>dz\,dx</m> with respect to the
+                <!-- page 130 (PDF 168) -->
+                tangential forces urging them in the direction of <m>x</m>, we find the force on the first face <m>-p_{yx}\,dz\,dx</m>, and that on the second
+                <md>
+                    <mrow>p_{yx}\,dz\,dx + \left(\frac{d}{dy}p_{yx}\right)dz\,dx\,dy.</mrow>
+                </md>
+            </p>
+            <p>
+                Similarly for the faces <m>dx\,dy</m>, we find that a force <m>-p_{zx}\,dx\,dy</m> acts on the first face, and
+                <md>
+                    <mrow>p_{zx}\,dx\,dy + \left(\frac{d}{dz}p_{zx}\right)dx\,dy\,dz</mrow>
+                </md>
+                on the second in the direction of <m>x</m>.
+            </p>
+            <p>
+                If <m>\xi\,dx\,dy\,dz</m> denotes the total effect of all these internal forces acting parallel to the axis of <m>x</m> on the six faces of the element, we find
+                <md>
+                    <mrow>\xi\,dx\,dy\,dz = \left(\frac{d}{dx}p_{xx} + \frac{d}{dy}p_{yx} + \frac{d}{dz}p_{zx}\right)dx\,dy\,dz;</mrow>
+                </md>
+                or, denoting by <m>\xi</m> the internal force, referred to unit of volume, and resolved parallel to the axis of <m>x</m>,
+                <md>
+                    <!-- Original: (7) -->
+                    <mrow xml:id="part1-ch5-eq-108-7" number="yes">\xi = \frac{d}{dx}p_{xx} + \frac{d}{dy}p_{yx} + \frac{d}{dz}p_{zx},</mrow>
+                </md>
+                with similar expressions for <m>\eta</m> and <m>\zeta</m>, the component forces in the other directions<!-- Original: footnote * --><fn>This investigation may be compared with that of the <sq>equation of continuity in hydrodynamics,</sq> and with others in which the effect on an element of volume is deduced from the values of certain quantities at its bounding surface.</fn>.
+            </p>
+            <p>
+                Differentiating the values of <m>p_{xx}</m>, <m>p_{yx}</m>, and <m>p_{zx}</m> given in equations <xref ref="part1-ch5-eq-108-6" text="custom">(6)</xref>, we find
+                <md>
+                    <!-- Original: (8) -->
+                    <mrow xml:id="part1-ch5-eq-108-8" number="yes">\xi = \frac{1}{4\pi}X\left(\frac{dX}{dx} + \frac{dY}{dy} + \frac{dZ}{dz}\right).</mrow>
+                </md>
+            </p>
+            <p>
+                But by Art. 77<!-- XREF: part1-ch2, Art. 77 -->
+                <md>
+                    <!-- Original: (9) -->
+                    <mrow xml:id="part1-ch5-eq-108-9" number="yes">\left(\frac{dX}{dx} + \frac{dY}{dy} + \frac{dZ}{dz}\right) = 4\pi\rho.</mrow>
+                </md>
+                Hence
+                <md>
+                    <mrow>\xi &amp;= \rho X.</mrow>
+                    <!-- Original: (10) -->
+                    <mrow xml:id="part1-ch5-eq-108-10" number="yes">\text{Similarly}\qquad \eta &amp;= \rho Y,</mrow>
+                    <mrow>\zeta &amp;= \rho Z.</mrow>
+                </md>
+            </p>
+            <p>
+                Thus, the resultant of the tensions and pressures which we have supposed to act upon the surface of the element is a force whose components are the same as those of the force, which, in the ordinary theory, is ascribed to the action of electrified bodies on the electricity within the element.
+            </p>
+            <p>
+                If, therefore, we admit that there is a medium in which there is maintained at every point a tension <m>p</m> in the direction of the
+                <!-- page 131 (PDF 169) -->
+                resultant electromotive force <m>R</m>, and such that <m>R^2 = 8\pi p</m>, combined with an equal pressure <m>p</m> in every direction at right angles to the resultant <m>R</m>, then the mechanical effect of these tensions and pressures on any portion of the medium, however bounded, will be identical with the mechanical effect of the electrical forces according to the ordinary theory of direct action at a distance.
+            </p>
+        </paragraphs>
+    </section>
+
+    <!-- Original: Art. 109 -->
+    <section xml:id="part1-ch5-art-109">
+        <title/>
+        <p>
+            This distribution of stress is precisely that to which Faraday was led in his investigation of induction through dielectrics.
+            He sums up in the following words<mdash/>
+        </p>
+        <!-- The quotation is printed as two ordinary paragraphs, each opening with a single quotation mark and the second closing with one; it is set here as a blockquote. -->
+        <blockquote>
+            <p>
+                (1297) The direct inductive force, which may be conceived to be exerted in lines between the two limiting and charged conducting surfaces, is accompanied by a lateral or transverse force equivalent to a dilatation or repulsion of these representative lines (1224.); or the attracting force which exists amongst the particles of the dielectric in the direction of the induction is accompanied by a repulsive or a diverging force in the transverse direction.
+            </p>
+            <p>
+                (1298) Induction appears to consist in a certain polarized state of the particles, into which they are thrown by the electrified body sustaining the action, the particles assuming positive and negative points or parts, which are symmetrically arranged with respect to each other and the inducting surfaces or particles.
+                The state must be a forced one, for it is originated and sustained only by force, and sinks to the normal or quiescent state when that force is removed.
+                It can be <em>continued</em> only in insulators by the same portion of electricity, because they only can retain this state of the particles.
+            </p>
+        </blockquote>
+        <p>
+            This is an exact account of the conclusions to which we have been conducted by our mathematical investigation.
+            At every point of the medium there is a state of stress such that there is tension along the lines of force and pressure in all directions at right angles to these lines, the numerical magnitude of the pressure being equal to that of the tension, and both varying as the square of the resultant force at the point.
+        </p>
+        <p>
+            The expression <sq>electric tension</sq> has been used in various senses by different writers.
+            I shall always use it to denote the tension along the lines of force, which, as we have seen, varies from point to point, and is always proportional to the square of the resultant force at the point.
+        </p>
+    </section>
+
+    <!-- Original: Art. 110 -->
+    <section xml:id="part1-ch5-art-110">
+        <title/>
+        <p>
+            The hypothesis that a state of stress of this kind exists in a fluid dielectric, such as air or turpentine, may at first sight
+            <!-- page 132 (PDF 170) -->
+            appear at variance with the established principle that at any point in a fluid the pressures in all directions are equal.
+            But in the deduction of this principle from a consideration of the mobility and equilibrium of the parts of the fluid it is taken for granted that no action such as that which we here suppose to take place along the lines of force exists in the fluid.
+            The state of stress which we have been studying is perfectly consistent with the mobility and equilibrium of the fluid, for we have seen that, if any portion of the fluid is devoid of electric charge, it experiences no resultant force from the stresses on its surface, however intense these may be.
+            It is only when a portion of the fluid becomes charged, that its equilibrium is disturbed by the stresses on its surface, and we know that in this case it actually tends to move.
+            Hence the supposed state of stress is not inconsistent with the equilibrium of a fluid dielectric.
+        </p>
+        <p>
+            The quantity <m>Q</m>, which was investigated in Thomson's theorem, Art. 98<!-- XREF: part1-ch4, Art. 98 -->, may be interpreted as the energy in the medium due to the distribution of stress.
+            It appears from that theorem that the distribution of stress which satisfies the ordinary conditions also makes <m>Q</m> an absolute minimum.
+            Now when the energy is a minimum for any configuration, that configuration is one of equilibrium, and the equilibrium is stable.
+            Hence the dielectric, when subjected to the inductive action of electrified bodies, will of itself take up a state of stress distributed in the way we have described.
+        </p>
+        <p>
+            It must be carefully borne in mind that we have made only one step in the theory of the action of the medium.
+            We have supposed it to be in a state of stress, but we have not in any way accounted for this stress, or explained how it is maintained.
+            This step, however, seems to me to be an important one, as it explains, by the action of the consecutive parts of the medium, phenomena which were formerly supposed to be explicable only by direct action at a distance.
+        </p>
+    </section>
+
+    <!-- Original: Art. 111 -->
+    <section xml:id="part1-ch5-art-111">
+        <title/>
+        <p>
+            I have not been able to make the next step, namely, to account by mechanical considerations for these stresses in the dielectric.
+            I therefore leave the theory at this point, merely stating what are the other parts of the phenomenon of induction in dielectrics.
+        </p>
+        <!-- The run-in heads "I. Electric Displacement." and "II. Superficial Electrification of the Particles of the Dielectric." are printed in roman type and kept as words of their paragraphs. -->
+        <p>
+            I. Electric Displacement.
+            When induction takes place in a dielectric a phenomenon takes place which is equivalent to a displacement of electricity in the direction of the induction.
+            For
+            <!-- page 133 (PDF 171) -->
+            instance, in a Leyden jar, of which the inner coating is charged positively and the outer coating negatively, the displacement in the substance of the glass is from within outwards.
+        </p>
+        <p>
+            Any increase of this displacement is equivalent, during the time of increase, to a current of positive electricity from within outwards, and any diminution of the displacement is equivalent to a current in the opposite direction.
+        </p>
+        <p>
+            The whole quantity of electricity displaced through any area of a surface fixed in the dielectric is measured by the quantity which we have already investigated (Art. 75<!-- XREF: part1-ch2, Art. 75 -->) as the surface-integral of induction through that area, multiplied by <m>\dfrac{1}{4\pi}K</m>, where <m>K</m> is the specific inductive capacity of the dielectric.
+        </p>
+        <p>
+            II. Superficial Electrification of the Particles of the Dielectric.
+            Conceive any portion of the dielectric, large or small, to be separated (in imagination) from the rest by a closed surface, then we must suppose that on every elementary portion of this surface there is an electrification measured by the total displacement of electricity through that element of surface <em>reckoned inwards</em>.
+        </p>
+        <p>
+            In the case of the Leyden jar of which the inner coating is charged positively, any portion of the glass will have its inner side charged positively and its outer side negatively.
+            If this portion be entirely in the interior of the glass, its superficial electrification will be neutralized by the opposite electrification of the parts in contact with it, but if it be in contact with a conducting body which is incapable of maintaining in itself the inductive state, the superficial electrification will not be neutralized, but will constitute that apparent electrification which is commonly called the Electrification of the Conductor.
+        </p>
+        <p>
+            The electrification therefore at the bounding surface of a conductor and the surrounding dielectric, which on the old theory was called the electrification of the conductor, must be called in the theory of induction the superficial electrification of the surrounding dielectric.
+        </p>
+        <p>
+            According to this theory, all electrification is the residual effect of the polarization of the dielectric.
+            This polarization exists throughout the interior of the substance, but it is there neutralized by the juxtaposition of oppositely electrified parts, so that it is only at the surface of the dielectric that the effects of the electrification become apparent.
+        </p>
+        <p>
+            The theory completely accounts for the theorem of Art. 77<!-- XREF: part1-ch2, Art. 77 -->, that
+            <!-- page 134 (PDF 172) -->
+            the total induction through a closed surface is equal to the total quantity of electricity within the surface multiplied by <m>4\pi</m>.
+            For what we have called the induction through the surface is simply the electric displacement multiplied by <m>4\pi</m>, and the total displacement outwards is necessarily equal to the total electrification within the surface.
+        </p>
+        <p>
+            The theory also accounts for the impossibility of communicating an absolute charge to matter.
+            For every particle of the dielectric is electrified with equal and opposite charges on its opposite sides, if it would not be more correct to say that these electrifications are only the manifestations of a single phenomenon, which we may call Electric Polarization.
+        </p>
+        <p>
+            A dielectric medium, when thus polarized, is the seat of electrical energy, and the energy in unit of volume of the medium is numerically equal to the electric tension on unit of area, both quantities being equal to half the product of the displacement and the resultant electromotive force, or
+            <md>
+                <mrow>p = \tfrac{1}{2}\mathfrak{D}\mathfrak{E} = \frac{1}{8\pi}K\mathfrak{E}^2 = \frac{2\pi}{K}\mathfrak{D}^2,</mrow>
+            </md>
+            where <m>p</m> is the electric tension, <m>\mathfrak{D}</m> the displacement, <m>\mathfrak{E}</m> the electromotive force, and <m>K</m> the specific inductive capacity.
+        </p>
+        <p>
+            If the medium is not a perfect insulator, the state of constraint, which we call electric polarization, is continually giving way.
+            The medium yields to the electromotive force, the electric stress is relaxed, and the potential energy of the state of constraint is converted into heat.
+            The rate at which this decay of the state of polarization takes place depends on the nature of the medium.
+            In some kinds of glass, days or years may elapse before the polarization sinks to half its original value.
+            In copper, this change may occupy less than the billionth of a second.
+        </p>
+        <p>
+            We have supposed the medium after being polarized to be simply left to itself.
+            In the phenomenon called the electric current the constant passage of electricity through the medium tends to restore the state of polarization as fast as the conductivity of the medium allows it to decay.
+            Thus the external agency which maintains the current is always doing work in restoring the polarization of the medium, which is continually becoming relaxed, and the potential energy of this polarization is continually becoming transformed into heat, so that the final result of the energy expended in maintaining the current is to raise the temperature of the conductor.
+        </p>
+    </section>
 </chapter>
