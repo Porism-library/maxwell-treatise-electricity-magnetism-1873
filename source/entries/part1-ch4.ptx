@@ -736,7 +736,7 @@
                 If the energy which is known to exist in an electrified system is due to actions which take place in all parts of the field, and not to direct action at a distance between the electrified bodies, then that part of the intrinsic energy of any part of the field upon which the mutual action of two electrified systems depends is <m>KRR'\cos\epsilon</m> per unit of volume.
             </p>
             <p>
-                The energy of an electrified system due to its action on itself is, by Art. 85<!-- XREF: part1-ch3, Art. 85 -->,
+                The energy of an electrified system due to its action on itself is, by <xref ref="part1-ch3-art-85" text="custom">Art. 85</xref>,
                 <md>
                     <mrow>\tfrac{1}{2}\Sigma(eV),</mrow>
                 </md>
@@ -808,7 +808,7 @@
                 <!-- Original: (6) -->
                 <mrow xml:id="part1-ch4-eq-101-6" number="yes">G_{pq} = G_{qp};</mrow>
             </md>
-            a result which we have already shewn to be necessary in Art. 88<!-- XREF: part1-ch3, Art. 88 -->, but which we now see to be deducible from the mathematical process by which Green's function may be calculated.
+            a result which we have already shewn to be necessary in <xref ref="part1-ch3-art-88" text="custom">Art. 88</xref>, but which we now see to be deducible from the mathematical process by which Green's function may be calculated.
         </p>
         <p>
             If we assume any distribution of electricity whatever, and place in the field a point charged with unit of electricity, and if the surface of potential zero completely separates the point from the assumed distribution, then if we take this surface for the surface <m>S</m>, and the point for <m>P</m>, Green's function, for any point on the same side of the surface as <m>P</m>, will be the potential of the assumed distribution on the other side of the surface.
@@ -914,7 +914,7 @@
                     <!-- Original: (9) -->
                     <mrow xml:id="part1-ch4-eq-102-9" number="yes">Q = \tfrac{1}{2}(V_1 E_1 + V_2 E_2 + \text{\&amp;c.});</mrow>
                 </md>
-                or, making use of the coefficients of capacity and induction as defined in Article 87<!-- XREF: part1-ch3, Art. 87 -->,
+                or, making use of the coefficients of capacity and induction as defined in <xref ref="part1-ch3-art-87" text="custom">Article 87</xref>,
                 <md>
                     <!-- Original: (10) -->
                     <mrow xml:id="part1-ch4-eq-102-10" number="yes">Q = \tfrac{1}{2}(V_1^2 q_{11} + V_2^2 q_{22} + \text{\&amp;c.}) + V_1 V_2 q_{12} + \text{\&amp;c.}</mrow>
@@ -946,7 +946,7 @@
         <paragraphs>
             <title>Superior Limit of the Coefficients of Potential</title>
             <p>
-                We may also determine a superior limit to the coefficients of potential defined in Article 86<!-- XREF: part1-ch3, Art. 86 --> by means of the minimum value of the quantity <m>Q</m> in Article <xref ref="part1-ch4-art-98" text="custom">98</xref>, expressed in terms of <m>a, b, c</m>.
+                We may also determine a superior limit to the coefficients of potential defined in <xref ref="part1-ch3-art-86" text="custom">Article 86</xref> by means of the minimum value of the quantity <m>Q</m> in Article <xref ref="part1-ch4-art-98" text="custom">98</xref>, expressed in terms of <m>a, b, c</m>.
             </p>
             <p>
                 By Thomson's theorem, if within a certain region bounded by the surfaces <m>S_0</m>, <m>S_1</m>, &amp;c. the quantities <m>a, b, c</m> are subject to the condition
@@ -1007,7 +1007,7 @@
             </p>
             <p>
                 This method of finding superior and inferior limits to the values of these coefficients was suggested by a memoir <sq>On the Theory of Resonance,</sq> by the Hon. J. W. Strutt, <pubtitle>Phil. Trans.</pubtitle>, 1871.
-                See Art. 308<!-- XREF: part2-ch8, Art. 308 -->.
+                See <xref ref="part2-ch8-art-308" text="custom">Art. 308</xref>.
             </p>
         </paragraphs>
     </section>

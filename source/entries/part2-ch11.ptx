@@ -252,7 +252,7 @@
         </p>
         <p>
             This method of combining resistance coils for the measurement of fractional resistances was introduced by Sir W. Thomson under the name of the method of multiple arcs.
-            See Art. 276<!-- XREF: part2-ch6, Art. 276 -->.
+            See <xref ref="part2-ch6-art-276" text="custom">Art. 276</xref>.
         </p>
     </section>
 
@@ -470,7 +470,7 @@
         </p>
         <p>
             If the current in <m>OA</m> is zero, the potential at <m>O</m> must be equal to that at <m>A</m>.
-            Now when we know the potentials at <m>B</m> and <m>C</m> we can determine those at <m>O</m> and <m>A</m> by the rule given at Art. 274<!-- XREF: part2-ch6, Art. 274 -->, provided there is no current in <m>OA</m>,
+            Now when we know the potentials at <m>B</m> and <m>C</m> we can determine those at <m>O</m> and <m>A</m> by the rule given at <xref ref="part2-ch6-art-274" text="custom">Art. 274</xref>, provided there is no current in <m>OA</m>,
             <md>
                 <mrow>O = \frac{B\gamma + C\beta}{\beta + \gamma}, \quad A = \frac{Bb + Cc}{b + c},</mrow>
             </md>

@@ -558,7 +558,7 @@
             Hence, in a given portion of the cable, the quantity of free electricity at the surface of the conducting wire is equal to the product of the potential into the capacity of the portion of the cable considered as a condenser.
         </p>
         <p>
-            If <m>a_1</m>, <m>a_2</m> are the outer and inner radii of the insulating sheath, and if <m>K</m> is its specific dielectric capacity, the capacity of unit of length of the cable is, by Art. 126<!-- XREF: part1-ch8, Art. 126 -->,
+            If <m>a_1</m>, <m>a_2</m> are the outer and inner radii of the insulating sheath, and if <m>K</m> is its specific dielectric capacity, the capacity of unit of length of the cable is, by <xref ref="part1-ch8-art-126" text="custom">Art. 126</xref>,
             <md>
                 <!-- Original: (1) -->
                 <mrow xml:id="part2-ch10-eq-332-1" number="yes">c = \frac{K}{2\log\frac{a_1}{a_2}}.</mrow>

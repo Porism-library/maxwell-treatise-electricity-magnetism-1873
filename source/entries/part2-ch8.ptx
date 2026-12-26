@@ -46,7 +46,7 @@
         </p>
         <!-- page 346 (PDF 386) -->
         <p>
-            If we were at liberty to assume that a solid body may be treated as a system of linear conductors, then, from the reciprocal property (Art. 281<!-- XREF: part2-ch6, Art. 281 -->) of any two conductors of a linear system, we might shew that the electromotive force along <m>z</m> required to produce a unit current parallel to <m>y</m> must be equal to the electromotive force along <m>y</m> required to produce a unit current parallel to <m>z</m>.
+            If we were at liberty to assume that a solid body may be treated as a system of linear conductors, then, from the reciprocal property (<xref ref="part2-ch6-art-281" text="custom">Art. 281</xref>) of any two conductors of a linear system, we might shew that the electromotive force along <m>z</m> required to produce a unit current parallel to <m>y</m> must be equal to the electromotive force along <m>y</m> required to produce a unit current parallel to <m>z</m>.
             This would shew that <m>P_1 = Q_1</m>, and similarly we should find <m>P_2 = Q_2</m>, and <m>P_3 = Q_3</m>.
             When these conditions are satisfied the system of coefficients is said to be Symmetrical.
             When they are not satisfied it is called a Skew system.

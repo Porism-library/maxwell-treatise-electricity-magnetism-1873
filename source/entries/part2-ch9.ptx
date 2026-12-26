@@ -540,9 +540,9 @@
             </md>
         </p>
         <p>
-            We must first determine <m>u</m>, <m>u'</m>, <m>v</m>, <m>v'</m>, <m>Z</m> and <m>Z'</m> in terms of <m>\overline{X}</m>, <m>\overline{Y}</m> and <m>\overline{w}</m> from the equations of resistance, Art. 297<!-- XREF: part2-ch8, Art. 297 -->, or those
+            We must first determine <m>u</m>, <m>u'</m>, <m>v</m>, <m>v'</m>, <m>Z</m> and <m>Z'</m> in terms of <m>\overline{X}</m>, <m>\overline{Y}</m> and <m>\overline{w}</m> from the equations of resistance, <xref ref="part2-ch8-art-297" text="custom">Art. 297</xref>, or those
             <!-- page 370 (PDF 410) -->
-            of conductivity, Art. 298<!-- XREF: part2-ch8, Art. 298 -->.
+            of conductivity, <xref ref="part2-ch8-art-298" text="custom">Art. 298</xref>.
             If we put <m>D</m> for the determinant of the coefficients of resistance, we find
             <md>
                 <mrow>u r_3 D \amp = R_2\overline{X} - Q_3\overline{Y} + \overline{w}q_2 D,</mrow>
@@ -570,7 +570,7 @@
     <section xml:id="part2-ch9-art-320">
         <title/>
         <p>
-            If neither of the two substances of which the strata are formed has the rotatory property of Art. 303<!-- XREF: part2-ch8, Art. 303 -->, the value of any <m>P</m> or <m>p</m> will be equal to that of its corresponding <m>Q</m> or <m>q</m>.
+            If neither of the two substances of which the strata are formed has the rotatory property of <xref ref="part2-ch8-art-303" text="custom">Art. 303</xref>, the value of any <m>P</m> or <m>p</m> will be equal to that of its corresponding <m>Q</m> or <m>q</m>.
             From this it follows that in the stratified conductor also
             <md>
                 <mrow>\overline{p}_1 = \overline{q}_1, \qquad \overline{p}_2 = \overline{q}_2, \qquad \overline{p}_3 = \overline{q}_3,</mrow>
@@ -678,7 +678,7 @@
         </p>
         <p>
             In these expressions, the additions to the values of <m>p_1</m>, &amp;c., due to the effect of the channel, are equal to the additions to the values of <m>q_1</m>, &amp;c.
-            Hence the values of <m>p_1</m> and <m>q_1</m> cannot be rendered unequal by the introduction of linear channels into every element of volume of the solid, and therefore the rotatory property of Art. 303<!-- XREF: part2-ch8, Art. 303 -->, if it does not exist previously in a solid, cannot be introduced by such means.
+            Hence the values of <m>p_1</m> and <m>q_1</m> cannot be rendered unequal by the introduction of linear channels into every element of volume of the solid, and therefore the rotatory property of <xref ref="part2-ch8-art-303" text="custom">Art. 303</xref>, if it does not exist previously in a solid, cannot be introduced by such means.
         </p>
     </section>
 
@@ -777,7 +777,7 @@
                 <mrow>v \amp = (C - R)X \amp \amp + (C + A + R + P)Y \amp \amp + (A - P)Z,</mrow>
                 <mrow>w \amp = (B - Q)X \amp \amp + (A - P)Y \amp \amp + (A + B + P + Q)Z;</mrow>
             </md>
-            whence we find by comparison with the equations of conduction, Art. 298<!-- XREF: part2-ch8, Art. 298 -->,
+            whence we find by comparison with the equations of conduction, <xref ref="part2-ch8-art-298" text="custom">Art. 298</xref>,
             <md>
                 <mrow>4A \amp = r_2 + r_3 - r_1 + 2p_1, \amp 4P \amp = r_2 + r_3 - r_1 - 2p_1,</mrow>
                 <mrow>4B \amp = r_3 + r_1 - r_2 + 2p_2, \amp 4Q \amp = r_3 + r_1 - r_2 - 2p_2,</mrow>

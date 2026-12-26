@@ -420,7 +420,7 @@
         </p>
         <!-- page 12 (PDF 50) -->
         <p>
-            The case in which the components of the flux are <em>linear</em> functions of those of the force is discussed in the chapter on the Equations of Conduction, Art. 296<!-- XREF: part2-ch7, Art. 296 -->.
+            The case in which the components of the flux are <em>linear</em> functions of those of the force is discussed in the chapter on the Equations of Conduction, <xref ref="part2-ch7-art-296" text="custom">Art. 296</xref>.
             There are in general nine coefficients which determine the relation between the force and the flux.
             In certain cases we have reason to believe that six of these coefficients form three pairs of equal quantities.
             In such cases the relation between the line of direction of the force and the normal plane of the flux is of the same kind as that between a diameter of an ellipsoid and its conjugate diametral plane.

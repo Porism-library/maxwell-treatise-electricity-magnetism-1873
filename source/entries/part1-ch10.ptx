@@ -131,7 +131,7 @@
             <md>
                 <mrow>ds_1\, ds_2\, ds_3 = \frac{D_1^2 D_2^2 D_3^2}{c^3}\, d\alpha\, d\beta\, d\gamma,</mrow>
             </md>
-            and if <m>\rho</m> is the volume-density within that element, we find by Art. 77<!-- XREF: part1-ch2, Art. 77 --> that the total surface-integral of the element, together with the quantity of electricity within it, multiplied by <m>4\pi</m> is zero, or, dividing by <m>d\alpha\, d\beta\, d\gamma</m>,
+            and if <m>\rho</m> is the volume-density within that element, we find by <xref ref="part1-ch2-art-77" text="custom">Art. 77</xref> that the total surface-integral of the element, together with the quantity of electricity within it, multiplied by <m>4\pi</m> is zero, or, dividing by <m>d\alpha\, d\beta\, d\gamma</m>,
             <!-- Original: (11) -->
             <md number="yes" xml:id="part1-ch10-eq-11">
                 \frac{d^2 V}{d\alpha^2} D_1^2 + \frac{d^2 V}{d\beta^2} D_2^2 + \frac{d^2 V}{d\gamma^2} D_3^2 + 4\pi\rho \frac{D_1^2 D_2^2 D_3^2}{c^2} = 0,

@@ -408,7 +408,7 @@
             The other body may then be placed at a known distance beneath the first, so that the attraction or repulsion of the bodies when electrified may increase or diminish the apparent weight of the first.
             The weight which must be added to or taken from the other arm, when expressed in dynamical measure, will measure the force between the bodies.
             This arrangement was used by Sir W. Snow Harris, and is that adopted in Sir W. Thomson's absolute electrometers.
-            See Art. 217<!-- XREF: part1-ch13, Art. 217 -->.
+            See <xref ref="part1-ch13-art-217" text="custom">Art. 217</xref>.
         </p>
         <!-- page 41 (PDF 79) -->
         <p>
@@ -416,7 +416,7 @@
             The torsional rigidity of the wire is found by observing the time of oscillation of the arm, the moment of inertia of the arm being otherwise known, and from the angle of torsion and the torsional rigidity the force of attraction or repulsion can be deduced.
             The torsion-balance was devised by Michell for the determination of the force of gravitation between small bodies, and was used by Cavendish for this purpose.
             Coulomb, working independently of these philosophers, reinvented it, and successfully applied it to discover the laws of electric and magnetic forces; and the torsion-balance has ever since been used in all researches where small forces have to be measured.
-            See Art. 215<!-- XREF: part1-ch13, Art. 215 -->.
+            See <xref ref="part1-ch13-art-215" text="custom">Art. 215</xref>.
         </p>
     </section>
 
@@ -538,7 +538,7 @@
             In the first place, the two electrified bodies must be of sensible dimensions relative to the distance between them, in order to be capable of carrying charges sufficient to produce measurable forces.
             The action of each body will then produce an effect on the distribution of electricity on the other, so that the charge cannot be considered as evenly distributed over the surface, or collected at the centre of gravity; but its effect must be calculated by an intricate investigation.
             This, however, has been done as regards two spheres by Poisson in an extremely able manner, and the investigation has been greatly simplified by Sir W. Thomson in his <em>Theory of Electrical Images</em>.
-            See Arts. 172<ndash/>174<!-- XREF: part1-ch11, Arts. 172-174 -->.
+            See <xref ref="part1-ch11-art-172" text="custom">Arts. 172</xref><ndash/><xref ref="part1-ch11-art-174" text="custom">174</xref>.
         </p>
         <p>
             Another difficulty arises from the action of the electricity induced on the sides of the case containing the instrument.
@@ -552,7 +552,7 @@
         </p>
         <p>
             The methods of insulating charged conductors, and of measuring electrical effects, have been greatly improved since the time of Coulomb, particularly by Sir W. Thomson; but the perfect accuracy of Coulomb's law of force is established, not by any direct experiments and measurements (which may be used as illustrations of the law), but by a mathematical consideration of the phenomenon described as <xref ref="part1-ch1-art-32" text="custom">Experiment VII</xref>, namely, that an electrified conductor <m>B</m>, if made to touch the inside of a hollow closed conductor <m>C</m> and then withdrawn without touching <m>C</m>, is perfectly discharged, in whatever manner the outside of <m>C</m> may be electrified.
-            By means of delicate electroscopes it is easy to shew that no electricity remains on <m>B</m> after the operation, and by the mathematical theory given at Art. 74<!-- XREF: part1-ch2, Art. 74 -->, this can only be the case if the force varies inversely as the square of the distance, for if the law had been of any different form <m>B</m> would have been electrified.
+            By means of delicate electroscopes it is easy to shew that no electricity remains on <m>B</m> after the operation, and by the mathematical theory given at <xref ref="part1-ch2-art-74" text="custom">Art. 74</xref>, this can only be the case if the force varies inversely as the square of the distance, for if the law had been of any different form <m>B</m> would have been electrified.
         </p>
     </section>
 
@@ -656,7 +656,7 @@
     <section xml:id="part1-ch1-art-48">
         <title>Electric Tension</title>
         <p>
-            Since the surface of a conductor is an equipotential surface, the resultant force is normal to the surface, and it will be shewn in Art. 78<!-- XREF: part1-ch2, Art. 78 --> that it is proportional to the superficial density of the electrification.
+            Since the surface of a conductor is an equipotential surface, the resultant force is normal to the surface, and it will be shewn in <xref ref="part1-ch2-art-78" text="custom">Art. 78</xref> that it is proportional to the superficial density of the electrification.
             Hence the electricity on any small area of the surface will be acted on by a force tending <em>from</em> the conductor and proportional to the product of the resultant force and the density, that is, proportional to the square of the resultant force.
         </p>
         <p>
@@ -715,7 +715,7 @@
             <p>
                 The resistance to the passage of electricity is exceedingly different in different substances, as may be seen from the tables at
                 <!-- page 49 (PDF 87) -->
-                Arts. 362, 366, and 369<!-- XREF: part2-ch12, Arts. 362, 366, and 369 -->, which will be explained in treating of Electric Currents.
+                <xref ref="part2-ch12-art-362" text="custom">Arts. 362</xref>, <xref ref="part2-ch12-art-366" text="custom">366</xref>, and <xref ref="part2-ch12-art-369" text="custom">369</xref>, which will be explained in treating of Electric Currents.
             </p>
             <p>
                 All the metals are good conductors, though the resistance of lead is 12 times that of copper or silver, that of iron 6 times, and that of mercury 60 times that of copper.
@@ -804,7 +804,7 @@
             Thermal phenomena of a kind at first sight analogous take place in the case of the conduction of heat when the opposite sides of a body are kept at different temperatures.
             In the case of heat we know that they depend on the heat taken in and given out by the body itself.
             Hence, in the case of the electrical phenomena, it has been supposed that electricity is absorbed and emitted by the parts of the body.
-            We shall see, however, in Art. 329<!-- XREF: part2-ch10, Art. 329 -->, that the phenomena can be explained without the hypothesis of absorption of electricity, by supposing the dielectric in some degree heterogeneous.
+            We shall see, however, in <xref ref="part2-ch10-art-329" text="custom">Art. 329</xref>, that the phenomena can be explained without the hypothesis of absorption of electricity, by supposing the dielectric in some degree heterogeneous.
         </p>
         <p>
             That the phenomenon called Electric Absorption is not an actual absorption of electricity by the substance may be shewn by charging the substance in any manner with electricity while it is surrounded by a closed metallic insulated vessel.
@@ -940,7 +940,7 @@
                 It is difficult to explain why a thin stratum of air should require a greater force to produce a disruptive discharge across it than a thicker stratum.
                 Is it possible that the air very near to the surface of dense bodies is condensed, so as to become a better insulator?
                 or does the potential of an electrified conductor differ from that of the air in contact with it by a quantity having a maximum value just before discharge, so that the observed difference of potential of the conductors is in every case greater than the difference of potentials on the two sides of the stratum of air by a constant quantity equivalent to the addition of about .005 of an inch to the thickness of the stratum?
-                See Art. 370<!-- XREF: part2-ch12, Art. 370 -->.
+                See <xref ref="part2-ch12-art-370" text="custom">Art. 370</xref>.
             </p>
             <p>
                 All these phenomena differ considerably in different gases, and in the same gas at different densities.
@@ -1112,7 +1112,7 @@
             Let <m>W</m> be a conducting wire joining <m>A</m> and <m>B</m>, and let us suppose that by the action of an electromotive force a quantity <m>Q</m> of positive electricity is transferred along the wire from <m>B</m> to <m>A</m>.
             The positive electrification of <m>A</m> and the negative electrification of <m>B</m> will produce a certain electromotive force acting from <m>A</m> towards <m>B</m> in the dielectric stratum, and this will produce an electric displacement from <m>A</m> towards <m>B</m> within the dielectric.
             The amount of this displacement, as measured by the quantity of electricity forced across an imaginary section of the dielectric dividing it into two strata, will be, according to our theory, exactly <m>Q</m>.
-            See Arts. 75, 76<!-- XREF: part1-ch2, Arts. 75, 76 -->, 111<!-- XREF: part1-ch5, Art. 111 -->.
+            See <xref ref="part1-ch2-art-75" text="custom">Arts. 75</xref>, <xref ref="part1-ch2-art-76" text="custom">76</xref>, <xref ref="part1-ch5-art-111" text="custom">111</xref>.
         </p>
         <p>
             It appears, therefore, that at the same time that a quantity <m>Q</m> of electricity is being transferred along the wire by the electromotive force from <m>B</m> towards <m>A</m>, so as to cross every section of the wire, the same quantity of electricity crosses every section of the dielectric from <m>A</m> towards <m>B</m> by reason of the electric displacement.
@@ -1141,7 +1141,7 @@
             Thus when the charged conductor is introduced into the closed space there is immediately a displacement of a quantity of electricity equal to the charge through the surface from within outwards, and the whole quantity within the surface remains the same.
         </p>
         <p>
-            The theory of electric polarization will be discussed at greater length in <xref ref="part1-ch5" text="custom">Chapter V</xref>, and a mechanical illustration of it will be given in Art. 334<!-- XREF: part2-ch10, Art. 334 -->, but its importance cannot be fully understood till we arrive at the study of electromagnetic phenomena.
+            The theory of electric polarization will be discussed at greater length in <xref ref="part1-ch5" text="custom">Chapter V</xref>, and a mechanical illustration of it will be given in <xref ref="part2-ch10-art-334" text="custom">Art. 334</xref>, but its importance cannot be fully understood till we arrive at the study of electromagnetic phenomena.
         </p>
     </section>
 

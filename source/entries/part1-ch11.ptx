@@ -144,7 +144,7 @@
         </figure>
         <p>
             We have shewn that this image will produce the same effect on the opposite side of the surface as the actual electrification of the surface does.
-            We shall next determine the surface-density of this electrification at any point <m>P</m> of the spherical surface, and for this purpose we shall make use of the theorem of Coulomb, Art. 80<!-- XREF: part1-ch2, Art. 80 -->, that if <m>R</m> is the resultant force at the surface of a conductor, and <m>\sigma</m> the superficial density,
+            We shall next determine the surface-density of this electrification at any point <m>P</m> of the spherical surface, and for this purpose we shall make use of the theorem of Coulomb, <xref ref="part1-ch2-art-80" text="custom">Art. 80</xref>, that if <m>R</m> is the resultant force at the surface of a conductor, and <m>\sigma</m> the superficial density,
             <md>
                 <mrow>R = 4\pi\sigma,</mrow>
             </md>
@@ -201,7 +201,7 @@
     <section xml:id="part1-ch11-art-158">
         <title/>
         <p>
-            From this it follows, by Coulomb<rsq/>s theorem, Art. 80<!-- XREF: part1-ch2, Art. 80 -->, that the surface-density at <m>P</m> is
+            From this it follows, by Coulomb<rsq/>s theorem, <xref ref="part1-ch2-art-80" text="custom">Art. 80</xref>, that the surface-density at <m>P</m> is
             <!-- Original: (6) -->
             <md>
                 <mrow xml:id="part1-ch11-eq-158-6" number="yes">\sigma = -e\frac{AD.Ad}{4\pi.CP}\,\frac{1}{AP^3}.</mrow>
@@ -305,7 +305,7 @@
             where <m>V</m> is the potential, and <m>E</m> the charge of the sphere.
         </p>
         <p>
-            The repulsion between the electrified point and the sphere is therefore, by Art. 92<!-- XREF: part1-ch3, Art. 92 -->,
+            The repulsion between the electrified point and the sphere is therefore, by <xref ref="part1-ch3-art-92" text="custom">Art. 92</xref>,
             <!-- Original: (11), on the second line -->
             <md>
                 <mrow>F \amp = ea\left(\frac{V}{f^2} - \frac{ef}{(f^2 - a^2)^2}\right)</mrow>
@@ -1297,7 +1297,7 @@
             and <m>p_{aa}</m>, <m>p_{ab}</m>, and <m>p_{bb}</m> are the coefficients of potential.
         </p>
         <p>
-            The total energy of the system is, by Art. 85<!-- XREF: part1-ch3, Art. 85 -->,
+            The total energy of the system is, by <xref ref="part1-ch3-art-85" text="custom">Art. 85</xref>,
             <md>
                 <mrow>Q \amp = \tfrac{1}{2}(E_aV_a + E_bV_b),</mrow>
                 <mrow>\amp = \tfrac{1}{2}({V_a}^2q_{aa} + 2V_aV_bq_{ab} + {V_b}^2q_{bb}),</mrow>
@@ -1306,7 +1306,7 @@
         </p>
         <!-- page 218 (PDF 258) -->
         <p>
-            The repulsion between the spheres is therefore, by Arts. 92, 93<!-- XREF: part1-ch3, Arts. 92, 93 -->,
+            The repulsion between the spheres is therefore, by <xref ref="part1-ch3-art-92" text="custom">Arts. 92</xref>, <xref ref="part1-ch3-art-93" text="custom">93</xref>,
             <md>
                 <mrow>F \amp = \tfrac{1}{2}\left\{{V_a}^2\frac{dq_{aa}}{dc} + 2V_aV_b\frac{dq_{ab}}{dc} + {V_b}^2\frac{dq_{bb}}{dc}\right\},</mrow>
                 <mrow>\amp = -\tfrac{1}{2}\left\{{E_a}^2\frac{dp_{aa}}{dc} + 2E_aE_b\frac{dp_{ab}}{dc} + {E_b}^2\frac{dp_{bb}}{dc}\right\},</mrow>
@@ -1468,7 +1468,7 @@
     <section xml:id="part1-ch11-art-177">
         <title>Distribution of Electricity on an Ellipsoid</title>
         <p>
-            It is shewn by a well-known method<!-- Original: footnote * --><fn>Thomson and Tait<rsq/>s <pubtitle>Natural Philosophy</pubtitle>, § 520, or Art. 150<!-- XREF: part1-ch10, Art. 150 --> of this book.</fn> that the attraction of a shell bounded by two similar and similarly situated and concentric ellipsoids is such that there is no resultant attraction on any point within the shell.
+            It is shewn by a well-known method<!-- Original: footnote * --><fn>Thomson and Tait<rsq/>s <pubtitle>Natural Philosophy</pubtitle>, § 520, or <xref ref="part1-ch10-art-150" text="custom">Art. 150</xref> of this book.</fn> that the attraction of a shell bounded by two similar and similarly situated and concentric ellipsoids is such that there is no resultant attraction on any point within the shell.
             If we suppose the thickness of the shell to diminish indefinitely while its density increases, we ultimately arrive at the conception of a surface-density varying as the perpendicular from the centre on the tangent plane, and since the resultant attraction of this superficial distribution on any point within the ellipsoid is zero, electricity, if so distributed on the surface, will be in equilibrium.
         </p>
         <p>
