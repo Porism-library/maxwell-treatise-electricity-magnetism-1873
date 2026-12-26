@@ -2,7 +2,343 @@
 <!-- Original: VIII. Simple cases of electrification -->
 <chapter xml:id="part1-ch8" xmlns:xi="http://www.w3.org/2001/XInclude">
     <title>Simple cases of electrification</title>
-    <p>
-        Not yet transcribed (printed pages 150-156).
-    </p>
+    <!-- page 150 (PDF 190) -->
+    <!-- Each numbered article ("124.]") is a section with the article's number in its Original comment, as in the book's other chapters.  The italic subheading printed before Arts. 124, 125 and 126 is that article's title; Art. 127 has none. -->
+
+    <!-- Original: Art. 124, under the subheading "Two Parallel Planes." -->
+    <section xml:id="part1-ch8-art-124">
+        <title>Two Parallel Planes</title>
+        <p>
+            We shall consider, in the first place, two parallel plane conducting surfaces of infinite extent, at a distance <m>c</m> from each other, maintained respectively at potentials <m>A</m> and <m>B</m>.
+        </p>
+        <p>
+            It is manifest that in this case the potential <m>V</m> will be a function of the distance <m>z</m> from the plane <m>A</m>, and will be the same for all points of any parallel plane between <m>A</m> and <m>B</m>, except near the boundaries of the electrified surfaces, which by the supposition are at an infinitely great distance from the point considered.
+        </p>
+        <p>
+            Hence, Laplace's equation becomes reduced to
+            <md>
+                <mrow>\frac{d^2V}{dz^2} = 0,</mrow>
+            </md>
+            the integral of which is
+            <md>
+                <mrow>V = C_1 + C_2 z;</mrow>
+            </md>
+            and since when <m>z = 0</m>, <m>V = A</m>, and when <m>z = c</m>, <m>V = B</m>,
+            <md>
+                <mrow>V = A + (B - A)\frac{z}{c}.</mrow>
+            </md>
+        </p>
+        <p>
+            For all points between the planes, the resultant electrical force is normal to the planes, and its magnitude is
+            <md>
+                <mrow>R = \frac{A - B}{c}.</mrow>
+            </md>
+        </p>
+        <p>
+            In the substance of the conductors themselves, <m>R = 0</m>.
+            Hence the distribution of electricity on the first plane has a surface-density <m>\sigma</m>, where
+            <md>
+                <mrow>4\pi\sigma = R = \frac{A - B}{c}.</mrow>
+            </md>
+        </p>
+        <p>
+            On the other surface, where the potential is <m>B</m>, the surface-density <m>\sigma'</m> will be equal and opposite to <m>\sigma</m>, and
+            <md>
+                <mrow>4\pi\sigma' = -R = \frac{B - A}{c}.</mrow>
+            </md>
+        </p>
+        <!-- page 151 (PDF 191) -->
+        <p>
+            Let us next consider a portion of the first surface whose area is <m>S</m>, taken so that no part of <m>S</m> is near the boundary of the surface.
+        </p>
+        <p>
+            The quantity of electricity on this surface is <m>E_1 = S\sigma</m>, and, by <xref ref="part1-ch2-art-79" text="custom">Art. 79</xref>, the force acting on every unit of electricity is <m>\tfrac{1}{2}R</m>, so that the whole force acting on the area <m>S</m>, and attracting it towards the other plane, is
+            <md>
+                <mrow>F = \tfrac{1}{2}RS\sigma = \frac{1}{8\pi}R^2 S = \frac{S}{8\pi}\,\frac{(B - A)^2}{c^2}.</mrow>
+            </md>
+        </p>
+        <p>
+            Here the attraction is expressed in terms of the area <m>S</m>, the difference of potentials of the two surfaces <m>(A - B)</m>, and the distance between them <m>c</m>.
+            The attraction, expressed in terms of the charge <m>E_1</m> on the area <m>S</m>, is
+            <md>
+                <mrow>F = \frac{2\pi}{S}E_1^2.</mrow>
+            </md>
+        </p>
+        <p>
+            The electrical energy due to the distribution of electricity on the area <m>S</m>, and that on an area <m>S'</m> on the surface <m>B</m> defined by projecting <m>S</m> on the surface <m>B</m> by a system of lines of force, which in this case are normals to the planes, is
+            <md>
+                <mrow>Q \amp = \tfrac{1}{2}(E_1 A + E_2 B),</mrow>
+                <mrow>\amp = \tfrac{1}{2}\left(\frac{S}{4\pi}\,\frac{(A - B)^2}{c}\right),</mrow>
+                <mrow>\amp = \frac{R^2}{8\pi}Sc,</mrow>
+                <mrow>\amp = \frac{2\pi}{S}E_1^2 c,</mrow>
+                <mrow>\amp = Fc.</mrow>
+            </md>
+        </p>
+        <p>
+            The first of these expressions is the general expression of electrical energy.
+        </p>
+        <p>
+            The second gives the energy in terms of the area, the distance, and the difference of potentials.
+        </p>
+        <p>
+            The third gives it in terms of the resultant force <m>R</m>, and the volume <m>Sc</m> included between the areas <m>S</m> and <m>S'</m>, and shews that the energy in unit of volume is <m>p</m> where <m>8\pi p = R^2</m>.
+        </p>
+        <p>
+            The attraction between the planes is <m>pS</m>, or in other words, there is an electrical tension (or negative pressure) equal to <m>p</m> on every unit of area.
+        </p>
+        <p>
+            The fourth expression gives the energy in terms of the charge.
+        </p>
+        <p>
+            The fifth shews that the electrical energy is equal to the work which would be done by the electric force if the two surfaces were to be brought together, moving parallel to themselves, with their electric charges constant.
+        </p>
+        <!-- page 152 (PDF 192) -->
+        <p>
+            To express the charge in terms of the difference of potentials, we have
+            <md>
+                <mrow>E_1 = \frac{1}{4\pi}\,\frac{S}{c}(B - A) = q(B - A).</mrow>
+            </md>
+        </p>
+        <p>
+            The coefficient <m>\dfrac{1}{4\pi}\,\dfrac{S}{c} = q</m> represents the charge due to a difference of potentials equal to unity.
+            This coefficient is called the Capacity of the surface <m>S</m>, due to its position relatively to the opposite surface.
+        </p>
+        <p>
+            Let us now suppose that the medium between the two surfaces is no longer air but some other dielectric substance whose specific inductive capacity is <m>K</m>, then the charge due to a given difference of potentials will be <m>K</m> times as great as when the dielectric is air, or
+            <md>
+                <mrow>E_1 = \frac{KS}{4\pi c}(B - A).</mrow>
+            </md>
+            The total energy will be
+            <md>
+                <mrow>Q \amp = \frac{KS}{8\pi c}(B - A)^2,</mrow>
+                <mrow>\amp = \frac{2\pi}{KS}E_1^2 c.</mrow>
+            </md>
+            The force between the surfaces will be
+            <md>
+                <mrow>F = pS \amp = \frac{KS}{8\pi}\,\frac{(B - A)^2}{c^2},</mrow>
+                <mrow>\amp = \frac{2\pi}{KS}E_1^2.</mrow>
+            </md>
+        </p>
+        <p>
+            Hence the force between two surfaces kept at given potentials varies directly as <m>K</m>, the specific capacity of the dielectric, but the force between two surfaces charged with given quantities of electricity varies inversely as <m>K</m>.
+        </p>
+    </section>
+
+    <!-- Original: Art. 125, under the subheading "Two Concentric Spherical Surfaces." -->
+    <section xml:id="part1-ch8-art-125">
+        <title>Two Concentric Spherical Surfaces</title>
+        <p>
+            Let two concentric spherical surfaces of radii <m>a</m> and <m>b</m>, of which <m>b</m> is the greater, be maintained at potentials <m>A</m> and <m>B</m> respectively, then it is manifest that the potential <m>V</m> is a function of <m>r</m> the distance from the centre.
+            In this case, Laplace's equation becomes
+            <md>
+                <mrow>\frac{d^2V}{dr^2} + \frac{2}{r}\,\frac{dV}{dr} = 0.</mrow>
+            </md>
+        </p>
+        <p>
+            The integral of this is
+            <md>
+                <mrow>V = C_1 + C_2 r^{-1};</mrow>
+            </md>
+            and the condition that <m>V = A</m> when <m>r = a</m>, and <m>V = B</m> when <m>r = b</m>, gives for the space between the spherical surfaces,
+            <!-- page 153 (PDF 193) -->
+            <md>
+                <mrow>V \amp = \frac{Aa - Bb}{a - b} + \frac{A - B}{a^{-1} - b^{-1}}r^{-1};</mrow>
+                <mrow>R \amp = -\frac{dV}{dr} = \frac{A - B}{a^{-1} - b^{-1}}r^{-2}.</mrow>
+            </md>
+        </p>
+        <p>
+            If <m>\sigma_1</m>, <m>\sigma_2</m> are the surface-densities on the opposed surfaces of a solid sphere of radius <m>a</m>, and a spherical hollow of radius <m>b</m>, then
+            <md>
+                <mrow>\sigma_1 = \frac{1}{4\pi a^2}\,\frac{A - B}{a^{-1} - b^{-1}}, \qquad \sigma_2 = \frac{1}{4\pi b^2}\,\frac{B - A}{a^{-1} - b^{-1}}.</mrow>
+            </md>
+        </p>
+        <p>
+            If <m>E_1</m> and <m>E_2</m> be the whole charges of electricity on these surfaces,
+            <md>
+                <mrow>E_1 = 4\pi a^2\sigma_1 = \frac{A - B}{a^{-1} - b^{-1}} = -E_2.</mrow>
+            </md>
+            The capacity of the enclosed sphere is therefore <m>\dfrac{ab}{b - a}</m>.
+        </p>
+        <p>
+            If the outer surface of the shell be also spherical and of radius <m>c</m>, then, if there are no other conductors in the neighbourhood, the charge on the outer surface is
+            <md>
+                <mrow>E_3 = Bc.</mrow>
+            </md>
+        </p>
+        <p>
+            Hence the whole charge on the inner sphere is
+            <md>
+                <mrow>E_1 = \frac{ab}{b - a}(A - B),</mrow>
+            </md>
+            and that of the outer
+            <md>
+                <mrow>E_2 + E_3 = \frac{ab}{b - a}(B - A) + Bc.</mrow>
+            </md>
+        </p>
+        <p>
+            If we put <m>b = \infty</m>, we have the case of a sphere in an infinite space.
+            The electric capacity of such a sphere is <m>a</m>, or it is numerically equal to its radius.
+        </p>
+        <p>
+            The electric tension on the inner sphere per unit of area is
+            <md>
+                <mrow>p = \frac{1}{8\pi}\,\frac{b^2}{a^2}\,\frac{(A - B)^2}{(b - a)^2}.</mrow>
+            </md>
+        </p>
+        <p>
+            The resultant of this tension over a hemisphere is <m>\pi a^2 p = F</m> normal to the base of the hemisphere, and if this is balanced by a surface tension exerted across the circular boundary of the hemisphere, the tension on unit of length being <m>T</m>, we have
+            <md>
+                <mrow>F = 2\pi aT.</mrow>
+            </md>
+            Hence
+            <md>
+                <mrow>F \amp = \frac{b^2}{8}\,\frac{(A - B)^2}{(b - a)^2} = \frac{E_1^2}{8a^2},</mrow>
+                <mrow>T \amp = \frac{b^2}{16\pi a}\,\frac{(A - B)^2}{(b - a)^2}.</mrow>
+            </md>
+        </p>
+        <!-- page 154 (PDF 194) -->
+        <p>
+            If a spherical soap bubble is electrified to a potential <m>A</m>, then, if its radius is <m>a</m>, the charge will be <m>Aa</m>, and the surface-density will be
+            <md>
+                <mrow>\sigma = \frac{1}{4\pi}\,\frac{A}{a}.</mrow>
+            </md>
+        </p>
+        <p>
+            The resultant electrical force just outside the surface will be <m>4\pi\sigma</m>, and inside the bubble it is zero, so that by <xref ref="part1-ch2-art-79" text="custom">Art. 79</xref> the electrical force on unit of area of the surface will be <m>2\pi\sigma^2</m>, acting outwards.
+            Hence the electrification will diminish the pressure of the air within the bubble by <m>2\pi\sigma^2</m>, or
+            <md>
+                <mrow>\frac{1}{8\pi}\,\frac{A^2}{a^2}.</mrow>
+            </md>
+        </p>
+        <p>
+            But it may be shewn that if <m>T</m> is the tension which the liquid film exerts across a line of unit length, then the pressure from within required to keep the bubble from collapsing is <m>2\dfrac{T}{a}</m>.
+            If the electrical force is just sufficient to keep the bubble in equilibrium when the air within and without is at the same pressure
+            <md>
+                <mrow>A^2 = 16\pi aT.</mrow>
+            </md>
+        </p>
+    </section>
+
+    <!-- Original: Art. 126, under the subheading "Two Infinite Coaxal Cylindric Surfaces." -->
+    <section xml:id="part1-ch8-art-126">
+        <title>Two Infinite Coaxal Cylindric Surfaces</title>
+        <p>
+            Let the radius of the outer surface of a conducting cylinder be <m>a</m>, and let the radius of the inner surface of a hollow cylinder, having the same axis with the first, be <m>b</m>.
+            Let their potentials be <m>A</m> and <m>B</m> respectively.
+            Then, since the potential <m>V</m> is in this case a function of <m>r</m>, the distance from the axis, Laplace's equation becomes
+            <md>
+                <mrow>\frac{d^2V}{dr^2} + \frac{1}{r}\,\frac{dV}{dr} = 0,</mrow>
+            </md>
+            whence
+            <md>
+                <mrow>V = C_1 + C_2\log r.</mrow>
+            </md>
+        </p>
+        <p>
+            Since <m>V = A</m> when <m>r = a</m>, and <m>V = B</m> when <m>r = b</m>,
+            <md>
+                <mrow>V = \frac{A\log\dfrac{b}{r} + B\log\dfrac{r}{a}}{\log\dfrac{b}{a}}.</mrow>
+            </md>
+        </p>
+        <p>
+            If <m>\sigma_1</m>, <m>\sigma_2</m> are the surface-densities on the inner and outer surfaces,
+            <md>
+                <mrow>4\pi\sigma_1 = \frac{A - B}{a\log\dfrac{b}{a}}, \qquad 4\pi\sigma_2 = \frac{B - A}{b\log\dfrac{b}{a}}.</mrow>
+            </md>
+        </p>
+        <!-- page 155 (PDF 195) -->
+        <p>
+            If <m>E_1</m> and <m>E_2</m> are the charges on a portion of the two cylinders of length <m>l</m>, measured along the axis,
+            <md>
+                <mrow>E_1 = 2\pi al\sigma_1 = \tfrac{1}{2}\frac{A - B}{\log\dfrac{b}{a}}\,l = -E_2.</mrow>
+            </md>
+        </p>
+        <p>
+            The capacity of a length <m>l</m> of the interior cylinder is therefore
+            <md>
+                <mrow>\tfrac{1}{2}\frac{l}{\log\dfrac{b}{a}}.</mrow>
+            </md>
+        </p>
+        <p>
+            If the space between the cylinders is occupied by a dielectric of specific capacity <m>K</m> instead of air, then the capacity of the inner cylinder is
+            <md>
+                <mrow>\tfrac{1}{2}\frac{lK}{\log\dfrac{b}{a}}.</mrow>
+            </md>
+        </p>
+        <p>
+            The energy of the electrical distribution on the part of the infinite cylinder which we have considered is
+            <md>
+                <mrow>\tfrac{1}{4}\frac{lK(A - B)^2}{\log\dfrac{b}{a}}.</mrow>
+            </md>
+        </p>
+    </section>
+
+    <!-- Original: Art. 127 (no subheading) -->
+    <section xml:id="part1-ch8-art-127">
+        <title/>
+        <!-- Original: Fig. 5 (printed label "Fig. 5." under the drawing, no caption; set at the foot of Art. 126, just before Art. 127, which cites it) -->
+        <figure xml:id="part1-ch8-fig-5">
+            <caption/>
+            <image source="part1-ch8-figure-1" width="70%">
+                <description><p>Two hollow cylinders on a common horizontal axis, drawn in section as pairs of horizontal lines: B on the left and A on the right, separated by a short gap in the middle. Inside them lies a third cylinder C, drawn as a long rectangle straddling the gap and reaching well into both B and A, with a short line continuing its axis out of each end.</p></description>
+            </image>
+        </figure>
+        <p>
+            Let there be two hollow cylindric conductors <m>A</m> and <m>B</m>, <xref ref="part1-ch8-fig-5" text="custom">Fig. 5</xref>, of indefinite length, having the axis of <m>x</m> for their common axis, one on the positive and the other on the negative side of the origin, and separated by a short interval near the origin of coordinates.
+        </p>
+        <p>
+            Let a hollow cylinder <m>C</m> of length <m>2l</m> be placed with its middle point at a distance <m>x</m> on the positive side of the origin, so as to extend into both the hollow cylinders.
+        </p>
+        <p>
+            Let the potential of the positive hollow cylinder be <m>A</m>, that of the negative one <m>B</m>, and that of the internal one <m>C</m>, and let us put <m>\alpha</m> for the capacity per unit of length of <m>C</m> with respect to <m>A</m>, and <m>\beta</m> for the same quantity with respect to <m>B</m>.
+        </p>
+        <p>
+            The capacities of the parts of the cylinders near the origin and near the ends of the inner cylinder will not be affected by the value of <m>x</m> provided a considerable length of the inner cylinder enters each of the hollow cylinders.
+            Near the ends of the hollow
+            <!-- page 156 (PDF 196) -->
+            cylinders, and near the ends of the inner cylinder, there will be distributions of electricity which we are not yet able to calculate, but the distribution near the origin will not be altered by the motion of the inner cylinder provided neither of its ends comes near the origin, and the distributions at the ends of the inner cylinder will move with it, so that the only effect of the motion will be to increase or diminish the length of those parts of the inner cylinder where the distribution is similar to that on an infinite cylinder.
+        </p>
+        <p>
+            Hence the whole energy of the system will be, so far as it depends on <m>x</m>,
+            <md>
+                <mrow>Q = \tfrac{1}{2}\alpha(l + x)(C - A)^2 + \tfrac{1}{2}\beta(l - x)(C - B)^2 + \text{quantities}</mrow>
+                <mrow>\text{independent of } x;</mrow>
+            </md>
+            and the resultant force parallel to the axis of the cylinders will be
+            <md>
+                <mrow>X = \frac{dQ}{dx} = \tfrac{1}{2}\alpha(C - A)^2 - \tfrac{1}{2}\beta(C - B)^2.</mrow>
+            </md>
+        </p>
+        <p>
+            If the cylinders <m>A</m> and <m>B</m> are of equal section, <m>\alpha = \beta</m>, and
+            <md>
+                <mrow>X = \alpha(B - A)\left(C - \tfrac{1}{2}(A + B)\right).</mrow>
+            </md>
+        </p>
+        <p>
+            It appears, therefore, that there is a constant force acting on the inner cylinder tending to draw it into that one of the outer cylinders from which its potential differs most.
+        </p>
+        <p>
+            If <m>C</m> be numerically large and <m>A + B</m> comparatively small, then the force is approximately
+            <md>
+                <mrow>X = \alpha(B - A)C;</mrow>
+            </md>
+            so that the difference of the potentials of the two cylinders can be measured if we can measure <m>X</m>, and the delicacy of the measurement will be increased by raising <m>C</m>, the potential of the inner cylinder.
+        </p>
+        <p>
+            This principle in a modified form is adopted in Thomson's Quadrant Electrometer, <xref ref="part1-ch13-art-219" text="custom">Art. 219</xref>.
+        </p>
+        <p>
+            The same arrangement of three cylinders may be used as a measure of capacity by connecting <m>B</m> and <m>C</m>.
+            If the potential of <m>A</m> is zero, and that of <m>B</m> and <m>C</m> is <m>V</m>, then the quantity of electricity on <m>A</m> will be
+            <md>
+                <mrow>E_3 = \left(q_{13} + \alpha(l + x)\right)V;</mrow>
+            </md>
+            so that by moving <m>C</m> to the right till <m>x</m> becomes <m>x + \xi</m> the capacity of the cylinder <m>C</m> becomes increased by the definite quantity <m>\alpha\xi</m>, where
+            <md>
+                <mrow>\alpha = \frac{1}{2\log\dfrac{b}{a}},</mrow>
+            </md>
+            <m>a</m> and <m>b</m> being the radii of the opposed cylindric surfaces.
+        </p>
+    </section>
 </chapter>
