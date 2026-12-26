@@ -2,7 +2,1638 @@
 <!-- Original: XI. Theory of electric images and electric inversion -->
 <chapter xml:id="part1-ch11" xmlns:xi="http://www.w3.org/2001/XInclude">
     <title>Theory of electric images and electric inversion</title>
-    <p>
-        Not yet transcribed (printed pages 191-225).
-    </p>
+    <!-- page 191 (PDF 231) -->
+    <!-- The chapter heading is printed "CHAPTER XI." and "THEORY OF ELECTRIC IMAGES AND ELECTRIC INVERSION." -->
+    <!-- Each numbered article ("155.]") is a section with the article's number in its Original comment, as in the book's other entries.  An italic subheading printed just before an article is that article's title; a subheading printed inside an article is a titled paragraphs. -->
+    <!-- Equation numbers restart within the chapter; each numbered display has number="yes" and its printed number in an Original comment; its xml:id names the article it is printed in and its printed number. -->
+
+    <!-- Original: Art. 155 -->
+    <section xml:id="part1-ch11-art-155">
+        <title/>
+        <p>
+            We have already shewn that when a conducting sphere is under the influence of a known distribution of electricity, the distribution of electricity on the surface of the sphere can be determined by the method of spherical harmonics.
+        </p>
+        <p>
+            For this purpose we require to expand the potential of the influencing system in a series of solid harmonics of positive degree, having the centre of the sphere as origin, and we then find a corresponding series of solid harmonics of negative degree, which express the potential due to the electrification of the sphere.
+        </p>
+        <p>
+            By the use of this very powerful method of analysis, Poisson determined the electrification of a sphere under the influence of a given electrical system, and he also solved the more difficult problem to determine the distribution of electricity on two conducting spheres in presence of each other.
+            These investigations have been pursued at great length by Plana and others, who have confirmed the accuracy of Poisson.
+        </p>
+        <p>
+            In applying this method to the most elementary case of a sphere under the influence of a single electrified point, we require to expand the potential due to the electrified point in a series of solid harmonics, and to determine a second series of solid harmonics which express the potential, due to the electrification of the sphere, in the space outside.
+        </p>
+        <p>
+            It does not appear that any of these mathematicians observed that this second series expresses the potential due to an imaginary electrified point, which has no physical existence as an electrified point, but which may be called an electrical image, because the action of the surface on external points is the same as that which would be produced by the imaginary electrified point if the spherical surface were removed.
+        </p>
+        <!-- page 192 (PDF 232) -->
+        <p>
+            This discovery seems to have been reserved for Sir W. Thomson, who has developed it into a method of great power for the solution of electrical problems, and at the same time capable of being presented in an elementary geometrical form.
+        </p>
+        <p>
+            His original investigations, which are contained in the <pubtitle>Cambridge and Dublin Mathematical Journal</pubtitle>, 1848, are expressed in terms of the ordinary theory of attraction at a distance, and make no use of the method of potentials and of the general theorems of <xref ref="part1-ch4" text="custom">Chapter IV</xref>, though they were probably discovered by these methods.
+            Instead, however, of following the method of the author, I shall make free use of the idea of the potential and of equipotential surfaces, whenever the investigation can be rendered more intelligible by such means.
+        </p>
+    </section>
+
+    <!-- Original: Art. 156, under the subheading "Theory of Electric Images." -->
+    <section xml:id="part1-ch11-art-156">
+        <title>Theory of Electric Images</title>
+        <p>
+            Let <m>A</m> and <m>B</m>, <xref ref="part1-ch11-fig-7a" text="custom">Figure 7</xref>, represent two points in a uniform dielectric medium of infinite extent.
+            Let the charges of <m>A</m> and <m>B</m> be <m>e_1</m> and <m>e_2</m> respectively.
+            Let <m>P</m> be any point in space whose distances from <m>A</m> and <m>B</m> are <m>r_1</m> and <m>r_2</m> respectively.
+            Then the value of the potential at <m>P</m> will be
+            <!-- Original: (1) -->
+            <md>
+                <mrow xml:id="part1-ch11-eq-156-1" number="yes">V = \frac{e_1}{r_1} + \frac{e_2}{r_2}.</mrow>
+            </md>
+        </p>
+        <!-- Original: Fig. 7 (the first of two figures printed "Fig. 7."; set beside the text, no caption) -->
+        <figure xml:id="part1-ch11-fig-7a">
+            <caption/>
+            <image source="part1-ch11-figure-1" width="50%">
+                <description><p>A circle with centre C and diameter through d and D. A point A lies outside the circle to the left on the line of the diameter, at distance f from the centre; B lies inside the circle between d and C. Lines join A and B to a point P on the circle, marked r sub 1 and r sub 2, and the radius CP is marked a (drawn like alpha). The charges e sub 1 and e sub 2 are marked at A and B.</p></description>
+            </image>
+        </figure>
+        <p>
+            The equipotential surfaces due to this distribution of electricity are represented in Fig. I<!-- XREF: plates, Fig. I --> (at the end of this volume) when <m>e_1</m> and <m>e_2</m> are of the same sign, and in Fig. II<!-- XREF: plates, Fig. II --> when they are of opposite signs.
+            We have now to consider that surface for which <m>V = 0</m>, which is the only spherical surface in the system.
+            When <m>e_1</m> and <m>e_2</m> are of the same sign, this surface is entirely at an infinite distance, but when they are of opposite signs there is a plane or spherical surface at a finite distance for which the potential is zero.
+        </p>
+        <p>
+            The equation of this surface is
+            <!-- Original: (2) -->
+            <md>
+                <mrow xml:id="part1-ch11-eq-156-2" number="yes">\frac{e_1}{r_1} + \frac{e_2}{r_2} = 0.</mrow>
+            </md>
+            Its centre is at a point <m>C</m> in <m>AB</m> produced, such that
+            <md>
+                <mrow>AC : BC :: {e_1}^2 : {e_2}^2,</mrow>
+            </md>
+            and the radius of the sphere is
+            <md>
+                <mrow>AB \frac{e_1 e_2}{{e_1}^2 - {e_2}^2}.</mrow>
+            </md>
+        </p>
+        <p>
+            The two points <m>A</m> and <m>B</m> are inverse points with respect to this
+            <!-- page 193 (PDF 233) -->
+            sphere, that is to say, they lie in the same radius, and the radius is a mean proportional between their distances from the centre.
+        </p>
+        <p>
+            Since this spherical surface is at potential zero, if we suppose it constructed of thin metal and connected with the earth, there will be no alteration of the potential at any point either outside or inside, but the electrical action everywhere will remain that due to the two electrified points <m>A</m> and <m>B</m>.
+        </p>
+        <p>
+            If we now keep the metallic shell in connexion with the earth and remove the point <m>B</m>, the potential within the sphere will become everywhere zero, but outside it will remain the same as before.
+            For the surface of the sphere still remains at the same potential, and no change has been made in the exterior electrification.
+        </p>
+        <p>
+            Hence, if an electrified point <m>A</m> be placed outside a spherical conductor which is at potential zero, the electrical action at all points outside the sphere will be that due to the point <m>A</m> together with another point <m>B</m> within the sphere, which we may call the electrical image of <m>A</m>.
+        </p>
+        <p>
+            In the same way we may shew that if <m>B</m> is a point placed inside the spherical shell, the electrical action within the sphere is that due to <m>B</m>, together with its image <m>A</m>.
+        </p>
+    </section>
+
+    <!-- Original: Art. 157 -->
+    <section xml:id="part1-ch11-art-157">
+        <title/>
+        <!-- Original: run-in italic head "Definition of an Electrical Image." -->
+        <definition xml:id="part1-ch11-def-electrical-image">
+            <title>Electrical Image</title>
+            <statement>
+                <p>
+                    An electrical image is an electrified point or system of points on one side of a surface which would produce on the other side of that surface the same electrical action which the actual electrification of that surface really does produce.
+                </p>
+            </statement>
+        </definition>
+        <p>
+            In Optics a point or system of points on one side of a mirror or lens which if it existed would emit the system of rays which actually exists on the other side of the mirror or lens, is called a <em>virtual</em> image.
+        </p>
+        <p>
+            Electrical images correspond to virtual images in optics in being related to the space on the other side of the surface.
+            They do not correspond to them in actual position, or in the merely approximate character of optical foci.
+        </p>
+        <p>
+            There are no <em>real</em> electrical images, that is, imaginary electrified points which would produce, in the region on the same side of the electrified surface, an effect equivalent to that of the electrified surface.
+        </p>
+        <p>
+            For if the potential in any region of space is equal to that due to a certain electrification in the same region it must be actually produced by that electrification.
+            In fact, the electrification at any point may be found from the potential near that point by the application of Poisson<rsq/>s equation.
+        </p>
+        <!-- page 194 (PDF 234) -->
+        <p>
+            Let <m>a</m> be the radius of the sphere.
+        </p>
+        <p>
+            Let <m>f</m> be the distance of the electrified point <m>A</m> from the centre <m>C</m>.
+        </p>
+        <p>
+            Let <m>e</m> be the charge of this point.
+        </p>
+        <p>
+            Then the image of the point is at <m>B</m>, on the same radius of the sphere at a distance <m>\dfrac{a^2}{f}</m>, and the charge of the image is <m>-e\dfrac{a}{f}</m>.
+        </p>
+        <!-- Original: Fig. 7 (printed "Fig. 7." a second time; the same drawing as the first, set beside the text, no caption) -->
+        <figure xml:id="part1-ch11-fig-7b">
+            <caption/>
+            <image source="part1-ch11-figure-2" width="50%">
+                <description><p>The same drawing as the figure of Art. 156: a circle with centre C and diameter dD; a point A outside it on the line of the diameter at distance f from C, its image B inside; lines r sub 1 from A and r sub 2 from B meet at a point P on the circle, and the radius CP is marked a (drawn like alpha). Charges e sub 1 at A and e sub 2 at B.</p></description>
+            </image>
+        </figure>
+        <p>
+            We have shewn that this image will produce the same effect on the opposite side of the surface as the actual electrification of the surface does.
+            We shall next determine the surface-density of this electrification at any point <m>P</m> of the spherical surface, and for this purpose we shall make use of the theorem of Coulomb, Art. 80<!-- XREF: part1-ch2, Art. 80 -->, that if <m>R</m> is the resultant force at the surface of a conductor, and <m>\sigma</m> the superficial density,
+            <md>
+                <mrow>R = 4\pi\sigma,</mrow>
+            </md>
+            <m>R</m> being measured away from the surface.
+        </p>
+        <p>
+            We may consider <m>R</m> as the resultant of two forces, a repulsion <m>\dfrac{e}{AP^2}</m> acting along <m>AP</m>, and an attraction <m>e\dfrac{a}{f}\,\dfrac{1}{PB^2}</m> acting along <m>PB</m>.
+        </p>
+        <p>
+            Resolving these forces in the directions of <m>AC</m> and <m>CP</m>, we find that the components of the repulsion are
+            <md>
+                <mrow>\frac{ef}{AP^3} \text{ along } AC, \text{ and } \frac{ea}{AP^3} \text{ along } CP.</mrow>
+            </md>
+        </p>
+        <p>
+            Those of the attraction are
+            <md>
+                <mrow>-e\frac{a}{f}\,\frac{1}{BP^3}\,BC \text{ along } AC, \text{ and } -e\frac{a^2}{f}\,\frac{1}{BP^3} \text{ along } CP.</mrow>
+            </md>
+        </p>
+        <p>
+            Now <m>BP = \dfrac{a}{f}\,AP</m>, and <m>BC = \dfrac{a^2}{f}</m>, so that the components of the attraction may be written
+            <md>
+                <mrow>-ef\,\frac{1}{AP^3} \text{ along } AC, \text{ and } -e\frac{f^2}{a}\,\frac{1}{AP^3} \text{ along } CP.</mrow>
+            </md>
+        </p>
+        <p>
+            The components of the attraction and the repulsion in the direction of <m>AC</m> are equal and opposite, and therefore the resultant force is entirely in the direction of the radius <m>CP</m>.
+            This only confirms what we have already proved, that the sphere is an equipotential surface, and therefore a surface to which the resultant force is everywhere perpendicular.
+        </p>
+        <!-- page 195 (PDF 235) -->
+        <p>
+            The resultant force measured along <m>CP</m>, the normal to the surface in the direction towards the side on which <m>A</m> is placed, is
+            <!-- Original: (3) -->
+            <md>
+                <mrow xml:id="part1-ch11-eq-157-3" number="yes">R = -e\frac{f^2 - a^2}{a}\,\frac{1}{AP^3}.</mrow>
+            </md>
+            If <m>A</m> is taken inside the sphere <m>f</m> is less than <m>a</m>, and we must measure <m>R</m> inwards.
+            For this case therefore
+            <!-- Original: (4) -->
+            <md>
+                <mrow xml:id="part1-ch11-eq-157-4" number="yes">R = -e\frac{a^2 - f^2}{a}\,\frac{1}{AP^3}.</mrow>
+            </md>
+            In all cases we may write
+            <!-- Original: (5) -->
+            <md>
+                <mrow xml:id="part1-ch11-eq-157-5" number="yes">R = -e\frac{AD.Ad}{CP}\,\frac{1}{AP^3},</mrow>
+            </md>
+            where <m>AD</m>, <m>Ad</m> are the segments of any line through <m>A</m> cutting the sphere, and their product is to be taken positive in all cases.
+        </p>
+    </section>
+
+    <!-- Original: Art. 158 -->
+    <section xml:id="part1-ch11-art-158">
+        <title/>
+        <p>
+            From this it follows, by Coulomb<rsq/>s theorem, Art. 80<!-- XREF: part1-ch2, Art. 80 -->, that the surface-density at <m>P</m> is
+            <!-- Original: (6) -->
+            <md>
+                <mrow xml:id="part1-ch11-eq-158-6" number="yes">\sigma = -e\frac{AD.Ad}{4\pi.CP}\,\frac{1}{AP^3}.</mrow>
+            </md>
+            The density of the electricity at any point of the sphere varies inversely as the cube of its distance from the point <m>A</m>.
+        </p>
+        <p>
+            The effect of this superficial distribution, together with that of the point <m>A</m>, is to produce on the same side of the surface as the point <m>A</m> a potential equivalent to that due to <m>e</m> at <m>A</m>, and its image <m>-e\dfrac{a}{f}</m> at <m>B</m>, and on the other side of the surface the potential is everywhere zero.
+            Hence the effect of the superficial distribution by itself is to produce a potential on the side of <m>A</m> equivalent to that due to the image <m>-e\dfrac{a}{f}</m> at <m>B</m>, and on the opposite side a potential equal and opposite to that of <m>e</m> at <m>A</m>.
+        </p>
+        <p>
+            The whole charge on the surface of the sphere is evidently <m>-e\dfrac{a}{f}</m> since it is equivalent to the image at <m>B</m>.
+        </p>
+        <p>
+            We have therefore arrived at the following theorems on the action of a distribution of electricity on a spherical surface, the surface-density being inversely as the cube of the distance from a point <m>A</m> either without or within the sphere.
+        </p>
+        <p>
+            Let the density be given by the equation
+            <!-- Original: (7) -->
+            <md>
+                <mrow xml:id="part1-ch11-eq-158-7" number="yes">\sigma = \frac{C}{AP^3},</mrow>
+            </md>
+            where <m>C</m> is some constant quantity, then by equation <xref ref="part1-ch11-eq-158-6" text="custom">(6)</xref>
+            <!-- Original: (8) -->
+            <md>
+                <mrow xml:id="part1-ch11-eq-158-8" number="yes">C = -e\frac{AD.Ad}{4\pi a}.</mrow>
+            </md>
+        </p>
+        <!-- page 196 (PDF 236) -->
+        <p>
+            The action of this superficial distribution on any point separated from <m>A</m> by the surface is equal to that of a quantity of electricity <m>-e</m>, or
+            <md>
+                <mrow>\frac{4\pi aC}{AD.Ad}</mrow>
+            </md>
+            concentrated at <m>A</m>.
+        </p>
+        <p>
+            Its action on any point on the same side of the surface with <m>A</m> is equal to that of a quantity of electricity
+            <md>
+                <mrow>\frac{4\pi Ca^2}{fAD.Ad}</mrow>
+            </md>
+            concentrated at <m>B</m> the image of <m>A</m>.
+        </p>
+        <p>
+            The whole quantity of electricity on the sphere is equal to the first of these quantities if <m>A</m> is within the sphere, and to the second if <m>A</m> is without the sphere.
+        </p>
+        <p>
+            These propositions were established by Sir W. Thomson in his original geometrical investigations with reference to the distribution of electricity on spherical conductors, to which the student ought to refer.
+        </p>
+    </section>
+
+    <!-- Original: Art. 159 -->
+    <section xml:id="part1-ch11-art-159">
+        <title/>
+        <p>
+            If a system in which the distribution of electricity is known is placed in the neighbourhood of a conducting sphere of radius <m>a</m>, which is maintained at potential zero by connexion with the earth, then the electrifications due to the several parts of the system will be superposed.
+        </p>
+        <p>
+            Let <m>A_1</m>, <m>A_2</m>, &amp;c. be the electrified points of the system, <m>f_1</m>, <m>f_2</m>, &amp;c. their distances from the centre of the sphere, <m>e_1</m>, <m>e_2</m>, &amp;c. their charges, then the images <m>B_1</m>, <m>B_2</m>, &amp;c. of these points will be in the same radii as the points themselves, and at distances <m>\dfrac{a^2}{f_1}</m>, <m>\dfrac{a^2}{f_2}</m> &amp;c. from the centre of the sphere, and their charges will be
+            <md>
+                <mrow>-e\frac{a}{f_1},\quad -e\frac{a}{f_2} \text{ \&amp;c,}</mrow>
+            </md>
+        </p>
+        <p>
+            The potential on the outside of the sphere due to the superficial electrification will be the same as that which would be produced by the system of images <m>B_1</m>, <m>B_2</m>, &amp;c.
+            This system is therefore called the electrical image of the system <m>A_1</m>, <m>A_2</m>, &amp;c.
+        </p>
+        <p>
+            If the sphere instead of being at potential zero is at potential <m>V</m>, we must superpose a distribution of electricity on its outer surface having the uniform surface-density
+            <md>
+                <mrow>\sigma = \frac{V}{4\pi a}.</mrow>
+            </md>
+        </p>
+        <p>
+            The effect of this at all points outside the sphere will be equal to
+            <!-- page 197 (PDF 237) -->
+            that of a quantity <m>Va</m> of electricity placed at its centre, and at all points inside the sphere the potential will be simply increased by <m>V</m>.
+        </p>
+        <p>
+            The whole charge on the sphere due to an external system of influencing points <m>A_1</m>, <m>A_2</m>, &amp;c. is
+            <!-- Original: (9) -->
+            <md>
+                <mrow xml:id="part1-ch11-eq-159-9" number="yes">E = Va - e_1\frac{a}{f_1} - e_2\frac{a}{f_2} - \text{\&amp;c.},</mrow>
+            </md>
+            from which either the charge <m>E</m> or the potential <m>V</m> may be calculated when the other is given.
+        </p>
+        <p>
+            When the electrified system is within the spherical surface the induced charge on the surface is equal and of opposite sign to the inducing charge, as we have before proved it to be for every closed surface, with respect to points within it.
+        </p>
+    </section>
+
+    <!-- Original: Art. 160 -->
+    <section xml:id="part1-ch11-art-160">
+        <title/>
+        <p>
+            The energy due to the mutual action between an electrified point <m>e</m>, at a distance <m>f</m> from the centre of the sphere greater than <m>a</m> the radius, and the electrification of the spherical surface due to the influence of the electrified point and the charge of the sphere, is
+            <!-- Original: (10) -->
+            <md>
+                <mrow xml:id="part1-ch11-eq-160-10" number="yes">M = e\left(\frac{Va}{f} - \frac{ea}{f^2 - a^2}\right) = \frac{e}{f}\left(E - \frac{e^2 a^3}{f(f^2 - a^2)}\right),</mrow>
+            </md>
+            where <m>V</m> is the potential, and <m>E</m> the charge of the sphere.
+        </p>
+        <p>
+            The repulsion between the electrified point and the sphere is therefore, by Art. 92<!-- XREF: part1-ch3, Art. 92 -->,
+            <!-- Original: (11), on the second line -->
+            <md>
+                <mrow>F \amp = ea\left(\frac{V}{f^2} - \frac{ef}{(f^2 - a^2)^2}\right)</mrow>
+                <mrow xml:id="part1-ch11-eq-160-11" number="yes">\amp = \frac{e}{f^2}\left(E - e\frac{a^3(2f^2 - a^2)}{f(f^2 - a^2)^2}\right).</mrow>
+            </md>
+        </p>
+        <p>
+            Hence the force between the point and the sphere is always an attraction in the following cases<mdash/>
+            <ol marker="(1)">
+                <li>When the sphere is uninsulated.</li>
+                <li>When the sphere has no charge.</li>
+                <li>When the electrified point is very near the surface.</li>
+            </ol>
+        </p>
+        <p>
+            In order that the force may be repulsive, the potential of the sphere must be positive and greater than <m>e\dfrac{f^3}{(f^2 - a^2)^2}</m>, and the charge of the sphere must be of the same sign as <m>e</m> and greater than <m>e\dfrac{a^3(2f^2 - a^2)}{f(f^2 - a^2)^2}</m>.
+        </p>
+        <p>
+            At the point of equilibrium the equilibrium is unstable, the force
+            <!-- page 198 (PDF 238) -->
+            being an attraction when the bodies are nearer and a repulsion when they are farther off.
+        </p>
+        <p>
+            When the electrified point is within the spherical surface the force on the electrified point is always away from the centre of the sphere, and is equal to
+            <md>
+                <mrow>\frac{e^2 af}{(a^2 - f^2)^2}.</mrow>
+            </md>
+        </p>
+        <p>
+            The surface-density at the point of the sphere nearest to the electrified point where it lies outside the sphere is
+            <!-- Original: (12), on the second line -->
+            <md>
+                <mrow>\sigma_1 \amp = \frac{1}{4\pi a^2}\left\{Va - e\frac{a(f + a)}{(f - a)^2}\right\}</mrow>
+                <mrow xml:id="part1-ch11-eq-160-12" number="yes">\amp = \frac{1}{4\pi a^2}\left\{E - e\frac{a^2(3f - a)}{f(f - a)^2}\right\}.</mrow>
+            </md>
+        </p>
+        <p>
+            The surface-density at the point of the sphere farthest from the electrified point is
+            <!-- Original: (13), on the second line -->
+            <md>
+                <mrow>\sigma_2 \amp = \frac{1}{4\pi a^2}\left\{Va - e\frac{a(f - a)}{(f + a)^2}\right\}</mrow>
+                <mrow xml:id="part1-ch11-eq-160-13" number="yes">\amp = \frac{1}{4\pi a^2}\left\{E + e\frac{a^2(3f + a)}{f(f + a)^2}\right\}.</mrow>
+            </md>
+        </p>
+        <p>
+            When <m>E</m>, the charge of the sphere, lies between
+            <md>
+                <mrow>e\frac{a^2(3f - a)}{f(f - a)^2} \quad\text{and}\quad -e\frac{a^2(3f + a)}{f(f + a)^2}</mrow>
+            </md>
+            the electrification will be negative next the electrified point and positive on the opposite side.
+            There will be a circular line of division between the positively and the negatively electrified parts of the surface, and this line will be a line of equilibrium.
+        </p>
+        <p>
+            If
+            <!-- Original: (14) -->
+            <md>
+                <mrow xml:id="part1-ch11-eq-160-14" number="yes">E = ea\left(\frac{1}{\sqrt{f^2 - a^2}} - \frac{1}{f}\right),</mrow>
+            </md>
+            the equipotential surface which cuts the sphere in the line of equilibrium is a sphere whose centre is the electrified point and whose radius is <m>\sqrt{f^2 - a^2}</m>.
+        </p>
+        <p>
+            The lines of force and equipotential surfaces belonging to a case of this kind are given in Figure IV<!-- XREF: plates, Fig. IV --> at the end of this volume.
+        </p>
+    </section>
+
+    <!-- Original: Art. 161, under the subheading "Images in an Infinite Plane Conducting Surface." -->
+    <section xml:id="part1-ch11-art-161">
+        <title>Images in an Infinite Plane Conducting Surface</title>
+        <p>
+            If the two electrified points <m>A</m> and <m>B</m> in <xref ref="part1-ch11-art-156" text="custom">Art. 156</xref> are electrified with equal charges of electricity of opposite signs, the surface of zero potential will be the plane, every point of which is equidistant from <m>A</m> and <m>B</m>.
+        </p>
+        <!-- page 199 (PDF 239) -->
+        <p>
+            Hence, if <m>A</m> be an electrified point whose charge is <m>e</m>, and <m>AD</m> a perpendicular on the plane, produce <m>AD</m> to <m>B</m> so that <m>DB = AB</m>, and place at <m>B</m> a charge equal to <m>-e</m>, then this charge at <m>B</m> will be the image of <m>A</m>, and will produce at all points on the same side of the plane as <m>A</m>, an effect equal to that of the actual electrification of the plane.
+            <!-- "DB = AB" is printed so (the sense requires DB = AD); kept. -->
+            For the potential on the side of <m>A</m> due to <m>A</m> and <m>B</m> fulfils the conditions that <m>\nabla^2 V = 0</m> everywhere except at <m>A</m>, and that <m>V = 0</m> at the plane, and there is only one form of <m>V</m> which can fulfil these conditions.
+        </p>
+        <!-- Original: Fig. 8 (set beside the text, no caption) -->
+        <figure xml:id="part1-ch11-fig-8">
+            <caption/>
+            <image source="part1-ch11-figure-3" width="30%">
+                <description><p>A vertical line represents the plane. A horizontal line crosses it at D, joining A on the left to B on the right, at equal distances from D; both A and B are marked e. A point P on the vertical line above D is joined to A and to B.</p></description>
+            </image>
+        </figure>
+        <p>
+            To determine the resultant force at the point <m>P</m> of the plane, we observe that it is compounded of two forces each equal to <m>\dfrac{e}{AP^2}</m>, one acting along <m>AP</m> and the other along <m>PB</m>.
+            Hence the resultant of these forces is in a direction parallel to <m>AB</m> and equal to
+            <md>
+                <mrow>\frac{e}{AP^2} \cdot \frac{AB}{AP}.</mrow>
+            </md>
+            Hence <m>R</m>, the resultant force measured from the surface towards the space in which <m>A</m> lies, is
+            <!-- Original: (15) -->
+            <md>
+                <mrow xml:id="part1-ch11-eq-161-15" number="yes">R = -\frac{2eAD}{AP^3},</mrow>
+            </md>
+            and the density at the point <m>P</m> is
+            <!-- Original: (16) -->
+            <md>
+                <mrow xml:id="part1-ch11-eq-161-16" number="yes">\sigma = -\frac{eAD}{2\pi AP^3}.</mrow>
+            </md>
+        </p>
+    </section>
+
+    <!-- Original: Art. 162, under the subheading "On Electrical Inversion." -->
+    <section xml:id="part1-ch11-art-162">
+        <title>On Electrical Inversion</title>
+        <p>
+            The method of electrical images leads directly to a method of transformation by which we may derive from any electrical problem of which we know the solution any number of other problems with their solutions.
+        </p>
+        <p>
+            We have seen that the image of a point at a distance <m>r</m> from the centre of a sphere of radius <m>R</m> is in the same radius and at a distance <m>r'</m> such that <m>rr' = R^2</m>.
+            Hence the image of a system of points, lines, or surfaces is obtained from the original system by the method known in pure geometry as the method of inversion, and described by Chasles, Salmon, and other mathematicians.
+        </p>
+        <!-- page 200 (PDF 240) -->
+        <p>
+            If <m>A</m> and <m>B</m> are two points, <m>A'</m> and <m>B'</m> their images, <m>O</m> being the centre of inversion, and <m>R</m> the radius of the sphere of inversion,
+            <md>
+                <mrow>OA.OA' = R^2 = OB.OB'.</mrow>
+            </md>
+            Hence the triangles <m>OAB</m>, <m>OB'A'</m> are similar, and
+            <md>
+                <mrow>AB : A'B' :: OA : OB' :: OA.OB : R^2.</mrow>
+            </md>
+        </p>
+        <!-- Original: Fig. 9 (set beside the text, no caption) -->
+        <figure xml:id="part1-ch11-fig-9">
+            <caption/>
+            <image source="part1-ch11-figure-4" width="30%">
+                <description><p>A right-angled triangle O B A, with the right angle at B and A above B. A point A prime lies on OA and a point B prime on OB, and A prime is joined to B prime.</p></description>
+            </image>
+        </figure>
+        <p>
+            If a quantity of electricity <m>e</m> be placed at <m>A</m>, its potential at <m>B</m> will be
+            <md>
+                <mrow>V = \frac{e}{AB}.</mrow>
+            </md>
+        </p>
+        <p>
+            If <m>e'</m> be placed at <m>A'</m> its potential at <m>B'</m> will be
+            <md>
+                <mrow>V' = \frac{e'}{A'B'}.</mrow>
+            </md>
+        </p>
+        <p>
+            In the theory of electrical images
+            <md>
+                <mrow>e : e' :: OA : R :: R : OA'.</mrow>
+            </md>
+            Hence
+            <!-- Original: (17) -->
+            <md>
+                <mrow xml:id="part1-ch11-eq-162-17" number="yes">V : V' :: R : OB,</mrow>
+            </md>
+            or the potential at <m>B</m> due to the electricity at <m>A</m> is to the potential at the image of <m>B</m> due to the electrical image of <m>A</m> as <m>R</m> is to <m>OB</m>.
+        </p>
+        <p>
+            Since this ratio depends only on <m>OB</m> and not on <m>OA</m>, the potential at <m>B</m> due to any system of electrified bodies is to that at <m>B'</m> due to the image of the system as <m>R</m> is to <m>OB</m>.
+        </p>
+        <p>
+            If <m>r</m> be the distance of any point <m>A</m> from the centre, and <m>r'</m> that of its image <m>A'</m>, and if <m>e</m> be the electrification of <m>A</m>, and <m>e'</m> that of <m>A'</m>, also if <m>L</m>, <m>S</m>, <m>K</m> be linear, superficial, and solid elements at <m>A</m>, and <m>L'</m>, <m>S'</m>, <m>K'</m> their images at <m>A'</m>, and <m>\lambda</m>, <m>\sigma</m>, <m>\rho</m>, <m>\lambda'</m>, <m>\sigma'</m>, <m>\rho'</m> the corresponding line-surface and volume-densities of electricity at the two points, <m>V</m> the potential at <m>A</m> due to the original system, and <m>V'</m> the potential at <m>A'</m> due to the inverse system, then<!-- Original: footnote *, its mark printed before the label (18) of the following display --><fn>See Thomson and Tait<rsq/>s <pubtitle>Natural Philosophy</pubtitle>, § 515.</fn>
+            <!-- Original: (18), one label for the four lines, with a brace -->
+            <md>
+                <mrow xml:id="part1-ch11-eq-162-18" number="yes">\left.\begin{gathered}
+                    \frac{r'}{r} = \frac{L'}{L} = \frac{R^2}{r^2} = \frac{r'^2}{R^2}, \quad \frac{S'}{S} = \frac{R^4}{r^4} = \frac{r'^4}{R^4}, \quad \frac{K'}{K} = \frac{R^6}{r^6} = \frac{r'^6}{R^6};\\
+                    \frac{e'}{e} = \frac{R}{r} = \frac{r'}{R}, \qquad \frac{\lambda'}{\lambda} = \frac{r}{R} = \frac{R}{r'},\\
+                    \frac{\sigma'}{\sigma} = \frac{r^3}{R^3} = \frac{R^3}{r'^3}, \qquad \frac{\rho'}{\rho} = \frac{r^5}{R^5} = \frac{R^5}{r'^5},\\
+                    \frac{V'}{V} = \frac{r}{R} = \frac{R}{r'}.
+                \end{gathered}\right\}</mrow>
+            </md>
+        </p>
+        <p>
+            If in the original system a certain surface is that of a conductor,
+            <!-- page 201 (PDF 241) -->
+            and has therefore a constant potential <m>P</m>, then in the transformed system the image of the surface will have a potential <m>P\dfrac{R}{r'}</m>.
+            But by placing at <m>O</m>, the centre of inversion, a quantity of electricity equal to <m>-PR</m>, the potential of the transformed surface is reduced to zero.
+        </p>
+        <p>
+            Hence, if we know the distribution of electricity on a conductor when insulated in open space and charged to the potential <m>P</m>, we can find by inversion the distribution on a conductor whose form is the image of the first under the influence of an electrified point with a charge <m>-PR</m> placed at the centre of inversion, the conductor being in connexion with the earth.
+        </p>
+    </section>
+
+    <!-- Original: Art. 163 -->
+    <section xml:id="part1-ch11-art-163">
+        <title/>
+        <p>
+            The following geometrical theorems are useful in studying cases of inversion.
+        </p>
+        <p>
+            Every sphere becomes, when inverted, another sphere, unless it passes through the centre of inversion, in which case it becomes a plane.
+        </p>
+        <p>
+            If the distances of the centres of the spheres from the centre of inversion are <m>a</m> and <m>a'</m>, and if their radii are <m>\alpha</m> and <m>\alpha'</m>, and if we define the <em>power</em> of the sphere with respect to the centre of inversion to be the product of the segments cut off by the sphere from a line through the centre of inversion, then the power of the first sphere is <m>a^2 - \alpha^2</m>, and that of the second is <m>a'^2 - \alpha'^2</m>.
+            We have in this case
+            <!-- Original: (19) -->
+            <md>
+                <mrow xml:id="part1-ch11-eq-163-19" number="yes">\frac{a'}{a} = \frac{\alpha'}{\alpha} = \frac{R^2}{a^2 - \alpha^2} = \frac{a'^2 - \alpha'^2}{R^2},</mrow>
+            </md>
+            or the ratio of the distances of the centres of the first and second spheres is equal to the ratio of their radii, and to the ratio of the power of the sphere of inversion to the power of the first sphere, or of the power of the second sphere to the power of the sphere of inversion.
+        </p>
+        <p>
+            The centre of either sphere corresponds to the inverse point of the other with respect to the centre of inversion.
+        </p>
+        <p>
+            In the case in which the inverse surfaces are a plane and a sphere, the perpendicular from the centre of inversion on the plane is to the radius of inversion as this radius is to the diameter of the sphere, and the sphere has its centre on this perpendicular and passes through the centre of inversion.
+        </p>
+        <p>
+            Every circle is inverted into another circle unless it passes through the centre of inversion, in which case it becomes a straight line.
+        </p>
+        <!-- page 202 (PDF 242) -->
+        <p>
+            The angle between two surfaces, or two lines at their intersection, is not changed by inversion.
+        </p>
+        <p>
+            Every circle which passes through a point, and the image of that point with respect to a sphere, cuts the sphere at right angles.
+        </p>
+        <p>
+            Hence, any circle which passes through a point and cuts the sphere at right angles passes through the image of the point.
+        </p>
+    </section>
+
+    <!-- Original: Art. 164 -->
+    <section xml:id="part1-ch11-art-164">
+        <title/>
+        <p>
+            We may apply the method of inversion to deduce the distribution of electricity on an uninsulated sphere under the influence of an electrified point from the uniform distribution on an insulated sphere not influenced by any other body.
+        </p>
+        <p>
+            If the electrified point be at <m>A</m>, take it for the centre of inversion, and if <m>A</m> is at a distance <m>f</m> from the centre of the sphere whose radius is <m>a</m>, the inverted figure will be a sphere whose radius is <m>a'</m> and whose centre is distant <m>f'</m>, where
+            <!-- Original: (20) -->
+            <md>
+                <mrow xml:id="part1-ch11-eq-164-20" number="yes">\frac{a'}{a} = \frac{f'}{f} = \frac{R^2}{f^2 - a^2}.</mrow>
+            </md>
+        </p>
+        <p>
+            The centre of either of these spheres corresponds to the inverse point of the other with respect to <m>A</m>, or if <m>C</m> is the centre and <m>B</m> the inverse point of the first sphere, <m>C'</m> will be the inverse point, and <m>B'</m> the centre of the second.
+        </p>
+        <p>
+            Now let a quantity <m>e'</m> of electricity be communicated to the second sphere, and let it be uninfluenced by external forces.
+            It will become uniformly distributed over the sphere with a surface-density
+            <!-- Original: (21) -->
+            <md>
+                <mrow xml:id="part1-ch11-eq-164-21" number="yes">\sigma' = \frac{e'}{4\pi a'^2}.</mrow>
+            </md>
+        </p>
+        <p>
+            Its action at any point outside the sphere will be the same as that of a charge <m>e'</m> placed at <m>B'</m> the centre of the sphere.
+        </p>
+        <p>
+            At the spherical surface and within it the potential is
+            <!-- Original: (22) -->
+            <md>
+                <mrow xml:id="part1-ch11-eq-164-22" number="yes">P' = \frac{e'}{a'},</mrow>
+            </md>
+            a constant quantity.
+        </p>
+        <p>
+            Now let us invert this system.
+            The centre <m>B'</m> becomes in the inverted system the inverse point <m>B</m>, and the charge <m>e'</m> at <m>B'</m> becomes <m>e'\dfrac{AB}{R}</m> at <m>B</m>, and at any point separated from <m>B</m> by the surface the potential is that due to this charge at <m>B</m>.
+        </p>
+        <p>
+            The potential at any point <m>P</m> on the spherical surface, or on the same side as <m>B</m>, is in the inverted system
+            <md>
+                <mrow>\frac{e'}{a'}\,\frac{R}{AP}.</mrow>
+            </md>
+        </p>
+        <!-- page 203 (PDF 243) -->
+        <p>
+            If we now superpose on this system a charge <m>e</m> at <m>A</m>, where
+            <!-- Original: (23) -->
+            <md>
+                <mrow xml:id="part1-ch11-eq-164-23" number="yes">e = -\frac{e'}{a'}R,</mrow>
+            </md>
+            the potential on the spherical surface, and at all points on the same side as <m>B</m>, will be reduced to zero.
+            At all points on the same side as <m>A</m> the potential will be that due to a charge <m>e</m> at <m>A</m>, and a charge <m>e'\dfrac{R}{f'}</m> at <m>B</m>.
+        </p>
+        <p>
+            But
+            <!-- Original: (24) -->
+            <md>
+                <mrow xml:id="part1-ch11-eq-164-24" number="yes">e'\frac{R}{f'} = -e\frac{a'}{f'} = -e\frac{a}{f},</mrow>
+            </md>
+            as we found before for the charge of the image at <m>B</m>.
+        </p>
+        <p>
+            To find the density at any point of the first sphere we have
+            <!-- Original: (25) -->
+            <md>
+                <mrow xml:id="part1-ch11-eq-164-25" number="yes">\sigma = \sigma'\,\frac{R^3}{AP^3}.</mrow>
+            </md>
+            Substituting for the value of <m>\sigma'</m> in terms of the quantities belonging to the first sphere, we find the same value as in <xref ref="part1-ch11-art-158" text="custom">Art. 158</xref>,
+            <!-- Original: (26) -->
+            <md>
+                <mrow xml:id="part1-ch11-eq-164-26" number="yes">\sigma = -\frac{e(f^2 - a^2)}{4\pi aAP^3}.</mrow>
+            </md>
+        </p>
+    </section>
+
+    <!-- Original: Art. 165, under the subheading "On Finite Systems of Successive Images." -->
+    <section xml:id="part1-ch11-art-165">
+        <title>On Finite Systems of Successive Images</title>
+        <p>
+            If two conducting planes intersect at an angle which is a submultiple of two right angles, there will be a finite system of images which will completely determine the electrification.
+        </p>
+        <p>
+            For let <m>AOB</m> be a section of the two conducting planes perpendicular to their line of intersection, and let the angle of intersection <m>AOB = \dfrac{\pi}{n}</m>, let <m>P</m> be an electrified point, and let <m>PO = r</m>, and <m>POB = \theta</m>.
+            Then, if we draw a circle with centre <m>O</m> and radius <m>OP</m>, and find points which are the successive images of <m>P</m> in the two planes beginning with <m>OB</m>, we shall find <m>Q_1</m> for the image of <m>P</m> in <m>OB</m>, <m>P_2</m> for the image of <m>Q_1</m> in <m>OA</m>, <m>Q_3</m> for that of <m>P_2</m> in <m>OB</m>, <m>P_3</m> for that of <m>Q_3</m> in <m>OA</m>, and <m>Q_2</m> for that of <m>P_3</m> in <m>OB</m>.
+        </p>
+        <!-- Original: Fig. 10 (set beside the text, no caption) -->
+        <figure xml:id="part1-ch11-fig-10">
+            <caption/>
+            <image source="part1-ch11-figure-5" width="45%">
+                <description><p>A circle with centre O. Two lines OA and OB, the sections of the two planes, run from O to the left and cross the circle. The point P lies on the circle between them and is joined to O. Its images lie round the circle: Q sub 1 (drawn as a small open ring) just beyond OB, then going round, P sub 3 (a dot), Q sub 3 (ring), P sub 2 (dot) and Q sub 2 (ring).</p></description>
+            </image>
+        </figure>
+        <p>
+            If we had begun with the image of <m>P</m> in <m>AO</m> we should have found the same points in the reverse order <m>Q_2</m>, <m>P_3</m>, <m>Q_3</m>, <m>P_2</m>, <m>Q_1</m>, provided <m>AOB</m> is a submultiple of two right angles.
+        </p>
+        <!-- page 204 (PDF 244) -->
+        <p>
+            For the alternate images <m>P_1</m>, <m>P_2</m>, <m>P_3</m> are ranged round the circle at angular intervals equal to <m>2AOB</m>, and the intermediate images <m>Q_1</m>, <m>Q_2</m>, <m>Q_3</m> are at intervals of the same magnitude.
+            Hence, if <m>2AOB</m> is a submultiple of <m>2\pi</m>, there will be a finite number of images, and none of these will fall within the angle <m>AOB</m>.
+            If, however, <m>AOB</m> is not a submultiple of <m>\pi</m>, it will be impossible to represent the actual electrification as the result of a finite series of electrified points.
+        </p>
+        <p>
+            If <m>AOB = \dfrac{\pi}{n}</m>, there will be <m>n</m> negative images <m>Q_1</m>, <m>Q_2</m>, &amp;c., each equal and of opposite sign to <m>P</m>, and <m>n - 1</m> positive images <m>P_2</m>, <m>P_3</m>, &amp;c., each equal to <m>P</m>, and of the same sign.
+        </p>
+        <p>
+            The angle between successive images of the same sign is <m>\dfrac{2\pi}{n}</m>.
+            If we consider either of the conducting planes as a plane of symmetry, we shall find the positive and negative images placed symmetrically with regard to that plane, so that for every positive image there is a negative image in the same normal, and at an equal distance on the opposite side of the plane.
+        </p>
+        <p>
+            If we now invert this system with respect to any point, the two planes become two spheres, or a sphere and a plane intersecting at an angle <m>\dfrac{\pi}{n}</m>, the influencing point <m>P</m> being within this angle.
+        </p>
+        <p>
+            The successive images lie on the circle which passes through <m>P</m> and intersects both spheres at right angles.
+        </p>
+        <p>
+            To find the position of the images we may either make use of the principle that a point and its image are in the same radius of the sphere, and draw successive chords of the circle beginning at <m>P</m> and passing through the centres of the two spheres alternately.
+        </p>
+        <p>
+            To find the charge which must be attributed to each image, take any point in the circle of intersection, then the charge of each image is proportional to its distance from this point, and its sign is positive or negative according as it belongs to the first or the second system.
+        </p>
+    </section>
+
+    <!-- Original: Art. 166 -->
+    <section xml:id="part1-ch11-art-166">
+        <title/>
+        <p>
+            We have thus found the distribution of the images when any space bounded by a conductor consisting of two spherical surfaces meeting at an angle <m>\dfrac{\pi}{n}</m>, and kept at potential zero, is influenced by an electrified point.
+        </p>
+        <p>
+            We may by inversion deduce the case of a conductor consisting
+            <!-- page 205 (PDF 245) -->
+            of two spherical segments meeting at a re-entering angle <m>\dfrac{\pi}{n}</m>, charged to potential unity and placed in free space.
+        </p>
+        <p>
+            For this purpose we invert the system with respect to <m>P</m>.
+            The circle on which the images formerly lay now becomes a straight line through the centres of the spheres.
+        </p>
+        <p>
+            If the figure <xref ref="part1-ch11-fig-11" text="custom">(11)</xref> represents a section through the line of centres <m>AB</m>, and if <m>D</m>, <m>D'</m> are the points where the circle of intersection cuts the plane of the paper, then, to find the successive images, draw <m>DA</m> a radius of the first circle, and draw <m>DC</m>, <m>DB</m>, &amp;c., making angles <m>\dfrac{\pi}{n}</m>, <m>\dfrac{2\pi}{n}</m>, &amp;c. with <m>DA</m>.
+            The points <m>C</m>, <m>B</m>, &amp;c. at which they cut the line of centres will be the positions of the positive images, and the charge of each will be represented by its distances from <m>D</m>.
+            The last of these images will be at the centre of the second circle.
+        </p>
+        <!-- Original: Fig. 11 (set beside the text, no caption) -->
+        <figure xml:id="part1-ch11-fig-11">
+            <caption/>
+            <image source="part1-ch11-figure-6" width="45%">
+                <description><p>Two circles cutting each other at D (above) and D prime (below): a smaller one on the left with centre B and a larger one on the right with centre A. The line of centres runs from B to A and carries, from left to right, the points B, P, C and Q, with O, the centre of the circle of intersection, between P and C. Lines from D run to B, P, C, Q and A. A point S is marked on the larger circle, below and to the right.</p></description>
+            </image>
+        </figure>
+        <p>
+            To find the negative images draw <m>DP</m>, <m>DQ</m>, &amp;c., making angles <m>\dfrac{\pi}{n}</m>, <m>\dfrac{2\pi}{n}</m>, &amp;c. with the line of centres.
+            The intersections of these lines with the line of centres will give the positions of the negative images, and the charge of each will be represented by its distance from <m>D</m>.
+        </p>
+        <p>
+            The surface-density at any point of either sphere is the sum of the surface-densities due to the system of images.
+            For instance, the surface-density at any point <m>S</m> of the sphere whose centre is <m>A</m>, is
+            <md>
+                <mrow>\sigma = \frac{1}{4\pi DA}\left\{1 + (AD^2 - AB^2)\frac{DB}{BS^3} + (AD^2 - AC^2)\frac{DC}{CS^3} + \text{\&amp;c.}\right\},</mrow>
+            </md>
+            where <m>A</m>, <m>B</m>, <m>C</m>, &amp;c. are the positive series of images.
+        </p>
+        <p>
+            When <m>S</m> is on the circle of intersection the density is zero.
+        </p>
+        <p>
+            To find the total charge on each of the spherical segments, we may find the surface-integral of the induction through that segment due to each of the images.
+        </p>
+        <p>
+            The total charge on the segment whose centre is <m>A</m> due to the image at <m>A</m> whose charge is <m>DA</m> is
+            <!-- page 206 (PDF 246) -->
+            <md>
+                <mrow>DA\frac{DA + OA}{2DA} = \tfrac{1}{2}(DA + OA),</mrow>
+            </md>
+            where <m>O</m> is the centre of the circle of intersection.
+        </p>
+        <p>
+            In the same way the charge on the same segment due to the image at <m>B</m> is <m>\frac{1}{2}(DB + OB)</m>, and so on, lines such as <m>OB</m> measured from <m>O</m> to the left being reckoned negative.
+        </p>
+        <p>
+            Hence the total charge on the segment whose centre is <m>A</m> is
+            <md>
+                <mrow>\tfrac{1}{2}(DA + DB + DC + \text{\&amp;c.}) + \tfrac{1}{2}(OA + OB + OC + \text{\&amp;c.}),</mrow>
+                <mrow>-\tfrac{1}{2}(DP + DQ + \text{\&amp;c.}) - \tfrac{1}{2}(OP + OQ + \text{\&amp;c.}).</mrow>
+            </md>
+        </p>
+    </section>
+
+    <!-- Original: Art. 167 -->
+    <section xml:id="part1-ch11-art-167">
+        <title/>
+        <p>
+            The method of electrical images may be applied to any space bounded by plane or spherical surfaces all of which cut one another in angles which are submultiples of two right angles.
+        </p>
+        <p>
+            In order that such a system of spherical surfaces may exist, every solid angle of the figure must be trihedral, and two of its angles must be right angles, and the third either a right angle or a submultiple of two right angles.
+        </p>
+        <p>
+            Hence the cases in which the number of images is finite are<mdash/>
+            <ol marker="(1)">
+                <li>A single spherical surface or a plane.</li>
+                <li>Two planes, a sphere and a plane, or two spheres intersecting at an angle <m>\dfrac{\pi}{n}</m>.</li>
+                <li>These two surfaces with a third, which may be either plane or spherical, cutting both orthogonally.</li>
+                <li>These three surfaces with a fourth cutting the first two orthogonally and the third at an angle <m>\dfrac{\pi}{n'}</m>.
+                Of these four surfaces one at least must be spherical.</li>
+            </ol>
+        </p>
+        <p>
+            We have already examined the first and second cases.
+            In the first case we have a single image.
+            In the second case we have <m>2n - 1</m> images arranged in two series in a circle which passes through the influencing point and is orthogonal to both surfaces.
+            In the third case we have, besides these images, their images with respect to the third surface, that is, <m>4n - 1</m> images in all besides the influencing point.
+        </p>
+        <p>
+            In the fourth case we first draw through the influencing point a circle orthogonal to the first two surfaces, and determine on it the positions and magnitudes of the <m>n</m> negative images and the <m>n - 1</m> positive images.
+            Then through each of these <m>2n</m> points, including the influencing point, we draw a circle orthogonal to the third and fourth surfaces, and determine on it two series of
+            <!-- page 207 (PDF 247) -->
+            images, <m>n'</m> in each series.
+            We shall obtain in this way, besides the influencing point, <m>2nn' - 1</m> positive and <m>2nn'</m> negative images.
+            These <m>4nn'</m> points are the intersections of <m>n</m> circles with <m>n'</m> other circles, and these circles belong to the two systems of lines of curvature of a cyclide.
+        </p>
+        <p>
+            If each of these points is charged with the proper quantity of electricity, the surface whose potential is zero will consist of <m>n + n'</m> spheres, forming two series of which the successive spheres of the first set intersect at angles <m>\dfrac{\pi}{n}</m>, and those of the second set at angles <m>\dfrac{\pi}{n'}</m>, while every sphere of the first set is orthogonal to every sphere of the second set.
+        </p>
+    </section>
+
+    <!-- Original: Art. 168, under the subheading "Case of Two Spheres cutting Orthogonally.  See Fig. IV at the end of this volume." -->
+    <section xml:id="part1-ch11-art-168">
+        <title>Case of Two Spheres cutting Orthogonally</title>
+        <p>
+            <!-- The subheading ends "See Fig. IV at the end of this volume."; PreTeXt allows no cross-reference comment in a title, so the words are kept here at the head of the article. -->
+            See Fig. IV<!-- XREF: plates, Fig. IV --> at the end of this volume.
+        </p>
+        <p>
+            Let <m>A</m> and <m>B</m>, <xref ref="part1-ch11-fig-12" text="custom">Fig. 12</xref>, be the centres of two spheres cutting each other orthogonally in <m>D</m> and <m>D'</m>, and let the straight line <m>DD'</m> cut the line of centres in <m>C</m>.
+            Then <m>C</m> is the image of <m>A</m> with respect to the sphere <m>B</m>, and also the image of <m>B</m> with respect to the sphere whose centre is <m>A</m>.
+            If <m>AD = \alpha</m>, <m>BD = \beta</m>, then <m>AB = \sqrt{\alpha^2 + \beta^2}</m>, and if we place at <m>A</m>, <m>B</m>, <m>C</m> quantities of electricity equal to <m>\alpha</m>, <m>\beta</m>, and <m>-\dfrac{\alpha\beta}{\sqrt{\alpha^2 + \beta^2}}</m> respectively, then both spheres will be equipotential surfaces whose potential is unity.
+        </p>
+        <!-- Original: Fig. 12 (set beside the text, no caption) -->
+        <figure xml:id="part1-ch11-fig-12">
+            <caption/>
+            <image source="part1-ch11-figure-7" width="45%">
+                <description><p>Two circles cutting each other at right angles at D (above) and D prime (below): a smaller one on the left with centre A and a larger one on the right with centre B. The chord DD prime crosses the line of centres AB at C. A point O outside both circles, at the upper left, is joined to A, to a point P on the smaller circle, and to B by a line that crosses the smaller circle at P prime. P is joined to B by a line through Q prime. A point Q is marked on the larger circle, at the upper right.</p></description>
+            </image>
+        </figure>
+        <p>
+            We may therefore determine from this system the distribution of electricity in the following cases:
+        </p>
+        <p>
+            (1) On the conductor <m>PDQD'</m> formed of the larger segments of both spheres.
+            Its potential is 1, and its charge is
+            <md>
+                <mrow>\alpha + \beta - \frac{\alpha\beta}{\sqrt{\alpha^2 + \beta^2}} = AD + BD - CD.</mrow>
+            </md>
+        </p>
+        <p>
+            This quantity therefore measures the capacity of such a figure when free from the inductive action of other bodies.
+        </p>
+        <p>
+            The density at any point <m>P</m> of the sphere whose centre is <m>A</m>, and the density at any point <m>Q</m> of the sphere whose centre is <m>B</m>, are respectively
+            <md>
+                <mrow>\frac{1}{4\pi\alpha}\left(1 - \left(\frac{\beta}{BP}\right)^3\right) \quad\text{and}\quad \frac{1}{4\pi\beta}\left(1 - \left(\frac{\alpha}{AQ}\right)^3\right).</mrow>
+            </md>
+        </p>
+        <!-- page 208 (PDF 248) -->
+        <p>
+            At the points of intersection, <m>D</m>, <m>D'</m>, the density is zero.
+        </p>
+        <p>
+            If one of the spheres is very much larger than the other, the density at the vertex of the smaller sphere is ultimately three times that at the vertex of the larger sphere.
+        </p>
+        <p>
+            (2) The lens <m>P'DQ'D'</m> formed by the two smaller segments of the spheres, charged with a quantity of electricity <m>= -\dfrac{\alpha\beta}{\sqrt{\alpha^2 + \beta^2}}</m>, and acted on by points <m>A</m> and <m>B</m>, charged with quantities <m>\alpha</m> and <m>\beta</m>, is also at potential unity, and the density at any point is expressed by the same formulae.
+        </p>
+        <p>
+            (3) The meniscus <m>DPD'Q'</m> formed by the difference of the segments charged with a quantity <m>\alpha</m>, and acted on by points <m>B</m> and <m>C</m>, charged respectively with quantities <m>\beta</m> and <m>\dfrac{-\alpha\beta}{\sqrt{\alpha^2 + \beta^2}}</m>, is also in equilibrium at potential unity.
+        </p>
+        <p>
+            (4) The other meniscus <m>QDP'D'</m> under the action of <m>A</m> and <m>C</m>.
+        </p>
+        <p>
+            We may also deduce the distribution of electricity on the following internal surfaces.
+        </p>
+        <p>
+            The hollow lens <m>P'DQ'D</m> under the influence of the internal electrified point <m>C</m> at the centre of the circle <m>DD'</m>.
+        </p>
+        <p>
+            The hollow meniscus under the influence of a point at the centre of the concave surface.
+        </p>
+        <p>
+            The hollow formed of the two larger segments of both spheres under the influence of the three points <m>A</m>, <m>B</m>, <m>C</m>.
+        </p>
+        <p>
+            But, instead of working out the solutions of these cases, we shall apply the principle of electrical images to determine the density of the electricity induced at the point <m>P</m> of the external surface of the conductor <m>PDQD'</m> by the action of a point at <m>O</m> charged with unit of electricity.
+        </p>
+        <p>
+            Let
+            <md>
+                <mrow>OA \amp = a, \amp OB \amp = b, \amp OP \amp = r, \amp BP \amp = p,</mrow>
+                <mrow>AD \amp = \alpha, \amp BD \amp = \beta, \amp AB \amp = \sqrt{\alpha^2 + \beta^2}.</mrow>
+            </md>
+        </p>
+        <p>
+            Invert the system with respect to a sphere of radius unity and centre <m>O</m>.
+        </p>
+        <p>
+            The two spheres will remain spheres, cutting each other orthogonally, and having their centres in the same radii with <m>A</m> and <m>B</m>.
+            If we indicate by accented letters the quantities corresponding to the inverted system,
+            <md>
+                <mrow>a' = \frac{a}{a^2 - \alpha^2}, \quad b' = \frac{b}{b^2 - \beta^2}, \quad \alpha' = \frac{\alpha}{a^2 - \alpha^2}, \quad \beta' = \frac{\beta}{b^2 - \beta^2},</mrow>
+                <mrow>r' = \frac{1}{r}, \quad p'^2 = \frac{\beta^2 r^2 + (b^2 - \beta^2)(p^2 - \beta^2)}{r^2(b^2 - \beta^2)^2}.</mrow>
+            </md>
+        </p>
+        <!-- page 209 (PDF 249) -->
+        <p>
+            If, in the inverted system, the potential of the surface is unity, then the density at the point <m>P'</m> is
+            <md>
+                <mrow>\sigma' = \frac{1}{4\pi\alpha'}\left(1 - \left(\frac{\beta'}{p'}\right)^3\right).</mrow>
+            </md>
+        </p>
+        <p>
+            If, in the original system, the density at <m>P</m> is <m>\sigma</m>, then
+            <md>
+                <mrow>\frac{\sigma}{\sigma'} = \frac{1}{r^3},</mrow>
+            </md>
+            and the potential is <m>\dfrac{1}{r}</m>.
+            By placing at <m>O</m> a negative charge of electricity equal to unity, the potential will become zero over the surface, and the density at <m>P</m> will be
+            <md>
+                <mrow>\sigma = \frac{1}{4\pi}\,\frac{a^2 - \alpha^2}{\alpha r^3}\left(1 - \frac{\beta^3 r^3}{(\beta^2 r^2 + (b^2 - \beta^2)(p^2 - \beta^2))^{\frac{3}{2}}}\right).</mrow>
+            </md>
+        </p>
+        <p>
+            This gives the distribution of electricity on one of the spherical surfaces due to a charge placed at <m>O</m>.
+            The distribution on the other spherical surface may be found by exchanging <m>a</m> and <m>b</m>, <m>\alpha</m> and <m>\beta</m>, and putting <m>q</m> or <m>AQ</m> instead of <m>p</m>.
+        </p>
+        <p>
+            To find the total charge induced on the conductor by the electrified point at <m>O</m>, let us examine the inverted system.
+        </p>
+        <p>
+            In the inverted system we have a charge <m>\alpha'</m> at <m>A'</m>, and <m>\beta'</m> at <m>B'</m>, and a negative charge <m>\dfrac{\alpha'\beta'}{\sqrt{\alpha'^2 + \beta'^2}}</m> at a point <m>C'</m> in the line <m>A'B'</m>, such that
+            <md>
+                <mrow>AC : CB :: \alpha'^2 : \beta'^2.</mrow>
+            </md>
+            If <m>OA' = a'</m>, <m>OB' = b'</m>, <m>OC' = c'</m>, we find
+            <md>
+                <mrow>c'^2 = \frac{a'^2\beta'^2 + b'^2\alpha'^2 - \alpha'^2\beta'^2}{\alpha'^2 + \beta'^2}.</mrow>
+            </md>
+        </p>
+        <p>
+            Inverting this system the charges become
+            <md>
+                <mrow>\frac{\alpha'}{a'} = \frac{\alpha}{a}, \quad \frac{\beta'}{b'} = \frac{\beta}{b};</mrow>
+            </md>
+            and
+            <md>
+                <mrow>-\frac{\alpha'\beta'}{\sqrt{\alpha^2 + \beta^2}}\,\frac{1}{c'} = -\frac{\alpha\beta}{\sqrt{a^2\beta^2 + b^2\alpha^2 - \alpha^2\beta^2}}.</mrow>
+            </md>
+            <!-- The radical on the left is printed without primes, sqrt(alpha^2 + beta^2); kept. -->
+        </p>
+        <p>
+            Hence the whole charge on the conductor due to a unit of negative electricity at <m>O</m> is
+            <md>
+                <mrow>\frac{\alpha}{a} + \frac{\beta}{b} - \frac{\alpha\beta}{\sqrt{a^2\beta^2 + b^2\alpha^2 - \alpha^2\beta^2}}.</mrow>
+            </md>
+        </p>
+    </section>
+
+    <!-- page 210 (PDF 250) -->
+    <!-- Original: Art. 169, under the subheading "Distribution of Electricity on Three Spherical Surfaces which Intersect at Right Angles." -->
+    <section xml:id="part1-ch11-art-169">
+        <title>Distribution of Electricity on Three Spherical Surfaces which Intersect at Right Angles</title>
+        <p>
+            Let the radii of the spheres be <m>\alpha</m>, <m>\beta</m>, <m>\gamma</m>, then
+            <md>
+                <mrow>BC = \sqrt{\beta^2 + \gamma^2}, \quad CA = \sqrt{\gamma^2 + \alpha^2}, \quad AB = \sqrt{\alpha^2 + \beta^2}.</mrow>
+            </md>
+        </p>
+        <p>
+            Let <m>PQR</m>, <xref ref="part1-ch11-fig-13" text="custom">Fig. 13</xref>, be the feet of the perpendiculars from <m>ABC</m> on the opposite sides of the triangle, and let <m>O</m> be the intersection of perpendiculars.
+        </p>
+        <!-- Original: Fig. 13 (set beside the text, no caption) -->
+        <figure xml:id="part1-ch11-fig-13">
+            <caption/>
+            <image source="part1-ch11-figure-8" width="45%">
+                <description><p>Three circles cutting one another at right angles, with centres A (left), B (top) and C (right, the largest circle). The triangle ABC is drawn with its three perpendiculars from the vertices to the opposite sides: their feet are P on BC, Q on CA and R on AB, and they meet at O. Each perpendicular runs on to the points where two of the circles cross.</p></description>
+            </image>
+        </figure>
+        <p>
+            Then <m>P</m> is the image of <m>B</m> in the sphere <m>\gamma</m>, and also the image of <m>C</m> in the sphere <m>\beta</m>.
+            Also <m>O</m> is the image of <m>P</m> in the sphere <m>\alpha</m>.
+        </p>
+        <p>
+            Let charges <m>\alpha</m>, <m>\beta</m>, and <m>\gamma</m> be placed at <m>A</m>, <m>B</m>, and <m>C</m>.
+        </p>
+        <p>
+            Then the charge to be placed at <m>P</m> is
+            <md>
+                <mrow>-\frac{\beta\gamma}{\sqrt{\beta^2 + \gamma^2}} = -\frac{1}{\sqrt{\dfrac{1}{\beta^2} + \dfrac{1}{\gamma^2}}}.</mrow>
+            </md>
+            Also <m>AP = \dfrac{\sqrt{\beta^2\gamma^2 + \gamma^2\alpha^2 + \alpha^2\beta^2}}{\sqrt{\beta^2 + \gamma^2}}</m>, so that the charge at <m>O</m>, considered as the image of <m>P</m>, is
+            <md>
+                <mrow>\frac{\alpha\beta\gamma}{\sqrt{\beta^2\gamma^2 + \gamma^2\alpha^2 + \alpha^2\beta^2}} = \frac{1}{\sqrt{\dfrac{1}{\alpha^2} + \dfrac{1}{\beta^2} + \dfrac{1}{\gamma^2}}}.</mrow>
+            </md>
+        </p>
+        <p>
+            In the same way we may find the system of images which are electrically equivalent to four spherical surfaces at potential unity intersecting at right angles.
+        </p>
+        <p>
+            If the radius of the fourth sphere is <m>\delta</m>, and if we make the charge at the centre of this sphere <m>= \delta</m>, then the charge at the intersection of the line of centres of any two spheres, say <m>\alpha</m> and <m>\beta</m>, with their plane of intersection, is
+            <md>
+                <mrow>-\frac{1}{\sqrt{\dfrac{1}{\alpha^2} + \dfrac{1}{\beta^2}}}.</mrow>
+            </md>
+        </p>
+        <p>
+            The charge at the intersection of the plane of any three centres <m>ABC</m> with the perpendicular from <m>D</m> is
+            <md>
+                <mrow>+\frac{1}{\sqrt{\dfrac{1}{\alpha^2} + \dfrac{1}{\beta^2} + \dfrac{1}{\gamma^2}}},</mrow>
+            </md>
+            <!-- page 211 (PDF 251) -->
+            and the charge at the intersection of the four perpendiculars is
+            <md>
+                <mrow>-\frac{1}{\sqrt{\dfrac{1}{\alpha^2} + \dfrac{1}{\beta^2} + \dfrac{1}{\gamma^2} + \dfrac{1}{\delta^2}}}.</mrow>
+            </md>
+        </p>
+    </section>
+
+    <!-- Original: Art. 170, under the subheading "System of Four Spheres Intersecting at Right Angles under the Action of an Electrified Point." -->
+    <section xml:id="part1-ch11-art-170">
+        <title>System of Four Spheres Intersecting at Right Angles under the Action of an Electrified Point</title>
+        <p>
+            Let the four spheres be <m>A</m>, <m>B</m>, <m>C</m>, <m>D</m>, and let the electrified point be <m>O</m>.
+            Draw four spheres <m>A_1</m>, <m>B_1</m>, <m>C_1</m>, <m>D_1</m>, of which any one, <m>A_1</m>, passes through <m>O</m> and cuts three of the spheres, in this case <m>B</m>, <m>C</m>, and <m>D</m>, at right angles.
+            Draw six spheres <m>(ab)</m>, <m>(ac)</m>, <m>(ad)</m>, <m>(bc)</m>, <m>(bd)</m>, <m>(cd)</m>, of which each passes through <m>O</m> and through the circle of intersection of two of the original spheres.
+        </p>
+        <p>
+            The three spheres <m>B_1</m>, <m>C_1</m>, <m>D_1</m> will intersect in another point besides <m>O</m>.
+            Let this point be called <m>A'</m>, and let <m>B'</m>, <m>C'</m>, and <m>D'</m> be the intersections of <m>C_1</m>, <m>D_1</m>, <m>A_1</m>, of <m>D_1</m>, <m>A_1</m>, <m>B_1</m>, and of <m>A_1</m>, <m>B_1</m>, <m>C_1</m> respectively.
+            Any two of these spheres, <m>A_1</m>, <m>B_1</m>, will intersect one of the six <m>(cd)</m> in a point <m>(a'b')</m>.
+            There will be six such points.
+        </p>
+        <p>
+            Any one of the spheres, <m>A_1</m>, will intersect three of the six <m>(ab)</m>, <m>(ac)</m>, <m>(ad)</m> in a point <m>a'</m>.
+            There will be four such points.
+            Finally, the six spheres <m>(ab)</m>, <m>(ac)</m>, <m>(ad)</m>, <m>(cd)</m>, <m>(db)</m>, <m>(bc)</m>, will intersect in one point <m>S</m>.
+        </p>
+        <p>
+            If we now invert the system with respect to a sphere of radius <m>R</m> and centre <m>O</m>, the four spheres <m>A</m>, <m>B</m>, <m>C</m>, <m>D</m> will be inverted into spheres, and the other ten spheres will become planes.
+            Of the points of intersection the first four <m>A'</m>, <m>B'</m>, <m>C'</m>, <m>D'</m> will become the centres of the spheres, and the others will correspond to the other eleven points in the preceding article.
+            These fifteen points form the image of <m>O</m> in the system of four spheres.
+        </p>
+        <p>
+            At the point <m>A'</m>, which is the image of <m>O</m> in the sphere <m>A</m>, we must place a charge equal to the image of <m>O</m>, that is, <m>-\dfrac{\alpha}{a}</m>, where <m>\alpha</m> is the radius of the sphere <m>A</m>, and <m>a</m> is the distance of its centre from <m>O</m>.
+            In the same way we must place the proper charges at <m>B'</m>, <m>C'</m>, <m>D'</m>.
+        </p>
+        <p>
+            The charges for each of the other eleven points may be found from the expressions in the last article by substituting <m>\alpha'</m>, <m>\beta'</m>, <m>\gamma'</m>, <m>\delta'</m> for <m>\alpha</m>, <m>\beta</m>, <m>\gamma</m>, <m>\delta</m>, and multiplying the result for each point by the distance of the point from <m>O</m>, where
+            <md>
+                <mrow>\alpha' = -\frac{\alpha}{a^2 - \alpha^2}, \quad \beta' = -\frac{\beta}{b^2 - \beta^2}, \quad \gamma' = -\frac{\gamma}{c^2 - \gamma^2}, \quad \delta' = -\frac{\delta}{d^2 - \delta^2}.</mrow>
+            </md>
+        </p>
+    </section>
+
+    <!-- page 212 (PDF 252) -->
+    <!-- Original: Art. 171, under the subheading "Two Spheres not Intersecting." -->
+    <section xml:id="part1-ch11-art-171">
+        <title>Two Spheres not Intersecting</title>
+        <p>
+            When a space is bounded by two spherical surfaces which do not intersect, the successive images of an influencing point within this space form two infinite series, all of which lie beyond the spherical surfaces, and therefore fulfil the condition of the applicability of the method of electrical images.
+        </p>
+        <p>
+            Any two non-intersecting spheres may be inverted into two concentric spheres by assuming as the point of inversion either of the two common inverse points of the pair of spheres.
+        </p>
+        <p>
+            We shall begin, therefore, with the case of two uninsulated concentric spherical surfaces, subject to the induction of an electrified point placed between them.
+        </p>
+        <p>
+            Let the radius of the first be <m>b</m>, and that of the second <m>be^{\varpi}</m>, and let the distance of the influencing point from the centre be <m>r = be^u</m>.
+        </p>
+        <p>
+            Then all the successive images will be on the same radius as the influencing point.
+        </p>
+        <p>
+            Let <m>Q_0</m>, <xref ref="part1-ch11-fig-14" text="custom">Fig. 14</xref>, be the image of <m>P</m> in the first sphere, <m>P_1</m> that of <m>Q_0</m> in the second sphere, <m>Q_1</m> that of <m>P_1</m> in the first sphere, and so on; then
+            <md>
+                <mrow>OP_s.OQ_s \amp = b^2,</mrow>
+                <mrow>\text{and}\quad OP_s.OQ_{s-1} \amp = b^2 e^{2\varpi},</mrow>
+                <mrow>\text{also}\quad OQ_0 \amp = be^{-u},</mrow>
+                <mrow>OP_1 \amp = be^{u + 2\varpi},</mrow>
+                <mrow>OQ_1 \amp = be^{-(u + 2\varpi)}, \text{ \&amp;c.}</mrow>
+                <mrow>\text{Hence}\quad OP_s \amp = be^{(u + 2s\varpi)},</mrow>
+                <mrow>OQ_s \amp = be^{-(u + 2s\varpi)}.</mrow>
+            </md>
+        </p>
+        <!-- Original: Fig. 14 (set beside the text, no caption) -->
+        <figure xml:id="part1-ch11-fig-14">
+            <caption/>
+            <image source="part1-ch11-figure-9" width="35%">
+                <description><p>Two concentric circles with centre O. A radius runs from O to the left, crossing the inner circle at A and the outer circle at B. The influencing point P lies on it between A and B, and its image Q sub 0 lies between O and A.</p></description>
+            </image>
+        </figure>
+        <p>
+            If the charge of <m>P</m> is denoted by <m>P</m>, then
+            <md>
+                <mrow>P_s = Pe^{s\varpi}, \qquad Q_s = -Pe^{-(u + s\varpi)}.</mrow>
+            </md>
+        </p>
+        <p>
+            Next, let <m>Q_1'</m> be the image of <m>P</m> in the second sphere, <m>P_1'</m> that of <m>Q_1'</m> in the first, &amp;c.,
+            <md>
+                <mrow>OQ_1' \amp = be^{2\varpi - u}, \amp OP_1' \amp = be^{u - 2\varpi},</mrow>
+                <mrow>OQ_2' \amp = be^{4\varpi - u}, \amp OP_2' \amp = be^{u - 4\varpi};</mrow>
+                <mrow>OP_s' \amp = be^{u - 2s\varpi}, \amp OQ_s' \amp = be^{2s\varpi - u},</mrow>
+                <mrow>P_s' \amp = Pe^{-s\varpi}, \amp Q_s' \amp = Pe^{s\varpi - u}.</mrow>
+            </md>
+            <!-- "Q_s' = Pe^{s varpi - u}" is printed without a minus sign, though the text calls the Q's negative; kept. -->
+        </p>
+        <p>
+            Of these images all the <m>P</m><rsq/>s are positive, and all the <m>Q</m><rsq/>s negative, all the <m>P'</m>s and <m>Q</m><rsq/>s belong to the first sphere, and all the <m>P</m><rsq/>s and <m>Q'</m>s to the second.
+        </p>
+        <!-- page 213 (PDF 253) -->
+        <p>
+            The images within the first sphere form a converging series, the sum of which is
+            <md>
+                <mrow>-P\frac{e^{\varpi - u} - 1}{e^{\varpi} - 1}.</mrow>
+            </md>
+        </p>
+        <p>
+            This therefore is the quantity of electricity on the first or interior sphere.
+            The images outside the second sphere form a diverging series, but the surface-integral of each with respect to the spherical surface is zero.
+            The charge of electricity on the exterior spherical surface is therefore
+            <md>
+                <mrow>P\left(\frac{e^{\varpi - u} - 1}{e^{\varpi} - 1} - 1\right) = -P\frac{e^{\varpi} - e^{\varpi - u}}{e^{\varpi} - 1}.</mrow>
+            </md>
+        </p>
+        <p>
+            If we substitute for these expressions their values in terms of <m>OA</m>, <m>OB</m>, and <m>OP</m>, we find
+            <md>
+                <mrow>\text{charge on } A \amp = -P\frac{OA}{OP}\,\frac{PB}{AB},</mrow>
+                <mrow>\text{charge on } B \amp = -P\frac{OB}{OP}\,\frac{AP}{AB}.</mrow>
+            </md>
+        </p>
+        <p>
+            If we suppose the radii of the spheres to become infinite, the case becomes that of a point placed between two parallel planes <m>A</m> and <m>B</m>.
+            In this case these expressions become
+            <md>
+                <mrow>\text{charge on } A \amp = -P\frac{PB}{AB},</mrow>
+                <mrow>\text{charge on } B \amp = -P\frac{AP}{AB}.</mrow>
+            </md>
+        </p>
+    </section>
+
+    <!-- Original: Art. 172 -->
+    <section xml:id="part1-ch11-art-172">
+        <title/>
+        <p>
+            In order to pass from this case to that of any two spheres not intersecting each other, we begin by finding the two common inverse points <m>O</m>, <m>O'</m> through which all circles pass that are orthogonal to both spheres.
+            Then, inverting the system with respect to either of these points, the spheres become concentric, as in the first case.
+        </p>
+        <!-- Original: Fig. 15 (set beside the text, no caption) -->
+        <figure xml:id="part1-ch11-fig-15">
+            <caption/>
+            <image source="part1-ch11-figure-10" width="50%">
+                <description><p>Two non-intersecting circles, a larger one on the left and a smaller one on the right. A horizontal segment joins the two common inverse points O prime (left) and O (right); its midpoint o lies on a vertical line. A circle centred at o passes through O prime and O and cuts both given circles at right angles. An arc from O prime to O, above the segment, crosses the left circle at A and the right circle at B, with P between them; a second arc through P, part of a circle orthogonal to that arc, runs down across the figure.</p></description>
+            </image>
+        </figure>
+        <p>
+            The radius <m>OAPB</m> on which the successive images lie becomes an arc of a circle through <m>O</m> and <m>O'</m>, and the ratio of <m>O'P</m> to <m>OP</m> is
+            <!-- page 214 (PDF 254) -->
+            equal to <m>Ce^u</m> where <m>C</m> is a numerical quantity which for simplicity we may make equal to unity.
+        </p>
+        <p>
+            We therefore put
+            <md>
+                <mrow>u = \log\frac{O'P}{OP}, \quad \alpha = \log\frac{O'A}{OA}, \quad \beta = \log\frac{O'B}{OB}.</mrow>
+            </md>
+        </p>
+        <p>
+            Let
+            <md>
+                <mrow>\beta - \alpha = \varpi, \qquad u - \alpha = \theta.</mrow>
+            </md>
+            Then all the successive images of <m>P</m> will lie on the arc <m>OAPBO'</m>.
+        </p>
+        <p>
+            The position of the image of <m>P</m> in <m>A</m> is <m>Q_0</m> where
+            <md>
+                <mrow>u(Q_0) = \log\frac{O'Q}{OQ} = 2\alpha - u.</mrow>
+            </md>
+        </p>
+        <p>
+            That of <m>Q_0</m> in <m>B</m> is <m>P_1</m> where
+            <md>
+                <mrow>u(P_1) = \log\frac{O'P_1}{OP_1} = u + 2\varpi.</mrow>
+            </md>
+        </p>
+        <p>
+            Similarly
+            <md>
+                <mrow>u(P_s) = u + 2s\varpi, \qquad u(Q_s) = 2\alpha - u - 2s\varpi.</mrow>
+            </md>
+        </p>
+        <p>
+            In the same way if the successive images of <m>P</m> in <m>B</m>, <m>A</m>, <m>B</m>, &amp;c. are <m>Q_0'</m>, <m>P_1'</m>, <m>Q_1'</m>, &amp;c.,
+            <md>
+                <mrow>u(Q_0') \amp = 2\beta - u, \amp u(P_1') \amp = u - 2\varpi;</mrow>
+                <mrow>u(P_s') \amp = u - 2s\varpi, \amp u(Q_s') \amp = 2\beta - u + 2s\varpi.</mrow>
+            </md>
+        </p>
+        <p>
+            To find the charge of any image <m>P_s</m> we observe that in the inverted figure its charge is
+            <md>
+                <mrow>P\sqrt{\frac{OP_s}{OP}}.</mrow>
+            </md>
+            In the original figure we must multiply this by <m>O'P_s</m>.
+            Hence the charge of <m>P_s</m> in the dipolar figure is
+            <md>
+                <mrow>P\sqrt{\frac{OP_s.O'P_s}{OP.O'P}}.</mrow>
+            </md>
+        </p>
+        <p>
+            If we make <m>\xi = \sqrt{OP.O'P}</m>, and call <m>\xi</m> the parameter of the point <m>P</m>, then we may write
+            <md>
+                <mrow>P_s = \frac{\xi_s}{\xi}P,</mrow>
+            </md>
+            or the charge of any image is proportional to its parameter.
+        </p>
+        <p>
+            If we make use of the curvilinear coordinates <m>u</m> and <m>v</m>, such that
+            <md>
+                <mrow>e^{u + \sqrt{-1}v} = \frac{x + \sqrt{-1}y - k}{x + \sqrt{-1}y + k},</mrow>
+            </md>
+            then
+            <md>
+                <mrow>x = -\frac{k\sin hu}{\cos hu - \cos v}, \qquad y = \frac{k\sin v}{\cos hu - \cos v};</mrow>
+            </md>
+            <!-- page 215 (PDF 255) -->
+            <md>
+                <mrow>x^2 + (y - k\cot v)^2 \amp = k^2\operatorname{cosec}^2 v,</mrow>
+                <mrow>(x + k\cot hu)^2 + y^2 \amp = k^2\operatorname{cosec} h^2 u,</mrow>
+                <mrow>\cot v = \frac{x^2 + y^2 - k^2}{2ky}, \amp\quad \cot hu = -\frac{x^2 + y^2 + k^2}{2kx};</mrow>
+                <mrow>\xi \amp = \frac{\sqrt{2k}}{\sqrt{\cos hu - \cos v}}</mrow>
+            </md><!-- Original: footnote *, its mark printed after the last line of the display, before the full stop --><fn>In these expressions we must remember that <m>2\cos hu = e^u + e^{-u}</m>, <m>2\sin hu = e^u - e^{-u}</m>, and the other functions of <m>u</m> are derived from these by the same definitions as the corresponding trigonometrical functions. <!-- The footnote is printed in two paragraphs, the first with its two formulae on a line of their own; a PreTeXt fn holds one paragraph and no display, so they are run together here. -->The method of applying dipolar coordinates to this case was given by Thomson in <pubtitle>Liouville<rsq/>s Journal</pubtitle> for 1847. See Thomson<rsq/>s reprint of <pubtitle>Electrical Papers</pubtitle>, § 211, 212. In the text I have made use of the investigation of Prof. Betti, <pubtitle>Nuovo Cimento</pubtitle>, vol. xx, for the analytical method, but I have retained the idea of electrical images as used by Thomson in his original investigation, <pubtitle>Phil. Mag.</pubtitle>, 1853.</fn>.
+        </p>
+        <p>
+            Since the charge of each image is proportional to its parameter, <m>\xi</m>, and is to be taken positively or negatively according as it is of the form <m>P</m> or <m>Q</m>, we find
+            <md>
+                <mrow>P_s \amp = \frac{P\sqrt{\cos hu - \cos v}}{\sqrt{\cos h(u + 2s\varpi) - \cos v}},</mrow>
+                <mrow>Q_s \amp = -\frac{P\sqrt{\cos hu - \cos v}}{\sqrt{\cos h(2\alpha - u - 2s\varpi) - \cos v}},</mrow>
+                <mrow>P_s' \amp = \frac{P\sqrt{\cos hu - \cos v}}{\sqrt{\cos h(u - 2s\varpi) - \cos v}},</mrow>
+                <mrow>Q_s' \amp = -\frac{P\sqrt{\cos hu - \cos v}}{\sqrt{\cos h(2\beta - u + 2s\varpi) - \cos v}}.</mrow>
+            </md>
+        </p>
+        <p>
+            We have now obtained the positions and charges of the two infinite series of images.
+            We have next to determine the total charge on the sphere <m>A</m> by finding the sum of all the images within it which are of the form <m>Q</m> or <m>P'</m>.
+            We may write this
+            <md>
+                <mrow>P\sqrt{\cos hu - \cos v}\sum_{s=1}^{s=\infty}\frac{1}{\sqrt{\cos h(u - 2s\varpi) - \cos v}},</mrow>
+                <mrow>-P\sqrt{\cos hu - \cos v}\sum_{s=0}^{s=\infty}\frac{1}{\sqrt{\cos h(2\alpha - u - 2s\varpi) - \cos v}}.</mrow>
+            </md>
+        </p>
+        <p>
+            In the same way the total induced charge on <m>B</m> is
+            <md>
+                <mrow>P\sqrt{\cos hu - \cos v}\sum_{s=1}^{s=\infty}\frac{1}{\sqrt{\cos h(u + 2s\varpi) - \cos v}},</mrow>
+                <mrow>-P\sqrt{\cos hu - \cos v}\sum_{s=0}^{s=\infty}\frac{1}{\sqrt{\cos h(2\beta - u + 2s\varpi) - \cos v}}.</mrow>
+            </md>
+        </p>
+    </section>
+
+    <!-- page 216 (PDF 256) -->
+    <!-- Original: Art. 173 -->
+    <section xml:id="part1-ch11-art-173">
+        <title/>
+        <p>
+            We shall apply these results to the determination of the coefficients of capacity and induction of two spheres whose radii are <m>a</m> and <m>b</m>, and the distance of whose centres is <m>c</m>.
+        </p>
+        <p>
+            In this case
+            <md>
+                <mrow>k = \frac{\sqrt{a^4 + b^4 + c^4 - 2b^2c^2 - 2c^2a^2 - 2a^2b^2}}{2c};</mrow>
+                <mrow>\sin h.\alpha = \frac{k}{a}, \qquad \sin h.\beta = \frac{k}{b}.</mrow>
+            </md>
+        </p>
+        <p>
+            Let the sphere <m>A</m> be at potential unity, and the sphere <m>B</m> at potential zero.
+        </p>
+        <p>
+            Then the successive images of a charge <m>a</m> placed at the centre of the sphere <m>A</m> will be those of the actual distribution of electricity.
+            All the images will lie on the axis between the poles and the centres of the spheres.
+        </p>
+        <p>
+            The values of <m>u</m> and <m>v</m> for the centre of the sphere <m>A</m> are
+            <md>
+                <mrow>u = 2\alpha, \qquad v = 0.</mrow>
+            </md>
+        </p>
+        <p>
+            Hence we must substitute <m>a</m> or <m>k\dfrac{1}{\sin h\alpha}</m> for <m>P</m>, and <m>2\alpha</m> for <m>u</m>, and <m>v = 0</m> in the equations, remembering that <m>P</m> itself forms part of the charge of <m>A</m>.
+            We thus find for the coefficient of capacity of <m>A</m>
+            <md>
+                <mrow>q_{aa} = k\sum_{s=0}^{s=\infty}\frac{1}{\sin h(s\varpi - \alpha)},</mrow>
+            </md>
+            for the coefficient of induction of <m>A</m> on <m>B</m> or of <m>B</m> on <m>A</m>
+            <md>
+                <mrow>q_{ab} = -k\sum_{s=1}^{s=\infty}\frac{1}{\sin hs\varpi},</mrow>
+            </md>
+            and for the coefficient of capacity of <m>B</m>
+            <md>
+                <mrow>q_{bb} = k\sum_{s=0}^{s=\infty}\frac{1}{\sin h(\beta + s\varpi)}.</mrow>
+            </md>
+        </p>
+        <p>
+            To calculate these quantities in terms of <m>a</m> and <m>b</m>, the radii of the spheres, and of <m>c</m> the distance between their centres, we make use of the following quantities
+            <md>
+                <mrow>p = e^{\alpha} \amp = \sqrt{\frac{k^2}{a^2} + 1} - \frac{k}{a},</mrow>
+                <mrow>q = e^{\beta} \amp = \sqrt{\frac{k^2}{b^2} + 1} + \frac{k}{b},</mrow>
+                <mrow>\frac{q}{p} = r = e^{\varpi} \amp = \left(\sqrt{\frac{k^2}{a^2} + 1} + \frac{k}{a}\right)\left(\sqrt{\frac{k^2}{b^2} + 1} + \frac{k}{b}\right).</mrow>
+            </md>
+        </p>
+        <!-- page 217 (PDF 257) -->
+        <p>
+            We may now write the hyperbolic sines in terms of <m>p</m>, <m>q</m>, <m>r</m>; thus
+            <md>
+                <mrow>q_{aa} \amp = \sum_{s=0}^{s=\infty}\frac{2k}{\dfrac{r^s}{p} - \dfrac{p}{r^s}},</mrow>
+                <mrow>q_{ab} \amp = -\sum_{s=1}^{s=\infty}\frac{2k}{r^s - \dfrac{1}{r^s}},</mrow>
+                <mrow>q_{bb} \amp = \sum_{s=0}^{s=\infty}\frac{2k}{qr^s - \dfrac{1}{qr^s}}.</mrow>
+            </md>
+        </p>
+        <p>
+            Proceeding to the actual calculation we find, either by this process or by the direct calculation of the successive images as shewn in Sir W. Thomson<rsq/>s paper, which is more convenient for the earlier part of the series,
+            <md>
+                <mrow>q_{aa} \amp = a + \frac{a^2b}{c^2 - b^2} + \frac{a^3b^2}{(c^2 - b^2 + ac)(c^2 - b^2 - ac)} + \text{\&amp;c.},</mrow>
+                <mrow>q_{ab} \amp = -\frac{ab}{c} - \frac{a^2b^2}{c(c^2 - a^2 - b^2)} - \frac{a^3b^3}{c(c^2 - a^2 - b^2 + ab)(c^2 - a^2 - b^2 - ab)} - \text{\&amp;c.}</mrow>
+                <mrow>q_{bb} \amp = b + \frac{ab^2}{c^2 - a^2} + \frac{a^2b^3}{(c^2 - a^2 + bc)(c^2 - a^2 - bc)} + \text{\&amp;c.}</mrow>
+            </md>
+        </p>
+    </section>
+
+    <!-- Original: Art. 174 -->
+    <section xml:id="part1-ch11-art-174">
+        <title/>
+        <p>
+            We have then the following equations to determine the charges <m>E_a</m> and <m>E_b</m> of the two spheres when electrified to potentials <m>V_a</m> and <m>V_b</m> respectively,
+            <md>
+                <mrow>E_a \amp = V_a q_{aa} + V_b q_{ab},</mrow>
+                <mrow>E_b \amp = V_a q_{ab} + V_b q_{bb}.</mrow>
+            </md>
+        </p>
+        <p>
+            If we put
+            <md>
+                <mrow>q_{aa}q_{bb} - {q_{ab}}^2 = D = \frac{1}{D'},</mrow>
+            </md>
+            and
+            <md>
+                <mrow>p_{aa} = q_{bb}D', \qquad p_{ab} = -q_{ab}D', \qquad p_{bb} = q_{aa}D',</mrow>
+            </md>
+            whence
+            <md>
+                <mrow>p_{aa}p_{bb} - {p_{ab}}^2 = D';</mrow>
+            </md>
+            then the equations to determine the potentials in terms of the charges are
+            <md>
+                <mrow>V_a \amp = p_{aa}E_a + p_{ab}E_b,</mrow>
+                <mrow>V_b \amp = p_{ab}E_a + p_{bb}E_b,</mrow>
+            </md>
+            and <m>p_{aa}</m>, <m>p_{ab}</m>, and <m>p_{bb}</m> are the coefficients of potential.
+        </p>
+        <p>
+            The total energy of the system is, by Art. 85<!-- XREF: part1-ch3, Art. 85 -->,
+            <md>
+                <mrow>Q \amp = \tfrac{1}{2}(E_aV_a + E_bV_b),</mrow>
+                <mrow>\amp = \tfrac{1}{2}({V_a}^2q_{aa} + 2V_aV_bq_{ab} + {V_b}^2q_{bb}),</mrow>
+                <mrow>\amp = \tfrac{1}{2}({E_a}^2p_{aa} + 2E_aE_bp_{ab} + {E_b}^2p_{bb}).</mrow>
+            </md>
+        </p>
+        <!-- page 218 (PDF 258) -->
+        <p>
+            The repulsion between the spheres is therefore, by Arts. 92, 93<!-- XREF: part1-ch3, Arts. 92, 93 -->,
+            <md>
+                <mrow>F \amp = \tfrac{1}{2}\left\{{V_a}^2\frac{dq_{aa}}{dc} + 2V_aV_b\frac{dq_{ab}}{dc} + {V_b}^2\frac{dq_{bb}}{dc}\right\},</mrow>
+                <mrow>\amp = -\tfrac{1}{2}\left\{{E_a}^2\frac{dp_{aa}}{dc} + 2E_aE_b\frac{dp_{ab}}{dc} + {E_b}^2\frac{dp_{bb}}{dc}\right\},</mrow>
+            </md>
+            where <m>c</m> is the distance between the centres of the spheres.
+        </p>
+        <p>
+            Of these two expressions for the repulsion, the first, which expresses it in terms of the potentials of the spheres and the variations of the coefficients of capacity and induction, is the most convenient for calculation.
+        </p>
+        <p>
+            We have therefore to differentiate the <m>q</m><rsq/>s with respect to <m>c</m>.
+            These quantities are expressed as functions of <m>k</m>, <m>\alpha</m>, <m>\beta</m>, and <m>\varpi</m>, and must be differentiated on the supposition that <m>a</m> and <m>b</m> are constant.
+            From the equations
+            <md>
+                <mrow>k = a\sin h\alpha = b\sin h\beta = c\frac{\sin h\alpha\sin h\beta}{\sin h\varpi},</mrow>
+            </md>
+            we find
+            <md>
+                <mrow>\frac{d\alpha}{dc} \amp = \frac{\sin h\alpha\cos h\beta}{k\sin h\varpi},</mrow>
+                <mrow>\frac{d\beta}{dc} \amp = \frac{\cos h\alpha\sin h\beta}{k\sin h\varpi},</mrow>
+                <mrow>\frac{d\varpi}{dc} \amp = \frac{1}{k},</mrow>
+                <mrow>\frac{dk}{dc} \amp = \frac{\cos h\alpha\cos h\beta}{\sin h\varpi};</mrow>
+            </md>
+            whence we find
+            <md>
+                <mrow>\frac{dq_{aa}}{dc} \amp = \frac{\cos h\alpha\cos h\beta}{\sin h\varpi}\,\frac{q_{aa}}{k} - \sum_{s=0}^{s=\infty}\frac{(sc - a\cos h\beta)\cos h(s\varpi - \alpha)}{c(\sin h(s\varpi - \alpha))^2},</mrow>
+                <mrow>\frac{dq_{ab}}{dc} \amp = \frac{\cos h\alpha\cos h\beta}{\sin h\varpi}\,\frac{q_{ab}}{k} + \sum_{s=1}^{s=\infty}\frac{s\cos hs\varpi}{(\sin hs\varpi)^2},</mrow>
+                <mrow>\frac{dq_{bb}}{dc} \amp = \frac{\cos h\alpha\cos h\beta}{\sin h\varpi}\,\frac{q_{bb}}{k} - \sum_{s=0}^{s=\infty}\frac{(sc + b\cos h\alpha)\cos h(\beta + s\varpi)}{c(\sin h(\beta + s\varpi))^2}.</mrow>
+            </md>
+        </p>
+        <p>
+            Sir William Thomson has calculated the force between two spheres of equal radius separated by any distance less than the diameter of one of them.
+            For greater distances it is not necessary to use more than two or three of the successive images.
+        </p>
+        <p>
+            The series for the differential coefficients of the <m>q</m><rsq/>s with respect to <m>c</m> are easily obtained by direct differentiation
+            <!-- page 219 (PDF 259) -->
+            <md>
+                <mrow>\frac{dq_{aa}}{dc} \amp = -\frac{2a^2bc}{(c^2 - b^2)^2} - \frac{2a^3b^2c(2c^2 - 2b^2 - a^2)}{(c^2 - b^2 + ac)^2(c^2 - b^2 - ac)^2} - \text{\&amp;c.},</mrow>
+                <mrow>\frac{dq_{ab}}{dc} \amp = \frac{ab}{c^2} + \frac{a^2b^2(3c^2 - a^2 - b^2)}{c^2(c^2 - a^2 - b^2)}</mrow>
+                <mrow>\amp \qquad + \frac{a^3b^3\{(5c^2 - a^2 - b^2)(c^2 - a^2 - b^2) - a^2b^2\}}{c^2(c^2 - a^2 - b^2 + ab)^2(c^2 - a^2 - b^2 - ab)^2} - \text{\&amp;c.},</mrow>
+                <mrow>\frac{dq_{bb}}{dc} \amp = -\frac{2ab^2c}{(c^2 - a^2)^2} - \frac{2a^2b^3c(2c^2 - 2a^2 - b^2)}{(c^2 - a^2 + bc)^2(c^2 - a^2 - bc)^2} - \text{\&amp;c.}</mrow>
+            </md>
+        </p>
+    </section>
+
+    <!-- Original: Art. 175, under the subheading "Distribution of Electricity on Two Spheres in Contact." -->
+    <section xml:id="part1-ch11-art-175">
+        <title>Distribution of Electricity on Two Spheres in Contact</title>
+        <p>
+            If we suppose the two spheres at potential unity and not influenced by any other point, then, if we invert the system with respect to the point of contact, we shall have two parallel planes, distant <m>\dfrac{1}{2a}</m> and <m>\dfrac{1}{2b}</m> from the point of inversion, and electrified by the action of a unit of electricity at that point.
+        </p>
+        <p>
+            There will be a series of positive images, each equal to unity, at distances <m>s\left(\dfrac{1}{a} + \dfrac{1}{b}\right)</m> from the origin, where <m>s</m> may have any integer value from <m>-\infty</m> to <m>+\infty</m>.
+        </p>
+        <p>
+            There will also be a series of negative images each equal to <m>-1</m>, the distances of which from the origin, reckoned in the direction of <m>a</m>, are <m>\dfrac{1}{a} + s\left(\dfrac{1}{a} + \dfrac{1}{b}\right)</m>.
+        </p>
+        <p>
+            When this system is inverted back again into the form of the two spheres in contact, we have a corresponding series of negative images, the distances of which from the point of contact are of the form <m>\dfrac{1}{s\left(\dfrac{1}{a} + \dfrac{1}{b}\right)}</m>, where <m>s</m> is positive for the sphere <m>A</m> and negative for the sphere <m>B</m>.
+            The charge of each image, when the potential of the spheres is unity, is numerically equal to its distance from the point of contact, and is always negative.
+        </p>
+        <p>
+            There will also be a series of positive images whose distances from the point of contact measured in the direction of the centre of <m>a</m>, are of the form <m>\dfrac{1}{\dfrac{1}{a} + s\left(\dfrac{1}{a} + \dfrac{1}{b}\right)}</m>.
+        </p>
+        <p>
+            When <m>s</m> is zero, or a positive integer, the image is in the sphere <m>A</m>.
+        </p>
+        <p>
+            When <m>s</m> is a negative integer the image is in the sphere <m>B</m>.
+        </p>
+        <!-- page 220 (PDF 260) -->
+        <p>
+            The charge of each image is measured by its distance from the origin and is always positive.
+        </p>
+        <p>
+            The total charge of the sphere <m>A</m> is therefore
+            <md>
+                <mrow>E_a = \sum_{s=0}^{s=\infty}\frac{1}{\dfrac{1}{a} + s\left(\dfrac{1}{a} + \dfrac{1}{b}\right)} - \frac{ab}{a + b}\sum_{s=1}^{s=\infty}\frac{1}{s}.</mrow>
+            </md>
+        </p>
+        <p>
+            Each of these series is infinite, but if we combine them in the form
+            <md>
+                <mrow>E_a = \sum_{s=1}^{s=\infty}\frac{a^2b}{s(a + b)(s(a + b) - a)}</mrow>
+            </md>
+            the series becomes converging.
+        </p>
+        <p>
+            In the same way we find for the charge of the sphere <m>B</m>,
+            <md>
+                <mrow>E_b \amp = \sum_{s=1}^{s=\infty}\frac{ab}{s(a + b) - b} - \frac{ab}{a + b}\sum_{s=-1}^{s=-\infty}\frac{1}{s},</mrow>
+                <mrow>\amp = \sum_{s=1}^{s=\infty}\frac{ab^2}{s(a + b)\{s(a + b) - b\}}.</mrow>
+            </md>
+        </p>
+        <p>
+            The values of <m>E_a</m> and <m>E_b</m> are not, so far as I know, expressible in terms of known functions.
+            Their difference, however, is easily expressed, for
+            <md>
+                <mrow>E_a - E_b \amp = \sum_{s=-\infty}^{s=\infty}\frac{ab}{b + s(a + b)},</mrow>
+                <mrow>\amp = \frac{\pi ab}{a + b}\cot\frac{\pi b}{a + b}.</mrow>
+            </md>
+        </p>
+        <p>
+            When the spheres are equal the charge of each for potential unity is
+            <md>
+                <mrow>E_a \amp = a\sum_{s=1}^{s=\infty}\frac{1}{2s(2s - 1)},</mrow>
+                <mrow>\amp = a\left(1 - \tfrac{1}{2} + \tfrac{1}{3} - \tfrac{1}{4} + \text{\&amp;c.}\right),</mrow>
+                <mrow>\amp = a\log_e 2 = 1.0986\,a.</mrow>
+            </md>
+            <!-- "1.0986 a" is printed so (log_e 2 = 0.6931); kept. -->
+        </p>
+        <p>
+            When the sphere <m>A</m> is very small compared with the sphere <m>B</m> the charge on <m>A</m> is
+            <md>
+                <mrow>E_a = \frac{a^2}{b}\sum_{s=1}^{s=\infty}\frac{1}{s^2} \text{ approximately;}</mrow>
+            </md>
+            or
+            <md>
+                <mrow>E_a = \frac{\pi^2}{6}\,\frac{a^2}{b}.</mrow>
+            </md>
+        </p>
+        <p>
+            The charge on <m>B</m> is nearly the same as if <m>A</m> were removed, or
+            <md>
+                <mrow>E_b = b.</mrow>
+            </md>
+        </p>
+        <p>
+            The mean density on each sphere is found by dividing the charge by the surface.
+            In this way we get
+            <!-- page 221 (PDF 261) -->
+            <md>
+                <mrow>\sigma_a \amp = \frac{E_a}{4\pi a^2} = \frac{\pi}{24b},</mrow>
+                <mrow>\sigma_b \amp = \frac{E_b}{4\pi b^2} = \frac{1}{4\pi b},</mrow>
+                <mrow>\sigma_a \amp = \frac{\pi^2}{6}\sigma_b.</mrow>
+            </md>
+        </p>
+        <p>
+            Hence, if a very small sphere is made to touch a very large one, the mean density on the small sphere is equal to that on the large sphere multiplied by <m>\dfrac{\pi^2}{6}</m>, or 1.644936.
+        </p>
+    </section>
+
+    <!-- Original: Art. 176, under the subheading "Application of Electrical Inversion to the case of a Spherical Bowl." -->
+    <section xml:id="part1-ch11-art-176">
+        <title>Application of Electrical Inversion to the case of a Spherical Bowl</title>
+        <p>
+            One of the most remarkable illustrations of the power of Sir W. Thomson<rsq/>s method of Electrical Images is furnished by his investigation of the distribution of electricity on a portion of a spherical surface bounded by a small circle.
+            The results of this investigation, without proof, were communicated to M. Liouville and published in his <pubtitle>Journal</pubtitle> in 1847.
+            The complete investigation is given in the reprint of Thomson<rsq/>s <pubtitle>Electrical Papers</pubtitle>, Article XV.
+            I am not aware that a solution of the problem of the distribution of electricity on a finite portion of any curved surface has been given by any other mathematician.
+        </p>
+        <p>
+            As I wish to explain the method rather than to verify the calculation, I shall not enter at length into either the geometry or the integration, but refer my readers to Thomson<rsq/>s work.
+        </p>
+    </section>
+
+    <!-- Original: Art. 177, under the subheading "Distribution of Electricity on an Ellipsoid." -->
+    <section xml:id="part1-ch11-art-177">
+        <title>Distribution of Electricity on an Ellipsoid</title>
+        <p>
+            It is shewn by a well-known method<!-- Original: footnote * --><fn>Thomson and Tait<rsq/>s <pubtitle>Natural Philosophy</pubtitle>, § 520, or Art. 150<!-- XREF: part1-ch10, Art. 150 --> of this book.</fn> that the attraction of a shell bounded by two similar and similarly situated and concentric ellipsoids is such that there is no resultant attraction on any point within the shell.
+            If we suppose the thickness of the shell to diminish indefinitely while its density increases, we ultimately arrive at the conception of a surface-density varying as the perpendicular from the centre on the tangent plane, and since the resultant attraction of this superficial distribution on any point within the ellipsoid is zero, electricity, if so distributed on the surface, will be in equilibrium.
+        </p>
+        <p>
+            Hence, the surface-density at any point of an ellipsoid undisturbed by external influence varies as the distance of the tangent plane from the centre.
+        </p>
+        <!-- page 222 (PDF 262) -->
+        <paragraphs>
+            <title>Distribution of Electricity on a Disk</title>
+            <p>
+                By making two of the axes of the ellipsoid equal, and making the third vanish, we arrive at the case of a circular disk, and at an expression for the surface-density at any point <m>P</m> of such a disk when electrified to the potential <m>V</m> and left undisturbed by external influence.
+                If <m>\sigma</m> be the surface-density on one side of the disk, and if <m>KPL</m> be a chord drawn through the point <m>P</m>, then
+                <md>
+                    <mrow>\sigma = \frac{V}{2\pi^2\sqrt{KP.PL}}.</mrow>
+                </md>
+            </p>
+        </paragraphs>
+    </section>
+
+    <!-- Original: Art. 178, under the subheading "Application of the Principle of Electric Inversion." -->
+    <section xml:id="part1-ch11-art-178">
+        <title>Application of the Principle of Electric Inversion</title>
+        <p>
+            Take any point <m>Q</m> as the centre of inversion, and let <m>R</m> be the radius of the sphere of inversion.
+            Then the plane of the disk becomes a spherical surface passing through <m>Q</m>, and the disk itself becomes a portion of the spherical surface bounded by a circle.
+            We shall call this portion of the surface the <em>bowl</em>.
+        </p>
+        <p>
+            If <m>S'</m> is the disk electrified to potential <m>V'</m> and free from external influence, then its electrical image <m>S</m> will be a spherical segment at potential zero, and electrified by the influence of a quantity <m>V'R</m> of electricity placed at <m>Q</m>.
+        </p>
+        <p>
+            We have therefore by the process of inversion obtained the solution of the problem of the distribution of electricity on a bowl or a plane disk when under the influence of an electrified point in the surface of the sphere or plane produced.
+        </p>
+        <paragraphs>
+            <title>Influence of an Electrified Point placed on the unoccupied part of the Spherical Surface</title>
+            <p>
+                The form of the solution, as deduced by the principles already given and by the geometry of inversion, is as follows:
+            </p>
+            <p>
+                If <m>C</m> is the central point or pole of the spherical bowl <m>S</m>, and if <m>a</m> is the distance from <m>C</m> to any point in the edge of the segment, then, if a quantity <m>q</m> of electricity is placed at a point <m>Q</m> in the surface of the sphere produced, and if the bowl <m>S</m> is maintained at potential zero, the density <m>\sigma</m> at any point <m>P</m> of the bowl will be
+                <md>
+                    <mrow>\sigma = \frac{1}{2\pi^2}\,\frac{q}{QP^2}\sqrt{\frac{CQ^2 - a^2}{a^2 - CP^2}},</mrow>
+                </md>
+                <m>CQ</m>, <m>CP</m>, and <m>QP</m> being the straight lines joining the points, <m>C</m>, <m>Q</m>, and <m>P</m>.
+            </p>
+            <p>
+                It is remarkable that this expression is independent of the radius of the spherical surface of which the bowl is a part.
+                It is therefore applicable without alteration to the case of a plane disk.
+            </p>
+        </paragraphs>
+        <!-- page 223 (PDF 263) -->
+        <paragraphs>
+            <title>Influence of any Number of Electrified Points</title>
+            <p>
+                Now let us consider the sphere as divided into two parts, one of which, the spherical segment on which we have determined the electric distribution, we shall call the <em>bowl</em>, and the other the remainder, or unoccupied part of the sphere on which the influencing point <m>Q</m> is placed.
+            </p>
+            <p>
+                If any number of influencing points are placed on the remainder of the sphere, the electricity induced by these on any point of the bowl may be obtained by the summation of the densities induced by each separately.
+            </p>
+        </paragraphs>
+    </section>
+
+    <!-- Original: Art. 179 -->
+    <section xml:id="part1-ch11-art-179">
+        <title/>
+        <p>
+            Let the whole of the remaining surface of the sphere be uniformly electrified, the surface-density being <m>\rho</m>, then the density at any point of the bowl may be obtained by ordinary integration over the surface thus electrified.
+        </p>
+        <p>
+            We shall thus obtain the solution of the case in which the bowl is at potential zero, and electrified by the influence of the remaining portion of the spherical surface rigidly electrified with density <m>\rho</m>.
+        </p>
+        <p>
+            Now let the whole system be insulated and placed within a sphere of diameter <m>f</m>, and let this sphere be uniformly and rigidly electrified so that its surface-density is <m>\rho'</m>.
+        </p>
+        <p>
+            There will be no resultant force within this sphere, and therefore the distribution of electricity on the bowl will be unaltered, but the potential of all points within the sphere will be increased by a quantity <m>V</m> where
+            <md>
+                <mrow>V = \frac{2\pi\rho'}{f}.</mrow>
+            </md>
+            <!-- Printed with f in the denominator (the sense requires V = 2 pi rho' f); kept. -->
+            Hence the potential at every point of the bowl will now be <m>V</m>.
+        </p>
+        <p>
+            Now let us suppose that this sphere is concentric with the sphere of which the bowl forms a part, and that its radius exceeds that of the latter sphere by an infinitely small quantity.
+        </p>
+        <p>
+            We have now the case of the bowl maintained at potential <m>V</m> and influenced by the remainder of the sphere rigidly electrified with superficial density <m>\rho + \rho'</m>.
+        </p>
+    </section>
+
+    <!-- Original: Art. 180 -->
+    <section xml:id="part1-ch11-art-180">
+        <title/>
+        <p>
+            We have now only to suppose <m>\rho + \rho' = 0</m>, and we get the case of the bowl maintained at potential <m>V</m> and free from external influence.
+        </p>
+        <p>
+            If <m>\sigma</m> is the density on either surface of the bowl at a given point when the bowl is at potential zero, and is influenced by the rest of the sphere electrified to density <m>\rho</m>, then, when the bowl is maintained at potential <m>V</m>, we must increase the density on the outside of the bowl by <m>\rho'</m>, the density on the supposed enveloping sphere.
+        </p>
+        <!-- page 224 (PDF 264) -->
+        <p>
+            The result of this investigation is that if <m>f</m> is the diameter of the sphere, <m>a</m> the chord of the radius of the bowl, and <m>r</m> the chord of the distance of <m>P</m> from the pole of the bowl, then the surface-density <m>\sigma</m> on the <em>inside</em> of the bowl is
+            <md>
+                <mrow>\sigma = \frac{V}{2\pi^2 f}\left\{\sqrt{\frac{f^2 - a^2}{a^2 - r^2}} - \tan^{-1}\sqrt{\frac{f^2 - a^2}{a^2 - r^2}}\right\},</mrow>
+            </md>
+            and the surface-density on the outside of the bowl at the same point is
+            <md>
+                <mrow>\sigma + \frac{V}{2\pi f}.</mrow>
+            </md>
+        </p>
+        <p>
+            In the calculation of this result no operation is employed more abstruse than ordinary integration over part of a spherical surface.
+            To complete the theory of the electrification of a spherical bowl we only require the geometry of the inversion of spherical surfaces.
+        </p>
+    </section>
+
+    <!-- Original: Art. 181 -->
+    <section xml:id="part1-ch11-art-181">
+        <title/>
+        <p>
+            Let it be required to find the surface-density induced at any point of the bowl by a quantity <m>q</m> of electricity placed at a point <m>Q</m>, not now in the spherical surface produced.
+        </p>
+        <p>
+            Invert the bowl with respect to <m>Q</m>, the radius of the sphere of inversion being <m>R</m>.
+            The bowl <m>S</m> will be inverted into its image <m>S'</m>, and the point <m>P</m> will have <m>P'</m> for its image.
+            We have now to determine the density <m>\sigma'</m> at <m>P'</m> when the bowl <m>S'</m> is maintained at potential <m>V'</m>, such that <m>q = V'R</m>, and is not influenced by any external force.
+        </p>
+        <p>
+            The density <m>\sigma</m> at the point <m>P</m> of the original bowl is then
+            <md>
+                <mrow>\sigma = -\frac{\sigma'R^3}{QP^3},</mrow>
+            </md>
+            this bowl being at potential zero, and influenced by a quantity <m>q</m> of electricity placed at <m>Q</m>.
+        </p>
+        <p>
+            The result of this process is as follows:
+        </p>
+        <!-- Original: Fig. 16 (set beside the text, no caption) -->
+        <figure xml:id="part1-ch11-fig-16">
+            <caption/>
+            <image source="part1-ch11-figure-11" width="40%">
+                <description><p>A circle, the section of the sphere, with centre O. The pole C of the bowl is marked at the bottom, with D prime just to its right. Through the influencing point Q, in the upper left part of the circle, are drawn the chords E Q E prime, F Q F prime, H Q O H (through the centre, with H prime at the upper left) and D Q D prime, with D at the upper left. The chord EF is drawn across the lower half.</p></description>
+            </image>
+        </figure>
+        <p>
+            Let the figure represent a section through the centre, <m>O</m>, of the sphere, the pole, <m>C</m>, of the bowl, and the influencing point <m>Q</m>.
+            <m>D</m> is a point which corresponds in the inverted figure to the unoccupied pole of the rim of the bowl, and may be found by the following construction.
+        </p>
+        <p>
+            Draw through <m>Q</m> the chords <m>EQE'</m> and <m>FQF'</m>, then if we suppose the radius of the sphere of inversion to be a mean proportional between the segments into which a chord is divided at <m>Q</m>, <m>E'F'</m> will be the
+            <!-- page 225 (PDF 265) -->
+            image of <m>EF</m>.
+            Bisect the arc <m>F'CE'</m> in <m>D'</m>, so that <m>F'D' = D'E'</m>, and draw <m>D'QD</m> to meet the sphere in <m>D</m>.
+            <m>D</m> is the point required.
+            Also through <m>O</m>, the centre of the sphere, and <m>Q</m> draw <m>HOQH'</m> meeting the sphere in <m>H</m> and <m>H'</m>.
+            Then if <m>P</m> be any point in the bowl, the surface-density at <m>P</m> on the side which is separated from <m>Q</m> by the completed spherical surface, induced by a quantity <m>q</m> of electricity at <m>Q</m>, will be
+            <md>
+                <mrow>\sigma = \frac{q}{2\pi^2}\,\frac{QH.QH'}{HH'.PQ^3}\left\{\frac{PQ}{DQ}\left(\frac{CD^2 - a^2}{a^2 - CP^2}\right)^{\frac{1}{2}} - \tan^{-1}\left[\frac{PQ}{DQ}\left(\frac{CD^2 - a^2}{a^2 - CP^2}\right)^{\frac{1}{2}}\right]\right\},</mrow>
+            </md>
+            where <m>a</m> denotes the chord drawn from <m>C</m>, the pole of the bowl, to the rim of the bowl.
+        </p>
+        <p>
+            On the side next to <m>Q</m> the surface-density is
+            <md>
+                <mrow>\sigma + \frac{q}{2\pi^2}\,\frac{QH.QH'}{HH'.PQ^3}.</mrow>
+            </md>
+        </p>
+    </section>
 </chapter>

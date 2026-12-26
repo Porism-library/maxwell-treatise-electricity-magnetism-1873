@@ -1,0 +1,10 @@
+entry: part1-ch11
+decisions:
+  - pdf_page: 254
+    where: "Art. 172, displays 'α = log O'A/OA', 'β − α = ϖ, u − α = θ', 'u(Q_0) = log O'Q/OQ = 2α − u'"
+    reviewers: [claude]
+    severity: minor
+    verdict: rejected
+    cause: misread
+    note: "Zoomed to 300 dpi, these letters are round closed bowls with a short tail and no top hook. That is the same glyph as α in 'u(Q_s) = 2α − u − 2sϖ' lower on the page, in 'cos h(2α − u − 2sϖ)' on PDF 255 and in 'a sin hα' on PDF 258. They are not the hooked italic a of 'a and b are constant' (PDF 258). By the conventions' settled shape rule they are α, so the transcription is right."
+summary: "The reviewer raised one finding: possible Latin a for α on PDF 254. The page image shows that the transcription is right, so I rejected it. The file is unchanged."
