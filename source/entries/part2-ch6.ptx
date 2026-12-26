@@ -2,7 +2,534 @@
 <!-- Original: VI. Linear electric currents -->
 <chapter xml:id="part2-ch6" xmlns:xi="http://www.w3.org/2001/XInclude">
     <title>Linear electric currents</title>
-    <p>
-        Not yet transcribed (printed pages 329-337).
-    </p>
+    <!-- page 329 (PDF 369) -->
+    <!-- The page opens with "CHAPTER VI." and "LINEAR ELECTRIC CURRENTS." -->
+    <!-- Each numbered article ("273.]") is a section with the article's number in its Original comment, as in part2-ch1 and part2-ch4.  An italic subheading printed just before an article is that article's title; one printed inside an article is a titled paragraphs. -->
+    <!-- Equations are numbered by PreTeXt; the printed label is in the Original comment of each.  The printed numbering runs (1)-(8) in Arts. 274-276 and starts again at (1) in Art. 280. -->
+
+    <!-- Original: Art. 273, under the italic subheading "On Systems of Linear Conductors." -->
+    <section xml:id="part2-ch6-art-273">
+        <title>On Systems of Linear Conductors</title>
+        <p>
+            Any conductor may be treated as a linear conductor if it is arranged so that the current must always pass in the same manner between two portions of its surface which are called its electrodes.
+            For instance, a mass of metal of any form the surface of which is entirely covered with insulating material except at two places, at which the exposed surface of the conductor is in metallic contact with electrodes formed of a perfectly conducting material, may be treated as a linear conductor.
+            For if the current be made to enter at one of these electrodes and escape at the other the lines of flow will be determinate, and the relation between electromotive force, current and resistance will be expressed by Ohm's Law, for the current in every part of the mass will be a linear function of <m>E</m>.
+            But if there be more possible electrodes than two, the conductor may have more than one independent current through it, and these may not be conjugate to each other.
+            See <xref ref="part2-ch6-art-282" text="custom">Art. 282</xref>.
+        </p>
+    </section>
+
+    <!-- Original: Art. 274, under the italic subheading "Ohm's Law." -->
+    <section xml:id="part2-ch6-art-274">
+        <title>Ohm's Law</title>
+        <p>
+            Let <m>E</m> be the electromotive force in a linear conductor from the electrode <m>A_1</m> to the electrode <m>A_2</m>.
+            (See <xref ref="part1-ch2-art-69" text="custom">Art. 69</xref>.)
+            Let <m>C</m> be the strength of the electric current along the conductor, that is to say, let <m>C</m> units of electricity pass across every section in the direction <m>A_1 A_2</m> in unit of time, and let <m>R</m> be the resistance of the conductor, then the expression of Ohm's Law is
+            <md>
+                <!-- Original: (1) -->
+                <mrow xml:id="part2-ch6-eq-274-1" number="yes">E = CR.</mrow>
+            </md>
+        </p>
+    </section>
+
+    <!-- Original: Art. 275, under the italic subheading "Linear Conductors arranged in Series." -->
+    <section xml:id="part2-ch6-art-275">
+        <title>Linear Conductors arranged in Series</title>
+        <p>
+            Let <m>A_1</m>, <m>A_2</m> be the electrodes of the first conductor and let the second conductor be placed with one of its electrodes in contact
+            <!-- page 330 (PDF 370) -->
+            with <m>A_2</m>, so that the second conductor has for its electrodes <m>A_2</m>, <m>A_3</m>.
+            The electrodes of the third conductor may be denoted by <m>A_3</m> and <m>A_4</m>.
+        </p>
+        <p>
+            Let the electromotive force along each of these conductors be denoted by <m>E_{12}</m>, <m>E_{23}</m>, <m>E_{34}</m>, and so on for the other conductors.
+        </p>
+        <p>
+            Let the resistance of the conductors be
+            <md>
+                <mrow>R_{12}, \quad R_{23}, \quad R_{34}, \quad \text{\&amp;c.}</mrow>
+            </md>
+            Then, since the conductors are arranged in series so that the same current <m>C</m> flows through each, we have by Ohm's Law,
+            <md>
+                <!-- Original: (2) -->
+                <mrow xml:id="part2-ch6-eq-275-2" number="yes">E_{12} = CR_{12}, \quad E_{23} = CR_{23}, \quad E_{34} = CR_{34}.</mrow>
+            </md>
+        </p>
+        <p>
+            If <m>E</m> is the resultant electromotive force, and <m>R</m> the resultant resistance of the system, we must have by Ohm's Law,
+            <md>
+                <!-- Original: (3) -->
+                <mrow xml:id="part2-ch6-eq-275-3" number="yes">E = CR.</mrow>
+            </md>
+        </p>
+        <p>
+            Now
+            <md>
+                <!-- Original: (4), on the first line; the second line is words, set in the display, and the third goes on from the first -->
+                <mrow xml:id="part2-ch6-eq-275-4" number="yes">E \amp = E_{12} + E_{23} + E_{34},</mrow>
+                <mrow>\amp \phantom{=}\ \text{the sum of the separate electromotive forces,}</mrow>
+                <mrow>\amp = C(R_{12} + R_{23} + R_{34}) \quad \text{by equations (2).}</mrow>
+            </md>
+            Comparing this result with <xref ref="part2-ch6-eq-275-3" text="custom">(3)</xref>, we find
+            <md>
+                <!-- Original: (5) -->
+                <mrow xml:id="part2-ch6-eq-275-5" number="yes">R = R_{12} + R_{23} + R_{34}.</mrow>
+            </md>
+            Or, <em>the resistance of a series of conductors is the sum of the resistances of the conductors taken separately.</em>
+        </p>
+        <!-- Original: italic subheading "Potential at any Point of the Series.", inside Art. 275 -->
+        <paragraphs>
+            <title>Potential at any Point of the Series</title>
+            <p>
+                Let <m>A</m> and <m>C</m> be the electrodes of the series, <m>B</m> a point between them, <m>a</m>, <m>c</m>, and <m>b</m> the potentials of these points respectively.
+                Let <m>R_1</m> be the resistance of the part from <m>A</m> to <m>B</m>, <m>R_2</m> that of the part from <m>B</m> to <m>C</m>, and <m>R</m> that of the whole from <m>A</m> to <m>C</m>, then, since
+                <md>
+                    <mrow>a - b = R_1 C, \quad b - c = R_2 C, \quad \text{and} \quad a - c = RC,</mrow>
+                </md>
+                the potential at <m>B</m> is
+                <md>
+                    <!-- Original: (6) -->
+                    <mrow xml:id="part2-ch6-eq-275-6" number="yes">b = \frac{R_2 a + R_1 c}{R},</mrow>
+                </md>
+                which determines the potential at <m>B</m> when those at <m>A</m> and <m>C</m> are given.
+            </p>
+        </paragraphs>
+    </section>
+
+    <!-- Original: Art. 276, under the italic subheading "Resistance of a Multiple Conductor." -->
+    <section xml:id="part2-ch6-art-276">
+        <title>Resistance of a Multiple Conductor</title>
+        <p>
+            Let a number of conductors <m>ABZ</m>, <m>ACZ</m>, <m>ADZ</m> be arranged side by side with their extremities in contact with the same two points <m>A</m> and <m>Z</m>.
+            They are then said to be arranged in multiple arc.
+        </p>
+        <p>
+            Let the resistances of these conductors be <m>R_1</m>, <m>R_2</m>, <m>R_3</m> respectively, and the currents <m>C_1</m>, <m>C_2</m>, <m>C_3</m>, and let the resistance of the
+            <!-- page 331 (PDF 371): the word "respect-ively" is divided between pages 330 and 331 -->
+            multiple conductor be <m>R</m>, and the total current <m>C</m>.
+            Then, since the potentials at <m>A</m> and <m>Z</m> are the same for all the conductors, they have the same difference, which we may call <m>E</m>.
+            We then have
+            <md>
+                <mrow>E = C_1 R_1 = C_2 R_2 = C_3 R_3 = CR,</mrow>
+            </md>
+            but
+            <md>
+                <mrow>C = C_1 + C_2 + C_3,</mrow>
+            </md>
+            whence
+            <md>
+                <!-- Original: (7) -->
+                <mrow xml:id="part2-ch6-eq-276-7" number="yes">\frac{1}{R} = \frac{1}{R_1} + \frac{1}{R_2} + \frac{1}{R_3}.</mrow>
+            </md>
+            Or, <em>the reciprocal of the resistance of a multiple conductor is the sum of the reciprocals of the component conductors.</em>
+        </p>
+        <p>
+            If we call the reciprocal of the resistance of a conductor the conductivity of the conductor, then we may say that <em>the conductivity of a multiple conductor is the sum of the conductivities of the component conductors.</em>
+        </p>
+        <!-- Original: italic subheading "Current in any Branch of a Multiple Conductor.", inside Art. 276 -->
+        <paragraphs>
+            <title>Current in any Branch of a Multiple Conductor</title>
+            <p>
+                From the equations of the preceding article, it appears that if <m>C_1</m> is the current in any branch of the multiple conductor, and <m>R_1</m> the resistance of that branch,
+                <md>
+                    <!-- Original: (8) -->
+                    <mrow xml:id="part2-ch6-eq-276-8" number="yes">C_1 = C \frac{R}{R_1},</mrow>
+                </md>
+                where <m>C</m> is the total current, and <m>R</m> is the resistance of the multiple conductor as previously determined.
+            </p>
+        </paragraphs>
+    </section>
+
+    <!-- Original: Art. 277, under the italic subheading "Longitudinal Resistance of Conductors of Uniform Section." -->
+    <section xml:id="part2-ch6-art-277">
+        <title>Longitudinal Resistance of Conductors of Uniform Section</title>
+        <p>
+            <!-- A speck stands before the rho in "be rho" (OCR "‘p"); not a mark of the text. -->
+            Let the resistance of a cube of a given material to a current parallel to one of its edges be <m>\rho</m>, the side of the cube being unit of length, <m>\rho</m> is called the <sq>specific resistance of that material for unit of volume.</sq>
+        </p>
+        <p>
+            Consider next a prismatic conductor of the same material whose length is <m>l</m>, and whose section is unity.
+            This is equivalent to <m>l</m> cubes arranged in series.
+            The resistance of the conductor is therefore <m>l\rho</m>.
+        </p>
+        <p>
+            Finally, consider a conductor of length <m>l</m> and uniform section <m>s</m>.
+            This is equivalent to <m>s</m> conductors similar to the last arranged in multiple arc.
+            The resistance of this conductor is therefore
+            <md>
+                <mrow>R = \frac{l\rho}{s}.</mrow>
+            </md>
+        </p>
+        <p>
+            When we know the resistance of a uniform wire we can determine
+            <!-- page 332 (PDF 372) -->
+            the specific resistance of the material of which it is made if we can measure its length and its section.
+        </p>
+        <p>
+            The sectional area of small wires is most accurately determined by calculation from the length, weight, and specific gravity of the specimen.
+            The determination of the specific gravity is sometimes inconvenient, and in such cases the resistance of a wire of unit length and unit mass is used as the <sq>specific resistance per unit of weight.</sq>
+        </p>
+        <p>
+            <!-- A faint dot follows "then" at the end of the line, lower than a full stop and paler than the type; read as a speck. -->
+            If <m>r</m> is this resistance, <m>l</m> the length, and <m>m</m> the mass of a wire, then
+            <md>
+                <mrow>R = \frac{l^2 r}{m}.</mrow>
+            </md>
+        </p>
+    </section>
+
+    <!-- Original: Art. 278, under the italic subheading "On the Dimensions of the Quantities involved in these Equations." -->
+    <section xml:id="part2-ch6-art-278">
+        <title>On the Dimensions of the Quantities involved in these Equations</title>
+        <p>
+            The resistance of a conductor is the ratio of the electromotive force acting on it to the current produced.
+            The conductivity of the conductor is the reciprocal of this quantity, or in other words, the ratio of the current to the electromotive force producing it.
+        </p>
+        <p>
+            Now we know that in the electrostatic system of measurement the ratio of a quantity of electricity to the potential of the conductor on which it is spread is the capacity of the conductor, and is measured by a line.
+            If the conductor is a sphere placed in an unlimited field, this line is the radius of the sphere.
+            The ratio of a quantity of electricity to an electromotive force is therefore a line, but the ratio of a quantity of electricity to a current is the time during which the current flows to transmit that quantity.
+            Hence the ratio of a current to an electromotive force is that of a line to a time, or in other words, it is a velocity.
+        </p>
+        <p>
+            The fact that the conductivity of a conductor is expressed in the electrostatic system of measurement by a velocity may be verified by supposing a sphere of radius <m>r</m> charged to potential <m>V</m>, and then connected with the earth by the given conductor.
+            Let the sphere contract, so that as the electricity escapes through the conductor the potential of the sphere is always kept equal to <m>V</m>.
+            Then the charge on the sphere is <m>rV</m> at any instant, and the current is <m>\frac{d}{dt}(rV)</m>, but, since <m>V</m> is constant, the current is <m>\frac{dr}{dt}V</m>, and the electromotive force through the conductor is <m>V</m>.
+        </p>
+        <p>
+            The conductivity of the conductor is the ratio of the current to the electromotive force, or <m>\frac{dr}{dt}</m>, that is, the <em>velocity</em> with which the
+            <!-- page 333 (PDF 373) -->
+            radius of the sphere must diminish in order to maintain the potential constant when the charge is allowed to pass to earth through the conductor.
+        </p>
+        <p>
+            In the electrostatic system, therefore, the conductivity of a conductor is a velocity, and of the dimensions <m>[LT^{-1}]</m>.
+        </p>
+        <p>
+            The resistance of the conductor is therefore of the dimensions <m>[L^{-1}T]</m>.
+        </p>
+        <p>
+            The specific resistance per unit of volume is of the dimension of <m>[T]</m>, and the specific conductivity per unit of volume is of the dimension of <m>[T^{-1}]</m>.
+        </p>
+        <p>
+            The numerical magnitude of these coefficients depends only on the unit of time, which is the same in different countries.
+        </p>
+        <p>
+            The specific resistance per unit of weight is of the dimensions <m>[L^{-3}MT]</m>.
+        </p>
+    </section>
+
+    <!-- Original: Art. 279 -->
+    <section xml:id="part2-ch6-art-279">
+        <title/>
+        <p>
+            We shall afterwards find that in the electromagnetic system of measurement the resistance of a conductor is expressed by a velocity, so that in this system the dimensions of the resistance of a conductor are <m>[LT^{-1}]</m>.
+        </p>
+        <p>
+            The conductivity of the conductor is of course the reciprocal of this.
+        </p>
+        <p>
+            The specific resistance per unit of volume in this system is of the dimensions <m>[L^2 T^{-1}]</m>, and the specific resistance per unit of weight is of the dimensions <m>[L^{-1}T^{-1}M]</m>.
+        </p>
+    </section>
+
+    <!-- Original: Art. 280, under the italic subheading "On Linear Systems of Conductors in general." -->
+    <section xml:id="part2-ch6-art-280">
+        <title>On Linear Systems of Conductors in general</title>
+        <p>
+            The most general case of a linear system is that of <m>n</m> points, <m>A_1, A_2, \ldots A_n</m>, connected together in pairs by <m>\frac{1}{2}n(n-1)</m> linear conductors.
+            Let the conductivity (or reciprocal of the resistance) of that conductor which connects any pair of points, say <m>A_p</m> and <m>A_q</m>, be called <m>K_{pq}</m>, and let the current from <m>A_p</m> to <m>A_q</m> be <m>C_{pq}</m>.
+            Let <m>P_p</m> and <m>P_q</m> be the electric potentials at the points <m>A_p</m> and <m>A_q</m> respectively, and let the internal electromotive force, if there be any, along the conductor from <m>A_p</m> to <m>A_q</m> be <m>E_{pq}</m>.
+        </p>
+        <p>
+            The current from <m>A_p</m> to <m>A_q</m> is, by Ohm's Law,
+            <md>
+                <!-- Original: (1), the numbering starting again -->
+                <mrow xml:id="part2-ch6-eq-280-1" number="yes">C_{pq} = K_{pq}(P_p - P_q + E_{pq}).</mrow>
+            </md>
+        </p>
+        <p>
+            Among these quantities we have the following sets of relations:
+        </p>
+        <p>
+            The conductivity of a conductor is the same in either direction, or
+            <md>
+                <!-- Original: (2) -->
+                <mrow xml:id="part2-ch6-eq-280-2" number="yes">K_{pq} = K_{qp}.</mrow>
+            </md>
+        </p>
+        <p>
+            The electromotive force and the current are directed quantities, so that
+            <md>
+                <!-- Original: (3) -->
+                <mrow xml:id="part2-ch6-eq-280-3" number="yes">E_{pq} = -E_{qp}, \quad \text{and} \quad C_{pq} = -C_{qp}.</mrow>
+            </md>
+        </p>
+        <!-- page 334 (PDF 374) -->
+        <p>
+            Let <m>P_1, P_2, \ldots P_n</m> be the potentials at <m>A_1, A_2, \ldots A_n</m> respectively, and let <m>Q_1, Q_2, \ldots Q_n</m> be the quantities of electricity which enter the system in unit of time at each of these points respectively.
+            These are necessarily subject to the condition of <sq>continuity</sq>
+            <md>
+                <!-- Original: (4).  No plus sign is printed before the dots. -->
+                <mrow xml:id="part2-ch6-eq-280-4" number="yes">Q_1 + Q_2 \cdots + Q_n = 0,</mrow>
+            </md>
+            since electricity can neither be indefinitely accumulated nor produced within the system.
+        </p>
+        <p>
+            The condition of <sq>continuity</sq> at any point <m>A_p</m> is
+            <md>
+                <!-- Original: (5) -->
+                <mrow xml:id="part2-ch6-eq-280-5" number="yes">Q_p = C_{p1} + C_{p2} + \text{\&amp;c.} + C_{pn}.</mrow>
+            </md>
+        </p>
+        <p>
+            Substituting the values of the currents in terms of equation <xref ref="part2-ch6-eq-280-1" text="custom">(1)</xref>, this becomes
+            <md>
+                <!-- Original: (6), on the second line.  The first term of the second bracket is printed K_pq E_p1. -->
+                <mrow>Q_p = (K_{p1} + K_{p2} + \text{\&amp;c.} + K_{pn})P_p - (K_{p1}P_1 + K_{p2}P_2 + \text{\&amp;c.} + K_{pn}P_n)</mrow>
+                <mrow xml:id="part2-ch6-eq-280-6" number="yes">\qquad + (K_{pq}E_{p1} + \text{\&amp;c.} + K_{pn}E_{pn}).</mrow>
+            </md>
+        </p>
+        <p>
+            The symbol <m>K_{pp}</m> does not occur in this equation.
+            Let us therefore give it the value
+            <md>
+                <!-- Original: (7) -->
+                <mrow xml:id="part2-ch6-eq-280-7" number="yes">K_{pp} = -(K_{p1} + K_{p2} + \text{\&amp;c.} + K_{pn});</mrow>
+            </md>
+            <!-- The K of "let K_pp" is printed upright here. -->
+            that is, let <m>K_{pp}</m> be a quantity equal and opposite to the sum of all the conductivities of the conductors which meet in <m>A_p</m>.
+            We may then write the condition of continuity for the point <m>A_p</m>,
+            <md>
+                <!-- Original: (8), on the second line -->
+                <mrow>K_{p1}P_1 + K_{p2}P_2 + \text{\&amp;c.} + K_{pp}P_p + \text{\&amp;c.} + K_{pn}P_n</mrow>
+                <mrow xml:id="part2-ch6-eq-280-8" number="yes">\qquad = K_{p1}E_{p1} + \text{\&amp;c.} + K_{pn}E_{pn} - Q_p.</mrow>
+            </md>
+        </p>
+        <p>
+            By substituting 1, 2, &amp;c. <m>n</m> for <m>p</m> in this equation we shall obtain <m>n</m> equations of the same kind from which to determine the <m>n</m> potentials <m>P_1</m>, <m>P_2</m>, &amp;c., <m>P_n</m>.
+        </p>
+        <p>
+            Since, however, there is a necessary condition, <xref ref="part2-ch6-eq-280-4" text="custom">(4)</xref>, connecting the values of <m>Q</m>, there will be only <m>n-1</m> independent equations.
+            These will be sufficient to determine the differences of the potentials of the points, but not to determine the absolute potential of any.
+            This, however, is not required to calculate the currents in the system.
+        </p>
+        <p>
+            If we denote by <m>D</m> the determinant
+            <md>
+                <!-- Original: (9).  The third row is a row of dashes. -->
+                <mrow xml:id="part2-ch6-eq-280-9" number="yes">D = \left| \begin{array}{lll} K_{11}, \amp K_{12}, \amp \ldots\ldots K_{1(n-1)}, \\ K_{21}, \amp K_{22}, \amp \ldots\ldots K_{2(n-1)}, \\ \text{- - - -} \amp \text{- - - -} \amp \text{- - - - - -} \\ K_{(n-1)1}, \amp K_{(n-1)2}, \amp \ldots\ldots K_{(n-1)(n-1)}; \end{array} \right|</mrow>
+            </md>
+            and by <m>D_{pq}</m>, the minor of <m>K_{pq}</m>, we find for the value of <m>P_p - P_n</m>,
+            <md>
+                <!-- Original: (10), on the second line -->
+                <mrow>(P_p - P_n)D = (K_{12}E_{12} + \text{\&amp;c.} - Q_1)D_{p1} + (K_{21}E_{21} + \text{\&amp;c.} - Q_2)D_{p2} + \text{\&amp;c.}</mrow>
+                <mrow xml:id="part2-ch6-eq-280-10" number="yes">\qquad + (K_{q1}E_{q1} + \text{\&amp;c.} + K_{qn}E_{qn} - Q_q)D_{pq} + \text{\&amp;c.}</mrow>
+            </md>
+        </p>
+        <p>
+            In the same way the excess of the potential of any other point,
+            <!-- page 335 (PDF 375) -->
+            say <m>A_q</m>, over that of <m>A_n</m> may be determined.
+            We may then determine the current between <m>A_p</m> and <m>A_q</m> from equation <xref ref="part2-ch6-eq-280-1" text="custom">(1)</xref>, and so solve the problem completely.
+        </p>
+    </section>
+
+    <!-- Original: Art. 281 -->
+    <section xml:id="part2-ch6-art-281">
+        <title/>
+        <p>
+            We shall now demonstrate a reciprocal property of any two conductors of the system, answering to the reciprocal property we have already demonstrated for statical electricity in <xref ref="part1-ch3-art-88" text="custom">Art. 88</xref>.
+        </p>
+        <p>
+            The coefficient of <m>Q_q</m> in the expression for <m>P_p</m> is <m>\frac{D_{pq}}{D}</m>.
+            That of <m>Q_p</m> in the expression for <m>P_q</m> is <m>\frac{D_{qp}}{D}</m>.
+        </p>
+        <p>
+            Now <m>D_{pq}</m> differs from <m>D_{qp}</m> only by the substitution of the symbols such as <m>K_{qp}</m> for <m>K_{pq}</m>.
+            But, by equation <xref ref="part2-ch6-eq-280-2" text="custom">(2)</xref>, these two symbols are equal, since the conductivity of a conductor is the same both ways.
+            Hence
+            <md>
+                <!-- Original: (11) -->
+                <mrow xml:id="part2-ch6-eq-281-11" number="yes">D_{pq} = D_{qp}.</mrow>
+            </md>
+        </p>
+        <p>
+            It follows from this that the part of the potential at <m>A_p</m> arising from the introduction of a unit current at <m>A_q</m> is equal to the part of the potential at <m>A_q</m> arising from the introduction of a unit current at <m>A_p</m>.
+        </p>
+        <p>
+            We may deduce from this a proposition of a more practical form.
+        </p>
+        <p>
+            Let <m>A</m>, <m>B</m>, <m>C</m>, <m>D</m> be any four points of the system, and let the effect of a current <m>Q</m>, made to enter the system at <m>A</m> and leave it at <m>B</m>, be to make the potential at <m>C</m> exceed that at <m>D</m> by <m>P</m>.
+            Then, if an equal current <m>Q</m> be made to enter the system at <m>C</m> and leave it at <m>D</m>, the potential at <m>A</m> will exceed that at <m>B</m> by the same quantity <m>P</m>.
+        </p>
+        <p>
+            We may also establish a property of a similar kind relating to the effect of the internal electromotive force <m>E_{rs}</m>, acting along the conductor which joins the points <m>A_r</m> and <m>A_s</m> in producing an external electromotive force on the conductor from <m>A_p</m> to <m>A_q</m>, that is to say, a difference of potentials <m>P_p - P_q</m>.
+            For since
+            <md>
+                <mrow>E_{rs} = -E_{sr},</mrow>
+            </md>
+            the part of the value of <m>P_p</m> which depends on this electromotive force is
+            <md>
+                <mrow>\frac{1}{D}(D_{pr} - D_{ps})E_{rs},</mrow>
+            </md>
+            and the part of the value of <m>P_q</m> is
+            <md>
+                <mrow>\frac{1}{D}(D_{qr} - D_{qs})E_{rs}.</mrow>
+            </md>
+        </p>
+        <p>
+            Therefore the coefficient of <m>E_{rs}</m> in the value of <m>P_p - P_q</m> is
+            <md>
+                <!-- Original: (12) -->
+                <mrow xml:id="part2-ch6-eq-281-12" number="yes">\frac{1}{D}\{D_{pr} + D_{qs} - D_{ps} - D_{qr}\}.</mrow>
+            </md>
+        </p>
+        <p>
+            This is identical with the coefficient of <m>E_{pq}</m> in the value of <m>P_r - P_s</m>.
+            <!-- page 336 (PDF 376) -->
+            If therefore an electromotive force <m>E</m> be introduced, acting in the conductor from <m>A</m> to <m>B</m>, and if this causes the potential at <m>C</m> to exceed that at <m>D</m> by <m>P</m>, then the same electromotive force <m>E</m> introduced into the conductor from <m>C</m> to <m>D</m> will cause the potential at <m>A</m> to exceed that at <m>B</m> by the same quantity <m>P</m>.
+        </p>
+        <p>
+            The electromotive force <m>E</m> may be that of a voltaic battery introduced between the points named, care being taken that the resistance of the conductor is the same before and after the introduction of the battery.
+        </p>
+    </section>
+
+    <!-- Original: Art. 282 -->
+    <section xml:id="part2-ch6-art-282">
+        <title/>
+        <p>
+            If
+            <md>
+                <!-- Original: (13) -->
+                <mrow xml:id="part2-ch6-eq-282-13" number="yes">D_{pr} + D_{qs} - D_{ps} - D_{qr} = 0,</mrow>
+            </md>
+            the conductor <m>A_p A_q</m> is said to be <em>conjugate</em> to <m>A_r A_s</m>, and we have seen that this relation is reciprocal.
+        </p>
+        <p>
+            An electromotive force in one of two conjugate conductors produces no electromotive force or current along the other.
+            We shall find the practical application of this principle in the case of the electric bridge.
+        </p>
+        <p>
+            The theory of conjugate conductors has been investigated by Kirchhoff, who has stated the conditions of a linear system in the following manner, in which the consideration of the potential is avoided.
+        </p>
+        <p>
+            <!-- A speck after "equal to" in condition (2) (OCR "to’"); not a mark of the text. -->
+            <ol marker="(1)">
+                <li>
+                    <p>
+                        (Condition of <sq>continuity.</sq>) At any point of the system the sum of all the currents which flow towards that point is zero.
+                    </p>
+                </li>
+                <li>
+                    <p>
+                        In any complete circuit formed by the conductors the sum of the electromotive forces taken round the circuit is equal to the sum of the products of the current in each conductor multiplied by the resistance of that conductor.
+                    </p>
+                </li>
+            </ol>
+        </p>
+        <p>
+            We obtain this result by adding equations of the form <xref ref="part2-ch6-eq-280-1" text="custom">(1)</xref> for the complete circuit, when the potentials necessarily disappear.
+        </p>
+    </section>
+
+    <!-- Original: Art. 283, under the italic subheading "Heat Generated in the System." -->
+    <section xml:id="part2-ch6-art-283">
+        <title>Heat Generated in the System</title>
+        <p>
+            The mechanical equivalent of the quantity of heat generated in a conductor whose resistance is <m>R</m> by a current <m>C</m> in unit of time is, by <xref ref="part2-ch2-art-242" text="custom">Art. 242</xref>,
+            <md>
+                <!-- Original: (14) -->
+                <mrow xml:id="part2-ch6-eq-283-14" number="yes">JH = RC^2.</mrow>
+            </md>
+        </p>
+        <p>
+            We have therefore to determine the sum of such quantities as <m>RC^2</m> for all the conductors of the system.
+        </p>
+        <p>
+            For the conductor from <m>A_p</m> to <m>A_q</m> the conductivity is <m>K_{pq}</m>, and the resistance <m>R_{pq}</m>, where
+            <md>
+                <!-- Original: (15) -->
+                <mrow xml:id="part2-ch6-eq-283-15" number="yes">K_{pq} . R_{pq} = 1.</mrow>
+            </md>
+        </p>
+        <p>
+            The current in this conductor is, according to Ohm's Law,
+            <md>
+                <!-- Original: (16) -->
+                <mrow xml:id="part2-ch6-eq-283-16" number="yes">C_{pq} = K_{pq}(P_p - P_q).</mrow>
+            </md>
+        </p>
+        <!-- page 337 (PDF 377) -->
+        <p>
+            We shall suppose, however, that the value of the current is not that given by Ohm's Law, but <m>X_{pq}</m>, where
+            <md>
+                <!-- Original: (17) -->
+                <mrow xml:id="part2-ch6-eq-283-17" number="yes">X_{pq} = C_{pq} + Y_{pq}.</mrow>
+            </md>
+        </p>
+        <p>
+            <!-- In (18), (19) and (23) the squares are printed with the subscript set to the right of the superscript (X^2 then pq); written X^2_{pq}. -->
+            To determine the heat generated in the system we have to find the sum of all the quantities of the form
+            <md>
+                <mrow>R_{pq}X^2_{pq},</mrow>
+            </md>
+            or
+            <md>
+                <!-- Original: (18) -->
+                <mrow xml:id="part2-ch6-eq-283-18" number="yes">JH = \Sigma\{R_{pq}C^2_{pq} + 2R_{pq}C_{pq}Y_{pq} + R_{pq}Y^2_{pq}\}.</mrow>
+            </md>
+        </p>
+        <p>
+            Giving <m>C_{pq}</m> its value, and remembering the relation between <m>K_{pq}</m> and <m>R_{pq}</m>, this becomes
+            <md>
+                <!-- Original: (19) -->
+                <mrow xml:id="part2-ch6-eq-283-19" number="yes">\Sigma(P_p - P_q)(C_{pq} + 2Y_{pq}) + R_{pq}Y^2_{pq}.</mrow>
+            </md>
+        </p>
+        <p>
+            Now since both <m>C</m> and <m>X</m> must satisfy the condition of continuity at <m>A_p</m>, we have
+            <md>
+                <!-- Original: (20), (21) -->
+                <mrow xml:id="part2-ch6-eq-283-20" number="yes">Q_p \amp = C_{p1} + C_{p2} + \text{\&amp;c.} + C_{pn},</mrow>
+                <mrow xml:id="part2-ch6-eq-283-21" number="yes">Q_p \amp = X_{p1} + X_{p2} + \text{\&amp;c.} + X_{pn},</mrow>
+            </md>
+            therefore
+            <md>
+                <!-- Original: (22) -->
+                <mrow xml:id="part2-ch6-eq-283-22" number="yes">0 = Y_{p1} + Y_{p2} + \text{\&amp;c.} + Y_{pn}.</mrow>
+            </md>
+        </p>
+        <p>
+            Adding together therefore all the terms of <xref ref="part2-ch6-eq-283-19" text="custom">(19)</xref>, we find
+            <md>
+                <!-- Original: (23) -->
+                <mrow xml:id="part2-ch6-eq-283-23" number="yes">\Sigma(R_{pq}X^2_{pq}) = \Sigma P_p Q_p + \Sigma R_{pq}Y^2_{pq}.</mrow>
+            </md>
+        </p>
+        <p>
+            Now since <m>R</m> is always positive and <m>Y^2</m> is essentially positive, the last term of this equation must be essentially positive.
+            Hence the first term is a minimum when <m>Y</m> is zero in every conductor, that is, when the current in every conductor is that given by Ohm's Law.
+        </p>
+        <p>
+            Hence the following theorem:
+        </p>
+    </section>
+
+    <!-- Original: Art. 284 -->
+    <section xml:id="part2-ch6-art-284">
+        <title/>
+        <!-- Original: unnumbered theorem, the text of Art. 284 in upright type with no heading, announced by "Hence the following theorem:" at the end of Art. 283 -->
+        <theorem xml:id="part2-ch6-thm-284">
+            <statement>
+                <p>
+                    In any system of conductors in which there are no internal electromotive forces the heat generated by currents distributed in accordance with Ohm's Law is less than if the currents had been distributed in any other manner consistent with the actual conditions of supply and outflow of the current.
+                </p>
+            </statement>
+        </theorem>
+        <p>
+            The heat actually generated when Ohm's Law is fulfilled is mechanically equivalent to <m>\Sigma P_p Q_p</m>, that is, to the sum of the products of the quantities of electricity supplied at the different external electrodes, each multiplied by the potential at which it is supplied.
+        </p>
+    </section>
 </chapter>
