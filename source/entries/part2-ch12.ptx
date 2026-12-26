@@ -2,7 +2,584 @@
 <!-- Original: XII. On the electric resistance of substances -->
 <chapter xml:id="part2-ch12" xmlns:xi="http://www.w3.org/2001/XInclude">
     <title>On the electric resistance of substances</title>
-    <p>
-        Not yet transcribed (printed pages 415-425).
-    </p>
+    <!-- page 415 (PDF 455) -->
+    <!-- Original: Art. 359 -->
+    <section xml:id="part2-ch12-art-359">
+        <title/>
+        <p>
+            There are three classes in which we may place different substances in relation to the passage of electricity through them.
+        </p>
+        <p>
+            The first class contains all the metals and their alloys, some sulphurets, and other compounds containing metals, to which we must add carbon in the form of gas-coke, and selenium in the crystalline form.
+        </p>
+        <p>
+            In all these substances conduction takes place without any decomposition, or alteration of the chemical nature of the substance, either in its interior or where the current enters and leaves the body.
+            In all of them the resistance increases as the temperature rises.
+        </p>
+        <p>
+            The second class consists of substances which are called electrolytes, because the current is associated with a decomposition of the substance into two components which appear at the electrodes.
+            As a rule a substance is an electrolyte only when in the liquid form, though certain colloid substances, such as glass at 100<degree/>C, which are apparently solid, are electrolytes.
+            It would appear from the experiments of Sir B. C. Brodie that certain gases are capable of electrolysis by a powerful electromotive force.
+        </p>
+        <p>
+            In all substances which conduct by electrolysis the resistance diminishes as the temperature rises.
+        </p>
+        <p>
+            The third class consists of substances the resistance of which is so great that it is only by the most refined methods that the passage of electricity through them can be detected.
+            These are called Dielectrics.
+            To this class belong a considerable number of solid bodies, many of which are electrolytes when melted, some liquids, such as turpentine, naphtha, melted paraffin, &amp;c., and all gases and vapours.
+            Carbon in the form of diamond, and selenium in the amorphous form, belong to this class.
+        </p>
+        <p>
+            The resistance of this class of bodies is enormous compared with that of the metals.
+            It diminishes as the temperature rises.
+            It <!-- page 416 (PDF 456) --> is difficult, on account of the great resistance of these substances, to determine whether the feeble current which we can force through them is or is not associated with electrolysis.
+        </p>
+    </section>
+
+    <!-- Original: Art. 360, under the italic subheading "On the Electric Resistance of Metals." -->
+    <section xml:id="part2-ch12-art-360">
+        <title>On the Electric Resistance of Metals</title>
+        <p>
+            There is no part of electrical research in which more numerous or more accurate experiments have been made than in the determination of the resistance of metals.
+            It is of the utmost importance in the electric telegraph that the metal of which the wires are made should have the smallest attainable resistance.
+            Measurements of resistance must therefore be made before selecting the materials.
+            When any fault occurs in the line, its position is at once ascertained by measurements of resistance, and these measurements, in which so many persons are now employed, require the use of resistance coils, made of metal the electrical properties of which have been carefully tested.
+        </p>
+        <p>
+            The electrical properties of metals and their alloys have been studied with great care by MM. Matthiessen, Vogt, and Hockin, and by MM. Siemens, who have done so much to introduce exact electrical measurements into practical work.
+        </p>
+        <p>
+            It appears from the researches of Dr. Matthiessen, that the effect of temperature on the resistance is nearly the same for a considerable number of the <em>pure</em> metals, the resistance at 100<degree/>C being to that at 0<degree/>C in the ratio of 1.414 to 1, or of 1 to 70.7.
+            For pure iron the ratio is 1.645, and for pure thallium 1.458.
+        </p>
+        <p>
+            The resistance of metals has been observed by Dr. C.W. Siemens<!-- Original: footnote * --><fn><pubtitle>Proc. R. S.</pubtitle>, April 27, 1871.</fn> through a much wider range of temperature, extending from the freezing point to 350<degree/>C, and in certain cases to 1000<degree/>C.
+            He finds that the resistance increases as the temperature rises, but that the rate of increase diminishes as the temperature rises.
+            The formula, which he finds to agree very closely both with the resistances observed at low temperatures by Dr. Matthiessen and with his own observations through a range of 1000<degree/>C, is
+            <md>
+                <mrow>r = \alpha T^{\frac{1}{2}} + \beta T + \gamma,</mrow>
+            </md>
+            where <m>T</m> is the absolute temperature reckoned from <m>-273</m><degree/>C, and <m>\alpha</m>, <m>\beta</m>, <m>\gamma</m> are constants.
+            Thus, for
+            <!-- The dot leaders after the names of the metals are left out (typography). -->
+            <md>
+                <mrow>\text{Platinum}\quad r \amp = 0.039369\,T^{\frac{1}{2}} + 0.00216407\,T - 0.2413,</mrow>
+                <mrow>\text{Copper}\quad r \amp = 0.026577\,T^{\frac{1}{2}} + 0.0031443\,T - 0.22751,</mrow>
+                <mrow>\text{Iron}\quad r \amp = 0.072545\,T^{\frac{1}{2}} + 0.0038133\,T - 1.23971.</mrow>
+            </md>
+        </p>
+        <p>
+            <!-- page 417 (PDF 457) -->
+            From data of this kind the temperature of a furnace may be determined by means of an observation of the resistance of a platinum wire placed in the furnace.
+        </p>
+        <p>
+            Dr. Matthiessen found that when two metals are combined to form an alloy, the resistance of the alloy is in most cases greater than that calculated from the resistance of the component metals and their proportions.
+            In the case of alloys of gold and silver, the resistance of the alloy is greater than that of either pure gold or pure silver, and, within certain limiting proportions of the constituents, it varies very little with a slight alteration of the proportions.
+            For this reason Dr. Matthiessen recommended an alloy of two parts by weight of gold and one of silver as a material for reproducing the unit of resistance.
+        </p>
+        <p>
+            The effect of change of temperature on electric resistance is generally less in alloys than in pure metals.
+        </p>
+        <p>
+            Hence ordinary resistance coils are made of German silver, on account of its great resistance and its small variation with temperature.
+        </p>
+        <p>
+            An alloy of silver and platinum is also used for standard coils.
+        </p>
+    </section>
+
+    <!-- Original: Art. 361 -->
+    <section xml:id="part2-ch12-art-361">
+        <title/>
+        <p>
+            <!-- Printed "annealed ;" with a space before the semicolon (typography). -->
+            The electric resistance of some metals changes when the metal is annealed; and until a wire has been tested by being repeatedly raised to a high temperature without permanently altering its resistance, it cannot be relied on as a measure of resistance.
+            Some wires alter in resistance in course of time without having been exposed to changes of temperature.
+            Hence it is important to ascertain the specific resistance of mercury, a metal which being fluid has always the same molecular structure, and which can be easily purified by distillation and treatment with nitric acid.
+            Great care has been bestowed in determining the resistance of this metal by W. and C. F. Siemens, who introduced it as a standard.
+            Their researches have been supplemented by those of Matthiessen and Hockin.
+        </p>
+        <p>
+            <!-- A speck after the l of "length l" is not a mark of the text. -->
+            The specific resistance of mercury was deduced from the observed resistance of a tube of length <m>l</m> containing a weight <m>w</m> of mercury, in the following manner.
+        </p>
+        <p>
+            No glass tube is of exactly equal bore throughout, but if a small quantity of mercury is introduced into the tube and occupies a length <m>\lambda</m> of the tube, the middle point of which is distant <m>x</m> from one end of the tube, then the area <m>s</m> of the section near this point will be <m>s = \dfrac{C}{\lambda}</m>, where <m>C</m> is some constant.
+        </p>
+        <p>
+            <!-- page 418 (PDF 458) -->
+            The weight of mercury which fills the whole tube is
+            <md>
+                <mrow>w = \rho \int s\,dx = \rho C \Sigma \left(\frac{1}{\lambda}\right) \frac{l}{n},</mrow>
+            </md>
+            where <m>n</m> is the number of points, at equal distances along the tube, where <m>\lambda</m> has been measured, and <m>\rho</m> is the mass of unit of volume.
+        </p>
+        <p>
+            The resistance of the whole tube is
+            <md>
+                <mrow>R = \int \frac{r}{s}\,dx = \frac{r}{C} \Sigma (\lambda) \frac{l}{n},</mrow>
+            </md>
+            where <m>r</m> is the specific resistance per unit of volume.
+        </p>
+        <p>
+            Hence
+            <md>
+                <mrow>wR = r \rho \Sigma (\lambda) \Sigma \left(\frac{1}{\lambda}\right) \frac{l^2}{n^2},</mrow>
+            </md>
+            and
+            <md>
+                <mrow>r = \frac{wR}{\rho l^2} \frac{n^2}{\Sigma (\lambda) \Sigma \left(\dfrac{1}{\lambda}\right)}</mrow>
+            </md>
+            gives the specific resistance of unit of volume.
+        </p>
+        <p>
+            To find the resistance of unit of length and unit of mass we must multiply this by the density.
+        </p>
+        <p>
+            It appears from the experiments of Matthiessen and Hockin that the resistance of a uniform column of mercury of one metre in length, and weighing one gramme at 0<degree/>C, is 13.071 Ohms, whence it follows that if the specific gravity of mercury is 13.595, the resistance of a column of one metre in length and one square millimetre in section is 0.96146 Ohms.
+        </p>
+    </section>
+
+    <!-- Original: Art. 362 -->
+    <section xml:id="part2-ch12-art-362">
+        <title/>
+        <p>
+            In the following table <m>R</m> is the resistance in Ohms of a column one metre long and one gramme weight at 0<degree/>C, and <m>r</m> is the resistance in centimetres per second of a cube of one centimetre, according to the experiments of Matthiessen<!-- Original: footnote * --><fn><pubtitle>Phil. Mag.</pubtitle>, May, 1865.</fn>.
+        </p>
+        <!-- Unnumbered table, PDF 458.  The dot leaders after the names are left out (typography). -->
+        <tabular>
+            <col/>
+            <col halign="right"/>
+            <col halign="center"/>
+            <col halign="right"/>
+            <col halign="right"/>
+            <col halign="center"/>
+            <row header="yes" bottom="minor">
+                <cell/>
+                <cell><line>Specific</line><line>gravity</line></cell>
+                <cell/>
+                <cell><m>R</m></cell>
+                <cell><m>r</m></cell>
+                <cell><line>Percentage</line><line>increment of</line><line>resistance for</line><line>1<degree/>C at 20<degree/>C.</line></cell>
+            </row>
+            <row>
+                <cell>Silver</cell>
+                <cell>10.50</cell>
+                <cell>hard drawn</cell>
+                <cell>0.1689</cell>
+                <cell>1609</cell>
+                <cell>0.377</cell>
+            </row>
+            <row>
+                <cell>Copper</cell>
+                <cell>8.95</cell>
+                <cell>hard drawn</cell>
+                <cell>0.1469</cell>
+                <cell>1642</cell>
+                <cell>0.388</cell>
+            </row>
+            <row>
+                <cell>Gold</cell>
+                <cell>19.27</cell>
+                <cell>hard drawn</cell>
+                <cell>0.4150</cell>
+                <cell>2154</cell>
+                <cell>0.365</cell>
+            </row>
+            <row>
+                <cell>Lead</cell>
+                <cell>11.391</cell>
+                <cell>pressed</cell>
+                <cell>2.257</cell>
+                <cell>19847</cell>
+                <cell>0.387</cell>
+            </row>
+            <row>
+                <cell>Mercury</cell>
+                <cell>13.595</cell>
+                <cell>liquid</cell>
+                <cell>13.071</cell>
+                <cell>96146</cell>
+                <cell>0.072</cell>
+            </row>
+            <row>
+                <cell>Gold 2, Silver 1</cell>
+                <cell>15.218</cell>
+                <cell>hard or annealed</cell>
+                <cell>1.668</cell>
+                <cell>10988</cell>
+                <cell>0.065</cell>
+            </row>
+            <row>
+                <cell>Selenium at 100<degree/>C</cell>
+                <cell/>
+                <cell colspan="2">Crystalline form</cell>
+                <cell><m>6 \times 10^{13}</m></cell>
+                <cell>1.00</cell>
+            </row>
+        </tabular>
+    </section>
+
+    <!-- page 419 (PDF 459) -->
+    <!-- Original: Art. 363, under the italic subheading "On the Electric Resistance of Electrolytes." -->
+    <section xml:id="part2-ch12-art-363">
+        <title>On the Electric Resistance of Electrolytes</title>
+        <p>
+            The measurement of the electric resistance of electrolytes is rendered difficult on account of the polarization of the electrodes, which causes the observed difference of potentials of the metallic electrodes to be greater than the electromotive force which actually produces the current.
+        </p>
+        <p>
+            This difficulty can be overcome in various ways.
+            In certain cases we can get rid of polarization by using electrodes of proper material, as, for instance, zinc electrodes in a solution of sulphate of zinc.
+            By making the surface of the electrodes very large compared with the section of the part of the electrolyte whose resistance is to be measured, and by using only currents of short duration in opposite directions alternately, we can make the measurements before any considerable intensity of polarization has been excited by the passage of the current.
+        </p>
+        <p>
+            Finally, by making two different experiments, in one of which the path of the current through the electrolyte is much longer than in the other, and so adjusting the electromotive force that the actual current, and the time during which it flows, are nearly the same in each case, we can eliminate the effect of polarization altogether.
+        </p>
+    </section>
+
+    <!-- Original: Art. 364 -->
+    <section xml:id="part2-ch12-art-364">
+        <title/>
+        <p>
+            In the experiments of Dr. Paalzow<!-- Original: footnote * --><fn><pubtitle>Berlin Monatsbericht</pubtitle>, July, 1868.</fn> the electrodes were in the form of large disks placed in separate flat vessels filled with the electrolyte, and the connexion was made by means of a long siphon filled with the electrolyte and dipping into both vessels.
+            Two such siphons of different lengths were used.
+        </p>
+        <p>
+            The observed resistances of the electrolyte in these siphons being <m>R_1</m> and <m>R_2</m>, the siphons were next filled with mercury, and their resistances when filled with mercury were found to be <m>R_1'</m> and <m>R_2'</m>.
+        </p>
+        <p>
+            The ratio of the resistance of the electrolyte to that of a mass of mercury at 0<degree/>C of the same form was then found from the formula
+            <md>
+                <mrow>\rho = \frac{R_1 - R_2}{R_1' - R_2'}.</mrow>
+            </md>
+        </p>
+        <p>
+            To deduce from the values of <m>\rho</m> the resistance of a centimetre in length having a section of a square centimetre, we must multiply them by the value of <m>r</m> for mercury at 0<degree/>C.
+            See <xref ref="part2-ch12-art-361" text="custom">Art. 361</xref>.
+        </p>
+        <p>
+            <!-- page 420 (PDF 460) -->
+            <!-- Printed "as follow :—" with a space before the colon (typography). -->
+            The results given by Paalzow are as follow:<mdash/>
+        </p>
+        <!-- Unnumbered table, PDF 460.  The italic group heads are spanning rows; the dot leaders -->
+        <!-- before the temperatures are left out (typography).  Water is printed H²O, with a -->
+        <!-- superscript 2, throughout this table: kept as printed. -->
+        <tabular>
+            <col/>
+            <col halign="right"/>
+            <col halign="center"/>
+            <row>
+                <cell colspan="3"><em>Mixtures of Sulphuric Acid and Water.</em></cell>
+            </row>
+            <row header="yes">
+                <cell/>
+                <cell>Temp.</cell>
+                <cell><line>Resistance compared</line><line>with mercury.</line></cell>
+            </row>
+            <row>
+                <cell><m>\mathrm{H_2SO_4}</m></cell>
+                <cell>15<degree/>C</cell>
+                <cell>96950</cell>
+            </row>
+            <row>
+                <cell><m>\mathrm{H_2SO_4} + 14\,\mathrm{H^2O}</m></cell>
+                <cell>19<degree/>C</cell>
+                <cell>14157</cell>
+            </row>
+            <row>
+                <cell><m>\mathrm{H_2SO_4} + 13\,\mathrm{H^2O}</m></cell>
+                <cell>22<degree/>C</cell>
+                <cell>13310</cell>
+            </row>
+            <row>
+                <cell><m>\mathrm{H_2SO_4} + 499\,\mathrm{H^2O}</m></cell>
+                <cell>22<degree/>C</cell>
+                <cell>184773</cell>
+            </row>
+            <row>
+                <cell colspan="3"><em>Sulphate of Zinc and Water.</em></cell>
+            </row>
+            <row>
+                <cell><m>\mathrm{ZnSO_4} + 23\,\mathrm{H^2O}</m></cell>
+                <cell>23<degree/>C</cell>
+                <cell>194400</cell>
+            </row>
+            <row>
+                <cell><m>\mathrm{ZnSO_4} + 24\,\mathrm{H^2O}</m></cell>
+                <cell>23<degree/>C</cell>
+                <cell>191000</cell>
+            </row>
+            <row>
+                <cell><m>\mathrm{ZnSO_4} + 105\,\mathrm{H^2O}</m></cell>
+                <cell>23<degree/>C</cell>
+                <cell>354000</cell>
+            </row>
+            <row>
+                <cell colspan="3"><em>Sulphate of Copper and Water.</em></cell>
+            </row>
+            <row>
+                <cell><m>\mathrm{CuSO_4} + 45\,\mathrm{H^2O}</m></cell>
+                <cell>22<degree/>C</cell>
+                <cell>202410</cell>
+            </row>
+            <row>
+                <cell><m>\mathrm{CuSO_4} + 105\,\mathrm{H^2O}</m></cell>
+                <cell>22<degree/>C</cell>
+                <cell>339341</cell>
+            </row>
+            <row>
+                <cell colspan="3"><em>Sulphate of Magnesium and Water.</em></cell>
+            </row>
+            <row>
+                <cell><m>\mathrm{MgSO_4} + 34\,\mathrm{H^2O}</m></cell>
+                <cell>22<degree/>C</cell>
+                <cell>199180</cell>
+            </row>
+            <row>
+                <cell><m>\mathrm{MgSO_4} + 107\,\mathrm{H^2O}</m></cell>
+                <cell>22<degree/>C</cell>
+                <cell>324600</cell>
+            </row>
+            <row>
+                <cell colspan="3"><em>Hydrochloric Acid and Water.</em></cell>
+            </row>
+            <row>
+                <cell><m>\mathrm{HCl} + 15\,\mathrm{H^2O}</m></cell>
+                <cell>23<degree/>C</cell>
+                <cell>13626</cell>
+            </row>
+            <row>
+                <cell><m>\mathrm{HCl} + 500\,\mathrm{H^2O}</m></cell>
+                <cell>23<degree/>C</cell>
+                <cell>86679</cell>
+            </row>
+        </tabular>
+    </section>
+
+    <!-- Original: Art. 365 -->
+    <section xml:id="part2-ch12-art-365">
+        <title/>
+        <p>
+            MM. F. Kohlrausch and W. A. Nippoldt<!-- Original: footnote * --><fn>Pogg., <pubtitle>Ann.</pubtitle> cxxxviii, p. 286, Oct. 1869.</fn> have determined the resistance of mixtures of sulphuric acid and water.
+            They used alternating magneto-electric currents, the electromotive force of which varied from <m>\frac{1}{2}</m> to <m>\frac{1}{74}</m> of that of a Grove's cell, and by means of a thermoelectric copper-iron pair they reduced the electromotive force to <m>\frac{1}{429000}</m> of that of a Grove's cell.
+            They found that Ohm's law was applicable to this electrolyte throughout the range of these electromotive forces.
+        </p>
+        <p>
+            The resistance is a minimum in a mixture containing about one-third of sulphuric acid.
+        </p>
+        <p>
+            The resistance of electrolytes diminishes as the temperature increases.
+            The percentage increment of conductivity for a rise of 1<degree/>C is given in the following table.
+        </p>
+        <!-- page 421 (PDF 461) -->
+        <!-- The table's printed heading, centred above it, mixes italic words with roman ones. -->
+        <p>
+            <em>Resistance of Mixtures of Sulphuric Acid and Water at</em> 22<degree/>C <em>in terms of Mercury at</em> 0<degree/>C.
+            MM. Kohlrausch and Nippoldt.
+        </p>
+        <!-- Unnumbered table, PDF 461.  "18°5" is printed so, with the degree sign before the 5. -->
+        <tabular>
+            <col halign="left"/>
+            <col halign="right"/>
+            <col halign="right"/>
+            <col halign="left"/>
+            <row header="yes" bottom="minor">
+                <cell><line>Specific gravity</line><line>at 18<degree/>5</line></cell>
+                <cell><line>Percentage</line><line>of <m>\mathrm{H_2SO_4}</m></line></cell>
+                <cell><line>Resistance</line><line>at 22<degree/>C</line><line>(<m>\mathrm{Hg} = 1</m>)</line></cell>
+                <cell><line>Percentage</line><line>increment of</line><line>conductivity</line><line>for 1<degree/>C.</line></cell>
+            </row>
+            <row><cell>0.9985</cell><cell>0.0</cell><cell>746300</cell><cell>0.47</cell></row>
+            <row><cell>1.00</cell><cell>0.2</cell><cell>465100</cell><cell>0.47</cell></row>
+            <row><cell>1.0504</cell><cell>8.3</cell><cell>34530</cell><cell>0.653</cell></row>
+            <row><cell>1.0989</cell><cell>14.2</cell><cell>18946</cell><cell>0.646</cell></row>
+            <row><cell>1.1431</cell><cell>20.2</cell><cell>14990</cell><cell>0.799</cell></row>
+            <row><cell>1.2045</cell><cell>28.0</cell><cell>13133</cell><cell>1.317</cell></row>
+            <row><cell>1.2631</cell><cell>35.2</cell><cell>13132</cell><cell>1.259</cell></row>
+            <row><cell>1.3163</cell><cell>41.5</cell><cell>14286</cell><cell>1.410</cell></row>
+            <row><cell>1.3547</cell><cell>46.0</cell><cell>15762</cell><cell>1.674</cell></row>
+            <row><cell>1.3994</cell><cell>50.4</cell><cell>17726</cell><cell>1.582</cell></row>
+            <row><cell>1.4482</cell><cell>55.2</cell><cell>20796</cell><cell>1.417</cell></row>
+            <row><cell>1.5026</cell><cell>60.3</cell><cell>25574</cell><cell>1.794</cell></row>
+        </tabular>
+    </section>
+
+    <!-- Original: Art. 366, under the italic subheading "On the Electrical Resistance of Dielectrics." -->
+    <section xml:id="part2-ch12-art-366">
+        <title>On the Electrical Resistance of Dielectrics</title>
+        <p>
+            A great number of determinations of the resistance of gutta-percha, and other materials used as insulating media, in the manufacture of telegraphic cables, have been made in order to ascertain the value of these materials as insulators.
+        </p>
+        <p>
+            The tests are generally applied to the material after it has been used to cover the conducting wire, the wire being used as one electrode, and the water of a tank, in which the cable is plunged, as the other.
+            Thus the current is made to pass through a cylindrical coating of the insulator of great area and small thickness.
+        </p>
+        <p>
+            It is found that when the electromotive force begins to act, the current, as indicated by the galvanometer, is by no means constant.
+            The first effect is of course a transient current of considerable intensity, the total quantity of electricity being that required to charge the surfaces of the insulator with the superficial distribution of electricity corresponding to the electromotive force.
+            This first current therefore is a measure not of the conductivity, but of the capacity of the insulating layer.
+        </p>
+        <p>
+            But even after this current has been allowed to subside the residual current is not constant, and does not indicate the true conductivity of the substance.
+            It is found that the current continues to decrease for at least half an hour, so that a determination <!-- page 422 (PDF 462) --> of the resistance deduced from the current will give a greater value if a certain time is allowed to elapse than if taken immediately after applying the battery.
+        </p>
+        <p>
+            Thus, with Hooper's insulating material the apparent resistance at the end of ten minutes was four times, and at the end of nineteen hours twenty-three times that observed at the end of one minute.
+            When the direction of the electromotive force is reversed, the resistance falls as low or lower than at first and then gradually rises.
+        </p>
+        <p>
+            These phenomena seem to be due to a condition of the gutta-percha, which, for want of a better name, we may call polarization, and which we may compare on the one hand with that of a series of Leyden jars charged by cascade, and, on the other, with Ritter's secondary pile, Art. 271<!-- XREF: part2-ch5, Art. 271 -->.
+        </p>
+        <p>
+            If a number of Leyden jars of great capacity are connected in series by means of conductors of great resistance (such as wet cotton threads in the experiments of M. Gaugain), then an electromotive force acting on the series will produce a current, as indicated by a galvanometer, which will gradually diminish till the jars are fully charged.
+        </p>
+        <p>
+            The apparent resistance of such a series will increase, and if the dielectric of the jars is a perfect insulator it will increase without limit.
+            If the electromotive force be removed and connexion made between the ends of the series, a reverse current will be observed, the total quantity of which, in the case of perfect insulation, will be the same as that of the direct current.
+            Similar effects are observed in the case of the secondary pile, with the difference that the final insulation is not so good, and that the capacity per unit of surface is immensely greater.
+        </p>
+        <p>
+            In the case of the cable covered with gutta-percha, &amp;c., it is found that after applying the battery for half an hour, and then connecting the wire with the external electrode, a reverse current takes place, which goes on for some time, and gradually reduces the system to its original state.
+        </p>
+        <p>
+            These phenomena are of the same kind with those indicated by the <sq>residual discharge</sq> of the Leyden jar, except that the amount of the polarization is much greater in gutta-percha, &amp;c. than in glass.
+        </p>
+        <p>
+            This state of polarization seems to be a directed property of the material, which requires for its production not only electromotive force, but the passage, by displacement or otherwise, of a <!-- page 423 (PDF 463) --> considerable quantity of electricity, and this passage requires a considerable time.
+            When the polarized state has been set up, there is an internal electromotive force acting in the substance in the reverse direction, which will continue till it has either produced a reversed current equal in total quantity to the first, or till the state of polarization has quietly subsided by means of true conduction through the substance.
+        </p>
+        <p>
+            The whole theory of what has been called residual discharge, absorption of electricity, electrification, or polarization, deserves a careful investigation, and will probably lead to important discoveries relating to the internal structure of bodies.
+        </p>
+    </section>
+
+    <!-- Original: Art. 367 -->
+    <section xml:id="part2-ch12-art-367">
+        <title/>
+        <p>
+            The resistance of the greater number of dielectrics diminishes as the temperature rises.
+        </p>
+        <p>
+            Thus the resistance of gutta-percha is about twenty times as great at 0<degree/>C as at 24<degree/>C.
+            Messrs. Bright and Clark have found that the following formula gives results agreeing with their experiments.
+            If <m>r</m> is the resistance of gutta-percha at temperature <m>T</m> centigrade, then the resistance at temperature <m>T+t</m> will be
+            <md>
+                <mrow>R = r \times 0.8878^{t},</mrow>
+            </md>
+            the number varies between 0.8878 and 0.9.
+        </p>
+        <p>
+            Mr. Hockin has verified the curious fact that it is not until some hours after the gutta-percha has taken its temperature that the resistance reaches its corresponding value.
+        </p>
+        <p>
+            The effect of temperature on the resistance of india-rubber is not so great as on that of gutta-percha.
+        </p>
+        <p>
+            The resistance of gutta-percha increases considerably on the application of pressure.
+        </p>
+        <p>
+            The resistance, in Ohms, of a cubic metre of various specimens of gutta-percha used in different cables is as follows<!-- Original: footnote * --><fn>Jenkin's <pubtitle>Cantor Lectures</pubtitle>.</fn>.
+        </p>
+        <!-- Unnumbered table, PDF 463.  The dot leaders after the names are left out (typography). -->
+        <tabular>
+            <col/>
+            <col/>
+            <row header="yes">
+                <cell>Name of Cable.</cell>
+                <cell/>
+            </row>
+            <row>
+                <cell>Red Sea</cell>
+                <cell><m>.267 \times 10^{12}</m> to <m>.362 \times 10^{12}</m></cell>
+            </row>
+            <row>
+                <cell>Malta-Alexandria</cell>
+                <cell><m>1.23 \times 10^{12}</m></cell>
+            </row>
+            <row>
+                <cell>Persian Gulf</cell>
+                <cell><m>1.80 \times 10^{12}</m></cell>
+            </row>
+            <row>
+                <cell>Second Atlantic</cell>
+                <cell><m>3.42 \times 10^{12}</m></cell>
+            </row>
+            <row>
+                <cell>Hooper's Persian Gulf Core</cell>
+                <cell><m>74.7 \times 10^{12}</m></cell>
+            </row>
+            <row>
+                <cell>Gutta-percha at 24<degree/>C</cell>
+                <cell><m>3.53 \times 10^{12}</m></cell>
+            </row>
+        </tabular>
+    </section>
+
+    <!-- Original: Art. 368 -->
+    <section xml:id="part2-ch12-art-368">
+        <title/>
+        <p>
+            The following table, calculated from the experiments of <!-- page 424 (PDF 464) --> M. Buff, described in Art. 271<!-- XREF: part2-ch5, Art. 271 -->, shews the resistance of a cubic metre of glass in Ohms at different temperatures.
+        </p>
+        <!-- Unnumbered table, PDF 464. -->
+        <tabular>
+            <col halign="left"/>
+            <col halign="right"/>
+            <row header="yes">
+                <cell>Temperature.</cell>
+                <cell>Resistance.</cell>
+            </row>
+            <row><cell>200<degree/>C</cell><cell>227000</cell></row>
+            <row><cell>250<degree/></cell><cell>13900</cell></row>
+            <row><cell>300<degree/></cell><cell>1480</cell></row>
+            <row><cell>350<degree/></cell><cell>1035</cell></row>
+            <row><cell>400<degree/></cell><cell>735</cell></row>
+        </tabular>
+    </section>
+
+    <!-- Original: Art. 369 -->
+    <section xml:id="part2-ch12-art-369">
+        <title/>
+        <p>
+            Mr. C. F. Varley<!-- Original: footnote * --><fn><pubtitle>Proc. R. S.</pubtitle>, Jan. 12, 1871.</fn> has recently investigated the conditions of the current through rarefied gases, and finds that the electromotive force <m>E</m> is equal to a constant <m>E_0</m> together with a part depending on the current according to Ohm's Law, thus
+            <md>
+                <mrow>E = E_0 + RC.</mrow>
+            </md>
+        </p>
+        <p>
+            For instance, the electromotive force required to cause the current to begin in a certain tube was that of 323 Daniell's cells, but an electromotive force of 304 cells was just sufficient to maintain the current.
+            The intensity of the current, as measured by the galvanometer, was proportional to the number of cells above 304.
+            Thus for 305 cells the deflexion was 2, for 306 it was 4, for 307 it was 6, and so on up to 380, or <m>304 + 76</m> for which the deflexion was 150, or <m>76 \times 1.97</m>.
+        </p>
+        <p>
+            From these experiments it appears that there is a kind of polarization of the electrodes, the electromotive force of which is equal to that of 304 Daniell's cells, and that up to this electromotive force the battery is occupied in establishing this state of polarization.
+            When the maximum polarization is established, the excess of electromotive force above that of 304 cells is devoted to maintaining the current according to Ohm's Law.
+        </p>
+        <p>
+            The law of the current in a rarefied gas is therefore very similar to the law of the current through an electrolyte in which we have to take account of the polarization of the electrodes.
+        </p>
+        <p>
+            In connexion with this subject we should study Thomson's results, described in Art. 57<!-- XREF: part1-ch1, Art. 57 -->, in which the electromotive force required to produce a spark in air was found to be proportional not to the distance, but to the distance together with a constant quantity.
+            The electromotive force corresponding to this constant quantity may be regarded as the intensity of polarization of the electrodes.
+        </p>
+    </section>
+
+    <!-- Original: Art. 370 -->
+    <section xml:id="part2-ch12-art-370">
+        <title/>
+        <p>
+            MM. Wiedemann and Rühlmann have recently<!-- Original: footnote † --><fn><pubtitle>Berichte der Königl. Sächs. Gesellschaft</pubtitle>, Oct. 20, 1871.</fn> investigated <!-- page 425 (PDF 465) --> the passage of electricity through gases.
+            The electric current was produced by Holtz's machine, and the discharge took place between spherical electrodes within a metallic vessel containing rarefied gas.
+            The discharge was in general discontinuous, and the interval of time between successive discharges was measured by means of a mirror revolving along with the axis of Holtz's machine.
+            The images of the series of discharges were observed by means of a heliometer with a divided object-glass, which was adjusted till one image of each discharge coincided with the other image of the next discharge.
+            By this method very consistent results were obtained.
+            It was found that the quantity of electricity in each discharge is independent of the strength of the current and of the material of the electrodes, and that it depends on the nature and density of the gas, and on the distance and form of the electrodes.
+        </p>
+        <p>
+            These researches confirm the statement of Faraday<!-- Original: footnote * --><fn><pubtitle>Exp. Res.</pubtitle>, 1501.</fn> that the electric tension (see Art. 48<!-- XREF: part1-ch1, Art. 48 -->) required to cause a disruptive discharge to begin at the electrified surface of a conductor is a little less when the electrification is negative than when it is positive, but that when a discharge does take place, much more electricity passes at each discharge when it begins at a positive surface.
+            They also tend to support the hypothesis stated in Art. 57<!-- XREF: part1-ch1, Art. 57 -->, that the stratum of gas condensed on the surface of the electrode plays an important part in the phenomenon, and they indicate that this condensation is greatest at the positive electrode.
+        </p>
+    </section>
 </chapter>
