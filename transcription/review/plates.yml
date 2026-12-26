@@ -1,0 +1,3 @@
+entry: plates
+decisions: []
+summary: "The single reviewer (claude) reported no findings, and a spot check of Fig. I (PDF 469) against the scan agrees with the transcription; nothing was changed. The reviewer's side remark that the opening comment's list of plates touched by the library stamp is incomplete concerns an XML comment only, affects no transcribed text, and was left as is."

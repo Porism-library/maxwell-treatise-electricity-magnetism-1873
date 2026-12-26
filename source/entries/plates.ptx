@@ -1,7 +1,281 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <appendix xml:id="plates" xmlns:xi="http://www.w3.org/2001/XInclude">
+    <!-- page [unnumbered] (PDF 467) -->
+    <!-- The divider leaf prints "PLATES." in open (outline) capitals in the middle of the page, and the signature line "VOL. I." at its foot (not transcribed).  Its verso, PDF 468, is blank. -->
     <title>Plates</title>
+
+    <!-- Each plate is a recto with a blank verso.  Every plate prints at its head the binder's line "[Clerk] Maxwell's Electricity, Vol. I." (cut at the left edge of most leaves in the scan) and at its foot the imprint "For the Delegates of the Clarendon Press.": neither is transcribed, as for the plate of Fig. 6 in part1-ch7.  Above each drawing stand "Fig." with the plate's Roman numeral and the article it belongs to ("Art. 118."); the numeral is kept in the Original comment, since PreTeXt numbers the figures itself, and the article is kept as a paragraph before the figure.  The caption and legend engraved below each drawing make the figure's caption, their lines joined by spaces; the final full stop is left for the caption's end, as in the other entries.  The perforated stamp "UNIV. OF CALIFORNIA" on the lower right of the plates is the library's and is not transcribed; it reaches into the drawings of some plates (Figs. I-III, V), and the crops keep it. -->
+
+    <!-- page [unnumbered] (PDF 469); its verso, PDF 470, is blank -->
     <p>
-        Not yet transcribed.
+        Art. <xref ref="part1-ch7-art-118" text="custom">118</xref>.
     </p>
+    <!-- Original: Fig. I -->
+    <figure xml:id="plates-figure-1">
+        <caption>Lines of Force and Equipotential Surfaces. <m>A = 20</m>. <m>B = 5</m>. <m>P</m>, Point of Equilibrium. <m>AP = \frac{2}{3} AB</m></caption>
+        <image source="plates-figure-1" width="89%">
+            <description>
+                <p>
+                    A square frame divided by a vertical axis, crossed by two families of curves at right angles to each other.
+                    Two points lie on the axis: <m>A</m>, in the upper middle, inside a large circle, and <m>B</m>, lower down, inside a small circle.
+                    Between them, nearer to <m>B</m>, is the point of equilibrium, marked by a small star and the letter <m>P</m>.
+                </p>
+                <p>
+                    The equipotential surfaces are closed curves about each point, crowded near <m>B</m>; farther out they surround both points together, and one of them, dotted, has a double point at <m>P</m>, with a lobe about each of <m>A</m> and <m>B</m>.
+                    The lines of force radiate from both points; a dash-dotted curve through <m>P</m>, arching across the lower part of the frame, divides the lines of force that come from <m>A</m> from those that come from <m>B</m>.
+                </p>
+            </description>
+        </image>
+    </figure>
+
+    <!-- page [unnumbered] (PDF 471); its verso, PDF 472, is blank -->
+    <p>
+        Art. <xref ref="part1-ch7-art-119" text="custom">119</xref>.
+    </p>
+    <!-- Original: Fig. II.  The legend is printed in four lines: "A = 20.  B = -5  P, Point of Equilibrium.  AP = 2 AB" / "Q, Spherical surface of Zero potential." / "M, Point of Maximum Force along the axis." / "The dotted line is the Line of Force Ψ = 0.1 thus ........", the last word followed by a short sample of the dotted line.  No full stop after "-5" or after "2 AB" (as printed).  After "0.1" the page shows a small raised speck, read as no mark. -->
+    <figure xml:id="plates-figure-2">
+        <caption>Lines of Force and Equipotential Surfaces. <m>A = 20</m>. <m>B = -5</m> <m>P</m>, Point of Equilibrium. <m>AP = 2 AB</m> <m>Q</m>, Spherical surface of Zero potential. <m>M</m>, Point of Maximum Force along the axis. The dotted line is the Line of Force <m>\Psi = 0.1</m> thus ..........</caption>
+        <image source="plates-figure-2" width="89%">
+            <description>
+                <p>
+                    A tall rectangular frame divided by a vertical axis.
+                    Near the bottom is <m>A</m>, inside a large circle; above it, on the axis, is <m>B</m>; higher still is the point of equilibrium <m>P</m>, and near the top the point <m>M</m>.
+                    A small circle labelled <m>Q</m>, drawn dash-dotted, surrounds <m>B</m>: the spherical surface of zero potential.
+                </p>
+                <p>
+                    Closed equipotential curves crowd about <m>A</m> and about <m>B</m>, and lines of force radiate from both and run between them, filling the lower half of the frame with a curved grid.
+                    A dash-dotted equipotential curve with a double point at <m>P</m> forms an inner lobe about <m>B</m> and an outer one about both points; dash-dotted lines of force also cross at <m>P</m>.
+                    Two faint dotted curves rising through the upper part of the frame, on either side of the axis, are the line of force <m>\Psi = 0.1</m>.
+                    A wide arc near the top of the frame is one of the outer equipotential surfaces.
+                </p>
+            </description>
+        </image>
+    </figure>
+
+    <!-- page [unnumbered] (PDF 473); its verso, PDF 474, is blank -->
+    <!-- The heading prints "Fig III." with no full stop after "Fig" (Original comment only). -->
+    <p>
+        Art. <xref ref="part1-ch7-art-120" text="custom">120</xref>.
+    </p>
+    <!-- Original: Fig. III -->
+    <figure xml:id="plates-figure-3">
+        <caption>Lines of Force and Equipotential Surfaces. <m>A = 10</m></caption>
+        <image source="plates-figure-3" width="90%">
+            <description>
+                <p>
+                    A rectangular frame divided by a vertical axis, with the electrified point <m>A</m> on the axis a little below the middle.
+                    Far from <m>A</m> the figure is a nearly square grid of vertical lines of force and horizontal equipotential lines: the uniform field.
+                </p>
+                <p>
+                    Near <m>A</m> the lines of force radiate from the point and bend round to join the vertical lines below it, all within a surface shaped like a bowl, open downwards toward the bottom edge.
+                    The equipotential lines below <m>A</m> dip near the axis; above it, a few closed curves surround <m>A</m>, and the horizontal lines above them sag slightly at the axis.
+                    A dash-dotted equipotential line with a conical point on the axis above <m>A</m> forms a lobe round <m>A</m>, and a dash-dotted line of force through the same point bounds the lines of force that belong to <m>A</m>.
+                </p>
+            </description>
+        </image>
+    </figure>
+
+    <!-- page [unnumbered] (PDF 475); its verso, PDF 476, is blank -->
+    <p>
+        Art. <xref ref="part1-ch7-art-121" text="custom">121</xref>.
+    </p>
+    <!-- Original: Fig. IV -->
+    <figure xml:id="plates-figure-4">
+        <caption>Lines of Force and Equipotential Surfaces. <m>A = 15</m>. <m>B = -12</m>. <m>C = 20</m></caption>
+        <image source="plates-figure-4" width="100%">
+            <description>
+                <p>
+                    A roughly oval figure, without a frame, on a vertical axis, with three electrified points on the axis: <m>A</m> above, <m>B</m> just below it, and <m>C</m> lower down.
+                    On a horizontal line through <m>B</m>, two points <m>D</m> (left) and <m>D'</m> (right) are marked.
+                </p>
+                <p>
+                    Closed equipotential curves surround each point, and the outermost ones surround all three, filling the oval; lines of force radiate outward from <m>A</m> and <m>C</m>, and many of them run into <m>B</m>.
+                    Two dash-dotted curves cross at <m>D</m> and <m>D'</m>: one passes round <m>A</m> and <m>B</m> above, the other round <m>B</m> and <m>C</m> below.
+                </p>
+            </description>
+        </image>
+    </figure>
+
+    <!-- page [unnumbered] (PDF 477); its verso, PDF 478, is blank -->
+    <!-- The heading prints "Art 143." with the full stop after "Art" faint or missing; read as "Art.". -->
+    <p>
+        Art. <xref ref="part1-ch9-art-143" text="custom">143</xref>.
+    </p>
+    <!-- Original: Fig. V -->
+    <figure xml:id="plates-figure-5">
+        <caption>Lines of Force and Equipotential Surfaces in a diametral section of a spherical Surface in which the superficial density is a harmonic of the first degree</caption>
+        <image source="plates-figure-5" width="93%">
+            <description>
+                <p>
+                    A vertical axis with <m>N</m> at its top and <m>S</m> at its foot, crossed by a horizontal line, with a circle (the section of the sphere) about their crossing.
+                    Inside the circle the field is uniform: a square grid of vertical lines of force and horizontal equipotential lines.
+                    Dotted curves inside the circle cross at its centre.
+                </p>
+                <p>
+                    Outside the circle, the equipotential lines are circles above and below the sphere, set one inside another and touching at the sphere, as in the field of a small magnet.
+                    The lines of force are loops that leave the sphere above, curve out to the sides, and return to it below; the largest open out toward the corners of the picture.
+                </p>
+            </description>
+        </image>
+    </figure>
+
+    <!-- page [unnumbered] (PDF 479); its verso, PDF 480, is blank -->
+    <!-- The legend's second letter is an engraved script s, with no flag at the top of the bowl as σ has (zoomed at 600 dpi); part1-ch9, Art. 143, prints σ = 1 for this plate.  Kept as the plate prints it. -->
+    <p>
+        Art. <xref ref="part1-ch9-art-143" text="custom">143</xref>.
+    </p>
+    <!-- Original: Fig. VI -->
+    <figure xml:id="plates-figure-6">
+        <caption>Spherical Harmonic of the third degree. <m>i = 3</m>. <m>s = 1</m></caption>
+        <image source="plates-figure-6" width="99%">
+            <description>
+                <p>
+                    A large circle divided by a vertical dash-dotted diameter, with a dash-dotted circle a little inside its edge.
+                    In each half, closed curves are set one inside another round a small oval in the middle of the half, the left half the mirror image of the right.
+                    Near the top and the bottom of the circle, between the dash-dotted circle and the edge, short curves cut off the four corners, and more lines crowd near the edge on the left and right.
+                </p>
+            </description>
+        </image>
+    </figure>
+
+    <!-- page [unnumbered] (PDF 481); its verso, PDF 482, is blank -->
+    <p>
+        Art. <xref ref="part1-ch9-art-143" text="custom">143</xref>.
+    </p>
+    <!-- Original: Fig. VII -->
+    <figure xml:id="plates-figure-7">
+        <caption>Spherical Harmonic of the third degree. <m>i = 3</m></caption>
+        <image source="plates-figure-7" width="99%">
+            <description>
+                <p>
+                    A large circle, with a small cross a little above its centre.
+                    Below the cross, nested closed curves surround a small oval; they are bounded by a dash-dotted curve that runs round them like a rounded triangle, with its corners at the lower left and right of the circle.
+                    A dash-dotted arc near the top cuts off a thin cap of curves parallel to the edge.
+                    Between that cap and the central curves are two kidney-shaped sets of closed curves, at the upper left and upper right, and a set of flattened curves fills the bottom of the circle.
+                    Small groups of curves fill the narrow spaces at the left and right edges.
+                </p>
+            </description>
+        </image>
+    </figure>
+
+    <!-- page [unnumbered] (PDF 483); its verso, PDF 484, is blank -->
+    <!-- No full stop after "i = 4" in the legend (as printed); a speck after "Harmonic" is not a mark. -->
+    <p>
+        Art. <xref ref="part1-ch9-art-143" text="custom">143</xref>.
+    </p>
+    <!-- Original: Fig. VIII -->
+    <figure xml:id="plates-figure-8">
+        <caption>Spherical Harmonic of the fourth degree. <m>i = 4</m> <m>s = 2</m></caption>
+        <image source="plates-figure-8" width="98%">
+            <description>
+                <p>
+                    A large circle cut by two vertical dash-dotted lines and by a dash-dotted ellipse wider than it is tall, its sides running out to the left and right edges of the circle.
+                    The middle region, between the two vertical lines and inside the ellipse, holds a set of tall rounded rectangles one inside another.
+                    To the left and the right, inside the ellipse, are sets of nested oval curves.
+                    Outside the ellipse, arches of curves stand at the top and bottom of the middle strip, and curves parallel to the edge fill the four corners of the circle.
+                </p>
+            </description>
+        </image>
+    </figure>
+
+    <!-- page [unnumbered] (PDF 485); its verso, PDF 486, is blank -->
+    <p>
+        Art. <xref ref="part1-ch9-art-143" text="custom">143</xref>.
+    </p>
+    <!-- Original: Fig. IX -->
+    <figure xml:id="plates-figure-9">
+        <caption>Spherical Harmonic of the fourth degree</caption>
+        <image source="plates-figure-9" width="98%">
+            <description>
+                <p>
+                    A large circle with nested oval curves round its centre, bounded by a dash-dotted oval curve.
+                    Above and below this central group are two long sets of curves shaped like flattened bananas, curving round it, and beyond them, near the top and the bottom of the circle, dash-dotted arcs and close curves parallel to the edge.
+                    At the left and the right edges, dash-dotted lines and curves parallel to the edge fill narrow crescents.
+                </p>
+            </description>
+        </image>
+    </figure>
+
+    <!-- page [unnumbered] (PDF 487); its verso, PDF 488, is blank -->
+    <p>
+        Art. <xref ref="part1-ch12-art-192" text="custom">192</xref>.
+    </p>
+    <!-- Original: Fig. X -->
+    <figure xml:id="plates-figure-10">
+        <caption>Confocal Ellipses and Hyperbolas</caption>
+        <image source="plates-figure-10" width="97%">
+            <description>
+                <p>
+                    A large ellipse, taller than it is wide, divided by a vertical and a horizontal axis.
+                    Two foci lie on the vertical axis, one above and one below the centre, each marked by a small loop.
+                    Ellipses with these foci are set one inside another, and hyperbolas with the same foci cross them at right angles, making a curved grid; the innermost ellipse is a narrow oval round the segment joining the foci.
+                </p>
+            </description>
+        </image>
+    </figure>
+
+    <!-- page [unnumbered] (PDF 489); its verso, PDF 490, is blank -->
+    <p>
+        Art. <xref ref="part1-ch12-art-193" text="custom">193</xref>.
+    </p>
+    <!-- Original: Fig. XI -->
+    <figure xml:id="plates-figure-11">
+        <caption>Lines of Force near the edge of a Plate</caption>
+        <image source="plates-figure-11" width="88%">
+            <description>
+                <p>
+                    A tall rectangle open on its left side, crossed by three horizontal lines: along the top edge, through the middle, and lower down; the top and bottom edges are also horizontal lines.
+                    On the top line and on the lower line, toward the right, are two small marked points: the edges of plates that run off to the right.
+                </p>
+                <p>
+                    Round each edge, curves bend in a family like nested horseshoes opening to the right, and a second family crosses them at right angles, making a curved grid that is densest near the edges.
+                    Large semicircular arcs, bulging to the left, join the horizontal lines at the left of the picture.
+                    A rectangular grid of dotted straight lines covers the middle of the picture: the imaginary uniform distribution the text describes.
+                </p>
+            </description>
+        </image>
+    </figure>
+
+    <!-- page [unnumbered] (PDF 491); its verso, PDF 492, is blank -->
+    <!-- The heading prints "Art. . 202." with a stray dot before the number; not transcribed. -->
+    <p>
+        Art. <xref ref="part1-ch12-art-202" text="custom">202</xref>.
+    </p>
+    <!-- Original: Fig. XII -->
+    <figure xml:id="plates-figure-12">
+        <caption>Lines of Force between two Plates</caption>
+        <image source="plates-figure-12" width="97%">
+            <description>
+                <p>
+                    Two parallel horizontal plates, drawn as heavy lines, come in from the left edge and end a little left of the middle of the picture.
+                    Between them is a fine square grid of the uniform field.
+                </p>
+                <p>
+                    Beyond the ends of the plates, the lines of force bend round the plates' edges and spread out in a half-circle of radiating lines to the right; the equipotential lines are nested arcs, centred near the gap between the plates' ends, that grow into large circular arcs; the outermost forms the round right-hand boundary of the picture.
+                </p>
+            </description>
+        </image>
+    </figure>
+
+    <!-- page [unnumbered] (PDF 493); its verso, PDF 494, is blank -->
+    <!-- The heading prints "Fig. XIII" and "Art. 203" without full stops. -->
+    <p>
+        Art. <xref ref="part1-ch12-art-203" text="custom">203</xref>
+    </p>
+    <!-- Original: Fig. XIII -->
+    <figure xml:id="plates-figure-13">
+        <caption>Lines of Force near a Grating</caption>
+        <image source="plates-figure-13" width="75%">
+            <description>
+                <p>
+                    A tall picture crossed by three horizontal lines: one in the upper part, one through the middle, and one in the lower part.
+                    On the upper and lower lines are two small circles, the sections of two wires of the grating.
+                </p>
+                <p>
+                    About each wire, lines of force radiate and equipotential curves surround it, making a curved grid that is densest on the left side, where it passes into a nearly square grid at the left edge.
+                    To the right, large arcs bulge round each wire, and the curves between the wires bend round the middle line.
+                </p>
+            </description>
+        </image>
+    </figure>
 </appendix>
