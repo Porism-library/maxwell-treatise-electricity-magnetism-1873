@@ -2,7 +2,1011 @@
 <!-- Original: II. Elementary mathematical theory of statical electricity -->
 <chapter xml:id="part1-ch2" xmlns:xi="http://www.w3.org/2001/XInclude">
     <title>Elementary mathematical theory of statical electricity</title>
-    <p>
-        Not yet transcribed (printed pages 66-87).
-    </p>
+    <!-- page 66 (PDF 104) -->
+    <!-- Each numbered article ("63.]") is a section with the article's number in its Original comment, as in part1-ch1.  An italic subheading printed just before an article is that article's title; a subheading printed inside an article is a titled paragraphs.  The small-capital group headings are the titles of the articles they stand over, with the italic subheading below them as a titled paragraphs. -->
+    <!-- Equations: the printed numbers (1), (2), ... restart several times in the chapter; PreTeXt's chapter-prefixed numbering is used, with each printed label in an Original comment and references written as xref text="custom" with the printed label. -->
+
+    <!-- Original: Art. 63, under the subheading "Definition of Electricity as a Mathematical Quantity." -->
+    <section xml:id="part1-ch2-art-63">
+        <title>Definition of Electricity as a Mathematical Quantity</title>
+        <p>
+            We have seen that the actions of electrified bodies are such that the electrification of one body may be equal to that of another, or to the sum of the electrifications of two bodies, and that when two bodies are equally and oppositely electrified they have no electrical effect on external bodies when placed together within a closed insulated conducting vessel.
+            We may express all these results in a concise and consistent manner by describing an electrified body as <em>charged</em> with a certain <em>quantity of electricity</em>, which we may denote by <m>e</m>.
+            When the electrification is positive, that is, according to the usual convention, vitreous, <m>e</m> will be a positive quantity.
+            When the electrification is negative or resinous, <m>e</m> will be negative, and the quantity <m>-e</m> may be interpreted either as a negative quantity of vitreous electricity or as a positive quantity of resinous electricity.
+        </p>
+        <p>
+            The effect of adding together two equal and opposite charges of electricity, <m>+e</m> and <m>-e</m>, is to produce a state of no electrification expressed by zero.
+            We may therefore regard a body not electrified as virtually charged with equal and opposite charges of indefinite magnitude, and an electrified body as virtually charged with unequal quantities of positive and negative electricity, the algebraic sum of these charges constituting the observed electrification.
+            It is manifest, however, that this way of regarding an electrified body is entirely artificial, and may be compared to the conception of the velocity of a body as compounded of two or more different velocities, no one of which is the actual velocity of the body.
+            When we speak therefore of a body being charged with a quantity <m>e</m> of electricity we mean simply that the body is electrified, and that the electrification is vitreous or resinous according as <m>e</m> is positive or negative.
+        </p>
+    </section>
+
+    <!-- page 67 (PDF 105) -->
+    <!-- Original: Art. 64, under the small-capital heading "On Electric Density." and the italic subheading "Distribution in Three Dimensions." -->
+    <section xml:id="part1-ch2-art-64">
+        <title>On Electric Density</title>
+        <paragraphs>
+            <title>Distribution in Three Dimensions</title>
+            <!-- Original: run-in italic "Definition.", unnumbered -->
+            <definition xml:id="part1-ch2-definition-volume-density">
+                <statement>
+                    <p>
+                        The electric volume-density at a given point in space is the limiting ratio of the quantity of electricity within a sphere whose centre is the given point to the volume of the sphere, when its radius is diminished without limit.
+                    </p>
+                </statement>
+            </definition>
+            <p>
+                We shall denote this ratio by the symbol <m>\rho</m>, which may be positive or negative.
+            </p>
+        </paragraphs>
+        <paragraphs>
+            <title>Distribution on a Surface</title>
+            <p>
+                It is a result alike of theory and of experiment, that, in certain cases, the electrification of a body is entirely on the surface.
+                The density at a point on the surface, if defined according to the method given above, would be infinite.
+                We therefore adopt a different method for the measurement of surface-density.
+            </p>
+            <!-- Original: run-in italic "Definition.", unnumbered -->
+            <definition xml:id="part1-ch2-definition-surface-density">
+                <statement>
+                    <p>
+                        The electric density at a given point on a surface is the limiting ratio of the quantity of electricity within a sphere whose centre is the given point to the area of the surface contained within the sphere, when its radius is diminished without limit.
+                    </p>
+                </statement>
+            </definition>
+            <p>
+                We shall denote the surface-density by the symbol <m>\sigma</m>.
+            </p>
+            <p>
+                Those writers who supposed electricity to be a material fluid or a collection of particles, were obliged in this case to suppose the electricity distributed on the surface in the form of a stratum of a certain thickness <m>\theta</m>, its density being <m>\rho_0</m>, or that value of <m>\rho</m> which would result from the particles having the closest contact of which they are capable.
+                It is manifest that on this theory
+                <md>
+                    <mrow>\rho_0\,\theta = \sigma.</mrow>
+                </md>
+                When <m>\sigma</m> is negative, according to this theory, a certain stratum of thickness <m>\theta</m> is left entirely devoid of positive electricity, and filled entirely with negative electricity.
+            </p>
+            <p>
+                There is, however, no experimental evidence either of the electric stratum having any thickness, or of electricity being a fluid or a collection of particles.
+                We therefore prefer to do without the symbol for the thickness of the stratum, and to use a special symbol for surface-density.
+            </p>
+        </paragraphs>
+        <paragraphs>
+            <title>Distribution along a Line</title>
+            <p>
+                It is sometimes convenient to suppose electricity distributed on a line, that is, a long narrow body of which we neglect the
+                <!-- page 68 (PDF 106) -->
+                thickness.
+                In this case we may define the line-density at any point to be the limiting ratio of the electricity on an element of the line to the length of that element when the element is diminished without limit.
+            </p>
+            <p>
+                If <m>\lambda</m> denotes the line-density, then the whole quantity of electricity on a curve is <m>e = \int \lambda\, ds</m>, where <m>ds</m> is the element of the curve.
+            </p>
+            <p>
+                Similarly, if <m>\sigma</m> is the surface-density, the whole quantity of electricity on the surface is
+                <md>
+                    <mrow>e = \iint \sigma\, dS,</mrow>
+                </md>
+                where <m>dS</m> is the element of surface.
+            </p>
+            <p>
+                If <m>\rho</m> is the volume-density at any point of space, then the whole electricity within a certain volume is
+                <md>
+                    <mrow>e = \iiint \rho\, dx\, dy\, dz,</mrow>
+                </md>
+                where <m>dx\, dy\, dz</m> is the element of volume.
+                The limits of integration in each case are those of the curve, the surface, or the portion of space considered.
+            </p>
+            <p>
+                It is manifest that <m>e</m>, <m>\lambda</m>, <m>\sigma</m> and <m>\rho</m> are quantities differing in kind, each being one dimension in space lower than the preceding, so that if <m>a</m> be a line, the quantities <m>e</m>, <m>a\lambda</m>, <m>a^2\sigma</m>, and <m>a^3\rho</m> will be all of the same kind, and if <m>a</m> be the unit of length, and <m>\lambda</m>, <m>\sigma</m>, <m>\rho</m> each the unit of the different kinds of density, <m>a\lambda</m>, <m>a^2\sigma</m>, and <m>a^3\rho</m> will each denote one unit of electricity.
+            </p>
+        </paragraphs>
+    </section>
+
+    <!-- Original: Art. 65, under the subheading "Definition of the Unit of Electricity." -->
+    <section xml:id="part1-ch2-art-65">
+        <title>Definition of the Unit of Electricity</title>
+        <p>
+            Let <m>A</m> and <m>B</m> be two points the distance between which is the unit of length.
+            Let two bodies, whose dimensions are small compared with the distance <m>AB</m>, be charged with equal quantities of positive electricity and placed at <m>A</m> and <m>B</m> respectively, and let the charges be such that the force with which they repel each other is the unit of force, measured as in <xref ref="preliminary-measurement-art-6" text="custom">Art. 6</xref>.
+            Then the charge of either body is said to be the unit of electricity.
+            If the charge of the body at <m>B</m> were a unit of negative electricity, then, since the action between the bodies would be reversed, we should have an attraction equal to the unit of force.
+        </p>
+        <p>
+            If the charge of <m>A</m> were also negative, and equal to unity, the force would be repulsive, and equal to unity.
+        </p>
+        <p>
+            Since the action between any two portions of electricity is not
+            <!-- page 69 (PDF 107) -->
+            affected by the presence of other portions, the repulsion between <m>e</m> units of electricity at <m>A</m> and <m>e'</m> units at <m>B</m> is <m>ee'</m>, the distance <m>AB</m> being unity.
+            See <xref ref="part1-ch1-art-39" text="custom">Art. 39</xref>.
+        </p>
+    </section>
+
+    <!-- Original: Art. 66, under the subheading "Law of Force between Electrified Bodies." -->
+    <section xml:id="part1-ch2-art-66">
+        <title>Law of Force between Electrified Bodies</title>
+        <p>
+            Coulomb shewed by experiment that the force between electrified bodies whose dimensions are small compared with the distance between them, varies inversely as the square of the distance.
+            Hence the actual repulsion between two such bodies charged with quantities <m>e</m> and <m>e'</m> and placed at a distance <m>r</m> is
+            <md>
+                <mrow>\frac{ee'}{r^2}.</mrow>
+            </md>
+        </p>
+        <p>
+            We shall prove in <xref ref="part1-ch2-art-74" text="custom">Art. 74</xref> that this law is the only one consistent with the observed fact that a conductor, placed in the inside of a closed hollow conductor and in contact with it, is deprived of all electrical charge.
+            Our conviction of the accuracy of the law of the inverse square of the distance may be considered to rest on experiments of this kind, rather than on the direct measurements of Coulomb.
+        </p>
+    </section>
+
+    <!-- Original: Art. 67, under the subheading "Resultant Force between Two Bodies." -->
+    <section xml:id="part1-ch2-art-67">
+        <title>Resultant Force between Two Bodies</title>
+        <p>
+            In order to find the resultant force between two bodies we might divide each of them into its elements of volume, and consider the repulsion between the electricity in each of the elements of the first body and the electricity in each of the elements of the second body.
+            We should thus get a system of forces equal in number to the product of the numbers of the elements into which we have divided each body, and we should have to combine the effects of these forces by the rules of Statics.
+            Thus, to find the component in the direction of <m>x</m> we should have to find the value of the sextuple integral
+            <md>
+                <mrow>\iiint\!\!\iiint \frac{\rho\rho'(x-x')\, dx\, dy\, dz\, dx'\, dy'\, dz'}{\{(x-x')^2 + (y-y')^2 + (z-z')^2\}^{\frac{3}{2}}},</mrow>
+            </md>
+            where <m>x, y, z</m> are the coordinates of a point in the first body at which the electrical density is <m>\rho</m>, and <m>x'</m>, <m>y'</m>, <m>z'</m>, and <m>\rho'</m> are the corresponding quantities for the second body, and the integration is extended first over the one body and then over the other.
+        </p>
+    </section>
+
+    <!-- Original: Art. 68, under the subheading "Resultant Force at a Point." -->
+    <section xml:id="part1-ch2-art-68">
+        <title>Resultant Force at a Point</title>
+        <p>
+            In order to simplify the mathematical process, it is convenient to consider the action of an electrified body, not on another
+            <!-- page 70 (PDF 108) -->
+            body of any form, but on an indefinitely small body, charged with an indefinitely small amount of electricity, and placed at any point of the space to which the electrical action extends.
+            By making the charge of this body indefinitely small we render insensible its disturbing action on the charge of the first body.
+        </p>
+        <p>
+            Let <m>e</m> be the charge of this body, and let the force acting on it when placed at the point <m>(x, y, z)</m> be <m>Re</m>, and let the direction-cosines of the force be <m>l, m, n</m>, then we may call <m>R</m> the resultant force at the point <m>(x, y, z)</m>.
+        </p>
+        <p>
+            In speaking of the resultant electrical force at a point, we do not necessarily imply that any force is actually exerted there, but only that if an electrified body were placed there it would be acted on by a force <m>Re</m>, where <m>e</m> is the charge of the body.
+        </p>
+        <!-- Original: run-in italic "Definition.", unnumbered -->
+        <definition xml:id="part1-ch2-definition-resultant-force">
+            <statement>
+                <p>
+                    The Resultant electrical force at any point is the force which would be exerted on a small body charged with the unit of positive electricity, if it were placed there without disturbing the actual distribution of electricity.
+                </p>
+            </statement>
+        </definition>
+        <p>
+            This force not only tends to move an electrified body, but to move the electricity within the body, so that the positive electricity tends to move in the direction of <m>R</m> and the negative electricity in the opposite direction.
+            Hence the force <m>R</m> is also called the Electromotive Force at the point <m>(x, y, z)</m>.
+        </p>
+        <p>
+            When we wish to express the fact that the resultant force is a vector, we shall denote it by the German letter <m>\mathfrak{E}</m>.
+            If the body is a dielectric, then, according to the theory adopted in this treatise, the electricity is displaced within it, so that the quantity of electricity which is forced in the direction of <m>\mathfrak{E}</m> across unit of area fixed perpendicular to <m>\mathfrak{E}</m> is
+            <md>
+                <mrow>\mathfrak{D} = \frac{1}{4\pi} K\mathfrak{E};</mrow>
+            </md>
+            where <m>\mathfrak{D}</m> is the displacement, <m>\mathfrak{E}</m> the resultant force, and <m>K</m> the specific inductive capacity of the dielectric.
+            For air, <m>K = 1</m>.
+        </p>
+        <p>
+            If the body is a conductor, the state of constraint is continually giving way, so that a current of conduction is produced and maintained as long as the force <m>\mathfrak{E}</m> acts on the medium.
+        </p>
+        <paragraphs>
+            <title>Components of the Resultant Force</title>
+            <p>
+                If <m>X</m>, <m>Y</m>, <m>Z</m> denote the components of <m>R</m>, then
+                <md>
+                    <mrow>X = Rl, \qquad Y = Rm, \qquad Z = Rn;</mrow>
+                </md>
+                where <m>l, m, n</m> are the direction-cosines of <m>R</m>.
+            </p>
+        </paragraphs>
+    </section>
+
+    <!-- page 71 (PDF 109) -->
+    <!-- Original: Art. 69, under the subheading "Line-Integral of Electric Force, or Electromotive Force along an Arc of a Curve." -->
+    <section xml:id="part1-ch2-art-69">
+        <title>Line-Integral of Electric Force, or Electromotive Force along an Arc of a Curve</title>
+        <p>
+            The Electromotive force along a given arc <m>AP</m> of a curve is numerically measured by the work which would be done on a unit of positive electricity carried along the curve from the beginning, <m>A</m>, to <m>P</m>, the end of the arc.
+        </p>
+        <p>
+            If <m>s</m> is the length of the arc, measured from <m>A</m>, and if the resultant force <m>R</m> at any point of the curve makes an angle <m>\epsilon</m> with the tangent drawn in the positive direction, then the work done on unit of electricity in moving along the element of the curve <m>ds</m> will be
+            <md>
+                <mrow>R\cos\epsilon\, ds,</mrow>
+            </md>
+            and the total electromotive force <m>V</m> will be
+            <md>
+                <mrow>V = \int_0^s R\cos\epsilon\, ds,</mrow>
+            </md>
+            the integration being extended from the beginning to the end of the arc.
+        </p>
+        <p>
+            If we make use of the components of the force <m>R</m>, we find
+            <md>
+                <mrow>V = \int_0^s \left(X\frac{dx}{ds} + Y\frac{dy}{ds} + Z\frac{dz}{ds}\right) ds.</mrow>
+            </md>
+        </p>
+        <p>
+            If <m>X</m>, <m>Y</m>, and <m>Z</m> are such that <m>X\,dx + Y\,dy + Z\,dz</m> is a complete differential of a function of <m>x, y, z</m>, then
+            <md>
+                <mrow>V = \int_A^P (X\,dx + Y\,dy + Z\,dz) = V_A - V_P;</mrow>
+            </md>
+            where the integration is performed in any way from the point <m>A</m> to the point <m>P</m>, whether along the given curve or along any other line between <m>A</m> and <m>P</m>.
+        </p>
+        <p>
+            In this case <m>V</m> is a scalar function of the position of a point in space, that is, when we know the coordinates of the point, the value of <m>V</m> is determinate, and this value is independent of the position and direction of the axes of reference.
+            See <xref ref="preliminary-measurement-art-16" text="custom">Art. 16</xref>.
+        </p>
+        <paragraphs>
+            <title>On Functions of the Position of a Point</title>
+            <p>
+                In what follows, when we describe a quantity as a function of the position of a point, we mean that for every position of the point the function has a determinate value.
+                We do not imply that this value can always be expressed by the same formula for all points of space, for it may be expressed by one formula on one side of a given surface and by another formula on the other side.
+            </p>
+        </paragraphs>
+    </section>
+
+    <!-- page 72 (PDF 110) -->
+    <!-- Original: Art. 70, under the subheading "On Potential Functions." -->
+    <section xml:id="part1-ch2-art-70">
+        <title>On Potential Functions</title>
+        <p>
+            The quantity <m>X\,dx + Y\,dy + Z\,dz</m> is an exact differential whenever the force arises from attractions or repulsions whose intensity is a function of the distance only from any number of points.
+            For if <m>r_1</m> be the distance of one of the points from the point <m>(x, y, z)</m>, and if <m>R_1</m> be the repulsion, then
+            <md>
+                <mrow>X_1 = R_1\, l = R_1\frac{dr_1}{dx},</mrow>
+            </md>
+            with similar expressions for <m>Y_1</m> and <m>Z_1</m>, so that
+            <md>
+                <mrow>X_1\, dx + Y_1\, dy + Z_1\, dz = R_1\, dr_1;</mrow>
+            </md>
+            and since <m>R_1</m> is a function of <m>r_1</m> only, <m>R_1\, dr_1</m> is an exact differential of some function of <m>r_1</m>, say <m>V_1</m>.
+        </p>
+        <p>
+            Similarly for any other force <m>R_2</m>, acting from a centre at distance <m>r_2</m>,
+            <md>
+                <mrow>X_2\, dx + Y_2\, dy + Z_2\, dz = R_2\, dr_2 = dV_2.</mrow>
+            </md>
+            But <m>X = X_1 + X_2 + \text{\&amp;c.}</m> and <m>Y</m> and <m>Z</m> are compounded in the same way, therefore
+            <md>
+                <mrow>X\,dx + Y\,dy + Z\,dz = dV_1 + dV_2 + \text{\&amp;c.} = dV.</mrow>
+            </md>
+        </p>
+        <p>
+            <m>V</m>, the integral of this quantity, under the condition that <m>V = 0</m> at an infinite distance, is called the Potential Function.
+        </p>
+        <p>
+            The use of this function in the theory of attractions was introduced by Laplace in the calculation of the attraction of the earth.
+            Green, in his essay <sq>On the Application of Mathematical Analysis to Electricity,</sq> gave it the name of the Potential Function.
+            Gauss, working independently of Green, also used the word Potential.
+            Clausius and others have applied the term Potential to the work which would be done if two bodies or systems were removed to an infinite distance from one another.
+            We shall follow the use of the word in recent English works, and avoid ambiguity by adopting the following definition due to Sir W. Thomson.
+        </p>
+        <!-- Original: run-in italic "Definition of Potential.", unnumbered -->
+        <definition xml:id="part1-ch2-definition-potential">
+            <title>Potential</title>
+            <statement>
+                <p>
+                    The Potential at a Point is the work which would be done on a unit of positive electricity by the electric forces if it were placed at that point without disturbing the electric distribution, and carried from that point to an infinite distance.
+                </p>
+            </statement>
+        </definition>
+    </section>
+
+    <!-- Original: Art. 71.  It has no subheading above it; its first paragraph, in roman type, reads as its heading and is kept as a paragraph. -->
+    <section xml:id="part1-ch2-art-71">
+        <title/>
+        <p>
+            Expressions for the Resultant Force and its components in terms of the Potential.
+        </p>
+        <p>
+            Since the total electromotive force along any arc <m>AB</m> is
+            <md>
+                <mrow>V_A - V_B,</mrow>
+            </md>
+            <!-- page 73 (PDF 111) -->
+            if we put <m>ds</m> for the arc <m>AB</m> we shall have for the force resolved in the direction of <m>ds</m>,
+            <md>
+                <mrow>R\cos\epsilon = -\frac{dV}{ds};</mrow>
+            </md>
+            whence, by assuming <m>ds</m> parallel to each of the axes in succession, we get
+            <md>
+                <mrow>X = -\frac{dV}{dx}, \qquad Y = -\frac{dV}{dy}, \qquad Z = -\frac{dV}{dz};</mrow>
+            </md>
+            <!-- The page writes each square with the old vinculum, a bar over the fraction and a vertical rule at its right before the index; written here with parentheses. -->
+            <md>
+                <mrow>R = \left(\left(\frac{dV}{dx}\right)^2 + \left(\frac{dV}{dy}\right)^2 + \left(\frac{dV}{dz}\right)^2\right)^{\frac{1}{2}}.</mrow>
+            </md>
+        </p>
+        <p>
+            We shall denote the force itself, whose magnitude is <m>R</m> and whose components are <m>X</m>, <m>Y</m>, <m>Z</m>, by the German letter <m>\mathfrak{E}</m>, as in Arts. <xref ref="preliminary-measurement-art-17" text="custom">17</xref> and <xref ref="part1-ch2-art-68" text="custom">68</xref>.
+        </p>
+    </section>
+
+    <!-- Original: Art. 72, under the subheading "The Potential at all Points within a Conductor is the same." -->
+    <section xml:id="part1-ch2-art-72">
+        <title>The Potential at all Points within a Conductor is the same</title>
+        <p>
+            A conductor is a body which allows the electricity within it to move from one part of the body to any other when acted on by electromotive force.
+            When the electricity is in equilibrium there can be no electromotive force acting within the conductor.
+            Hence <m>R = 0</m> throughout the whole space occupied by the conductor.
+            From this it follows that
+            <md>
+                <mrow>\frac{dV}{dx} = 0, \qquad \frac{dV}{dy} = 0, \qquad \frac{dV}{dz} = 0;</mrow>
+            </md>
+            and therefore for every point of the conductor
+            <md>
+                <mrow>V = C,</mrow>
+            </md>
+            where <m>C</m> is a constant quantity.
+        </p>
+        <paragraphs>
+            <title>Potential of a Conductor</title>
+            <p>
+                Since the potential at all points within the substance of the conductor is <m>C</m>, the quantity <m>C</m> is called the Potential of the conductor.
+                <m>C</m> may be defined as the work which must be done by external agency in order to bring a unit of electricity from an infinite distance to the conductor, the distribution of electricity being supposed not to be disturbed by the presence of the unit.
+            </p>
+            <p>
+                If two conductors have equal potentials, and are connected by a wire so fine that the electricity on the wire itself may be neglected, the total electromotive force along the wire will be zero, and no electricity will pass from the one conductor to the other.
+            </p>
+            <p>
+                If the potentials of the conductors <m>A</m> and <m>B</m> be <m>V_A</m> and <m>V_B</m>, then the electromotive force along any wire joining <m>A</m> and <m>B</m> will be
+                <md>
+                    <mrow>V_A - V_B</mrow>
+                </md>
+                <!-- page 74 (PDF 112) -->
+                in the direction <m>AB</m>, that is, positive electricity will tend to pass from the conductor of higher potential to the other.
+            </p>
+            <p>
+                Potential, in electrical science, has the same relation to Electricity that Pressure, in Hydrostatics, has to Fluid, or that Temperature, in Thermodynamics, has to Heat.
+                Electricity, Fluids, and Heat all tend to pass from one place to another, if the Potential, Pressure, or Temperature is greater in the first place than in the second.
+                A fluid is certainly a substance, heat is as certainly not a substance, so that though we may find assistance from analogies of this kind in forming clear ideas of formal electrical relations, we must be careful not to let the one or the other analogy suggest to us that electricity is either a substance like water, or a state of agitation like heat.
+            </p>
+        </paragraphs>
+    </section>
+
+    <!-- Original: Art. 73, under the subheading "Potential due to any Electrical System." -->
+    <section xml:id="part1-ch2-art-73">
+        <title>Potential due to any Electrical System</title>
+        <p>
+            Let there be a single electrified point charged with a quantity <m>e</m> of electricity, and let <m>r</m> be the distance of the point <m>x', y', z'</m> from it, then
+            <md>
+                <mrow>V = \int_r^{\infty} R\, dr = \int_r^{\infty} \frac{e}{r^2}\, dr = \frac{e}{r}.</mrow>
+            </md>
+        </p>
+        <p>
+            Let there be any number of electrified points whose coordinates are <m>(x_1, y_1, z_1)</m>, <m>(x_2, y_2, z_2)</m>, &amp;c. and their charges <m>e_1</m>, <m>e_2</m>, &amp;c., and let their distances from the point <m>(x', y', z')</m> be <m>r_1</m>, <m>r_2</m>, &amp;c., then the potential of the system at <m>x', y', z'</m> will be
+            <md>
+                <mrow>V = \Sigma\left(\frac{e}{r}\right).</mrow>
+            </md>
+        </p>
+        <p>
+            Let the electric density at any point <m>(x, y, z)</m> within an electrified body be <m>\rho</m>, then the potential due to the body is
+            <md>
+                <mrow>V = \iiint \frac{\rho}{r}\, dx\, dy\, dz;</mrow>
+            </md>
+            where
+            <md>
+                <mrow>r = \{(x-x')^2 + (y-y')^2 + (z-z')^2\}^{\frac{1}{2}},</mrow>
+            </md>
+            the integration being extended throughout the body.
+        </p>
+    </section>
+    <!-- Original: Art. 74, under the subheading "On the Proof of the Law of the Inverse Square." -->
+    <section xml:id="part1-ch2-art-74">
+        <title>On the Proof of the Law of the Inverse Square</title>
+        <p>
+            The fact that the force between electrified bodies is inversely as the square of the distance may be considered to be established by direct experiments with the torsion-balance.
+            The results, however, which we derive from such experiments must be regarded as affected by an error depending on the probable error of each experiment, and unless the skill of the operator be very great,
+            <!-- page 75 (PDF 113) -->
+            the probable error of an experiment with the torsion-balance is considerable.
+            As an argument that the attraction is really, and not merely as a rough approximation, inversely as the square of the distance, <xref ref="part1-ch1-art-32" text="custom">Experiment VII</xref> (<xref ref="part1-ch1-art-32" text="custom">p. 34</xref>) is far more conclusive than any measurements of electrical forces can be.
+        </p>
+        <p>
+            In that experiment a conductor <m>B</m>, charged in any manner, was enclosed in a hollow conducting vessel <m>C</m>, which completely surrounded it.
+            <m>C</m> was also electrified in any manner.
+        </p>
+        <p>
+            <m>B</m> was then placed in electric communication with <m>C</m>, and was then again insulated and removed from <m>C</m> without touching it, and examined by means of an electroscope.
+            In this way it was shewn that a conductor, if made to touch the inside of a conducting vessel which completely encloses it, becomes completely discharged, so that no trace of electrification can be discovered by the most delicate electrometer, however strongly the conductor or the vessel has been previously electrified.
+        </p>
+        <p>
+            The methods of detecting the electrification of a body are so delicate that a millionth part of the original electrification of <m>B</m> could be observed if it existed.
+            No experiments involving the direct measurement of forces can be brought to such a degree of accuracy.
+        </p>
+        <p>
+            It follows from this experiment that a non-electrified body in the inside of a hollow conductor is at the same potential as the hollow conductor, in whatever way that conductor is charged.
+            For if it were not at the same potential, then, if it were put in electric connexion with the vessel, either by touching it or by means of a wire, electricity would pass from the one body to the other, and the conductor, when removed from the vessel, would be found to be electrified positively or negatively, which, as we have already stated, is not the case.
+        </p>
+        <p>
+            Hence the whole space inside a hollow conductor is at the same potential as the conductor if no electrified body is placed within it.
+            If the law of the inverse square is true, this will be the case whatever be the form of the hollow conductor.
+            Our object at present, however, is to ascertain from this fact the form of the law of attraction.
+        </p>
+        <p>
+            For this purpose let us suppose the hollow conductor to be a thin spherical shell.
+            Since everything is symmetrical about its centre, the shell will be uniformly electrified at every point, and we have to enquire what must be the law of attraction of a uniform spherical shell, so as to fulfil the condition that the potential at every point within it shall be the same.
+        </p>
+        <!-- page 76 (PDF 114) -->
+        <p>
+            Let the force at a distance <m>r</m> from a point at which a quantity <m>e</m> of electricity is concentrated be <m>R</m>, where <m>R</m> is some function of <m>r</m>.
+        </p>
+        <p>
+            All central forces which are functions of the distance admit of a potential, let us write <m>\dfrac{f(r)}{r}</m> for the potential function due to a unit of electricity at a distance <m>r</m>.
+        </p>
+        <p>
+            Let the radius of the spherical shell be <m>a</m>, and let the surface-density be <m>\sigma</m>.
+            Let <m>P</m> be any point within the shell at a distance <m>p</m> from the centre.
+            Take the radius through <m>P</m> as the axis of spherical coordinates, and let <m>r</m> be the distance from <m>P</m> to an element <m>dS</m> of the shell.
+            Then the potential at <m>P</m> is
+            <md>
+                <mrow>V = \iint \sigma\frac{f(r)}{r}\, dS,</mrow>
+                <mrow>V = \int_0^{2\pi}\!\!\int_0^{\pi} \sigma\frac{f(r)}{r}\, a^2\sin\theta\, d\theta\, d\phi.</mrow>
+            </md>
+            Now
+            <md>
+                <mrow>r^2 \amp = a^2 - 2ap\cos\theta + p^2,</mrow>
+                <mrow>r\, dr \amp = ap\sin\theta\, d\theta.</mrow>
+            </md>
+            Hence
+            <md>
+                <mrow>V = 2\pi\sigma\frac{a}{p}\int_{a-p}^{a+p} f(r)\, dr;</mrow>
+            </md>
+            and <m>V</m> must be constant for all values of <m>p</m> less than <m>a</m>.
+        </p>
+        <p>
+            Multiplying both sides by <m>p</m> and differentiating with respect to <m>p</m>,
+            <md>
+                <mrow>V = 2\pi\sigma a\{f(a+p) + f(a-p)\}.</mrow>
+            </md>
+            Differentiating again with respect to <m>p</m>,
+            <md>
+                <mrow>0 = f'(a+p) - f'(a-p).</mrow>
+            </md>
+            Since <m>a</m> and <m>p</m> are independent,
+            <md>
+                <mrow>f'(r) = C, \quad\text{a constant.}</mrow>
+            </md>
+            Hence
+            <md>
+                <mrow>f(r) = Cr + C',</mrow>
+            </md>
+            and the potential function is
+            <md>
+                <mrow>\frac{f(r)}{r} = C + \frac{C'}{r}.</mrow>
+            </md>
+        </p>
+        <p>
+            The force at distance <m>r</m> is got by differentiating this expression with respect to <m>r</m>, and changing the sign, so that
+            <md>
+                <mrow>R = \frac{C'}{r^2};</mrow>
+            </md>
+            or the force is inversely as the square of the distance, and this therefore is the only law of force which satisfies the condition that the potential within a uniform spherical shell is constant<!-- Original: footnote * --><fn>See Pratt's <pubtitle>Mechanical Philosophy</pubtitle>, p. 144.</fn>.
+            Now
+            <!-- page 77 (PDF 115) -->
+            this condition is shewn to be fulfilled by the electric forces with the most perfect accuracy.
+            Hence the law of electric force is verified to a corresponding degree of accuracy.
+        </p>
+    </section>
+
+    <!-- Original: Art. 75, under the subheading "Surface-Integral of Electric Induction, and Electric Displacement through a Surface." -->
+    <section xml:id="part1-ch2-art-75">
+        <title>Surface-Integral of Electric Induction, and Electric Displacement through a Surface</title>
+        <p>
+            Let <m>R</m> be the resultant force at any point of the surface, and <m>\epsilon</m> the angle which <m>R</m> makes with the normal drawn towards the positive side of the surface, then <m>R\cos\epsilon</m> is the component of the force normal to the surface, and if <m>dS</m> is the element of the surface, the electric displacement through <m>dS</m> will be, by <xref ref="part1-ch2-art-68" text="custom">Art. 68</xref>,
+            <md>
+                <mrow>\frac{1}{4\pi} KR\cos\epsilon\, dS.</mrow>
+            </md>
+            Since we do not at present consider any dielectric except air, <m>K = 1</m>.
+        </p>
+        <p>
+            We may, however, avoid introducing at this stage the theory of electric displacement, by calling <m>R\cos\epsilon\, dS</m> the Induction through the element <m>dS</m>.
+            This quantity is well known in mathematical physics, but the name of induction is borrowed from Faraday.
+            The surface-integral of induction is
+            <md>
+                <mrow>\iint R\cos\epsilon\, dS,</mrow>
+            </md>
+            and it appears by <xref ref="preliminary-measurement-art-21" text="custom">Art. 21</xref>, that if <m>X</m>, <m>Y</m>, <m>Z</m> are the components of <m>R</m>, and if these quantities are continuous within a region bounded by a closed surface <m>S</m>, the induction reckoned from within outwards is
+            <!-- The page prints an italic e, not the epsilon of the line above, after "cos" on the left of this display: kept as printed. -->
+            <md>
+                <mrow>\iint R\cos e\, dS = \iiint \left(\frac{dX}{dx} + \frac{dY}{dy} + \frac{dZ}{dz}\right) dx\, dy\, dz,</mrow>
+            </md>
+            the integration being extended through the whole space within the surface.
+        </p>
+    </section>
+
+    <!-- Original: Art. 76, under the subheading "Induction through a Finite Closed Surface due to a Single Centre of Force." -->
+    <section xml:id="part1-ch2-art-76">
+        <title>Induction through a Finite Closed Surface due to a Single Centre of Force</title>
+        <p>
+            Let a quantity <m>e</m> of electricity be supposed to be placed at a point <m>O</m>, and let <m>r</m> be the distance of any point <m>P</m> from <m>O</m>, the force at that point is <m>R = \dfrac{e}{r^2}</m> in the direction <m>OP</m>.
+        </p>
+        <p>
+            Let a line be drawn from <m>O</m> in any direction to an infinite distance.
+            If <m>O</m> is without the closed surface this line will either not cut the surface at all, or it will issue from the surface as many times as it enters.
+            If <m>O</m> is within the surface the line must first
+            <!-- page 78 (PDF 116) -->
+            issue from the surface, and then it may enter and issue any number of times alternately, ending by issuing from it.
+        </p>
+        <p>
+            Let <m>\epsilon</m> be the angle between <m>OP</m> and the normal to the surface drawn outwards where <m>OP</m> cuts it, then where the line issues from the surface <m>\cos\epsilon</m> will be positive, and where it enters <m>\cos\epsilon</m> will be negative.
+        </p>
+        <p>
+            Now let a sphere be described with centre <m>O</m> and radius unity, and let the line <m>OP</m> describe a conical surface of small angular aperture about <m>O</m> as vertex.
+        </p>
+        <p>
+            This cone will cut off a small element <m>d\omega</m> from the surface of the sphere, and small elements <m>dS_1</m>, <m>dS_2</m>, &amp;c. from the closed surface at the various places where the line <m>OP</m> intersects it.
+        </p>
+        <p>
+            Then, since any one of these elements <m>dS</m> intersects the cone at a distance <m>r</m> from the vertex and at an obliquity <m>\epsilon</m>,
+            <md>
+                <mrow>dS = r^2\sec\epsilon\, d\omega;</mrow>
+            </md>
+            and, since <m>R = er^{-2}</m>, we shall have
+            <md>
+                <mrow>R\cos\epsilon\, dS = \pm e\, d\omega;</mrow>
+            </md>
+            the positive sign being taken when <m>r</m> issues from the surface, and the negative where it enters it.
+        </p>
+        <p>
+            If the point <m>O</m> is without the closed surface, the positive values are equal in number to the negative ones, so that for any direction of <m>r</m>,
+            <md>
+                <mrow>\Sigma R\cos\epsilon\, dS = 0,</mrow>
+            </md>
+            and therefore
+            <md>
+                <mrow>\iint R\cos\epsilon\, dS = 0,</mrow>
+            </md>
+            the integration being extended over the whole closed surface.
+        </p>
+        <p>
+            If the point <m>O</m> is within the closed surface the radius vector <m>OP</m> first issues from the closed surface, giving a positive value of <m>e\, d\omega</m>, and then has an equal number of entrances and issues, so that in this case
+            <md>
+                <mrow>\Sigma R\cos\epsilon\, dS = e\, d\omega.</mrow>
+            </md>
+        </p>
+        <p>
+            Extending the integration over the whole closed surface, we shall include the whole of the spherical surface, the area of which is <m>4\pi</m>, so that
+            <md>
+                <mrow>\iint R\cos\epsilon\, dS = e\iint d\omega = 4\pi e.</mrow>
+            </md>
+        </p>
+        <p>
+            Hence we conclude that the total induction outwards through a closed surface due to a centre of force <m>e</m> placed at a point <m>O</m> is zero when <m>O</m> is without the surface, and <m>4\pi e</m> when <m>O</m> is within the surface.
+        </p>
+        <p>
+            Since in air the displacement is equal to the induction divided
+            <!-- page 79 (PDF 117) -->
+            by <m>4\pi</m>, the displacement through a closed surface, reckoned outwards, is equal to the electricity within the surface.
+        </p>
+        <!-- Original: run-in italic "Corollary.", unnumbered -->
+        <corollary xml:id="part1-ch2-corollary-open-surface">
+            <statement>
+                <p>
+                    It also follows that if the surface is not closed but is bounded by a given closed curve, the total induction through it is <m>\omega e</m>, where <m>\omega</m> is the solid angle subtended by the closed curve at <m>O</m>.
+                    This quantity, therefore, depends only on the closed curve, and not on the form of the surface of which it is the boundary.
+                </p>
+            </statement>
+        </corollary>
+    </section>
+
+    <!-- Original: Art. 77, under the subheading "On the Equations of Laplace and Poisson." -->
+    <section xml:id="part1-ch2-art-77">
+        <title>On the Equations of Laplace and Poisson</title>
+        <p>
+            Since the value of the total induction of a single centre of force through a closed surface depends only on whether the centre is within the surface or not, and does not depend on its position in any other way, if there are a number of such centres <m>e_1</m>, <m>e_2</m>, &amp;c. within the surface, and <m>e_1'</m>, <m>e_2'</m>, &amp;c. without the surface, we shall have
+            <md>
+                <mrow>\iint R\cos\epsilon\, dS = 4\pi e;</mrow>
+            </md>
+            where <m>e</m> denotes the algebraical sum of the quantities of electricity at all the centres of force within the closed surface, that is, the total electricity within the surface, resinous electricity being reckoned negative.
+        </p>
+        <p>
+            If the electricity is so distributed within the surface that the density is nowhere infinite, we shall have by <xref ref="part1-ch2-art-64" text="custom">Art. 64</xref>,
+            <md>
+                <mrow>4\pi e = 4\pi\iiint \rho\, dx\, dy\, dz,</mrow>
+            </md>
+            and by <xref ref="part1-ch2-art-75" text="custom">Art. 75</xref>,
+            <md>
+                <mrow>\iint R\cos\epsilon\, dS = \iiint \left(\frac{dX}{dx} + \frac{dY}{dy} + \frac{dZ}{dz}\right) dx\, dy\, dz.</mrow>
+            </md>
+        </p>
+        <p>
+            If we take as the closed surface that of the element of volume <m>dx\, dy\, dz</m>, we shall have, by equating these expressions,
+            <md>
+                <mrow>\frac{dX}{dx} + \frac{dY}{dy} + \frac{dZ}{dz} = 4\pi\rho;</mrow>
+            </md>
+            and if a potential <m>V</m> exists, we find by <xref ref="part1-ch2-art-71" text="custom">Art. 71</xref>,
+            <md>
+                <mrow>\frac{d^2V}{dx^2} + \frac{d^2V}{dy^2} + \frac{d^2V}{dz^2} + 4\pi\rho = 0.</mrow>
+            </md>
+        </p>
+        <p>
+            This equation, in the case in which the density is zero, is called Laplace's Equation.
+            In its more general form it was first given by Poisson.
+            It enables us, when we know the potential at every point, to determine the distribution of electricity.
+        </p>
+        <!-- page 80 (PDF 118) -->
+        <p>
+            We shall denote, as at <xref ref="preliminary-measurement-art-26" text="custom">Art. 26</xref>, the quantity
+            <md>
+                <mrow>\frac{d^2V}{dx^2} + \frac{d^2V}{dy^2} + \frac{d^2V}{dz^2} \quad\text{by}\quad -\nabla^2 V,</mrow>
+            </md>
+            and we may express Poisson's equation in words by saying that the electric density multiplied by <m>4\pi</m> is the concentration of the potential.
+            Where there is no electrification, the potential has no concentration, and this is the interpretation of Laplace's equation.
+        </p>
+        <p>
+            If we suppose that in the superficial and linear distributions of electricity the volume-density <m>\rho</m> remains finite, and that the electricity exists in the form of a thin stratum or narrow fibre, then, by increasing <m>\rho</m> and diminishing the depth of the stratum or the section of the fibre, we may approach the limit of true superficial or linear distribution, and the equation being true throughout the process will remain true at the limit, if interpreted in accordance with the actual circumstances.
+        </p>
+    </section>
+
+    <!-- Original: Art. 78, under the subheading "On the Conditions to be fulfilled at an Electrified Surface." -->
+    <!-- PDF 118-121 carry a reader's pencil marks in the formulae (strokes through R, primes added to V, "d nu" written after dx^2, a minus inserted in (29), "/N" in the margin).  They are not the book's and are not transcribed. -->
+    <section xml:id="part1-ch2-art-78">
+        <title>On the Conditions to be fulfilled at an Electrified Surface</title>
+        <p>
+            We shall consider the electrified surface as the limit to which an electrified stratum of density <m>\rho</m> and thickness <m>\nu</m> approaches when <m>\rho</m> is increased and <m>\nu</m> diminished without limit, the product <m>\rho\nu</m> being always finite and equal to <m>\sigma</m> the surface-density.
+        </p>
+        <p>
+            Let the stratum be that included between the surfaces
+            <md>
+                <!-- Original: (1) -->
+                <mrow xml:id="part1-ch2-eq-78-1" number="yes">F(x, y, z) = F = a</mrow>
+            </md>
+            and
+            <md>
+                <!-- Original: (2) -->
+                <mrow xml:id="part1-ch2-eq-78-2" number="yes">F = a + h.</mrow>
+            </md>
+            If we put
+            <md>
+                <!-- Original: (3).  The squares are printed with the old vinculum (a bar over each fraction and a rule at its right); written with parentheses. -->
+                <mrow xml:id="part1-ch2-eq-78-3" number="yes">R^2 = \left(\frac{dF}{dx}\right)^2 + \left(\frac{dF}{dy}\right)^2 + \left(\frac{dF}{dz}\right)^2,</mrow>
+            </md>
+            and if <m>l, m, n</m> are the direction-cosines of the normal to the surface,
+            <md>
+                <!-- Original: (4) -->
+                <mrow xml:id="part1-ch2-eq-78-4" number="yes">Rl = \frac{dF}{dx}, \qquad Rm = \frac{dF}{dy}, \qquad Rn = \frac{dF}{dz}.</mrow>
+            </md>
+        </p>
+        <p>
+            Now let <m>V_1</m> be the value of the potential on the negative side of the surface <m>F = a</m>, <m>V'</m> its value between the surfaces <m>F = a</m> and <m>F = a + h</m>, and <m>V_2</m> its value on the positive side of <m>F = a + h</m>.
+        </p>
+        <p>
+            Also, let <m>\rho_1</m>, <m>\rho'</m>, and <m>\rho_2</m> be the values of the density in these three portions of space.
+            Then, since the density is everywhere finite, the second derivatives of <m>V</m> are everywhere finite, and the first derivatives, and also the function itself, are everywhere continuous and finite.
+        </p>
+        <p>
+            At any point of the surface <m>F = a</m> let a normal be drawn of
+            <!-- page 81 (PDF 119) -->
+            length <m>\nu</m>, till it meets the surface <m>F = a + h</m>, then the value of <m>F</m> at the extremity of the normal is
+            <md>
+                <!-- Original: (5) -->
+                <mrow xml:id="part1-ch2-eq-78-5" number="yes">a + \nu\left(l\frac{dF}{dx} + m\frac{dF}{dy} + n\frac{dF}{dz}\right) + \text{\&amp;c.},</mrow>
+            </md>
+            or
+            <md>
+                <!-- Original: (6) -->
+                <mrow xml:id="part1-ch2-eq-78-6" number="yes">a + h = a + \nu R + \text{\&amp;c.}</mrow>
+            </md>
+            The value of <m>V</m> at the same point is
+            <md>
+                <!-- Original: (7) -->
+                <mrow xml:id="part1-ch2-eq-78-7" number="yes">V_2 = V_1 + \nu\left(l\frac{dV'}{dx} + m\frac{dV'}{dy} + n\frac{dV'}{dz}\right) + \text{\&amp;c.},</mrow>
+            </md>
+            or
+            <md>
+                <!-- Original: (8) -->
+                <mrow xml:id="part1-ch2-eq-78-8" number="yes">V_2 - V_1 = \frac{h}{R}\frac{dV'}{d\nu} + \text{\&amp;c.}</mrow>
+            </md>
+        </p>
+        <p>
+            Since the first derivatives of <m>V</m> continue always finite, the second side of the equation vanishes when <m>h</m> is diminished without limit, and therefore if <m>V_2</m> and <m>V_1</m> denote the values of <m>V</m> on the outside and inside of an electrified surface at the point <m>x, y, z</m>,
+            <md>
+                <!-- Original: (9) -->
+                <mrow xml:id="part1-ch2-eq-78-9" number="yes">V_1 = V_2.</mrow>
+            </md>
+        </p>
+        <p>
+            If <m>x + dx</m>, <m>y + dy</m>, <m>z + dz</m> be the coordinates of another point on the electrified surface, <m>F = a</m> and <m>V_1 = V_2</m> at this point also; whence
+            <md>
+                <!-- Original: (10) -->
+                <mrow xml:id="part1-ch2-eq-78-10" number="yes">0 = \frac{dF}{dx}\, dx + \frac{dF}{dy}\, dy + \frac{dF}{dz}\, dz + \text{\&amp;c.},</mrow>
+                <!-- Original: (11) -->
+                <mrow xml:id="part1-ch2-eq-78-11" number="yes">0 = \left(\frac{dV_2}{dx} - \frac{dV_1}{dx}\right) dx + \left(\frac{dV_2}{dy} - \frac{dV_1}{dy}\right) dy + \left(\frac{dV_2}{dz} - \frac{dV_1}{dz}\right) dz + \text{\&amp;c.};</mrow>
+            </md>
+            and when <m>dx, dy, dz</m> vanish, we find the conditions
+            <md>
+                <!-- Original: (12), three lines joined by a brace at the right under one number -->
+                <mrow xml:id="part1-ch2-eq-78-12" number="yes">\left.\begin{aligned} \frac{dV_2}{dx} - \frac{dV_1}{dx} \amp = Cl,\\ \frac{dV_2}{dy} - \frac{dV_1}{dy} \amp = Cm,\\ \frac{dV_2}{dz} - \frac{dV_1}{dz} \amp = Cn, \end{aligned}\right\}</mrow>
+            </md>
+            where <m>C</m> is a quantity to be determined.
+        </p>
+        <p>
+            Next, let us consider the variation of <m>F</m> and <m>\dfrac{dV}{dx}</m> along the ordinate parallel to <m>x</m> between the surfaces <m>F = a</m> and <m>F = a + h</m>.
+            We have
+            <md>
+                <!-- Original: (13) -->
+                <mrow xml:id="part1-ch2-eq-78-13" number="yes">F = a + \frac{dF}{dx}\, dx + \tfrac{1}{2}\frac{d^2F}{dx^2}(dx)^2 + \text{\&amp;c.},</mrow>
+            </md>
+            and
+            <md>
+                <!-- Original: (14) -->
+                <mrow xml:id="part1-ch2-eq-78-14" number="yes">\frac{dV}{dx} = \frac{dV_1}{dx} + \frac{d^2V'}{dx^2}\, dx + \tfrac{1}{2}\frac{d^3V'}{dx^3}(dx)^2 + \text{\&amp;c.}</mrow>
+            </md>
+        </p>
+        <p>
+            Hence, at the second surface, where <m>F = a + h</m>, and <m>V</m> becomes <m>V_2</m>,
+            <md>
+                <!-- Original: (15) -->
+                <mrow xml:id="part1-ch2-eq-78-15" number="yes">\frac{dV_2}{dx} = \frac{dV_1}{dx} + \frac{d^2V'}{dx^2}\, dx + \text{\&amp;c.};</mrow>
+            </md>
+            <!-- page 82 (PDF 120) -->
+            whence
+            <md>
+                <!-- Original: (16).  A speck after the prime of V' in the numerator; not a mark of the formula. -->
+                <mrow xml:id="part1-ch2-eq-78-16" number="yes">\frac{d^2V'}{dx^2}\, dx + \text{\&amp;c.} = Cl,</mrow>
+            </md>
+            by the first of equations <xref ref="part1-ch2-eq-78-12" text="custom">(12)</xref>.
+        </p>
+        <p>
+            Multiplying by <m>Rl</m>, and remembering that at the second surface
+            <md>
+                <!-- Original: (17) -->
+                <mrow xml:id="part1-ch2-eq-78-17" number="yes">Rl\, dx = h</mrow>
+            </md>
+            we find
+            <md>
+                <!-- Original: (18) -->
+                <mrow xml:id="part1-ch2-eq-78-18" number="yes">\frac{d^2V'}{dx^2}\, h = CRl^2.</mrow>
+            </md>
+            Similarly
+            <md>
+                <!-- Original: (19) -->
+                <mrow xml:id="part1-ch2-eq-78-19" number="yes">\frac{d^2V'}{dy^2}\, h = CRm^2;</mrow>
+            </md>
+            and
+            <md>
+                <!-- Original: (20) -->
+                <mrow xml:id="part1-ch2-eq-78-20" number="yes">\frac{d^2V'}{dz^2}\, h = CRn^2.</mrow>
+            </md>
+            Adding
+            <md>
+                <!-- Original: (21) -->
+                <mrow xml:id="part1-ch2-eq-78-21" number="yes">\left(\frac{d^2V'}{dx^2} + \frac{d^2V'}{dy^2} + \frac{d^2V'}{dz^2}\right) h = CR;</mrow>
+            </md>
+            but
+            <md>
+                <!-- Original: (22) -->
+                <mrow xml:id="part1-ch2-eq-78-22" number="yes">\frac{d^2V'}{dx^2} + \frac{d^2V'}{dy^2} + \frac{d^2V'}{dz^2} = -4\pi\rho' \quad\text{and}\quad h = \nu R;</mrow>
+            </md>
+            hence
+            <md>
+                <!-- Original: (23) -->
+                <mrow xml:id="part1-ch2-eq-78-23" number="yes">C = -4\pi\rho'\nu = -4\pi\sigma,</mrow>
+            </md>
+            where <m>\sigma</m> is the surface-density; or, multiplying the equations <xref ref="part1-ch2-eq-78-12" text="custom">(12)</xref> by <m>l, m, n</m> respectively, and adding,
+            <md>
+                <!-- Original: (24) -->
+                <mrow xml:id="part1-ch2-eq-78-24" number="yes">l\left(\frac{dV_2}{dx} - \frac{dV_1}{dx}\right) + m\left(\frac{dV_2}{dy} - \frac{dV_1}{dy}\right) + n\left(\frac{dV_2}{dz} - \frac{dV_1}{dz}\right) + 4\pi\sigma = 0.</mrow>
+            </md>
+        </p>
+        <p>
+            This equation is called the <em>characteristic equation</em> of <m>V</m> at a surface.
+        </p>
+        <p>
+            This equation may also be written
+            <md>
+                <!-- Original: (25) -->
+                <mrow xml:id="part1-ch2-eq-78-25" number="yes">\frac{dV_1}{d\nu_1} + \frac{dV_2}{d\nu_2} + 4\pi\sigma = 0;</mrow>
+            </md>
+            where <m>\nu_1</m>, <m>\nu_2</m> are the normals to the surface drawn towards the first and the second medium respectively, and <m>V_1</m>, <m>V_2</m> the potentials at points on these normals.
+            We may also write it
+            <md>
+                <!-- Original: (26) -->
+                <mrow xml:id="part1-ch2-eq-78-26" number="yes">R_2\cos\epsilon_2 + R_1\cos\epsilon_1 + 4\pi\sigma = 0;</mrow>
+            </md>
+            where <m>R_1</m>, <m>R_2</m> are the resultant forces, and <m>\epsilon_1</m>, <m>\epsilon_2</m> the angles which they make with the normals drawn <em>from</em> the surface on either side.
+        </p>
+    </section>
+
+    <!-- Original: Art. 79 -->
+    <section xml:id="part1-ch2-art-79">
+        <title/>
+        <p>
+            Let us next determine the total mechanical force acting on an element of the electrified surface.
+        </p>
+        <p>
+            The general expression for the force parallel to <m>x</m> on an element whose volume is <m>dx\, dy\, dz</m>, and volume-density <m>\rho</m>, is
+            <md>
+                <!-- Original: (27) -->
+                <mrow xml:id="part1-ch2-eq-78-27" number="yes">dX = -\frac{dV}{dx}\,\rho\, dx\, dy\, dz.</mrow>
+            </md>
+        </p>
+        <!-- page 83 (PDF 121) -->
+        <p>
+            In the present case we have for any point on the normal <m>\nu</m>
+            <md>
+                <!-- Original: (28) -->
+                <mrow xml:id="part1-ch2-eq-78-28" number="yes">\frac{dV}{dx} = \frac{dV_1}{dx} + \nu\frac{d^2V_1}{dx^2} + \text{\&amp;c.};</mrow>
+            </md>
+            also, if the element of surface is <m>dS</m>, that of the volume of the element of the stratum may be written <m>dS\, d\nu</m>; and if <m>X</m> is the whole force on a stratum of thickness <m>\nu</m>,
+            <md>
+                <!-- Original: (29) -->
+                <mrow xml:id="part1-ch2-eq-78-29" number="yes">X = \iiint \left(\frac{dV_1}{dx} + \nu\frac{d^2V_1}{dx^2} + \text{\&amp;c.}\right)\rho'\, dS\, d\nu.</mrow>
+            </md>
+            Integrating with respect to <m>\nu</m>, we find
+            <md>
+                <!-- Original: (30) -->
+                <mrow xml:id="part1-ch2-eq-78-30" number="yes">X = -\iint \rho'\, dS\left(\nu\frac{dV_1}{dx} + \frac{\nu^2}{2}\frac{d^2V_1}{dx^2} + \text{\&amp;c.}\right);</mrow>
+            </md>
+            or, since
+            <md>
+                <!-- Original: (31) -->
+                <mrow xml:id="part1-ch2-eq-78-31" number="yes">\frac{dV_2}{dx} = \frac{dV_1}{dx} + \nu\frac{d^2V'}{dx^2} + \text{\&amp;c.};</mrow>
+                <!-- Original: (32) -->
+                <mrow xml:id="part1-ch2-eq-78-32" number="yes">X = -\iint \tfrac{1}{2}\rho'\nu\, dS\left(\frac{dV_1}{dx} + \frac{dV_2}{dx}\right) + \text{\&amp;c.}</mrow>
+            </md>
+        </p>
+        <p>
+            When <m>\nu</m> is diminished and <m>\rho'</m> increased without limit, the product <m>\rho'\nu</m> remaining always constant and equal to <m>\sigma</m>, the expression for the force in the direction of <m>x</m> on the electricity <m>\sigma\, dS</m> on the element of surface <m>dS</m> is
+            <md>
+                <!-- Original: (33) -->
+                <mrow xml:id="part1-ch2-eq-78-33" number="yes">X = -\sigma\, dS\,\tfrac{1}{2}\left(\frac{dV_1}{dx} + \frac{dV_2}{dx}\right);</mrow>
+            </md>
+            that is, the force acting on the electrified element <m>\sigma\, dS</m> in any given direction is the arithmetic mean of the forces acting on equal quantities of electricity placed one just inside the surface and the other just outside the surface close to the actual position of the element, and therefore the resultant mechanical force on the electrified element is equal to the resultant of the forces which would act on two portions of electricity, each equal to half that on the element, and placed one on each side of the surface and infinitely near to it.
+        </p>
+    </section>
+
+    <!-- Original: Art. 80, opening with an italic statement without a heading -->
+    <section xml:id="part1-ch2-art-80">
+        <title/>
+        <!-- Original: unnumbered italic statement without a heading, PDF 121 -->
+        <theorem xml:id="part1-ch2-theorem-charge-on-surface">
+            <statement>
+                <p>
+                    When a conductor is in electrical equilibrium, the whole of the electricity is on the surface.
+                </p>
+            </statement>
+        </theorem>
+        <p>
+            We have already shewn that throughout the substance of the conductor the potential <m>V</m> is constant.
+            Hence <m>\nabla^2 V</m> is zero, and therefore by Poisson's equation, <m>\rho</m> is zero throughout the substance of the conductor, and there can be no electricity in the interior of the conductor.
+        </p>
+        <p>
+            Hence a superficial distribution of electricity is the only possible one in the case of conductors in equilibrium.
+            A distribution throughout the mass can only exist in equilibrium when the body is a non-conductor.
+        </p>
+        <!-- page 84 (PDF 122) -->
+        <p>
+            Since the resultant force within a conductor is zero, the resultant force just outside the conductor is along the normal and is equal to <m>4\pi\sigma</m>, acting outwards from the conductor.
+        </p>
+    </section>
+
+    <!-- Original: Art. 81 -->
+    <section xml:id="part1-ch2-art-81">
+        <title/>
+        <p>
+            If we now suppose an elongated body to be electrified, we may, by diminishing its lateral dimensions, arrive at the conception of an electrified line.
+        </p>
+        <p>
+            Let <m>ds</m> be the length of a small portion of the elongated body, and let <m>c</m> be its circumference, and <m>\sigma</m> the superficial density of the electricity on its surface; then, if <m>\lambda</m> is the electricity per unit of length, <m>\lambda = c\sigma</m>, and the resultant electrical force close to the surface will be
+            <md>
+                <mrow>4\pi\sigma = 4\pi\frac{\lambda}{c}.</mrow>
+            </md>
+        </p>
+        <p>
+            If, while <m>\lambda</m> remains finite, <m>c</m> be diminished indefinitely, the force at the surface will be increased indefinitely.
+            Now in every dielectric there is a limit beyond which the force cannot be increased without a disruptive discharge.
+            Hence a distribution of electricity in which a finite quantity is placed on a finite portion of a line is inconsistent with the conditions existing in nature.
+        </p>
+        <p>
+            Even if an insulator could be found such that no discharge could be driven through it by an infinite force, it would be impossible to charge a linear conductor with a finite quantity of electricity, for an infinite electromotive force would be required to bring the electricity to the linear conductor.
+        </p>
+        <p>
+            In the same way it may be shewn that a point charged with a finite quantity of electricity cannot exist in nature.
+            It is convenient, however, in certain cases, to speak of electrified lines and points, and we may suppose these represented by electrified wires, and by small bodies of which the dimensions are negligible compared with the principal distances concerned.
+        </p>
+        <p>
+            Since the quantity of electricity on any given portion of a wire diminishes indefinitely when the diameter of the wire is indefinitely diminished, the distribution of electricity on bodies of considerable dimensions will not be sensibly affected by the introduction of very fine metallic wires into the field, so as to form electrical connexions between these bodies and the earth, an electrical machine, or an electrometer.
+        </p>
+    </section>
+
+    <!-- Original: Art. 82, under the subheading "On Lines of Force." -->
+    <section xml:id="part1-ch2-art-82">
+        <title>On Lines of Force</title>
+        <p>
+            If a line be drawn whose direction at every point of its course coincides with that of the resultant force at that point, the line is called a Line of Force.
+        </p>
+        <!-- page 85 (PDF 123) -->
+        <p>
+            If lines of force be drawn from every point of a line they will form a surface such that the force at any point is parallel to the tangent plane at that point.
+            The surface-integral of the force with respect to this surface or any part of it will therefore be zero.
+        </p>
+        <p>
+            If lines of force are drawn from every point of a closed curve <m>L_1</m> they will form a tubular surface <m>S_0</m>.
+            Let the surface <m>S_1</m>, bounded by the closed curve <m>L_1</m>, be a section of this tube, and let <m>S_2</m> be any other section of the tube.
+            Let <m>Q_0</m>, <m>Q_1</m>, <m>Q_2</m> be the surface-integrals over <m>S_0</m>, <m>S_1</m>, <m>S_2</m>, then, since the three surfaces completely enclose a space in which there is no attracting matter, we have
+            <md>
+                <mrow>Q_0 + Q_1 + Q_2 = 0.</mrow>
+            </md>
+            But <m>Q_0 = 0</m>, therefore <m>Q_2 = -Q_1</m>, or the surface-integral over the second section is equal and opposite to that over the first: but since the directions of the normal are opposite in the two cases, we may say that the surface-integrals of the two sections are equal, the direction of the line of force being supposed positive in both.
+        </p>
+        <p>
+            Such a tube is called a Solenoid<!-- Original: footnote * --><fn>From σωλήν, a tube. Faraday uses (3271) the term <sq>Sphondyloid</sq> in the same sense.</fn>, and such a distribution of force is called a Solenoidal distribution.
+            The velocities of an incompressible fluid are distributed in this manner.
+        </p>
+        <p>
+            If we suppose any surface divided into elementary portions such that the surface-integral of each element is unity, and if solenoids are drawn through the field of force having these elements for their bases, then the surface-integral for any other surface will be represented by the number of solenoids which it cuts.
+            It is in this sense that Faraday uses his conception of lines of force to indicate not only the direction but the amount of the force at any place in the field.
+        </p>
+        <p>
+            We have used the phrase Lines of Force because it has been used by Faraday and others.
+            In strictness, however, these lines should be called Lines of Electric Induction.
+        </p>
+        <p>
+            In the ordinary cases the lines of induction indicate the direction and magnitude of the resultant electromotive force at every point, because the force and the induction are in the same direction and in a constant ratio.
+            There are other cases, however, in which it is important to remember that these lines indicate the induction, and that the force is indicated by the equipotential surfaces, being normal to these surfaces and inversely proportional to the distances of consecutive surfaces.
+        </p>
+    </section>
+
+    <!-- page 86 (PDF 124) -->
+    <!-- Original: Art. 83, under the subheading "On Specific Inductive Capacity." -->
+    <section xml:id="part1-ch2-art-83">
+        <title>On Specific Inductive Capacity</title>
+        <p>
+            In the preceding investigation of surface-integrals I have adopted the ordinary conception of direct action at a distance, and have not taken into consideration any effects depending on the nature of the dielectric medium in which the forces are observed.
+        </p>
+        <p>
+            But Faraday has observed that the quantity of electricity induced by a given electromotive force on the surface of a conductor which bounds a dielectric is not the same for all dielectrics.
+            The induced electricity is greater for most solid and liquid dielectrics than for air and gases.
+            Hence these bodies are said to have a greater specific inductive capacity than air, which is the standard medium.
+        </p>
+        <p>
+            We may express the theory of Faraday in mathematical language by saying that in a dielectric medium the induction across any surface is the product of the normal electric force into the coefficient of specific inductive capacity of that medium.
+            If we denote this coefficient by <m>K</m>, then in every part of the investigation of surface-integrals we must multiply <m>X</m>, <m>Y</m>, and <m>Z</m> by <m>K</m>, so that the equation of Poisson will become
+            <md>
+                <mrow>\frac{d}{dx}\cdot K\frac{dV}{dx} + \frac{d}{dy}\cdot K\frac{dV}{dy} + \frac{d}{dz}\cdot K\frac{dV}{dz} + 4\pi\rho = 0.</mrow>
+            </md>
+        </p>
+        <p>
+            At the surface of separation of two media whose inductive capacities are <m>K_1</m> and <m>K_2</m>, and in which the potentials are <m>V_1</m> and <m>V_2</m>, the characteristic equation may be written
+            <md>
+                <mrow>K_2\frac{dV_2}{d\nu} - K_1\frac{dV_1}{d\nu} + 4\pi\sigma = 0;</mrow>
+            </md>
+            where <m>\nu</m> is the normal drawn from the first medium to the second, and <m>\sigma</m> is the true surface-density on the surface of separation; that is to say, the quantity of electricity which is actually on the surface in the form of a charge, and which can be altered only by conveying electricity to or from the spot.
+            This true electrification must be distinguished from the apparent electrification <m>\sigma'</m>, which is the electrification as deduced from the electrical forces in the neighbourhood of the surface, using the ordinary characteristic equation
+            <md>
+                <mrow>\frac{dV_2}{d\nu} - \frac{dV_1}{d\nu} + 4\pi\sigma' = 0.</mrow>
+            </md>
+        </p>
+        <p>
+            If a solid dielectric of any form is a perfect insulator, and if its surface receives no charge, then the true electrification remains zero, whatever be the electrical forces acting on it.
+            <!-- page 87 (PDF 125) -->
+            Hence
+            <md>
+                <mrow>\frac{dV_2}{d\nu} = \frac{K_1}{K_2}\frac{dV_1}{d\nu}, \quad\text{and}\quad \frac{K_1 - K_2}{K_2}\frac{dV_1}{d\nu} + 4\pi\sigma' = 0,</mrow>
+                <mrow>\frac{dV_1}{d\nu} = \frac{4\pi\sigma' K_2}{K_1 - K_2}, \qquad \frac{dV_2}{d\nu} = \frac{4\pi\sigma' K_1}{K_1 - K_2}.</mrow>
+            </md>
+        </p>
+        <p>
+            The surface-density <m>\sigma'</m> is that of the apparent electrification produced at the surface of the solid dielectric by induction.
+            It disappears entirely when the inducing force is removed, but if during the action of the inducing force the apparent electrification of the surface is discharged by passing a flame over the surface, then, when the inducing force is taken away, there will appear an electrification opposite to <m>\sigma'</m><!-- Original: footnote * --><fn>See Faraday's <sq>Remarks on Static Induction,</sq> <pubtitle>Proceedings of the Royal Institution</pubtitle>, Feb. 12, 1858.</fn>.
+        </p>
+        <p>
+            In a heterogeneous dielectric in which <m>K</m> varies continuously, if <m>\rho'</m> be the apparent volume-density,
+            <md>
+                <mrow>\frac{d^2V}{dx^2} + \frac{d^2V}{dy^2} + \frac{d^2V}{dz^2} + 4\pi\rho' = 0.</mrow>
+            </md>
+            Comparing this with the equation above, we find
+            <md>
+                <mrow>4\pi(\rho - K\rho') + \frac{dK}{dx}\frac{dV}{dx} + \frac{dK}{dy}\frac{dV}{dy} + \frac{dK}{dz}\frac{dV}{dz} = 0.</mrow>
+            </md>
+        </p>
+        <p>
+            The true electrification, indicated by <m>\rho</m>, in the dielectric whose variable inductive capacity is denoted by <m>K</m>, will produce the same potential at every point as the apparent electrification, indicated by <m>\rho'</m>, would produce in a dielectric whose inductive capacity is everywhere equal to unity.
+        </p>
+    </section>
 </chapter>
