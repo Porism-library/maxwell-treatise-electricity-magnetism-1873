@@ -1,0 +1,11 @@
+entry: part2-ch11
+decisions:
+  - pdf_page: 452
+    where: "Art. 357, display after \"In this way we find\", first factor of the denominator"
+    reviewers: [claude]
+    severity: meaning
+    verdict: fixed
+    cause: glyph
+    glyphs: ["a", "\\alpha"]
+    note: "Zoomed at 300 dpi, the letter after 'c +' is the round, stemless α, the same shape as in (α + γ) and α/γ and unlike the hooked a in 'cγ − aα'. The factor is (c + α), which matches the companion formula on PDF 453 with (c + β)."
+summary: "There was one finding. It was confirmed on the scan and fixed: in Art. 357 (PDF 452) the denominator factor (c + a) is now (c + α). No other changes were made."
