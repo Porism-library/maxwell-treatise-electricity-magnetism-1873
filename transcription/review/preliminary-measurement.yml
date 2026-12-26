@@ -1,0 +1,11 @@
+entry: preliminary-measurement
+decisions:
+  - pdf_page: 64
+    pdf_pages: [64, 65]
+    where: "Art. 24, the parameter paired with beta in the text and displays (3), (6)-(9)"
+    reviewers: [claude]
+    severity: minor
+    verdict: rejected
+    cause: already-right
+    note: "new rule: at 300 dpi the letter is a closed round bowl with a short tail and no stem, which is alpha; the italic a in 'x+a, x+na' (PDF 46) has a top hook and a stem. The transcription's \\alpha is right. conventions.md now settles a / alpha by these shapes (ref. PDF 46, 64)."
+summary: "The only finding, the a / alpha reading in Art. 24, is rejected: the scan shows Greek alpha, as transcribed. Since this is the pilot entry, the open a / alpha rule in conventions.md is now settled by glyph shape. The transcription is unchanged."
