@@ -1,0 +1,17 @@
+entry: part1-ch5
+decisions:
+  - pdf_page: 169
+    where: "Art. 109, first paragraph, last words before the Faraday quotation"
+    reviewers: [claude]
+    severity: minor
+    verdict: fixed
+    cause: punctuation
+    note: "The page prints 'following words :—'. The colon was missing; it is now 'words:<mdash/>', the form the other entries use."
+  - pdf_page: 169
+    where: "Art. 109, Faraday quotation (1297)/(1298)"
+    reviewers: [claude]
+    severity: minor
+    verdict: rejected
+    cause: pretext-limit
+    note: "The quotation runs over two paragraphs, with an opening mark on each and a closing mark only at the end. A PreTeXt q cannot span paragraphs, so a blockquote is the faithful rendering. The existing comment records the printed marks."
+summary: "One real error fixed: the colon before the dash introducing Faraday's quotation on PDF 169. The blockquote for that two-paragraph quotation is kept, because PreTeXt quotation elements cannot span paragraphs."
