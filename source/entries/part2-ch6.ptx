@@ -529,7 +529,8 @@
             </statement>
         </theorem>
         <p>
-            The heat actually generated when Ohm's Law is fulfilled is mechanically equivalent to <m>\Sigma P_p Q_p</m>, that is, to the sum of the products of the quantities of electricity supplied at the different external electrodes, each multiplied by the potential at which it is supplied.
+            <!-- Misprint kept as printed: the page has Sigma P_p Q_q here, where display (23) of Art. 283 has Sigma P_p Q_p. -->
+            The heat actually generated when Ohm's Law is fulfilled is mechanically equivalent to <m>\Sigma P_p Q_q</m>, that is, to the sum of the products of the quantities of electricity supplied at the different external electrodes, each multiplied by the potential at which it is supplied.
         </p>
     </section>
 </chapter>
