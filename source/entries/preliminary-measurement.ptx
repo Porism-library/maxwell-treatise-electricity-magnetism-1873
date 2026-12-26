@@ -1,7 +1,1269 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <chapter xml:id="preliminary-measurement" xmlns:xi="http://www.w3.org/2001/XInclude">
     <title>On the measurement of quantities</title>
-    <p>
-        Not yet transcribed (printed pages 1-29).
-    </p>
+    <!-- page 1 (PDF 39) -->
+    <!-- The page opens with the book's heading "ELECTRICITY AND MAGNETISM." and the part heading "PRELIMINARY."; the chapter heading follows. -->
+    <!-- Each numbered article ("1.]") is a section with the article's number in its Original comment.  An italic subheading printed just before an article is that article's title; a subheading printed inside an article is a titled paragraphs. -->
+
+    <!-- Original: Art. 1 -->
+    <section xml:id="preliminary-measurement-art-1">
+        <title/>
+        <p>
+            Every expression of a Quantity consists of two factors or components.
+            One of these is the name of a certain known quantity of the same kind as the quantity to be expressed, which is taken as a standard of reference.
+            The other component is the number of times the standard is to be taken in order to make up the required quantity.
+            The standard quantity is technically called the Unit, and the number is called the Numerical Value of the quantity.
+        </p>
+        <p>
+            There must be as many different units as there are different kinds of quantities to be measured, but in all dynamical sciences it is possible to define these units in terms of the three fundamental units of Length, Time, and Mass.
+            Thus the units of area and of volume are defined respectively as the square and the cube whose sides are the unit of length.
+        </p>
+        <p>
+            Sometimes, however, we find several units of the same kind founded on independent considerations.
+            Thus the gallon, or the volume of ten pounds of water, is used as a unit of capacity as well as the cubic foot.
+            The gallon may be a convenient measure in some cases, but it is not a systematic one, since its numerical relation to the cubic foot is not a round integral number.
+        </p>
+    </section>
+
+    <!-- Original: Art. 2 -->
+    <section xml:id="preliminary-measurement-art-2">
+        <title/>
+        <p>
+            In framing a mathematical system we suppose the fundamental units of length, time, and mass to be given, and deduce all the derivative units from these by the simplest attainable definitions.
+        </p>
+        <p>
+            The formulae at which we arrive must be such that a person
+            <!-- page 2 (PDF 40) -->
+            of any nation, by substituting for the different symbols the numerical value of the quantities as measured by his own national units, would arrive at a true result.
+        </p>
+        <p>
+            Hence, in all scientific studies it is of the greatest importance to employ units belonging to a properly defined system, and to know the relations of these units to the fundamental units, so that we may be able at once to transform our results from one system to another.
+        </p>
+        <p>
+            This is most conveniently done by ascertaining the <em>dimensions</em> of every unit in terms of the three fundamental units.
+            When a given unit varies as the <m>n</m>th power of one of these units, it is said to be of <em><m>n</m> dimensions</em> as regards that unit.
+        </p>
+        <p>
+            For instance, the scientific unit of volume is always the cube whose side is the unit of length.
+            If the unit of length varies, the unit of volume will vary as its third power, and the unit of volume is said to be of three dimensions with respect to the unit of length.
+        </p>
+        <p>
+            A knowledge of the dimensions of units furnishes a test which ought to be applied to the equations resulting from any lengthened investigation.
+            The dimensions of every term of such an equation, with respect to each of the three fundamental units, must be the same.
+            If not, the equation is absurd, and contains some error, as its interpretation would be different according to the arbitrary system of units which we adopt<!-- Original: footnote * --><fn>The theory of dimensions was first stated by Fourier, <pubtitle>Théorie de Chaleur</pubtitle>, § 160.</fn>.
+        </p>
+    </section>
+
+    <!-- Original: Art. 3, under the subheading "The Three Fundamental Units." -->
+    <section xml:id="preliminary-measurement-art-3">
+        <title>The Three Fundamental Units</title>
+        <p>
+            (1) <em>Length.</em>
+            The standard of length for scientific purposes in this country is one foot, which is the third part of the standard yard preserved in the Exchequer Chambers.
+        </p>
+        <p>
+            In France, and other countries which have adopted the metric system, it is the mètre.
+            The mètre is theoretically the ten millionth part of the length of a meridian of the earth measured from the pole to the equator; but practically it is the length of a standard preserved in Paris, which was constructed by Borda to correspond, when at the temperature of melting ice, with the value of the preceding length as measured by Delambre.
+            The mètre has not been altered to correspond with new and more accurate measurements of the earth, but the arc of the meridian is estimated in terms of the original mètre.
+        </p>
+        <!-- page 3 (PDF 41) -->
+        <p>
+            In astronomy the mean distance of the earth from the sun is sometimes taken as a unit of length.
+        </p>
+        <p>
+            In the present state of science the most universal standard of length which we could assume would be the wave length in vacuum of a particular kind of light, emitted by some widely diffused substance such as sodium, which has well-defined lines in its spectrum.
+            Such a standard would be independent of any changes in the dimensions of the earth, and should be adopted by those who expect their writings to be more permanent than that body.
+        </p>
+        <p>
+            In treating of the dimensions of units we shall call the unit of length <m>[L]</m>.
+            If <m>l</m> is the numerical value of a length, it is understood to be expressed in terms of the concrete unit <m>[L]</m>, so that the actual length would be fully expressed by <m>l\,[L]</m>.
+        </p>
+    </section>
+
+    <!-- Original: Art. 4 -->
+    <section xml:id="preliminary-measurement-art-4">
+        <title/>
+        <p>
+            (2) <em>Time.</em>
+            The standard unit of time in all civilized countries is deduced from the time of rotation of the earth about its axis.
+            The sidereal day, or the true period of rotation of the earth, can be ascertained with great exactness by the ordinary observations of astronomers; and the mean solar day can be deduced from this by our knowledge of the length of the year.
+        </p>
+        <p>
+            The unit of time adopted in all physical researches is one second of mean solar time.
+        </p>
+        <p>
+            In astronomy a year is sometimes used as a unit of time.
+            A more universal unit of time might be found by taking the periodic time of vibration of the particular kind of light whose wave length is the unit of length.
+        </p>
+        <p>
+            We shall call the concrete unit of time <m>[T]</m>, and the numerical measure of time <m>t</m>.
+        </p>
+    </section>
+
+    <!-- Original: Art. 5 -->
+    <section xml:id="preliminary-measurement-art-5">
+        <title/>
+        <p>
+            (3) <em>Mass.</em>
+            The standard unit of mass is in this country the avoirdupois pound preserved in the Exchequer Chambers.
+            The grain, which is often used as a unit, is defined to be the 7000th part of this pound.
+        </p>
+        <p>
+            In the metrical system it is the gramme, which is theoretically the mass of a cubic centimètre of distilled water at standard temperature and pressure, but practically it is the thousandth part of a standard kilogramme preserved in Paris.
+        </p>
+        <p>
+            The accuracy with which the masses of bodies can be compared by weighing is far greater than that hitherto attained in the measurement of lengths, so that all masses ought, if possible, to be compared directly with the standard, and not deduced from experiments on water.
+        </p>
+        <p>
+            In descriptive astronomy the mass of the sun or that of the
+            <!-- page 4 (PDF 42) -->
+            earth is sometimes taken as a unit, but in the dynamical theory of astronomy the unit of mass is deduced from the units of time and length, combined with the fact of universal gravitation.
+            The astronomical unit of mass is that mass which attracts another body placed at the unit of distance so as to produce in that body the unit of acceleration.
+        </p>
+        <p>
+            In framing a universal system of units we may either deduce the unit of mass in this way from those of length and time already defined, and this we can do to a rough approximation in the present state of science; or, if we expect<!-- Original: footnote * --><fn>See Prof. J. Loschmidt, <sq>Zur Grösse der Luftmolecule,</sq> <pubtitle>Academy of Vienna</pubtitle>, Oct. 12, 1865; G. J. Stoney on <sq>The Internal Motions of Gases,</sq> <pubtitle>Phil. Mag.</pubtitle>, Aug. 1868; and Sir W. Thomson on <sq>The Size of Atoms,</sq> <pubtitle>Nature</pubtitle>, March 31, 1870.</fn> soon to be able to determine the mass of a single molecule of a standard substance, we may wait for this determination before fixing a universal standard of mass.
+        </p>
+        <p>
+            We shall denote the concrete unit of mass by the symbol <m>[M]</m> in treating of the dimensions of other units.
+            The unit of mass will be taken as one of the three fundamental units.
+            When, as in the French system, a particular substance, water, is taken as a standard of density, then the unit of mass is no longer independent, but varies as the unit of volume, or as <m>[L^3]</m>.
+        </p>
+        <p>
+            If, as in the astronomical system, the unit of mass is defined with respect to its attractive power, the dimensions of <m>[M]</m> are <m>[L^3 T^{-2}]</m>.
+        </p>
+        <p>
+            For the acceleration due to the attraction of a mass <m>m</m> at a distance <m>r</m> is by the Newtonian Law <m>\dfrac{m}{r^2}</m>.
+            Suppose this attraction to act for a very small time <m>t</m> on a body originally at rest, and to cause it to describe a space <m>s</m>, then by the formula of Galileo,
+            <md>
+                <mrow>s = \tfrac{1}{2} f t^2 = \tfrac{1}{2} \frac{m}{r^2} t^2;</mrow>
+            </md>
+            whence <m>m = 2\dfrac{r^2 s}{t^2}</m>.
+            Since <m>r</m> and <m>s</m> are both lengths, and <m>t</m> is a time, this equation cannot be true unless the dimensions of <m>m</m> are <m>[L^3 T^{-2}]</m>.
+            The same can be shewn from any astronomical equation in which the mass of a body appears in some but not in all of the terms<!-- Original: footnote † --><fn>If a foot and a second are taken as units, the astronomical unit of mass would be about 932,000,000 pounds.</fn>.
+        </p>
+    </section>
+
+    <!-- page 5 (PDF 43) -->
+    <!-- Original: Art. 6, under the subheading "Derived Units." -->
+    <section xml:id="preliminary-measurement-art-6">
+        <title>Derived Units</title>
+        <p>
+            The unit of Velocity is that velocity in which unit of length is described in unit of time.
+            Its dimensions are <m>[LT^{-1}]</m>.
+        </p>
+        <p>
+            If we adopt the units of length and time derived from the vibrations of light, then the unit of velocity is the velocity of light.
+        </p>
+        <p>
+            The unit of Acceleration is that acceleration in which the velocity increases by unity in unit of time.
+            Its dimensions are <m>[LT^{-2}]</m>.
+        </p>
+        <p>
+            The unit of Density is the density of a substance which contains unit of mass in unit of volume.
+            Its dimensions are <m>[ML^{-3}]</m>.
+        </p>
+        <p>
+            The unit of Momentum is the momentum of unit of mass moving with unit of velocity.
+            Its dimensions are <m>[MLT^{-1}]</m>.
+        </p>
+        <p>
+            The unit of Force is the force which produces unit of momentum in unit of time.
+            Its dimensions are <m>[MLT^{-2}]</m>.
+        </p>
+        <p>
+            This is the absolute unit of force, and this definition of it is implied in every equation in Dynamics.
+            Nevertheless, in many text books in which these equations are given, a different unit of force is adopted, namely, the weight of the national unit of mass; and then, in order to satisfy the equations, the national unit of mass is itself abandoned, and an artificial unit is adopted as the dynamical unit, equal to the national unit divided by the numerical value of the force of gravity at the place.
+            In this way both the unit of force and the unit of mass are made to depend on the value of the force of gravity, which varies from place to place, so that statements involving these quantities are not complete without a knowledge of the force of gravity in the places where these statements were found to be true.
+        </p>
+        <p>
+            The abolition, for all scientific purposes, of this method of measuring forces is mainly due to the introduction of a general system of making observations of magnetic force in countries in which the force of gravity is different.
+            All such forces are now measured according to the strictly dynamical method deduced from our definitions, and the numerical results are the same in whatever country the experiments are made.
+        </p>
+        <p>
+            The unit of Work is the work done by the unit of force acting through the unit of length measured in its own direction.
+            Its dimensions are <m>[ML^2T^{-2}]</m>.
+        </p>
+        <p>
+            The Energy of a system, being its capacity of performing work, is measured by the work which the system is capable of performing by the expenditure of its whole energy.
+        </p>
+        <!-- page 6 (PDF 44) -->
+        <p>
+            The definitions of other quantities, and of the units to which they are referred, will be given when we require them.
+        </p>
+        <p>
+            In transforming the values of physical quantities determined in terms of one unit, so as to express them in terms of any other unit of the same kind, we have only to remember that every expression for the quantity consists of two factors, the unit and the numerical part which expresses how often the unit is to be taken.
+            Hence the numerical part of the expression varies inversely as the magnitude of the unit, that is, inversely as the various powers of the fundamental units which are indicated by the dimensions of the derived unit.
+        </p>
+    </section>
+
+    <!-- Original: Art. 7, under the subheading "On Physical Continuity and Discontinuity." -->
+    <section xml:id="preliminary-measurement-art-7">
+        <title>On Physical Continuity and Discontinuity</title>
+        <p>
+            A quantity is said to vary continuously when, if it passes from one value to another, it assumes all the intermediate values.
+        </p>
+        <p>
+            We may obtain the conception of continuity from a consideration of the continuous existence of a particle of matter in time and space.
+            Such a particle cannot pass from one position to another without describing a continuous line in space, and the coordinates of its position must be continuous functions of the time.
+        </p>
+        <p>
+            In the so-called <sq>equation of continuity,</sq> as given in treatises on Hydrodynamics, the fact expressed is that matter cannot appear in or disappear from an element of volume without passing in or out through the sides of that element.
+        </p>
+        <p>
+            A quantity is said to be a continuous function of its variables when, if the variables alter continuously, the quantity itself alters continuously.
+        </p>
+        <p>
+            Thus, if <m>u</m> is a function of <m>x</m>, and if, while <m>x</m> passes continuously from <m>x_0</m> to <m>x_1</m>, <m>u</m> passes continuously from <m>u_0</m> to <m>u_1</m>, but when <m>x</m> passes from <m>x_1</m> to <m>x_2</m>, <m>u</m> passes from <m>u_1'</m> to <m>u_2</m>, <m>u_1'</m> being different from <m>u_1</m>, then <m>u</m> is said to have a discontinuity in its variation with respect to <m>x</m> for the value <m>x = x_1</m>, because it passes abruptly from <m>u_1</m> to <m>u_1'</m> while <m>x</m> passes continuously through <m>x_1</m>.
+        </p>
+        <p>
+            If we consider the differential coefficient of <m>u</m> with respect to <m>x</m> for the value <m>x = x_1</m> as the limit of the fraction
+            <md>
+                <mrow>\frac{u_2 - u_0}{x_2 - x_0},</mrow>
+            </md>
+            when <m>x_2</m> and <m>x_0</m> are both made to approach <m>x_1</m> without limit, then, if <m>x_0</m> and <m>x_2</m> are always on opposite sides of <m>x_1</m>, the ultimate value of the numerator will be <m>u_1' - u_1</m>, and that of the denominator will be zero.
+            If <m>u</m> is a quantity physically continuous, the discontinuity
+            <!-- page 7 (PDF 45) -->
+            can exist only with respect to the particular variable <m>x</m>.
+            We must in this case admit that it has an infinite differential coefficient when <m>x = x_1</m>.
+            If <m>u</m> is not physically continuous, it cannot be differentiated at all.
+        </p>
+        <p>
+            It is possible in physical questions to get rid of the idea of discontinuity without sensibly altering the conditions of the case.
+            If <m>x_0</m> is a very little less than <m>x_1</m>, and <m>x_2</m> a very little greater than <m>x_1</m>, then <m>u_0</m> will be very nearly equal to <m>u_1</m> and <m>u_2</m> to <m>u_1'</m>.
+            We may now suppose <m>u</m> to vary in any arbitrary but continuous manner from <m>u_0</m> to <m>u_2</m> between the limits <m>x_0</m> and <m>x_2</m>.
+            In many physical questions we may begin with a hypothesis of this kind, and then investigate the result when the values of <m>x_0</m> and <m>x_2</m> are made to approach that of <m>x_1</m> and ultimately to reach it.
+            The result will in most cases be independent of the arbitrary manner in which we have supposed <m>u</m> to vary between the limits.
+        </p>
+    </section>
+
+    <!-- Original: Art. 8, under the subheading "Discontinuity of a Function of more than One Variable." -->
+    <section xml:id="preliminary-measurement-art-8">
+        <title>Discontinuity of a Function of more than One Variable</title>
+        <p>
+            If we suppose the values of all the variables except <m>x</m> to be constant, the discontinuity of the function will occur for particular values of <m>x</m>, and these will be connected with the values of the other variables by an equation which we may write
+            <md>
+                <mrow>\phi = \phi(x, y, z, \&amp;c.) = 0.</mrow>
+            </md>
+            The discontinuity will occur when <m>\phi = 0</m>.
+            When <m>\phi</m> is positive the function will have the form <m>F_2(x, y, z, \&amp;c.)</m>.
+            When <m>\phi</m> is negative it will have the form <m>F_1(x, y, z, \&amp;c.)</m>.
+            There need be no necessary relation between the forms <m>F_1</m> and <m>F_2</m>.
+        </p>
+        <p>
+            To express this discontinuity in a mathematical form, let one of the variables, say <m>x</m>, be expressed as a function of <m>\phi</m> and the other variables, and let <m>F_1</m> and <m>F_2</m> be expressed as functions of <m>\phi, y, z</m>, &amp;c.
+            We may now express the general form of the function by any formula which is sensibly equal to <m>F_2</m> when <m>\phi</m> is positive, and to <m>F_1</m> when <m>\phi</m> is negative.
+            Such a formula is the following<mdash/>
+            <md>
+                <mrow>F = \frac{F_1 + e^{n\phi} F_2}{1 + e^{n\phi}}.</mrow>
+            </md>
+        </p>
+        <p>
+            As long as <m>n</m> is a finite quantity, however great, <m>F</m> will be a continuous function, but if we make <m>n</m> infinite <m>F</m> will be equal to <m>F_2</m> when <m>\phi</m> is positive, and equal to <m>F_1</m> when <m>\phi</m> is negative.
+        </p>
+        <paragraphs>
+            <title>Discontinuity of the Derivatives of a Continuous Function</title>
+            <!-- Original: subheading inside Art. 8 (PDF 45), the article continuing after it. -->
+            <p>
+                The first derivatives of a continuous function may be discontinuous.
+                <!-- page 8 (PDF 46) -->
+                Let the values of the variables for which the discontinuity of the derivatives occurs be connected by the equation
+                <md>
+                    <mrow>\phi = \phi(x, y, z \ldots) = 0,</mrow>
+                </md>
+                and let <m>F_1</m> and <m>F_2</m> be expressed in terms of <m>\phi</m> and <m>n-1</m> other variables, say <m>(y, z \ldots)</m>.
+            </p>
+            <p>
+                Then, when <m>\phi</m> is negative, <m>F_1</m> is to be taken, and when <m>\phi</m> is positive <m>F_2</m> is to be taken, and, since <m>F</m> is itself continuous, when <m>\phi</m> is zero, <m>F_1 = F_2</m>.
+            </p>
+            <p>
+                Hence, when <m>\phi</m> is zero, the derivatives <m>\dfrac{dF_1}{d\phi}</m> and <m>\dfrac{dF_2}{d\phi}</m> may be different, but the derivatives with respect to any of the other variables, such as <m>\dfrac{dF_1}{dy}</m> and <m>\dfrac{dF_2}{dy}</m>, must be the same.
+                The discontinuity is therefore confined to the derivative with respect to <m>\phi</m>, all the other derivatives being continuous.
+            </p>
+        </paragraphs>
+    </section>
+
+    <!-- Original: Art. 9, under the subheading "Periodic and Multiple Functions." -->
+    <section xml:id="preliminary-measurement-art-9">
+        <title>Periodic and Multiple Functions</title>
+        <p>
+            If <m>u</m> is a function of <m>x</m> such that its value is the same for <m>x</m>, <m>x+a</m>, <m>x+na</m>, and all values of <m>x</m> differing by <m>a</m>, <m>u</m> is called a periodic function of <m>x</m>, and <m>a</m> is called its period.
+        </p>
+        <p>
+            If <m>x</m> is considered as a function of <m>u</m>, then, for a given value of <m>u</m>, there must be an infinite series of values of <m>x</m> differing by multiples of <m>a</m>.
+            In this case <m>x</m> is called a multiple function of <m>u</m>, and <m>a</m> is called its cyclic constant.
+        </p>
+        <p>
+            The differential coefficient <m>\dfrac{dx}{du}</m> has only a finite number of values corresponding to a given value of <m>u</m>.
+        </p>
+    </section>
+
+    <!-- Original: Art. 10, under the subheading "On the Relation of Physical Quantities to Directions in Space." -->
+    <section xml:id="preliminary-measurement-art-10">
+        <title>On the Relation of Physical Quantities to Directions in Space</title>
+        <p>
+            In distinguishing the kinds of physical quantities, it is of great importance to know how they are related to the directions of those coordinate axes which we usually employ in defining the positions of things.
+            The introduction of coordinate axes into geometry by Des Cartes was one of the greatest steps in mathematical progress, for it reduced the methods of geometry to calculations performed on numerical quantities.
+            The position of a point is made to depend on the length of three lines which are always drawn in determinate directions, and the line joining two points is in like manner considered as the resultant of three lines.
+        </p>
+        <p>
+            But for many purposes in physical reasoning, as distinguished
+            <!-- page 9 (PDF 47) -->
+            from calculation, it is desirable to avoid explicitly introducing the Cartesian coordinates, and to fix the mind at once on a point of space instead of its three coordinates, and on the magnitude and direction of a force instead of its three components.
+            This mode of contemplating geometrical and physical quantities is more primitive and more natural than the other, although the ideas connected with it did not receive their full development till Hamilton made the next great step in dealing with space, by the invention of his Calculus of Quaternions.
+        </p>
+        <p>
+            As the methods of Des Cartes are still the most familiar to students of science, and as they are really the most useful for purposes of calculation, we shall express all our results in the Cartesian form.
+            I am convinced, however, that the introduction of the ideas, as distinguished from the operations and methods of Quaternions, will be of great use to us in the study of all parts of our subject, and especially in electrodynamics, where we have to deal with a number of physical quantities, the relations of which to each other can be expressed far more simply by a few words of Hamilton's, than by the ordinary equations.
+        </p>
+    </section>
+
+    <!-- Original: Art. 11 -->
+    <section xml:id="preliminary-measurement-art-11">
+        <title/>
+        <p>
+            One of the most important features of Hamilton's method is the division of quantities into Scalars and Vectors.
+        </p>
+        <p>
+            A Scalar quantity is capable of being completely defined by a single numerical specification.
+            Its numerical value does not in any way depend on the directions we assume for the coordinate axes.
+        </p>
+        <p>
+            A Vector, or Directed quantity, requires for its definition three numerical specifications, and these may most simply be understood as having reference to the directions of the coordinate axes.
+        </p>
+        <p>
+            Scalar quantities do not involve direction.
+            The volume of a geometrical figure, the mass and the energy of a material body, the hydrostatical pressure at a point in a fluid, and the potential at a point in space, are examples of scalar quantities.
+        </p>
+        <p>
+            A vector quantity has direction as well as magnitude, and is such that a reversal of its direction reverses its sign.
+            The displacement of a point, represented by a straight line drawn from its original to its final position, may be taken as the typical vector quantity, from which indeed the name of Vector is derived.
+        </p>
+        <p>
+            The velocity of a body, its momentum, the force acting on it, an electric current, the magnetization of a particle of iron, are instances of vector quantities.
+        </p>
+        <p>
+            There are physical quantities of another kind which are related
+            <!-- page 10 (PDF 48) -->
+            to directions in space, but which are not vectors.
+            Stresses and strains in solid bodies are examples of these, and the properties of bodies considered in the theory of elasticity and in the theory of double refraction.
+            Quantities of this class require for their definition <em>nine</em> numerical specifications.
+            They are expressed in the language of Quaternions by linear and vector functions of a vector.
+        </p>
+        <p>
+            The addition of one vector quantity to another of the same kind is performed according to the rule given in Statics for the composition of forces.
+            In fact, the proof which Poisson gives of the <sq>parallelogram of forces</sq> is applicable to the composition of any quantities such that a reversal of their sign is equivalent to turning them end for end.
+        </p>
+        <p>
+            When we wish to denote a vector quantity by a single symbol, and to call attention to the fact that it is a vector, so that we must consider its direction as well as its magnitude, we shall denote it by a German capital letter, as <m>\mathfrak{A}</m>, <m>\mathfrak{B}</m>, &amp;c.
+        </p>
+        <p>
+            In the calculus of Quaternions, the position of a point in space is defined by the vector drawn from a fixed point, called the origin, to that point.
+            If at that point of space we have to consider any physical quantity whose value depends on the position of the point, that quantity is treated as a function of the vector drawn from the origin.
+            The function may be itself either scalar or vector.
+            The density of a body, its temperature, its hydrostatic pressure, the potential at a point, are examples of scalar functions.
+            The resultant force at the point, the velocity of a fluid at that point, the velocity of rotation of an element of the fluid, and the couple producing rotation, are examples of vector functions.
+        </p>
+    </section>
+
+    <!-- Original: Art. 12 -->
+    <section xml:id="preliminary-measurement-art-12">
+        <title/>
+        <p>
+            Physical vector quantities may be divided into two classes, in one of which the quantity is defined with reference to a line, while in the other the quantity is defined with reference to an area.
+        </p>
+        <p>
+            For instance, the resultant of an attractive force in any direction may be measured by finding the work which it would do on a body if the body were moved a short distance in that direction and dividing it by that short distance.
+            Here the attractive force is defined with reference to a line.
+        </p>
+        <p>
+            On the other hand, the flux of heat in any direction at any point of a solid body may be defined as the quantity of heat which crosses a small area drawn perpendicular to that direction divided by that area and by the time.
+            Here the flux is defined with reference to an area.
+        </p>
+        <!-- page 11 (PDF 49) -->
+        <p>
+            There are certain cases in which a quantity may be measured with reference to a line as well as with reference to an area.
+        </p>
+        <p>
+            Thus, in treating of the displacements of elastic solids, we may direct our attention either to the original and the actual position of a particle, in which case the displacement of the particle is measured by the line drawn from the first position to the second, or we may consider a small area fixed in space, and determine what quantity of the solid passes across that area during the displacement.
+        </p>
+        <p>
+            In the same way the velocity of a fluid may be investigated either with respect to the actual velocity of the individual particles, or with respect to the quantity of the fluid which flows through any fixed area.
+        </p>
+        <p>
+            But in these cases we require to know separately the density of the body as well as the displacement or velocity, in order to apply the first method, and whenever we attempt to form a molecular theory we have to use the second method.
+        </p>
+        <p>
+            In the case of the flow of electricity we do not know anything of its density or its velocity in the conductor, we only know the value of what, on the fluid theory, would correspond to the product of the density and the velocity.
+            Hence in all such cases we must apply the more general method of measurement of the flux across an area.
+        </p>
+        <p>
+            In electrical science, electromotive force and magnetic force belong to the first class, being defined with reference to lines.
+            When we wish to indicate this fact, we may refer to them as Forces.
+        </p>
+        <p>
+            On the other hand, electric and magnetic induction, and electric currents, belong to the second class, being defined with reference to areas.
+            When we wish to indicate this fact, we shall refer to them as Fluxes.
+        </p>
+        <p>
+            Each of these forces may be considered as producing, or tending to produce, its corresponding flux.
+            Thus, electromotive force produces electric currents in conductors, and tends to produce them in dielectrics.
+            It produces electric induction in dielectrics, and probably in conductors also.
+            In the same sense, magnetic force produces magnetic induction.
+        </p>
+    </section>
+
+    <!-- Original: Art. 13 -->
+    <section xml:id="preliminary-measurement-art-13">
+        <title/>
+        <p>
+            In some cases the flux is simply proportional to the force and in the same direction, but in other cases we can only affirm that the direction and magnitude of the flux are functions of the direction and magnitude of the force.
+        </p>
+        <!-- page 12 (PDF 50) -->
+        <p>
+            The case in which the components of the flux are <em>linear</em> functions of those of the force is discussed in the chapter on the Equations of Conduction, Art. 296<!-- XREF: part2-ch7, Art. 296 -->.
+            There are in general nine coefficients which determine the relation between the force and the flux.
+            In certain cases we have reason to believe that six of these coefficients form three pairs of equal quantities.
+            In such cases the relation between the line of direction of the force and the normal plane of the flux is of the same kind as that between a diameter of an ellipsoid and its conjugate diametral plane.
+            In Quaternion language, the one vector is said to be a linear and vector function of the other, and when there are three pairs of equal coefficients the function is said to be self-conjugate.
+        </p>
+        <p>
+            In the case of magnetic induction in iron, the flux, (the magnetization of the iron,) is not a linear function of the magnetizing force.
+            In all cases, however, the product of the force and the flux resolved in its direction, gives a result of scientific importance, and this is always a scalar quantity.
+        </p>
+    </section>
+
+    <!-- Original: Art. 14 -->
+    <section xml:id="preliminary-measurement-art-14">
+        <title/>
+        <p>
+            There are two mathematical operations of frequent occurrence which are appropriate to these two classes of vectors, or directed quantities.
+        </p>
+        <p>
+            In the case of forces, we have to take the integral along a line of the product of an element of the line, and the resolved part of the force along that element.
+            The result of this operation is called the Line-integral of the force.
+            It represents the work done on a body carried along the line.
+            In certain cases in which the line-integral does not depend on the form of the line, but only on the position of its extremities, the line-integral is called the Potential.
+        </p>
+        <p>
+            In the case of fluxes, we have to take the integral, over a surface, of the flux through every element of the surface.
+            The result of this operation is called the Surface-integral of the flux.
+            It represents the quantity which passes through the surface.
+        </p>
+        <p>
+            There are certain surfaces across which there is no flux.
+            If two of these surfaces intersect, their line of intersection is a line of flux.
+            In those cases in which the flux is in the same direction as the force, lines of this kind are often called Lines of Force.
+            It would be more correct, however, to speak of them in electrostatics and magnetics as Lines of Induction, and in electrokinematics as Lines of Flow.
+        </p>
+    </section>
+
+    <!-- Original: Art. 15 -->
+    <section xml:id="preliminary-measurement-art-15">
+        <title/>
+        <p>
+            There is another distinction between different kinds of directed quantities, which, though very important in a physical
+            <!-- page 13 (PDF 51) -->
+            point of view, is not so necessary to be observed for the sake of the mathematical methods.
+            This is the distinction between longitudinal and rotational properties.
+        </p>
+        <p>
+            The direction and magnitude of a quantity may depend upon some action or effect which takes place entirely along a certain line, or it may depend upon something of the nature of rotation about that line as an axis.
+            The laws of combination of directed quantities are the same whether they are longitudinal or rotational, so that there is no difference in the mathematical treatment of the two classes, but there may be physical circumstances which indicate to which class we must refer a particular phenomenon.
+            Thus, electrolysis consists of the transfer of certain substances along a line in one direction, and of certain other substances in the opposite direction, which is evidently a longitudinal phenomenon, and there is no evidence of any rotational effect about the direction of the force.
+            Hence we infer that the electric current which causes or accompanies electrolysis is a longitudinal, and not a rotational phenomenon.
+        </p>
+        <p>
+            On the other hand, the north and south poles of a magnet do not differ as oxygen and hydrogen do, which appear at opposite places during electrolysis, so that we have no evidence that magnetism is a longitudinal phenomenon, while the effect of magnetism in rotating the plane of polarized light distinctly shews that magnetism is a rotational phenomenon.
+        </p>
+    </section>
+
+    <!-- Original: Art. 16, under the subheading "On Line-integrals." -->
+    <section xml:id="preliminary-measurement-art-16">
+        <title>On Line-integrals</title>
+        <p>
+            The operation of integration of the resolved part of a vector quantity along a line is important in physical science generally, and should be clearly understood.
+        </p>
+        <p>
+            Let <m>x, y, z</m> be the coordinates of a point <m>P</m> on a line whose length, measured from a certain point <m>A</m>, is <m>s</m>.
+            These coordinates will be functions of a single variable <m>s</m>.
+        </p>
+        <p>
+            Let <m>R</m> be the value of the vector quantity at <m>P</m>, and let the tangent to the curve at <m>P</m> make with the direction of <m>R</m> the angle <m>\epsilon</m>, then <m>R\cos\epsilon</m> is the resolved part of <m>R</m> along the line, and the integral
+            <md>
+                <mrow>L = \int_0^s R\cos\epsilon\, ds</mrow>
+            </md>
+            is called the line-integral of <m>R</m> along the line <m>s</m>.
+        </p>
+        <p>
+            We may write this expression
+            <md>
+                <mrow>L = \int_0^s \left(X\frac{dx}{ds} + Y\frac{dy}{ds} + Z\frac{dz}{ds}\right) ds,</mrow>
+            </md>
+            <!-- page 14 (PDF 52) -->
+            where <m>X, Y, Z</m> are the components of <m>R</m> parallel to <m>x, y, z</m> respectively.
+        </p>
+        <p>
+            This quantity is, in general, different for different lines drawn between <m>A</m> and <m>P</m>.
+            When, however, within a certain region, the quantity
+            <md>
+                <mrow>X\,dx + Y\,dy + Z\,dz = -D\Psi,</mrow>
+            </md>
+            that is, is an exact differential within that region, the value of <m>L</m> becomes
+            <md>
+                <mrow>L = \Psi_A - \Psi_P,</mrow>
+            </md>
+            and is the same for any two forms of the path between <m>A</m> and <m>P</m>, provided the one form can be changed into the other by continuous motion without passing out of this region.
+        </p>
+        <paragraphs>
+            <title>On Potentials</title>
+            <!-- Original: subheading inside Art. 16 (PDF 52), the article continuing after it. -->
+            <p>
+                The quantity <m>\Psi</m> is a scalar function of the position of the point, and is therefore independent of the directions of reference.
+                It is called the Potential Function, and the vector quantity whose components are <m>X, Y, Z</m> is said to have a potential <m>\Psi</m>, if
+                <md>
+                    <mrow>X = -\left(\frac{d\Psi}{dx}\right), \qquad Y = -\left(\frac{d\Psi}{dy}\right), \qquad Z = -\left(\frac{d\Psi}{dz}\right).</mrow>
+                </md>
+            </p>
+            <p>
+                When a potential function exists, surfaces for which the potential is constant are called Equipotential surfaces.
+                The direction of <m>R</m> at any point of such a surface coincides with the normal to the surface, and if <m>n</m> be a normal at the point <m>P</m>, then <m>R = -\dfrac{d\Psi}{dn}</m>.
+            </p>
+            <p>
+                The method of considering the components of a vector as the first derivatives of a certain function of the coordinates with respect to these coordinates was invented by Laplace<!-- Original: footnote * --><fn><pubtitle>Méc. Céleste</pubtitle>, liv. iii.</fn> in his treatment of the theory of attractions.
+                The name of Potential was first given to this function by Green<!-- Original: footnote † --><fn><pubtitle>Essay on the Application of Mathematical Analysis to the Theories of Electricity and Magnetism</pubtitle>, Nottingham, 1828. Reprinted in <pubtitle>Crelle's Journal</pubtitle>, and in Mr. Ferrer's edition of Green's Works.</fn>, who made it the basis of his treatment of electricity.
+                Green's essay was neglected by mathematicians till 1846, and before that time most of its important theorems had been rediscovered by Gauss, Chasles, Sturm, and Thomson<!-- Original: footnote ‡ --><fn>Thomson and Tait, <pubtitle>Natural Philosophy</pubtitle>, § 483.</fn>.
+            </p>
+            <p>
+                In the theory of gravitation the potential is taken with the opposite sign to that which is here used, and the resultant force in any direction is then measured by the rate of <em>increase</em> of the
+                <!-- page 15 (PDF 53) -->
+                potential function in that direction.
+                In electrical and magnetic investigations the potential is defined so that the resultant force in any direction is measured by the <em>decrease</em> of the potential in that direction.
+                This method of using the expression makes it correspond in sign with potential energy, which always decreases when the bodies are moved in the direction of the forces acting on them.
+            </p>
+        </paragraphs>
+    </section>
+
+    <!-- Original: Art. 17 -->
+    <section xml:id="preliminary-measurement-art-17">
+        <title/>
+        <p>
+            The geometrical nature of the relation between the potential and the vector thus derived from it receives great light from Hamilton's discovery of the form of the operator by which the vector is derived from the potential.
+        </p>
+        <p>
+            The resolved part of the vector in any direction is, as we have seen, the first derivative of the potential with respect to a coordinate drawn in that direction, the sign being reversed.
+        </p>
+        <p>
+            Now if <m>i, j, k</m> are three unit vectors at right angles to each other, and if <m>X, Y, Z</m> are the components of the vector <m>\mathfrak{F}</m> resolved parallel to these vectors, then
+            <md>
+                <!-- Original: (1) -->
+                <mrow xml:id="preliminary-measurement-eq-17-1" number="yes">\mathfrak{F} = iX + jY + kZ;</mrow>
+            </md>
+            and by what we have said above, if <m>\Psi</m> is the potential,
+            <md>
+                <!-- Original: (2) -->
+                <mrow xml:id="preliminary-measurement-eq-17-2" number="yes">\mathfrak{F} = -\left(i\frac{d\Psi}{dx} + j\frac{d\Psi}{dy} + k\frac{d\Psi}{dz}\right).</mrow>
+            </md>
+        </p>
+        <p>
+            If we now write <m>\nabla</m> for the operator,
+            <md>
+                <!-- Original: (3) -->
+                <mrow xml:id="preliminary-measurement-eq-17-3" number="yes">i\frac{d}{dx} + j\frac{d}{dy} + k\frac{d}{dz},</mrow>
+                <!-- Original: (4) -->
+                <mrow xml:id="preliminary-measurement-eq-17-4" number="yes">\mathfrak{F} = -\nabla\Psi.</mrow>
+            </md>
+        </p>
+        <p>
+            The symbol of operation <m>\nabla</m> may be interpreted as directing us to measure, in each of three rectangular directions, the rate of increase of <m>\Psi</m>, and then, considering the quantities thus found as vectors, to compound them into one.
+            This is what we are directed to do by the expression <xref ref="preliminary-measurement-eq-17-3" text="custom">(3)</xref>.
+            But we may also consider it as directing us first to find out in what direction <m>\Psi</m> increases fastest, and then to lay off in that direction a vector representing this rate of increase.
+        </p>
+        <p>
+            M. Lamé, in his <pubtitle>Traité des Fonctions Inverses</pubtitle>, uses the term Differential Parameter to express the magnitude of this greatest rate of increase, but neither the term itself, nor the mode in which Lamé uses it, indicates that the quantity referred to has direction as well as magnitude.
+            On those rare occasions in which I shall have to refer to this relation as a purely geometrical one, I shall call the vector <m>\mathfrak{F}</m> the Slope of the scalar function <m>\Psi</m>, using the word Slope
+            <!-- page 16 (PDF 54) -->
+            to indicate the direction, as well as the magnitude, of the most rapid decrease of <m>\Psi</m>.
+        </p>
+    </section>
+
+    <!-- Original: Art. 18 -->
+    <section xml:id="preliminary-measurement-art-18">
+        <title/>
+        <p>
+            There are cases, however, in which the conditions
+            <md>
+                <mrow>\frac{dZ}{dy} - \frac{dY}{dz} = 0, \qquad \frac{dX}{dz} - \frac{dZ}{dx} = 0, \qquad \text{and} \qquad \frac{dY}{dx} - \frac{dX}{dy} = 0,</mrow>
+            </md>
+            which are those of <m>X\,dx + Y\,dy + Z\,dz</m> being a complete differential, are fulfilled throughout a certain region of space, and yet the line-integral from <m>A</m> to <m>P</m> may be different for two lines, each of which lies wholly within that region.
+            This may be the case if the region is in the form of a ring, and if the two lines from <m>A</m> to <m>P</m> pass through opposite segments of the ring.
+            In this case, the one path cannot be transformed into the other by continuous motion without passing out of the region.
+        </p>
+        <p>
+            We are here led to considerations belonging to the Geometry of Position, a subject which, though its importance was pointed out by Leibnitz and illustrated by Gauss, has been little studied.
+            The most complete treatment of this subject has been given by J. B. Listing<!-- Original: footnote * --><fn><pubtitle>Der Census Raümlicher Complexe</pubtitle>, Gött. Abh., Bd. x. S. 97 (1861).</fn>.
+        </p>
+        <p>
+            Let there be <m>p</m> points in space, and let <m>l</m> lines of any form be drawn joining these points so that no two lines intersect each other, and no point is left isolated.
+            We shall call a figure composed of lines in this way a Diagram.
+            Of these lines, <m>p-1</m> are sufficient to join the <m>p</m> points so as to form a connected system.
+            Every new line completes a loop or closed path, or, as we shall call it, a Cycle.
+            The number of independent cycles in the diagram is therefore <m>\kappa = l - p + 1</m>.
+        </p>
+        <p>
+            Any closed path drawn along the lines of the diagram is composed of these independent cycles, each being taken any number of times and in either direction.
+        </p>
+        <p>
+            The existence of cycles is called Cyclosis, and the number of cycles in a diagram is called its Cyclomatic number.
+        </p>
+        <paragraphs>
+            <title>Cyclosis in Surfaces and Regions</title>
+            <!-- Original: subheading inside Art. 18 (PDF 54), the article continuing after it. -->
+            <p>
+                Surfaces are either complete or bounded.
+                Complete surfaces are either infinite or closed.
+                Bounded surfaces are limited by one or more closed lines, which may in the limiting cases become finite lines or points.
+            </p>
+            <p>
+                A finite region of space is bounded by one or more closed surfaces.
+                Of these one is the external surface, the others are
+                <!-- page 17 (PDF 55) -->
+                included in it and exclude each other, and are called internal surfaces.
+            </p>
+            <p>
+                If the region has one bounding surface, we may suppose that surface to contract inwards without breaking its continuity or cutting itself.
+                If the region is one of simple continuity, such as a sphere, this process may be continued till it is reduced to a point; but if the region is like a ring, the result will be a closed curve; and if the region has multiple connexions, the result will be a diagram of lines, and the cyclomatic number of the diagram will be that of the region.
+                The space outside the region has the same cyclomatic number as the region itself.
+                Hence, if the region is bounded by internal as well as external surfaces, its cyclomatic number is the sum of those due to all the surfaces.
+            </p>
+            <p>
+                When a region encloses within itself other regions, it is called a Periphractic region.
+            </p>
+            <p>
+                The number of internal bounding surfaces of a region is called its periphractic number.
+                A closed surface is also periphractic, its number being unity.
+            </p>
+            <p>
+                The cyclomatic number of a closed surface is twice that of the region which it bounds.
+                To find the cyclomatic number of a bounded surface, suppose all the boundaries to contract inwards, without breaking continuity, till they meet.
+                The surface will then be reduced to a point in the case of an acyclic surface, or to a linear diagram in the case of cyclic surfaces.
+                The cyclomatic number of the diagram is that of the surface.
+            </p>
+        </paragraphs>
+    </section>
+
+    <!-- Original: Art. 19 -->
+    <section xml:id="preliminary-measurement-art-19">
+        <title/>
+        <!-- Original: Theorem I -->
+        <theorem xml:id="preliminary-measurement-theorem-I">
+            <title>I</title>
+            <statement>
+                <p>
+                    If throughout any acyclic region
+                    <md>
+                        <mrow>X\,dx + Y\,dy + Z\,dz = -D\Psi,</mrow>
+                    </md>
+                    the value of the line-integral from a point <m>A</m> to a point <m>P</m> taken along any path within the region will be the same.
+                </p>
+            </statement>
+        </theorem>
+        <p>
+            We shall first shew that the line-integral taken round any closed path within the region is zero.
+        </p>
+        <!-- PDF 55: "closed" is underlined in pencil by a reader; not printed. -->
+        <p>
+            Suppose the equipotential surfaces drawn.
+            They are all either closed surfaces or are bounded entirely by the surface of the region, so that a closed line within the region, if it cuts any of the surfaces at one part of its path, must cut the same surface in the opposite direction at some other part of its path, and the corresponding portions of the line-integral being equal and opposite, the total value is zero.
+        </p>
+        <p>
+            Hence if <m>AQP</m> and <m>AQ'P</m> are two paths from <m>A</m> to <m>P</m>, the line-integral for <m>AQ'P</m> is the sum of that for <m>AQP</m> and the closed path
+            <!-- page 18 (PDF 56) -->
+            <m>AQ'PQA</m>.
+            But the line-integral of the closed path is zero, therefore those of the two paths are equal.
+        </p>
+        <p>
+            Hence if the potential is given at any one point of such a region, that at any other point is determinate.
+        </p>
+    </section>
+
+    <!-- Original: Art. 20 -->
+    <section xml:id="preliminary-measurement-art-20">
+        <title/>
+        <!-- Original: Theorem II -->
+        <theorem xml:id="preliminary-measurement-theorem-II">
+            <title>II</title>
+            <statement>
+                <p>
+                    In a cyclic region in which the equation
+                    <md>
+                        <mrow>X\,dx + Y\,dy + Z\,dz = -D\Psi</mrow>
+                    </md>
+                    is everywhere fulfilled, the line-integral from <m>A</m> to <m>P</m>, along a line drawn within the region, will not in general be determinate unless the channel of communication between <m>A</m> and <m>P</m> be specified.
+                </p>
+            </statement>
+        </theorem>
+        <p>
+            Let <m>K</m> be the cyclomatic number of the region, then <m>K</m> sections of the region may be made by surfaces which we may call Diaphragms, so as to close up <m>K</m> of the channels of communication, and reduce the region to an acyclic condition without destroying its continuity.
+        </p>
+        <p>
+            The line-integral from <m>A</m> to any point <m>P</m> taken along a line which does not cut any of these diaphragms will be, by the last theorem, determinate in value.
+        </p>
+        <p>
+            Now let <m>A</m> and <m>P</m> be taken indefinitely near to each other, but on opposite sides of a diaphragm, and let <m>K</m> be the line-integral from <m>A</m> to <m>P</m>.
+        </p>
+        <p>
+            Let <m>A'</m> and <m>P'</m> be two other points on opposite sides of the same diaphragm and indefinitely near to each other, and let <m>K'</m> be the line-integral from <m>A'</m> to <m>P'</m>.
+            Then <m>K' = K</m>.
+        </p>
+        <p>
+            For if we draw <m>AA'</m> and <m>PP'</m>, nearly coincident, but on opposite sides of the diaphragm, the line-integrals along these lines will be equal.
+            Suppose each equal to <m>L</m>, then the line-integral of <m>A'P'</m> is equal to that of <m>A'A + AP + PP' = -L + K + L = K =</m> that of <m>AP</m>.
+        </p>
+        <p>
+            Hence the line-integral round a closed curve which passes through one diaphragm of the system in a given direction is a constant quantity <m>K</m>.
+            This quantity is called the Cyclic constant corresponding to the given cycle.
+        </p>
+        <p>
+            Let any closed curve be drawn within the region, and let it cut the diaphragm of the first cycle <m>p</m> times in the positive direction and <m>p'</m> times in the negative direction, and let <m>p - p' = n_1</m>.
+            Then the line-integral of the closed curve will be <m>n_1 K_1</m>.
+        </p>
+        <p>
+            Similarly the line-integral of any closed curve will be
+            <md>
+                <mrow>n_1 K_1 + n_2 K_2 + \dots + n_K K_K;</mrow>
+            </md>
+            where <m>n_K</m> represents the excess of the number of positive passages of the curve through the diaphragm of the cycle <m>K</m> over the number of negative passages.
+        </p>
+        <!-- page 19 (PDF 57) -->
+        <p>
+            If two curves are such that one of them may be transformed into the other by continuous motion without at any time passing through any part of space for which the condition of having a potential is not fulfilled, these two curves are called Reconcileable curves.
+            Curves for which this transformation cannot be effected are called Irreconcileable curves<!-- Original: footnote * --><fn>See Sir W. Thomson <sq>On Vortex Motion,</sq> <pubtitle>Trans. R. S. Edin.</pubtitle>, 1869.</fn>.
+        </p>
+        <p>
+            The condition that <m>X\,dx + Y\,dy + Z\,dz</m> is a complete differential of some function <m>\Psi</m> for all points within a certain region, occurs in several physical investigations in which the directed quantity and the potential have different physical interpretations.
+        </p>
+        <p>
+            In pure kinematics we may suppose <m>X, Y, Z</m> to be the components of the displacement of a point of a continuous body whose original coordinates are <m>x, y, z</m>, then the condition expresses that these displacements constitute a <em>non-rotational strain</em><!-- Original: footnote † --><fn>See Thomson and Tait's <pubtitle>Natural Philosophy</pubtitle>, § 190 (<em>i</em>).</fn>.
+        </p>
+        <p>
+            If <m>X, Y, Z</m> represent the components of the velocity of a fluid at the point <m>x, y, z</m>, then the condition expresses that the motion of the fluid is irrotational.
+        </p>
+        <p>
+            If <m>X, Y, Z</m> represent the components of the force at the point <m>x, y, z</m>, then the condition expresses that the work done on a particle passing from one point to another is the difference of the potentials at these points, and the value of this difference is the same for all reconcileable paths between the two points.
+        </p>
+    </section>
+
+    <!-- Original: Art. 21, under the subheading "On Surface-Integrals." -->
+    <section xml:id="preliminary-measurement-art-21">
+        <title>On Surface-Integrals</title>
+        <p>
+            Let <m>dS</m> be the element of a surface, and <m>\epsilon</m> the angle which a normal to the surface drawn towards the positive side of the surface makes with the direction of the vector quantity <m>R</m>, then <m>\iint R\cos\epsilon\, dS</m> is called the <em>surface-integral of <m>R</m> over the surface <m>S</m></em>.
+        </p>
+        <!-- Original: Theorem III -->
+        <theorem xml:id="preliminary-measurement-theorem-III">
+            <title>III</title>
+            <statement>
+                <p>
+                    The surface-integral of the flux through a closed surface may be expressed as the volume-integral of its convergence taken within the surface.
+                    (See <xref ref="preliminary-measurement-art-25" text="custom">Art. 25</xref>.)
+                </p>
+            </statement>
+        </theorem>
+        <p>
+            Let <m>X, Y, Z</m> be the components of <m>R</m>, and let <m>l, m, n</m> be the direction-cosines of the normal to <m>S</m> measured outwards.
+            Then the surface-integral of <m>R</m> over <m>S</m> is
+            <md>
+                <mrow>\iint R\cos\epsilon\, dS \amp = \iint Xl\, dS + \iint Ym\, dS + \iint Zn\, dS</mrow>
+                <!-- Original: (1) -->
+                <mrow xml:id="preliminary-measurement-eq-21-1" number="yes">\amp = \iint X\, dy\, dz + \iint Y\, dz\, dx + \iint Z\, dx\, dy;</mrow>
+            </md>
+            <!-- page 20 (PDF 58) -->
+            the values of <m>X, Y, Z</m> being those at a point in the surface, and the integrations being extended over the whole surface.
+        </p>
+        <p>
+            If the surface is a closed one, then, when <m>y</m> and <m>z</m> are given, the coordinate <m>x</m> must have an even number of values, since a line parallel to <m>x</m> must enter and leave the enclosed space an equal number of times provided it meets the surface at all.
+        </p>
+        <p>
+            Let a point travelling from <m>x = -\infty</m> to <m>x = +\infty</m> first enter the space when <m>x = x_1</m>, then leave it when <m>x = x_2</m>, and so on; and let the values of <m>X</m> at these points be <m>X_1</m>, <m>X_2</m>, &amp;c., then
+            <md>
+                <!-- Original: (2) -->
+                <mrow xml:id="preliminary-measurement-eq-21-2" number="yes">\iint X\, dy\, dz = \iint \{(X_2 - X_1) + (X_4 - X_3) + \&amp;c. + (X_{2n} - X_{2n-1})\}\, dy\, dz.</mrow>
+            </md>
+            If <m>X</m> is a quantity which is continuous, and has no infinite values between <m>x_1</m> and <m>x_2</m>, then
+            <md>
+                <!-- Original: (3) -->
+                <mrow xml:id="preliminary-measurement-eq-21-3" number="yes">X_2 - X_1 = \int_{x_1}^{x_2} \frac{dX}{dx}\, dx;</mrow>
+            </md>
+            where the integration is extended from the first to the second intersection, that is, along the first segment of <m>x</m> which is within the closed surface.
+            Taking into account all the segments which lie within the closed surface, we find
+            <md>
+                <!-- Original: (4) -->
+                <mrow xml:id="preliminary-measurement-eq-21-4" number="yes">\iint X\, dy\, dz = \iiint \frac{dX}{dx}\, dx\, dy\, dz,</mrow>
+            </md>
+            the double integration being confined to the closed surface, but the triple integration being extended to the whole enclosed space.
+            Hence, if <m>X, Y, Z</m> are continuous and finite within a closed surface <m>S</m>, the total surface-integral of <m>R</m> over that surface will be
+            <md>
+                <!-- Original: (5) -->
+                <mrow xml:id="preliminary-measurement-eq-21-5" number="yes">\iint R\cos\epsilon\, dS = \iiint \left(\frac{dX}{dx} + \frac{dY}{dy} + \frac{dZ}{dz}\right) dx\, dy\, dz,</mrow>
+            </md>
+            the triple integration being extended over the whole space within <m>S</m>.
+        </p>
+        <p>
+            Let us next suppose that <m>X, Y, Z</m> are not continuous within the closed surface, but that at a certain surface <m>F(x, y, z) = 0</m> the values of <m>X, Y, Z</m> alter abruptly from <m>X, Y, Z</m> on the negative side of the surface to <m>X', Y', Z'</m> on the positive side.
+        </p>
+        <p>
+            If this discontinuity occurs, say, between <m>x_1</m> and <m>x_2</m>, the value of <m>X_2 - X_1</m> will be
+            <md>
+                <!-- Original: (6) -->
+                <mrow xml:id="preliminary-measurement-eq-21-6" number="yes">\int_{x_1}^{x_2} \frac{dX}{dx}\, dx + (X' - X),</mrow>
+            </md>
+            where in the expression under the integral sign only the finite values of the derivative of <m>X</m> are to be considered.
+        </p>
+        <p>
+            In this case therefore the total surface-integral of <m>R</m> over the closed surface will be expressed by
+            <!-- page 21 (PDF 59) -->
+            <md>
+                <mrow>\iint R\cos\epsilon\, dS \amp = \iiint \left(\frac{dX}{dx} + \frac{dY}{dy} + \frac{dZ}{dz}\right) dx\, dy\, dz + \iint (X' - X)\, dy\, dz</mrow>
+                <!-- Original: (7) -->
+                <mrow xml:id="preliminary-measurement-eq-21-7" number="yes">\amp \qquad + \iint (Y' - Y)\, dz\, dx + \iint (Z' - Z)\, dx\, dy;</mrow>
+            </md>
+            or, if <m>l', m', n'</m> are the direction-cosines of the normal to the surface of discontinuity, and <m>dS'</m> an element of that surface,
+            <md>
+                <mrow>\iint R\cos\epsilon\, dS \amp = \iiint \left(\frac{dX}{dx} + \frac{dY}{dy} + \frac{dZ}{dz}\right) dx\, dy\, dz</mrow>
+                <!-- Original: (8) -->
+                <mrow xml:id="preliminary-measurement-eq-21-8" number="yes">\amp \qquad + \iint \{l'(X' - X) + m'(Y' - Y) + n'(Z' - Z)\}\, dS',</mrow>
+            </md>
+            where the integration of the last term is to be extended over the surface of discontinuity.
+        </p>
+        <p>
+            If at every point where <m>X, Y, Z</m> are continuous
+            <md>
+                <!-- Original: (9) -->
+                <mrow xml:id="preliminary-measurement-eq-21-9" number="yes">\frac{dX}{dx} + \frac{dY}{dy} + \frac{dZ}{dz} = 0,</mrow>
+            </md>
+            and at every surface where they are discontinuous
+            <md>
+                <!-- Original: (10) -->
+                <mrow xml:id="preliminary-measurement-eq-21-10" number="yes">l'X' + m'Y' + n'Z' = l'X + m'Y + n'Z,</mrow>
+            </md>
+            then the surface-integral over every closed surface is zero, and the distribution of the vector quantity is said to be Solenoidal.
+        </p>
+        <p>
+            We shall refer to equation <xref ref="preliminary-measurement-eq-21-9" text="custom">(9)</xref> as the General solenoidal condition, and to equation <xref ref="preliminary-measurement-eq-21-10" text="custom">(10)</xref> as the Superficial solenoidal condition.
+        </p>
+    </section>
+
+    <!-- Original: Art. 22 -->
+    <section xml:id="preliminary-measurement-art-22">
+        <title/>
+        <p>
+            Let us now consider the case in which at every point within the surface <m>S</m> the equation
+            <md>
+                <!-- Original: (11) -->
+                <mrow xml:id="preliminary-measurement-eq-22-11" number="yes">\frac{dX}{dx} + \frac{dY}{dy} + \frac{dZ}{dz} = 0</mrow>
+            </md>
+            is fulfilled.
+            We have as a consequence of this the surface-integral over the closed surface equal to zero.
+        </p>
+        <p>
+            Now let the closed surface <m>S</m> consist of three parts <m>S_1</m>, <m>S_0</m>, and <m>S_2</m>.
+            Let <m>S_1</m> be a surface of any form bounded by a closed line <m>L_1</m>.
+            Let <m>S_0</m> be formed by drawing lines from every point of <m>L_1</m> always coinciding with the direction of <m>R</m>.
+            If <m>l, m, n</m> are the direction-cosines of the normal at any point of the surface <m>S_0</m>, we have
+            <md>
+                <!-- Original: (12) -->
+                <mrow xml:id="preliminary-measurement-eq-22-12" number="yes">R\cos\epsilon = Xl + Ym + Zn = 0.</mrow>
+            </md>
+            Hence this part of the surface contributes nothing towards the value of the surface-integral.
+        </p>
+        <p>
+            Let <m>S_2</m> be another surface of any form bounded by the closed curve <m>L_2</m> in which it meets the surface <m>S_0</m>.
+        </p>
+        <p>
+            Let <m>Q_1</m>, <m>Q_0</m>, <m>Q_2</m> be the surface-integrals of the surfaces <m>S_1</m>, <m>S_0</m>, <m>S_2</m>, and let <m>Q</m> be the surface-integral of the closed surface <m>S</m>.
+            Then
+            <md>
+                <!-- Original: (13) -->
+                <mrow xml:id="preliminary-measurement-eq-22-13" number="yes">Q = Q_1 + Q_0 + Q_2 = 0;</mrow>
+            </md>
+            <!-- page 22 (PDF 60) -->
+            and we know that
+            <md>
+                <!-- Original: (14) -->
+                <mrow xml:id="preliminary-measurement-eq-22-14" number="yes">Q_0 = 0;</mrow>
+            </md>
+            therefore
+            <md>
+                <!-- Original: (15) -->
+                <mrow xml:id="preliminary-measurement-eq-22-15" number="yes">Q_2 = -Q_1;</mrow>
+            </md>
+            or, in other words, the surface-integral over the surface <m>S_2</m> is equal and opposite to that over <m>S_1</m> whatever be the form and position of <m>S_2</m>, provided that the intermediate surface <m>S_0</m> is one for which <m>R</m> is always tangential.
+        </p>
+        <p>
+            If we suppose <m>L_1</m> a closed curve of small area, <m>S_0</m> will be a tubular surface having the property that the surface-integral over every complete section of the tube is the same.
+        </p>
+        <p>
+            Since the whole space can be divided into tubes of this kind provided
+            <md>
+                <!-- Original: (16) -->
+                <mrow xml:id="preliminary-measurement-eq-22-16" number="yes">\frac{dX}{dx} + \frac{dY}{dy} + \frac{dZ}{dz} = 0,</mrow>
+            </md>
+            a distribution of a vector quantity consistent with this equation is called a Solenoidal Distribution.
+        </p>
+        <paragraphs>
+            <title>On Tubes and Lines of Flow</title>
+            <!-- Original: subheading inside Art. 22 (PDF 60), the article continuing after it. -->
+            <p>
+                If the space is so divided into tubes that the surface-integral for every tube is unity, the tubes are called Unit tubes, and the surface-integral over any finite surface <m>S</m> bounded by a closed curve <m>L</m> is equal to the <em>number</em> of such tubes which pass through <m>S</m> in the positive direction, or, what is the same thing, the number which pass through the closed curve <m>L</m>.
+            </p>
+            <p>
+                Hence the surface-integral of <m>S</m> depends only on the form of its boundary <m>L</m>, and not on the form of the surface within its boundary.
+            </p>
+        </paragraphs>
+        <paragraphs>
+            <title>On Periphractic Regions</title>
+            <!-- Original: subheading inside Art. 22 (PDF 60), the article continuing after it to p. 24 (PDF 62). -->
+            <p>
+                If, throughout the whole region bounded externally by the single closed surface <m>S_1</m>, the solenoidal condition
+                <md>
+                    <!-- PDF 60: the comma after the 0 is faint and set well to the right of it. -->
+                    <mrow>\frac{dX}{dx} + \frac{dY}{dy} + \frac{dZ}{dz} = 0,</mrow>
+                </md>
+                is fulfilled, then the surface-integral taken over any closed surface drawn within this region will be zero, and the surface-integral taken over a bounded surface within the region will depend only on the form of the closed curve which forms its boundary.
+            </p>
+            <p>
+                It is not, however, generally true that the same results follow if the region within which the solenoidal condition is fulfilled is bounded otherwise than by a single surface.
+            </p>
+            <p>
+                For if it is bounded by more than one continuous surface, one of these is the external surface and the others are internal surfaces,
+                <!-- page 23 (PDF 61) -->
+                and the region <m>S</m> is a periphractic region, having within it other regions which it completely encloses.
+            </p>
+            <p>
+                If within any of these enclosed regions, <m>S_1</m>, the solenoidal condition is not fulfilled, let
+                <md>
+                    <mrow>Q_1 = \iint R\cos\epsilon\, dS_1</mrow>
+                </md>
+                be the surface-integral for the surface enclosing this region, and let <m>Q_2</m>, <m>Q_3</m>, &amp;c. be the corresponding quantities for the other enclosed regions.
+            </p>
+            <p>
+                Then, if a closed surface <m>S'</m> is drawn within the region <m>S</m>, the value of its surface-integral will be zero only when this surface <m>S'</m> does not include any of the enclosed regions <m>S_1</m>, <m>S_2</m>, &amp;c.
+                If it includes any of these, the surface-integral is the sum of the surface-integrals of the different enclosed regions which lie within it.
+            </p>
+            <p>
+                For the same reason, the surface-integral taken over a surface bounded by a closed curve is the same for such surfaces only bounded by the closed curve as are reconcileable with the given surface by continuous motion of the surface within the region <m>S</m>.
+            </p>
+            <p>
+                When we have to deal with a periphractic region, the first thing to be done is to reduce it to an aperiphractic region by drawing lines joining the different bounding surfaces.
+                Each of these lines, provided it joins surfaces which were not already in continuous connexion, reduces the periphractic number by unity, so that the whole number of lines to be drawn to remove the periphraxy is equal to the periphractic number, or the number of internal surfaces.
+                When these lines have been drawn we may assert that if the solenoidal condition is fulfilled in the region <m>S</m>, any closed surface drawn entirely within <m>S</m>, and not cutting any of the lines, has its surface-integral zero.
+            </p>
+            <p>
+                In drawing these lines we must remember that any line joining surfaces which are already connected does not diminish the periphraxy, but introduces cyclosis.
+            </p>
+            <p>
+                The most familiar example of a periphractic region within which the solenoidal condition is fulfilled is the region surrounding a mass attracting or repelling inversely as the square of the distance.
+            </p>
+            <p>
+                In this case we have
+                <md>
+                    <mrow>X = m\frac{x}{r^3}, \qquad Y = m\frac{y}{r^3}, \qquad Z = m\frac{z}{r^3};</mrow>
+                </md>
+                where <m>m</m> is the mass supposed to be at the origin of coordinates.
+            </p>
+            <p>
+                At any point where <m>r</m> is finite
+                <md>
+                    <mrow>\frac{dX}{dx} + \frac{dY}{dy} + \frac{dZ}{dz} = 0,</mrow>
+                </md>
+                <!-- page 24 (PDF 62) -->
+                but at the origin these quantities become infinite.
+                For any closed surface not including the origin, the surface-integral is zero.
+                If a closed surface includes the origin, its surface-integral is <m>4\pi m</m>.
+            </p>
+            <p>
+                If, for any reason, we wish to treat the region round <m>m</m> as if it were not periphractic, we must draw a line from <m>m</m> to an infinite distance, and in taking surface-integrals we must remember to add <m>4\pi m</m> whenever this line crosses from the negative to the positive side of the surface.
+            </p>
+        </paragraphs>
+    </section>
+
+    <!-- Original: Art. 23, under the subheading "On Right-handed and Left-handed Relations in Space." -->
+    <section xml:id="preliminary-measurement-art-23">
+        <title>On Right-handed and Left-handed Relations in Space</title>
+        <p>
+            In this treatise the motions of translation along any axis and of rotation about that axis, will be assumed to be of the same sign when their directions correspond to those of the translation and rotation of an ordinary or right-handed screw<!-- Original: footnote *, printed in three paragraphs; a PreTeXt footnote holds one, so they are run together. --><fn>The combined action of the muscles of the arm when we turn the upper side of the right-hand outwards, and at the same time thrust the hand forwards, will impress the right-handed screw motion on the memory more firmly than any verbal definition. A common corkscrew may be used as a material symbol of the same relation. Professor W. H. Miller has suggested to me that as the tendrils of the vine are right-handed screws and those of the hop left-handed, the two systems of relations in space might be called those of the vine and the hop respectively. The system of the vine, which we adopt, is that of Linnæus, and of screw-makers in all civilized countries except Japan. De Candolle was the first who called the hop-tendril right-handed, and in this he is followed by Listing, and by most writers on the rotatory polarization of light. Screws like the hop-tendril are made for the couplings of railway-carriages, and for the fittings of wheels on the left side of ordinary carriages, but they are always called left-handed screws by those who use them.</fn>.
+        </p>
+        <p>
+            For instance, if the actual rotation of the earth from west to east is taken positive, the direction of the earth's axis from south to north will be taken positive, and if a man walks forward in the positive direction, the positive rotation is in the order, head, right-hand, feet, left-hand.
+        </p>
+        <p>
+            If we place ourselves on the positive side of a surface, the positive direction along its bounding curve will be opposite to the motion of the hands of a watch with its face towards us.
+        </p>
+        <p>
+            This is the right-handed system which is adopted in Thomson and Tait's <pubtitle>Natural Philosophy</pubtitle>, § 243.
+            The opposite, or left-handed system, is adopted in Hamilton's and Tait's <pubtitle>Quaternions</pubtitle>.
+            The operation of passing from the one system to the other is called, by Listing, <em>Perversion</em>.
+        </p>
+        <p>
+            The reflexion of an object in a mirror is a perverted image of the object.
+        </p>
+        <p>
+            When we use the Cartesian axes of <m>x, y, z</m>, we shall draw them
+            <!-- page 25 (PDF 63) -->
+            so that the ordinary conventions about the cyclic order of the symbols lead to a right-handed system of directions in space.
+            Thus, if <m>x</m> is drawn eastward and <m>y</m> northward, <m>z</m> must be drawn upward.
+        </p>
+        <p>
+            The areas of surfaces will be taken positive when the order of integration coincides with the cyclic order of the symbols.
+            Thus, the area of a closed curve in the plane of <m>xy</m> may be written either
+            <md>
+                <mrow>\int x\, dy \qquad \text{or} \qquad -\int y\, dx;</mrow>
+            </md>
+            the order of integration being <m>x, y</m> in the first expression, and <m>y, x</m> in the second.
+        </p>
+        <p>
+            This relation between the two products <m>dx\,dy</m> and <m>dy\,dx</m> may be compared with that between the products of two perpendicular vectors in the doctrine of Quaternions, the sign of which depends on the order of multiplication, and with the reversal of the sign of a determinant when the adjoining rows or columns are exchanged.
+        </p>
+        <p>
+            For similar reasons a volume-integral is to be taken positive when the order of integration is in the cyclic order of the variables <m>x, y, z</m>, and negative when the cyclic order is reversed.
+        </p>
+        <p>
+            We now proceed to prove a theorem which is useful as establishing a connexion between the surface-integral taken over a finite surface and a line-integral taken round its boundary.
+        </p>
+    </section>
+
+    <!-- Original: Art. 24 -->
+    <section xml:id="preliminary-measurement-art-24">
+        <title/>
+        <!-- Original: Theorem IV -->
+        <theorem xml:id="preliminary-measurement-theorem-IV">
+            <title>IV</title>
+            <statement>
+                <p>
+                    A line-integral taken round a closed curve may be expressed in terms of a surface-integral taken over a surface bounded by the curve.
+                </p>
+            </statement>
+        </theorem>
+        <p>
+            Let <m>X, Y, Z</m> be the components of a vector quantity <m>\mathfrak{A}</m> whose line-integral is to be taken round a closed curve <m>s</m>.
+        </p>
+        <p>
+            Let <m>S</m> be any continuous finite surface bounded entirely by the closed curve <m>s</m>, and let <m>\xi, \eta, \zeta</m> be the components of another vector quantity <m>\mathfrak{B}</m>, related to <m>X, Y, Z</m> by the equations
+            <md>
+                <!-- Original: (1) -->
+                <mrow xml:id="preliminary-measurement-eq-24-1" number="yes">\xi = \frac{dZ}{dy} - \frac{dY}{dz}, \qquad \eta = \frac{dX}{dz} - \frac{dZ}{dx}, \qquad \zeta = \frac{dY}{dx} - \frac{dX}{dy}.</mrow>
+            </md>
+            Then the surface-integral of <m>\mathfrak{B}</m> taken over the surface <m>S</m> is equal to the line-integral of <m>\mathfrak{A}</m> taken round the curve <m>s</m>.
+            It is manifest that <m>\xi, \eta, \zeta</m> fulfil of themselves the solenoidal condition
+            <md>
+                <mrow>\frac{d\xi}{dx} + \frac{d\eta}{dy} + \frac{d\zeta}{dz} = 0.</mrow>
+            </md>
+        </p>
+        <p>
+            Let <m>l, m, n</m> be the direction-cosines of the normal to an element
+            <!-- page 26 (PDF 64) -->
+            of the surface <m>dS</m>, reckoned in the positive direction.
+            Then the value of the surface-integral of <m>\mathfrak{B}</m> may be written
+            <md>
+                <!-- Original: (2) -->
+                <mrow xml:id="preliminary-measurement-eq-24-2" number="yes">\iint (l\xi + m\eta + n\zeta)\, dS.</mrow>
+            </md>
+        </p>
+        <!-- PDF 64-65: the letter paired with beta is read as Greek alpha (see notes); the conventions leave a / alpha unsettled. -->
+        <p>
+            In order to form a definite idea of the meaning of the element <m>dS</m>, we shall suppose that the values of the coordinates <m>x, y, z</m> for every point of the surface are given as functions of two independent variables <m>\alpha</m> and <m>\beta</m>.
+            If <m>\beta</m> is constant and <m>\alpha</m> varies, the point <m>(x, y, z)</m> will describe a curve on the surface, and if a series of values is given to <m>\beta</m>, a series of such curves will be traced, all lying on the surface <m>S</m>.
+            In the same way, by giving a series of constant values to <m>\alpha</m>, a second series of curves may be traced, cutting the first series, and dividing the whole surface into elementary portions, any one of which may be taken as the element <m>dS</m>.
+        </p>
+        <p>
+            The projection of this element on the plane of <m>y, z</m> is, by the ordinary formula,
+            <md>
+                <!-- Original: (3) -->
+                <mrow xml:id="preliminary-measurement-eq-24-3" number="yes">l\, dS = \left(\frac{dy}{d\alpha}\frac{dz}{d\beta} - \frac{dy}{d\beta}\frac{dz}{d\alpha}\right) d\beta\, d\alpha.</mrow>
+            </md>
+            The expressions for <m>m\,dS</m> and <m>n\,dS</m> are obtained from this by substituting <m>x, y, z</m> in cyclic order.
+        </p>
+        <p>
+            The surface-integral which we have to find is
+            <md>
+                <!-- Original: (4) -->
+                <mrow xml:id="preliminary-measurement-eq-24-4" number="yes">\iint (l\xi + m\eta + n\zeta)\, dS;</mrow>
+            </md>
+            or, substituting the values of <m>\xi, \eta, \zeta</m> in terms of <m>X, Y, Z</m>,
+            <md>
+                <!-- Original: (5) -->
+                <mrow xml:id="preliminary-measurement-eq-24-5" number="yes">\iint \left(m\frac{dX}{dz} - n\frac{dX}{dy} + n\frac{dY}{dx} - l\frac{dY}{dz} + l\frac{dZ}{dy} - m\frac{dZ}{dx}\right) dS.</mrow>
+            </md>
+            The part of this which depends on <m>X</m> may be written
+            <md>
+                <!-- Original: (6) -->
+                <mrow xml:id="preliminary-measurement-eq-24-6" number="yes">\iint \left\{\frac{dX}{dz}\left(\frac{dz}{d\alpha}\frac{dx}{d\beta} - \frac{dz}{d\beta}\frac{dx}{d\alpha}\right) - \frac{dX}{dy}\left(\frac{dx}{d\alpha}\frac{dy}{d\beta} - \frac{dx}{d\beta}\frac{dy}{d\alpha}\right)\right\} d\beta\, d\alpha;</mrow>
+            </md>
+            adding and subtracting <m>\dfrac{dX}{dx}\dfrac{dx}{d\alpha}\dfrac{dx}{d\beta}</m>, this becomes
+            <md>
+                <mrow>\amp \iint \left\{\frac{dx}{d\beta}\left(\frac{dX}{dx}\frac{dx}{d\alpha} + \frac{dX}{dy}\frac{dy}{d\alpha} + \frac{dX}{dz}\frac{dz}{d\alpha}\right)\right.</mrow>
+                <!-- Original: (7) -->
+                <mrow xml:id="preliminary-measurement-eq-24-7" number="yes">\amp \qquad \left. - \frac{dx}{d\alpha}\left(\frac{dX}{dx}\frac{dx}{d\beta} + \frac{dX}{dy}\frac{dy}{d\beta} + \frac{dX}{dz}\frac{dz}{d\beta}\right)\right\} d\beta\, d\alpha;</mrow>
+                <!-- Original: (8) -->
+                <mrow xml:id="preliminary-measurement-eq-24-8" number="yes">\amp = \iint \left(\frac{dX}{d\alpha}\frac{dx}{d\beta} - \frac{dX}{d\beta}\frac{dx}{d\alpha}\right) d\beta\, d\alpha.</mrow>
+            </md>
+        </p>
+        <!-- PDF 64-65: a reader's pencil bracket and "Dele" in the margin; not printed. -->
+        <p>
+            As we have made no assumption as to the form of the functions <m>\alpha</m> and <m>\beta</m>, we may assume that <m>\alpha</m> is a function of <m>X</m>, or, in other words, that the curves for which <m>\alpha</m> is constant are those for which
+            <!-- page 27 (PDF 65) -->
+            <m>X</m> is constant.
+            In this case <m>\dfrac{dX}{d\beta} = 0</m>, and the expression becomes by integration with respect to <m>\alpha</m>,
+            <md>
+                <!-- Original: (9) -->
+                <mrow xml:id="preliminary-measurement-eq-24-9" number="yes">\iint \frac{dX}{d\alpha}\frac{dx}{d\beta}\, d\beta\, d\alpha = \int X\frac{dx}{d\beta}\, d\beta;</mrow>
+            </md>
+            where the integration is now to be performed round the closed curve.
+            Since all the quantities are now expressed in terms of one variable <m>\beta</m>, we may make <m>s</m>, the length of the bounding curve, the independent variable, and the expression may then be written
+            <md>
+                <!-- Original: (10) -->
+                <mrow xml:id="preliminary-measurement-eq-24-10" number="yes">\int X\frac{dx}{ds}\, ds,</mrow>
+            </md>
+            where the integration is to be performed round the curve <m>s</m>.
+            We may treat in the same way the parts of the surface-integral which depend upon <m>Y</m> and <m>Z</m>, so that we get finally,
+            <md>
+                <!-- Original: (11) -->
+                <mrow xml:id="preliminary-measurement-eq-24-11" number="yes">\iint (l\xi + m\eta + n\zeta)\, dS = \int \left(X\frac{dx}{ds} + Y\frac{dy}{ds} + Z\frac{dz}{ds}\right) ds;</mrow>
+            </md>
+            where the first integral is extended over the surface <m>S</m>, and the second round the bounding curve <m>s</m><!-- Original: footnote * --><fn>This theorem was given by Professor Stokes, <pubtitle>Smith's Prize Examination</pubtitle>, 1854, question 8. It is proved in Thomson and Tait's <pubtitle>Natural Philosophy</pubtitle>, § 190 (<em>j</em>).</fn>.
+        </p>
+    </section>
+
+    <!-- Original: Art. 25, under the subheading "On the effect of the operator ∇ on a vector function." -->
+    <section xml:id="preliminary-measurement-art-25">
+        <title>On the effect of the operator <m>\nabla</m> on a vector function</title>
+        <p>
+            We have seen that the operation denoted by <m>\nabla</m> is that by which a vector quantity is deduced from its potential.
+            The same operation, however, when applied to a vector function, produces results which enter into the two theorems we have just proved (<xref ref="preliminary-measurement-theorem-III" text="custom">III</xref> and <xref ref="preliminary-measurement-theorem-IV" text="custom">IV</xref>).
+            The extension of this operator to vector displacements, and most of its further development, is due to Professor Tait<!-- Original: footnote † --><fn>See <pubtitle>Proc. R. S. Edin.</pubtitle>, April 28, 1862. <sq>On Green's and other allied Theorems,</sq> <pubtitle>Trans. R. S. Edin.</pubtitle>, 1869<ndash/>70, a very valuable paper; and <sq>On some Quaternion Integrals,</sq> <pubtitle>Proc. R. S. Edin.</pubtitle>, 1870<ndash/>71.</fn>.
+        </p>
+        <p>
+            Let <m>\sigma</m> be a vector function of <m>\rho</m>, the vector of a variable point.
+            Let us suppose, as usual, that
+            <md>
+                <mrow>\amp \rho = ix + jy + kz,</mrow>
+                <mrow>\text{and} \qquad \amp \sigma = iX + jY + kZ;</mrow>
+            </md>
+            where <m>X, Y, Z</m> are the components of <m>\sigma</m> in the directions of the axes.
+        </p>
+        <p>
+            We have to perform on <m>\sigma</m> the operation
+            <md>
+                <mrow>\nabla = i\frac{d}{dx} + j\frac{d}{dy} + k\frac{d}{dz}.</mrow>
+            </md>
+            Performing this operation, and remembering the rules for the
+            <!-- page 28 (PDF 66) -->
+            multiplication of <m>i, j, k</m>, we find that <m>\nabla\sigma</m> consists of two parts, one scalar and the other vector.
+        </p>
+        <p>
+            The scalar part is
+            <md>
+                <mrow>S\nabla\sigma = -\left(\frac{dX}{dx} + \frac{dY}{dy} + \frac{dZ}{dz}\right), \quad \text{see Theorem III},</mrow>
+            </md>
+            and the vector part is
+            <md>
+                <mrow>V\nabla\sigma = i\left(\frac{dZ}{dy} - \frac{dY}{dz}\right) + j\left(\frac{dX}{dz} - \frac{dZ}{dx}\right) + k\left(\frac{dY}{dx} - \frac{dX}{dy}\right).</mrow>
+            </md>
+        </p>
+        <p>
+            If the relation between <m>X, Y, Z</m> and <m>\xi, \eta, \zeta</m> is that given by equation <xref ref="preliminary-measurement-eq-24-1" text="custom">(1)</xref> of the last theorem, we may write
+            <md>
+                <mrow>V\nabla\sigma = i\xi + j\eta + k\zeta. \qquad \text{See Theorem IV.}</mrow>
+            </md>
+        </p>
+        <p>
+            It appears therefore that the functions of <m>X, Y, Z</m> which occur in the two theorems are both obtained by the operation <m>\nabla</m> on the vector whose components are <m>X, Y, Z</m>.
+            The theorems themselves may be written
+            <md>
+                <!-- PDF 66: the volume element is printed with Greek final sigma (d followed by a descending s-shaped letter), the surface element with italic s; see notes.  The letter after U is read as nu (pointed foot). -->
+                <mrow>\amp \iiint S\nabla\sigma\, d\varsigma = \iint S.\sigma\, U\nu\, ds, \tag{III}</mrow>
+                <mrow>\text{and} \qquad \amp \int S\sigma\, d\rho = \iint S.\nabla\sigma\, U\nu\, ds; \tag{IV}</mrow>
+            </md>
+            where <m>d\varsigma</m> is an element of a volume, <m>ds</m> of a surface, <m>d\rho</m> of a curve, and <m>U\nu</m> a unit-vector in the direction of the normal.
+        </p>
+        <p>
+            To understand the meaning of these functions of a vector, let us suppose that <m>\sigma_0</m> is the value of <m>\sigma</m> at a point <m>P</m>, and let us examine the value of <m>\sigma - \sigma_0</m> in the neighbourhood of <m>P</m>.
+            If we draw a closed surface round <m>P</m>, then, if the surface-integral of <m>\sigma</m> over this surface is directed inwards, <m>S\nabla\sigma</m> will be positive, and the vector <m>\sigma - \sigma_0</m> near the point <m>P</m> will be on the whole directed towards <m>P</m>, as in the figure <xref ref="preliminary-measurement-figure-1" text="custom">(1)</xref>.
+        </p>
+        <!-- Original: Fig. 1 (no caption beyond the label), set beside the text on PDF 66 -->
+        <figure xml:id="preliminary-measurement-figure-1">
+            <caption/>
+            <image source="preliminary-measurement-figure-1" width="22%">
+                <description><p>Eight arrows arranged evenly round a point marked P, each pointing inward towards P: from above, below, left, right and the four diagonals.</p></description>
+            </image>
+        </figure>
+        <p>
+            I propose therefore to call the scalar part of <m>\nabla\sigma</m> the <em>convergence</em> of <m>\sigma</m> at the point <m>P</m>.
+        </p>
+        <p>
+            To interpret the vector part of <m>\nabla\sigma</m>, let us suppose ourselves to be looking in the direction of the vector whose components are <m>\xi, \eta, \zeta</m>, and let us examine the vector <m>\sigma - \sigma_0</m> near the point <m>P</m>.
+            It will appear as in the figure <xref ref="preliminary-measurement-figure-2" text="custom">(2)</xref>, this vector being arranged on the whole tangentially in the direction opposite to the hands of a watch.
+        </p>
+        <!-- Original: Fig. 2 (no caption beyond the label), set beside the text on PDF 66 -->
+        <figure xml:id="preliminary-measurement-figure-2">
+            <caption/>
+            <image source="preliminary-measurement-figure-2" width="15%">
+                <description><p>Four arrows on the sides of a square round a point marked P: the top arrow points left, the left arrow points down, the bottom arrow points right and the right arrow points up, so that together they turn about P opposite to the hands of a watch.</p></description>
+            </image>
+        </figure>
+        <p>
+            I propose (with great diffidence) to call the vector part of <m>\nabla\sigma</m> the <em>curl</em>, or the <em>version</em> of <m>\sigma</m> at the point <m>P</m>.
+        </p>
+        <!-- page 29 (PDF 67) -->
+        <p>
+            At <xref ref="preliminary-measurement-figure-3" text="custom">Fig. 3</xref> we have an illustration of curl combined with convergence.
+        </p>
+        <!-- Original: Fig. 3 (no caption beyond the label), set beside the text on PDF 67 -->
+        <figure xml:id="preliminary-measurement-figure-3">
+            <caption/>
+            <image source="preliminary-measurement-figure-3" width="17%">
+                <description><p>Four slanting arrows round a central dot, each pointing towards the dot but turned aside from it, so that they suggest at once an inward motion and a turning about the dot.</p></description>
+            </image>
+        </figure>
+        <p>
+            Let us now consider the meaning of the equation
+            <md>
+                <mrow>V\nabla\sigma = 0.</mrow>
+            </md>
+            This implies that <m>\nabla\sigma</m> is a scalar, or that the vector <m>\sigma</m> is the slope of some scalar function <m>\Psi</m>.
+            These applications of the operator <m>\nabla</m> are due to Professor Tait<!-- Original: footnote * --><fn><pubtitle>Proceedings R. S. Edin.</pubtitle>, 1862.</fn>.
+            A more complete development of the theory is given in his paper <sq>On Green's and other allied Theorems,</sq><!-- Original: footnote †, its mark printed inside the quotation, before the comma; a footnote is not allowed inside sq, so it follows the closing quote. --><fn><pubtitle>Trans. R. S. Edin.</pubtitle>, 1869<ndash/>70.</fn> to which I refer the reader for the purely Quaternion investigation of the properties of the operator <m>\nabla</m>.
+        </p>
+    </section>
+
+    <!-- Original: Art. 26 -->
+    <section xml:id="preliminary-measurement-art-26">
+        <title/>
+        <p>
+            One of the most remarkable properties of the operator <m>\nabla</m> is that when repeated it becomes
+            <md>
+                <mrow>\nabla^2 = -\left(\frac{d^2}{dx^2} + \frac{d^2}{dy^2} + \frac{d^2}{dz^2}\right),</mrow>
+            </md>
+            an operator occurring in all parts of Physics, which we may refer to as Laplace's Operator.
+        </p>
+        <p>
+            This operator is itself essentially scalar.
+            When it acts on a scalar function the result is scalar, when it acts on a vector function the result is a vector.
+        </p>
+        <p>
+            If, with any point <m>P</m> as centre, we draw a small sphere whose radius is <m>r</m>, then if <m>q_0</m> is the value of <m>q</m> at the centre, and <m>\bar{q}</m> the mean value of <m>q</m> for all points within the sphere,
+            <md>
+                <mrow>q_0 - \bar{q} = \tfrac{1}{10} r^2 \nabla^2 q;</mrow>
+            </md>
+            so that the value at the centre exceeds or falls short of the mean value according as <m>\nabla^2 q</m> is positive or negative.
+        </p>
+        <p>
+            I propose therefore to call <m>\nabla^2 q</m> the <em>concentration</em> of <m>q</m> at the point <m>P</m>, because it indicates the excess of the value of <m>q</m> at that point over its mean value in the neighbourhood of the point.
+        </p>
+        <p>
+            If <m>q</m> is a scalar function, the method of finding its mean value is well known.
+            If it is a vector function, we must find its mean value by the rules for integrating vector functions.
+            The result of course is a vector.
+        </p>
+    </section>
 </chapter>
