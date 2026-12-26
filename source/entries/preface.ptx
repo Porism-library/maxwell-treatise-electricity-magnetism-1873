@@ -1,7 +1,413 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <preface xml:id="preface" xmlns:xi="http://www.w3.org/2001/XInclude">
     <title>Preface</title>
+
+    <!-- page [v] (PDF 11) -->
+    <!-- Page v prints no page number. The library's accession stamp "812245" at its foot is not transcribed. -->
     <p>
-        Not yet transcribed (printed pages v-xiv).
+        The fact that certain bodies, after being rubbed,
+        appear to attract other bodies, was known to the
+        ancients. In modern times, a great variety of other
+        phenomena have been observed, and have been found
+        to be related to these phenomena of attraction. They
+        have been classed under the name of <em>Electric</em> phenomena,
+        amber, <foreign xml:lang="el">ἤλεκτρον</foreign>, having been the substance
+        in which they were first described.
+    </p>
+
+    <p>
+        Other bodies, particularly the loadstone, and pieces
+        of iron and steel which have been subjected to certain
+        processes, have also been long known to exhibit phenomena
+        of action at a distance. These phenomena,
+        with others related to them, were found to differ from
+        the electric phenomena, and have been classed under
+        the name of <em>Magnetic</em> phenomena, the loadstone, <foreign xml:lang="el">μάγνης</foreign>,
+        being found in the Thessalian Magnesia.
+    </p>
+
+    <p>
+        These two classes of phenomena have since been
+        found to be related to each other, and the relations
+        between the various phenomena of both classes, so
+        far as they are known, constitute the science of Electromagnetism.
+    </p>
+
+    <p>
+        In the following Treatise I propose to describe the
+        <!-- page vi (PDF 12) -->
+        most important of these phenomena, to shew how they
+        may be subjected to measurement, and to trace the
+        mathematical connexions of the quantities measured.
+        Having thus obtained the data for a mathematical
+        theory of electromagnetism, and having shewn how
+        this theory may be applied to the calculation of phenomena,
+        I shall endeavour to place in as clear a light
+        as I can the relations between the mathematical form
+        of this theory and that of the fundamental science of
+        Dynamics, in order that we may be in some degree
+        prepared to determine the kind of dynamical phenomena
+        among which we are to look for illustrations or
+        explanations of the electromagnetic phenomena.
+    </p>
+
+    <p>
+        In describing the phenomena, I shall select those
+        which most clearly illustrate the fundamental ideas of
+        the theory, omitting others, or reserving them till the
+        reader is more advanced.
+    </p>
+
+    <p>
+        The most important aspect of any phenomenon from
+        a mathematical point of view is that of a measurable
+        quantity. I shall therefore consider electrical phenomena
+        chiefly with a view to their measurement, describing
+        the methods of measurement, and defining
+        the standards on which they depend.
+    </p>
+
+    <p>
+        In the application of mathematics to the calculation
+        of electrical quantities, I shall endeavour in the first
+        place to deduce the most general conclusions from the
+        data at our disposal, and in the next place to apply
+        the results to the simplest cases that can be chosen.
+        I shall avoid, as much as I can, those questions which,
+        though they have elicited the skill of mathematicians,
+        have not enlarged our knowledge of science.
+    </p>
+
+    <!-- page vii (PDF 13) -->
+    <p>
+        The internal relations of the different branches of
+        the science which we have to study are more numerous
+        and complex than those of any other science hitherto
+        developed. Its external relations, on the one hand to
+        dynamics, and on the other to heat, light, chemical
+        action, and the constitution of bodies, seem to indicate
+        the special importance of electrical science as an aid
+        to the interpretation of nature.
+    </p>
+
+    <p>
+        It appears to me, therefore, that the study of electromagnetism
+        in all its extent has now become of the
+        first importance as a means of promoting the progress
+        of science.
+    </p>
+
+    <p>
+        The mathematical laws of the different classes of
+        phenomena have been to a great extent satisfactorily
+        made out.
+    </p>
+
+    <p>
+        The connexions between the different classes of phenomena
+        have also been investigated, and the probability
+        of the rigorous exactness of the experimental
+        laws has been greatly strengthened by a more extended
+        knowledge of their relations to each other.
+    </p>
+
+    <p>
+        Finally, some progress has been made in the reduction
+        of electromagnetism to a dynamical science,
+        by shewing that no electromagnetic phenomenon is
+        contradictory to the supposition that it depends on
+        purely dynamical action.
+    </p>
+
+    <p>
+        What has been hitherto done, however, has by no
+        means exhausted the field of electrical research. It
+        has rather opened up that field, by pointing out subjects
+        of enquiry, and furnishing us with means of
+        investigation.
+    </p>
+
+    <p>
+        It is hardly necessary to enlarge upon the beneficial
+        <!-- page viii (PDF 14) -->
+        results of magnetic research on navigation, and the
+        importance of a knowledge of the true direction of
+        the compass, and of the effect of the iron in a ship.
+        But the labours of those who have endeavoured to
+        render navigation more secure by means of magnetic
+        observations have at the same time greatly advanced
+        the progress of pure science.
+    </p>
+
+    <p>
+        Gauss, as a member of the German Magnetic Union,
+        brought his powerful intellect to bear on the theory
+        of magnetism, and on the methods of observing it,
+        and he not only added greatly to our knowledge of
+        the theory of attractions, but reconstructed the whole
+        of magnetic science as regards the instruments used,
+        the methods of observation, and the calculation of the
+        results, so that his memoirs on Terrestrial Magnetism
+        may be taken as models of physical research by all
+        those who are engaged in the measurement of any
+        of the forces in nature.
+    </p>
+
+    <p>
+        The important applications of electromagnetism to
+        telegraphy have also reacted on pure science by giving
+        a commercial value to accurate electrical measurements,
+        and by affording to electricians the use of
+        apparatus on a scale which greatly transcends that
+        of any ordinary laboratory. The consequences of this
+        demand for electrical knowledge, and of these experimental
+        opportunities for acquiring it, have been already
+        very great, both in stimulating the energies of advanced
+        electricians, and in diffusing among practical
+        men a degree of accurate knowledge which is likely
+        to conduce to the general scientific progress of the
+        whole engineering profession.
+    </p>
+
+    <!-- page ix (PDF 15) -->
+    <p>
+        There are several treatises in which electrical and
+        magnetic phenomena are described in a popular way.
+        These, however, are not what is wanted by those who
+        have been brought face to face with quantities to be
+        measured, and whose minds do not rest satisfied with
+        lecture-room experiments.
+    </p>
+
+    <p>
+        There is also a considerable mass of mathematical
+        memoirs which are of great importance in electrical
+        science, but they lie concealed in the bulky Transactions
+        of learned societies; they do not form a connected
+        system; they are of very unequal merit, and
+        they are for the most part beyond the comprehension
+        of any but professed mathematicians.
+    </p>
+
+    <p>
+        I have therefore thought that a treatise would be
+        useful which should have for its principal object to
+        take up the whole subject in a methodical manner,
+        and which should also indicate how each part of the
+        subject is brought within the reach of methods of
+        verification by actual measurement.
+    </p>
+
+    <p>
+        The general complexion of the treatise differs considerably
+        from that of several excellent electrical
+        works, published, most of them, in Germany, and it
+        may appear that scant justice is done to the speculations
+        of several eminent electricians and mathematicians.
+        One reason of this is that before I began
+        the study of electricity I resolved to read no mathematics
+        on the subject till I had first read through
+        Faraday's <pubtitle>Experimental Researches on Electricity</pubtitle>. I
+        was aware that there was supposed to be a difference
+        between Faraday's way of conceiving phenomena and
+        that of the mathematicians, so that neither he nor
+        <!-- page x (PDF 16) -->
+        they were satisfied with each other's language. I had
+        also the conviction that this discrepancy did not arise
+        from either party being wrong. I was first convinced
+        of this by Sir William Thomson<fn>I take this opportunity of acknowledging my obligations to Sir
+        W. Thomson and to Professor Tait for many valuable suggestions made
+        during the printing of this work.</fn>, to whose advice and
+        assistance, as well as to his published papers, I owe
+        most of what I have learned on the subject.
+    </p>
+
+    <p>
+        As I proceeded with the study of Faraday, I perceived
+        that his method of conceiving the phenomena
+        was also a mathematical one, though not exhibited
+        in the conventional form of mathematical symbols. I
+        also found that these methods were capable of being
+        expressed in the ordinary mathematical forms, and
+        thus compared with those of the professed mathematicians.
+    </p>
+
+    <p>
+        For instance, Faraday, in his mind's eye, saw lines
+        of force traversing all space where the mathematicians
+        saw centres of force attracting at a distance: Faraday
+        saw a medium where they saw nothing but distance:
+        Faraday sought the seat of the phenomena in real
+        actions going on in the medium, they were satisfied
+        that they had found it in a power of action at a
+        distance impressed on the electric fluids.
+    </p>
+
+    <p>
+        When I had translated what I considered to be
+        Faraday's ideas into a mathematical form, I found
+        that in general the results of the two methods coincided,
+        so that the same phenomena were accounted
+        for, and the same laws of action deduced by both
+        methods, but that Faraday's methods resembled those
+        <!-- page xi (PDF 17) -->
+        in which we begin with the whole and arrive at the
+        parts by analysis, while the ordinary mathematical
+        methods were founded on the principle of beginning
+        with the parts and building up the whole by synthesis.
+    </p>
+
+    <p>
+        I also found that several of the most fertile methods
+        of research discovered by the mathematicians could be
+        expressed much better in terms of ideas derived from
+        Faraday than in their original form.
+    </p>
+
+    <p>
+        The whole theory, for instance, of the potential, considered
+        as a quantity which satisfies a certain partial
+        differential equation, belongs essentially to the method
+        which I have called that of Faraday. According to
+        the other method, the potential, if it is to be considered
+        at all, must be regarded as the result of a summation
+        of the electrified particles divided each by its distance
+        from a given point. Hence many of the mathematical
+        discoveries of Laplace, Poisson, Green and
+        Gauss find their proper place in this treatise, and their
+        appropriate expression in terms of conceptions mainly
+        derived from Faraday.
+    </p>
+
+    <p>
+        Great progress has been made in electrical science,
+        chiefly in Germany, by cultivators of the theory of
+        action at a distance. The valuable electrical measurements
+        of W. Weber are interpreted by him according
+        to this theory, and the electromagnetic speculation
+        which was originated by Gauss, and carried on by
+        Weber, Riemann, J. and C. Neumann, Lorenz, &amp;c. is
+        founded on the theory of action at a distance, but
+        depending either directly on the relative velocity of the
+        particles, or on the gradual propagation of something,
+        <!-- page xii (PDF 18) -->
+        whether potential or force, from the one particle to
+        the other. The great success which these eminent
+        men have attained in the application of mathematics
+        to electrical phenomena gives, as is natural, additional
+        weight to their theoretical speculations, so that
+        those who, as students of electricity, turn to them as
+        the greatest authorities in mathematical electricity,
+        would probably imbibe, along with their mathematical
+        methods, their physical hypotheses.
+    </p>
+
+    <p>
+        These physical hypotheses, however, are entirely
+        alien from the way of looking at things which I
+        adopt, and one object which I have in view is that
+        some of those who wish to study electricity may, by
+        reading this treatise, come to see that there is another
+        way of treating the subject, which is no less fitted to
+        explain the phenomena, and which, though in some
+        parts it may appear less definite, corresponds, as I
+        think, more faithfully with our actual knowledge, both
+        in what it affirms and in what it leaves undecided.
+    </p>
+
+    <p>
+        In a philosophical point of view, moreover, it is
+        exceedingly important that two methods should be
+        compared, both of which have succeeded in explaining
+        the principal electromagnetic phenomena, and both of
+        which have attempted to explain the propagation of
+        light as an electromagnetic phenomenon, and have
+        actually calculated its velocity, while at the same time
+        the fundamental conceptions of what actually takes
+        place, as well as most of the secondary conceptions of
+        the quantities concerned, are radically different.
+    </p>
+
+    <p>
+        I have therefore taken the part of an advocate rather
+        than that of a judge, and have rather exemplified one
+        <!-- page xiii (PDF 19) -->
+        method than attempted to give an impartial description
+        of both. I have no doubt that the method which I
+        have called the German one will also find its supporters,
+        and will be expounded with a skill worthy
+        of its ingenuity.
+    </p>
+
+    <p>
+        I have not attempted an exhaustive account of electrical
+        phenomena, experiments, and apparatus. The
+        student who desires to read all that is known on these
+        subjects will find great assistance from the <pubtitle>Traité
+        d'Electricité</pubtitle> of Professor A. de la Rive, and from several
+        German treatises, such as Wiedemann's <pubtitle>Galvanismus</pubtitle>,
+        Riess' <pubtitle>Reibungselektricität</pubtitle>, Beer's <pubtitle>Einleitung in die Elektrostatik</pubtitle>,
+        &amp;c.
+    </p>
+
+    <p>
+        I have confined myself almost entirely to the mathematical
+        treatment of the subject, but I would
+        recommend the student, after he has learned, experimentally
+        if possible, what are the phenomena to be
+        observed, to read carefully Faraday's <pubtitle>Experimental
+        Researches in Electricity</pubtitle>. He will there find a strictly
+        contemporary historical account of some of the greatest
+        electrical discoveries and investigations, carried on in
+        an order and succession which could hardly have been
+        improved if the results had been known from the
+        first, and expressed in the language of a man who
+        devoted much of his attention to the methods of accurately
+        describing scientific operations and their results<fn><pubtitle>Life and Letters of Faraday</pubtitle>, vol. i. p. 395.</fn>.
+    </p>
+
+    <p>
+        It is of great advantage to the student of any
+        subject to read the original memoirs on that subject,
+        for science is always most completely assimilated when
+        <!-- page xiv (PDF 20) -->
+        it is in the nascent state, and in the case of Faraday's
+        <pubtitle>Researches</pubtitle> this is comparatively easy, as they are
+        published in a separate form, and may be read consecutively.
+        If by anything I have here written I
+        may assist any student in understanding Faraday's
+        modes of thought and expression, I shall regard it as
+        the accomplishment of one of my principal aims<mdash/>to
+        communicate to others the same delight which I have
+        found myself in reading Faraday's <pubtitle>Researches</pubtitle>.
+    </p>
+
+    <p>
+        The description of the phenomena, and the elementary
+        parts of the theory of each subject, will be
+        found in the earlier chapters of each of the four Parts
+        into which this treatise is divided. The student will
+        find in these chapters enough to give him an elementary
+        acquaintance with the whole science.
+    </p>
+
+    <p>
+        The remaining chapters of each Part are occupied
+        with the higher parts of the theory, the processes of
+        numerical calculation, and the instruments and methods
+        of experimental research.
+    </p>
+
+    <p>
+        The relations between electromagnetic phenomena
+        and those of radiation, the theory of molecular electric
+        currents, and the results of speculation on the nature
+        of action at a distance, are treated of in the last four
+        chapters of the second volume.
+    </p>
+
+    <!-- The date is set below the text, indented, with "Feb." in italic. -->
+    <p>
+        <em>Feb.</em> 1, 1873.
     </p>
 </preface>
