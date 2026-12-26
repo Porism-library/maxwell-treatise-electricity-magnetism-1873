@@ -108,11 +108,15 @@
             <md>
                 <mrow>E_1 = \frac{KS}{4\pi c}(B - A).</mrow>
             </md>
+        </p>
+        <p>
             The total energy will be
             <md>
                 <mrow>Q \amp = \frac{KS}{8\pi c}(B - A)^2,</mrow>
                 <mrow>\amp = \frac{2\pi}{KS}E_1^2 c.</mrow>
             </md>
+        </p>
+        <p>
             The force between the surfaces will be
             <md>
                 <mrow>F = pS \amp = \frac{KS}{8\pi}\,\frac{(B - A)^2}{c^2},</mrow>
