@@ -2,7 +2,1211 @@
 <!-- Original: IX. Spherical harmonics -->
 <chapter xml:id="part1-ch9" xmlns:xi="http://www.w3.org/2001/XInclude">
     <title>Spherical harmonics</title>
-    <p>
-        Not yet transcribed (printed pages 157-180).
-    </p>
+    <!-- page 157 (PDF 197) -->
+    <!-- Each numbered article ("128.]") is a section with the article's number in its Original comment.  An italic subheading printed just before an article is that article's title; a subheading printed inside an article is a titled paragraphs. -->
+    <!-- Equations are numbered (1) to (81) through the chapter, as printed; each keeps its printed number in an Original comment. -->
+
+    <!-- Original: Art. 128, under the subheading "On Singular Points at which the Potential becomes Infinite." -->
+    <section xml:id="part1-ch9-art-128">
+        <title>On Singular Points at which the Potential becomes Infinite</title>
+        <p>
+            We have already shewn that the potential due to a quantity of electricity <m>e</m>, condensed at a point whose coordinates are <m>(a, b, c)</m>, is
+            <md>
+                <!-- Original: (1) -->
+                <mrow xml:id="part1-ch9-eq-1" number="yes">V = \frac{e}{r};</mrow>
+            </md>
+            where <m>r</m> is the distance from the point <m>(a, b, c)</m> to the point <m>(x, y, z)</m>, and <m>V</m> is the potential at the point <m>(x, y, z)</m>.
+        </p>
+        <p>
+            At the point <m>(a, b, c)</m> the potential and all its derivatives become infinite, but at every other point they are finite and continuous, and the second derivatives of <m>V</m> satisfy Laplace's equation.
+        </p>
+        <p>
+            Hence, the value of <m>V</m>, as given by equation <xref ref="part1-ch9-eq-1"/>, may be the actual value of the potential in the space outside a closed surface surrounding the point <m>(a, b, c)</m>, but we cannot, except for purely mathematical purposes, suppose this form of the function to hold up to and at the point <m>(a, b, c)</m> itself.
+            For the resultant force close to the point would be infinite, a condition which would necessitate a discharge through the dielectric surrounding the point, and besides this it would require an infinite expenditure of work to charge a point with a finite quantity of electricity.
+        </p>
+        <p>
+            We shall call a point of this kind an infinite point of degree zero.
+            The potential and all its derivatives at such a point are infinite, but the product of the potential and the distance from the point is ultimately a finite quantity <m>e</m> when the distance is diminished without limit.
+            This quantity <m>e</m> is called the <em>charge</em> of the infinite point.
+        </p>
+        <p>
+            This may be shewn thus.
+            If <m>V'</m> be the potential due to other electrified bodies, then near the point <m>V'</m> is everywhere finite, and the whole potential is
+            <md>
+                <mrow>V = V' + \frac{e}{r},</mrow>
+            </md>
+            whence
+            <md>
+                <mrow>Vr = V'r + e.</mrow>
+            </md>
+            <!-- page 158 (PDF 198) -->
+            When <m>r</m> is indefinitely diminished <m>V'</m> remains finite, so that ultimately
+            <md>
+                <mrow>Vr = e.</mrow>
+            </md>
+        </p>
+    </section>
+
+    <!-- Original: Art. 129 -->
+    <section xml:id="part1-ch9-art-129">
+        <title/>
+        <p>
+            There are other kinds of singular points, the properties of which we shall now investigate, but, before doing so, we must define some expressions which we shall find useful in emancipating our ideas from the thraldom of systems of coordinates.
+        </p>
+        <p>
+            An <em>axis</em> is any definite direction in space.
+            We may suppose it defined in Cartesian coordinates by its three direction-cosines <m>l, m, n</m>, or, better still, we may suppose a mark made on the surface of a sphere where the radius drawn <em>from</em> the centre in the direction of the axis meets the surface.
+            We may call this point the Pole of the axis.
+            An axis has therefore one pole only, not two.
+        </p>
+        <p>
+            If through any point <m>x, y, z</m> a plane be drawn perpendicular to the axis, the perpendicular from the origin on the plane is
+            <md>
+                <!-- Original: (2) -->
+                <mrow xml:id="part1-ch9-eq-2" number="yes">p = lx + my + nz.</mrow>
+            </md>
+            The operation
+            <md>
+                <!-- Original: (3) -->
+                <mrow xml:id="part1-ch9-eq-3" number="yes">\frac{d}{dh} = l\frac{d}{dx} + m\frac{d}{dy} + n\frac{d}{dz},</mrow>
+            </md>
+            is called Differentiation with respect to an axis <m>h</m> whose direction-cosines are <m>l, m, n</m>.
+        </p>
+        <p>
+            Different axes are distinguished by different suffixes.
+        </p>
+        <p>
+            The cosine of the angle between the vector <m>r</m> and any axis <m>h_i</m> is denoted by <m>\lambda_i</m>, and the vector resolved in the direction of the axis by <m>p_i</m>, where
+            <md>
+                <!-- Original: (4) -->
+                <mrow xml:id="part1-ch9-eq-4" number="yes">\lambda_i r = l_i x + m_i y + n_i z = p_i.</mrow>
+            </md>
+        </p>
+        <p>
+            The cosine of the angle between two axes <m>h_i</m> and <m>h_j</m> is denoted by <m>\mu_{ij}</m> where
+            <md>
+                <!-- Original: (5) -->
+                <mrow xml:id="part1-ch9-eq-5" number="yes">\mu_{ij} = l_i l_j + m_i m_j + n_i n_j.</mrow>
+            </md>
+        </p>
+        <p>
+            From these definitions it is evident that
+            <md>
+                <!-- Original: (6) -->
+                <mrow xml:id="part1-ch9-eq-6" number="yes">\frac{dr}{dh_i} = \frac{p_i}{r} = \lambda_i,</mrow>
+                <!-- Original: (7) -->
+                <mrow xml:id="part1-ch9-eq-7" number="yes">\frac{dp_j}{dh_i} = \mu_{ij} = \frac{dp_i}{dh_j},</mrow>
+                <!-- Original: (8) -->
+                <mrow xml:id="part1-ch9-eq-8" number="yes">\frac{d\lambda_i}{dh_j} = \frac{\mu_{ij} - \lambda_i \lambda_j}{r}.</mrow>
+            </md>
+        </p>
+        <p>
+            Now let us suppose that the potential at the point <m>(x, y, z)</m> due to a singular point of any degree placed at the origin is
+            <md>
+                <mrow>Mf(x, y, z).</mrow>
+            </md>
+        </p>
+        <p>
+            If such a point be placed at the extremity of the axis <m>h</m>, the potential at <m>(x, y, z)</m> will be
+            <md>
+                <mrow>Mf\bigl((x-lh), (y-mh), (z-nh)\bigr);</mrow>
+            </md>
+            <!-- page 159 (PDF 199) -->
+            and if a point in all respects equal and of opposite sign be placed at the origin, the potential due to the pair of points will be
+            <md>
+                <mrow>V = Mf\{(x-lh), (y-mh), (z-nh)\} - Mf(x, y, z),</mrow>
+                <!-- The page prints a capital F in the second line (a reader's pencil has written f under it). -->
+                <mrow>= -Mh\frac{d}{dh} F(x, y, z) + \text{terms containing } h^2.</mrow>
+            </md>
+        </p>
+        <p>
+            If we now diminish <m>h</m> and increase <m>M</m> without limit, their product <m>Mh</m> remaining constant and equal to <m>M'</m>, the ultimate value of the potential of the pair of points will be
+            <md>
+                <!-- Original: (9) -->
+                <mrow xml:id="part1-ch9-eq-9" number="yes">V' = -M'\frac{d}{dh} f(x, y, z).</mrow>
+            </md>
+        </p>
+        <p>
+            If <m>f(x, y, z)</m> satisfies Laplace's equation, then <m>V'</m>, which is the difference of two functions, each of which separately satisfies the equation, must itself satisfy it.
+        </p>
+        <p>
+            If we begin with an infinite point of degree zero, for which
+            <md>
+                <!-- Original: (10) -->
+                <mrow xml:id="part1-ch9-eq-10" number="yes">V_0 = M_0\frac{1}{r},</mrow>
+            </md>
+            we shall get for a point of the first degree
+            <md>
+                <mrow>V_1 = -M_1\frac{d}{dh_1}\frac{1}{r},</mrow>
+                <!-- Original: (11) -->
+                <mrow xml:id="part1-ch9-eq-11" number="yes">= M_1\frac{p_1}{r^3} = M_1\frac{\lambda_1}{r^2}.</mrow>
+            </md>
+        </p>
+        <p>
+            A point of the first degree may be supposed to consist of two points of degree zero, having equal and opposite charges <m>M_0</m> and <m>-M_0</m>, and placed at the extremities of the axis <m>h</m>.
+            The length of the axis is then supposed to diminish and the magnitude of the charges to increase, so that their product <m>M_0 h</m> is always equal to <m>M_1</m>.
+            The ultimate result of this process when the two points coincide is a point of the first degree, whose moment is <m>M_1</m> and whose axis is <m>h_1</m>.
+            A point of the first degree may therefore be called a Double point.
+        </p>
+        <p>
+            By placing two equal and opposite points of the first degree at the extremities of the second axis <m>h_2</m>, and making <m>M_1 h_2 = M_2</m>, we get by the same process a point of the second degree whose potential is
+            <md>
+                <mrow>V_2 = -h_2\frac{d}{dh_2}V_1,</mrow>
+                <mrow>= M_2\frac{d^2}{dh_1\, dh_2}\frac{1}{r},</mrow>
+                <!-- Original: (12) -->
+                <mrow xml:id="part1-ch9-eq-12" number="yes">= M_2\frac{3\lambda_1\lambda_2 - \mu_{12}}{r^3}.</mrow>
+            </md>
+        </p>
+        <p>
+            <!-- page 160 (PDF 200) -->
+            We may call a point of the second degree a Quadruple point, because it is constructed by making four points approach each other.
+            It has two axes, <m>h_1</m> and <m>h_2</m>, and a moment <m>M_2</m>.
+            The <em>directions</em> of these two axes and the <em>magnitude</em> of the moment completely define the nature of the point.
+        </p>
+    </section>
+
+    <!-- Original: Art. 130 -->
+    <section xml:id="part1-ch9-art-130">
+        <title/>
+        <p>
+            Let us now consider an infinite point of degree <m>i</m> having <m>i</m> axes, each of which is defined by a mark on a sphere or by two angular coordinates, and having also its moment <m>M_i</m>, so that it is defined by <m>2i+1</m> independent quantities.
+            Its potential is obtained by differentiating <m>V_0</m> with respect to the <m>i</m> axes in succession, so that it may be written
+            <md>
+                <!-- Original: (13) -->
+                <mrow xml:id="part1-ch9-eq-13" number="yes">V_i = (-1)^i M_i\frac{d^i}{dh_1 \ldots dh_i}\cdot\frac{1}{r}.</mrow>
+            </md>
+        </p>
+        <p>
+            The result of the operation is of the form
+            <md>
+                <!-- Original: (14) -->
+                <mrow xml:id="part1-ch9-eq-14" number="yes">V_i = \underline{|i}\, M_i\frac{Y_i}{r^{i+1}},</mrow>
+            </md>
+            where <m>Y_i</m>, which is called the Surface Harmonic, is a function of the <m>i</m> cosines, <m>\lambda_1 \ldots \lambda_i</m> of the angles between <m>r</m> and the <m>i</m> axes, and of the <m>\frac{1}{2}i(i-1)</m> cosines, <m>\mu_{12}</m>, &amp;c. of the angles between the different axes themselves.
+            In what follows we shall suppose the moment <m>M_i</m> unity.
+        </p>
+        <p>
+            Every term of <m>Y_i</m> consists of products of these cosines of the form
+            <md>
+                <mrow>\mu_{12}\cdot\mu_{34} \cdots \mu_{2s-1\cdot 2s}\lambda_{2s+1} \cdots \lambda_i,</mrow>
+            </md>
+            in which there are <m>s</m> cosines of angles between two axes, and <m>i-2s</m> cosines of angles between the axes and the radius vector.
+            As each axis is introduced by one of the <m>i</m> processes of differentiation, the symbol of that axis must occur once and only once among the suffixes of these cosines.
+        </p>
+        <p>
+            Hence in every such product of cosines all the indices occur once, and none is repeated.
+        </p>
+        <p>
+            The number of different products of <m>s</m> cosines with double suffixes, and <m>i-2s</m> cosines with single suffixes, is
+            <md>
+                <!-- Original: (15) -->
+                <mrow xml:id="part1-ch9-eq-15" number="yes">N = \frac{\underline{|i}}{2^s\,\underline{|s}\,\underline{|i-2s}}.</mrow>
+            </md>
+        </p>
+        <p>
+            For if we take any one of the <m>N</m> different terms we can form from it <m>2^s</m> arrangements by altering the order of the suffixes of the cosines with double suffixes.
+            From any one of these, again, we can form <m>\underline{|s}</m> arrangements by altering the order of these cosines, and from any one of these we can form <m>\underline{|i-2s}</m> arrangements by altering the order of the cosines with single suffixes.
+            Hence, without altering the value of the term we may write it in <m>2^s\,\underline{|s}\,\underline{|i-2s}</m>
+            <!-- page 161 (PDF 201) -->
+            different ways, and if we do so to all the terms, we shall obtain the whole permutations of <m>i</m> symbols, the number of which is <m>\underline{|i}</m>.
+        </p>
+        <p>
+            Let the sum of all terms of this kind be written in the abbreviated form
+            <md>
+                <mrow>\Sigma(\lambda^{i-2s}\mu^s).</mrow>
+            </md>
+        </p>
+        <p>
+            If we wish to express that a particular symbol <m>j</m> occurs among the <m>\lambda</m>'s only, or among the <m>\mu</m>'s only, we write it as a suffix to the <m>\lambda</m> or the <m>\mu</m>.
+            Thus the equation
+            <md>
+                <!-- Original: (16) -->
+                <mrow xml:id="part1-ch9-eq-16" number="yes">\Sigma(\lambda^{i-2s}\mu^s) = \Sigma(\lambda_j^{\,i-2s}\mu^s) + \Sigma(\lambda^{i-2s}\mu_j^{\,s})</mrow>
+            </md>
+            expresses that the whole system of terms may be divided into two portions, in one of which the symbol <m>j</m> occurs among the direction-cosines of the radius vector, and in the other among the cosines of the angles between the axes.
+        </p>
+        <p>
+            Let us now assume that up to a certain value of <m>i</m>
+            <md>
+                <mrow>Y_i = A_{i.0}\,\Sigma(\lambda^i) + A_{i.1}\,\Sigma(\lambda^{i-2}\mu^1) + \&amp;c.</mrow>
+                <!-- Original: (17) -->
+                <mrow xml:id="part1-ch9-eq-17" number="yes">+ A_{i.s}\,\Sigma(\lambda^{i-2s}\mu^s) + \&amp;c.</mrow>
+            </md>
+            This is evidently true when <m>i=1</m> and when <m>i=2</m>.
+            We shall shew that if it is true for <m>i</m> it is true for <m>i+1</m>.
+            We may write the series
+            <md>
+                <!-- Original: (18) -->
+                <mrow xml:id="part1-ch9-eq-18" number="yes">Y_i = S\{A_{i.s}\,\Sigma(\lambda^{i-2s}\mu^s)\},</mrow>
+            </md>
+            where <m>S</m> indicates a summation in which all values of <m>s</m> not greater than <m>\frac{1}{2}i</m> are to be taken.
+        </p>
+        <p>
+            Multiplying by <m>\underline{|i}\, r^{-(i+1)}</m>, and remembering that <m>p_i = r\lambda_i</m>, we obtain by <xref ref="part1-ch9-eq-14"/>, for the value of the solid harmonic of negative degree, and moment unity,
+            <md>
+                <!-- The suffix of A is printed with a comma in (19)-(22) and (26), with a point in (17), (18), (24) and in A_{i+1.s}; kept as printed. -->
+                <!-- Original: (19) -->
+                <mrow xml:id="part1-ch9-eq-19" number="yes">V_i = \underline{|i}\, S\{A_{i,s}\,r^{2s-2i-1}\,\Sigma(p^{i-2s}\mu^s)\}.</mrow>
+            </md>
+        </p>
+        <p>
+            Differentiating <m>V_i</m> with respect to a new axis whose symbol is <m>j</m>, we should obtain <m>V_{i+1}</m> with its sign reversed,
+            <md>
+                <mrow>-V_{i+1} = \underline{|i}\, S\{A_{i,s}(2s-2i-1)\,r^{2s-2i-3}\,\Sigma(p_j^{\,i-2s+1}\mu^s)</mrow>
+                <!-- Original: (20) -->
+                <mrow xml:id="part1-ch9-eq-20" number="yes">+ A_{i,s}\,r^{2s-2i-1}\,\Sigma(p^{i-2s-1}\mu_j^{\,s+1})\}.</mrow>
+            </md>
+        </p>
+        <p>
+            If we wish to obtain the terms containing <m>s</m> cosines with double suffixes we must diminish <m>s</m> by unity in the second term, and we find
+            <md>
+                <mrow>-V_{i+1} = \underline{|i}\, S\{r^{2s-2i-3}\,[A_{i,s}(2s-2i-1)\,\Sigma(p_j^{\,i-2s+1}\mu^s)</mrow>
+                <!-- Original: (21) -->
+                <mrow xml:id="part1-ch9-eq-21" number="yes">+ A_{i,s-1}\,\Sigma(p^{i-2s+1}\mu_j^{\,s})]\}.</mrow>
+            </md>
+        </p>
+        <p>
+            If we now make
+            <md>
+                <!-- Original: (22) -->
+                <mrow xml:id="part1-ch9-eq-22" number="yes">A_{i,s}(2s-2i-1) = A_{i,s-1} = -(i+1)\,A_{i+1.s}</mrow>
+            </md>
+            then
+            <md>
+                <!-- Original: (23) -->
+                <mrow xml:id="part1-ch9-eq-23" number="yes">V_{i+1} = \underline{|i+1}\, S\{A_{i+1.s}\,r^{2s-2(i+1)-1}\,\Sigma(p^{i+1-2s}\mu^s)\},</mrow>
+            </md>
+            and this value of <m>V_{i+1}</m> is the same as that obtained by changing <m>i</m>
+            <!-- page 162 (PDF 202) -->
+            into <m>i+1</m> in the assumed expression, equation <xref ref="part1-ch9-eq-19"/>, for <m>V_i</m>.
+            Hence the assumed form of <m>V_i</m>, in equation <xref ref="part1-ch9-eq-19"/>, if true for any value of <m>i</m>, is true for the next higher value.
+        </p>
+        <p>
+            To find the value of <m>A_{i.s}</m>, put <m>s=0</m> in equation <xref ref="part1-ch9-eq-22"/>, and we find
+            <md>
+                <!-- Original: (24) -->
+                <mrow xml:id="part1-ch9-eq-24" number="yes">A_{i+1.0} = \frac{2i+1}{i+1}A_{i.0};</mrow>
+            </md>
+            and therefore, since <m>A_{1.0}</m> is unity,
+            <md>
+                <!-- Original: (25) -->
+                <mrow xml:id="part1-ch9-eq-25" number="yes">A_{i.0} = \frac{\underline{|2i}}{2^i\,\underline{|i}\,\underline{|i}};</mrow>
+            </md>
+            and from this we obtain, by equation <xref ref="part1-ch9-eq-22"/>, for the general value of the coefficient
+            <md>
+                <!-- Original: (26) -->
+                <mrow xml:id="part1-ch9-eq-26" number="yes">A_{i,s} = (-1)^s\frac{\underline{|2i-2s}}{2^{i-s}\,\underline{|i}\,\underline{|i-s}};</mrow>
+            </md>
+            and finally, the value of the trigonometrical expression for <m>Y_i</m> is
+            <md>
+                <!-- Original: (27) -->
+                <mrow xml:id="part1-ch9-eq-27" number="yes">Y_i = S\left\{(-1)^s\frac{\underline{|2i-2s}}{2^{i-s}\,\underline{|i}\,\underline{|i-s}}\,\Sigma(\lambda^{i-2s}\mu^s)\right\}.</mrow>
+            </md>
+        </p>
+        <p>
+            This is the most general expression for the spherical surface-harmonic of degree <m>i</m>.
+            If <m>i</m> points on a sphere are given, then, if any other point <m>P</m> is taken on the sphere, the value of <m>Y_i</m> for the point <m>P</m> is a function of the <m>i</m> distances of <m>P</m> from the <m>i</m> points, and of the <m>\frac{1}{2}i(i-1)</m> distances of the <m>i</m> points from each other.
+            These <m>i</m> points may be called the Poles of the spherical harmonic.
+            Each pole may be defined by two angular coordinates, so that the spherical harmonic of degree <m>i</m> has <m>2i</m> independent constants, exclusive of its moment, <m>M_i</m>.
+        </p>
+    </section>
+
+    <!-- Original: Art. 131 -->
+    <section xml:id="part1-ch9-art-131">
+        <title/>
+        <p>
+            The theory of spherical harmonics was first given by Laplace in the third book of his <pubtitle>Mécanique Celeste</pubtitle>.
+            The harmonics themselves are therefore often called Laplace's Coefficients.
+        </p>
+        <p>
+            They have generally been expressed in terms of the ordinary spherical coordinates <m>\theta</m> and <m>\phi</m>, and contain <m>2i+1</m> arbitrary constants.
+            Gauss appears<!-- Original: footnote * --><fn>Gauss. <pubtitle>Werke</pubtitle>, bd. v. s. 361.</fn> to have had the idea of the harmonic being determined by the position of its poles, but I have not met with any development of this idea.
+        </p>
+        <p>
+            In numerical investigations I have often been perplexed on account of the apparent want of definiteness of the idea of a Laplace's Coefficient or spherical harmonic.
+            By conceiving it as derived by the successive differentiation of <m>\dfrac{1}{r}</m> with respect to <m>i</m> axes, and as expressed in terms of the positions of its <m>i</m> poles on a sphere, I
+            <!-- page 163 (PDF 203) -->
+            have made the conception of the general spherical harmonic of any integral degree perfectly definite to myself, and I hope also to those who may have felt the vagueness of some other forms of the expression.
+        </p>
+        <p>
+            When the poles are given, the value of the harmonic for a given point on the sphere is a perfectly definite numerical quantity.
+            When the form of the function, however, is given, it is by no means so easy to find the poles except for harmonics of the first and second degrees and for particular cases of the higher degrees.
+        </p>
+        <p>
+            Hence, for many purposes it is desirable to express the harmonic as the sum of a number of other harmonics, each of which has its axes disposed in a symmetrical manner.
+        </p>
+    </section>
+
+    <!-- Original: Art. 132, under the subheading "Symmetrical System." -->
+    <section xml:id="part1-ch9-art-132">
+        <title>Symmetrical System</title>
+        <p>
+            The particular forms of harmonics to which it is usual to refer all others are deduced from the general harmonic by placing <m>i-\sigma</m> of the poles at one point, which we shall call the Positive Pole of the sphere, and the remaining <m>\sigma</m> poles at equal distances round one half of the equator.
+        </p>
+        <p>
+            <!-- The suffix of the first lambda in the second line is printed i-s+1 (an italic s, not sigma); kept as printed. -->
+            In this case <m>\lambda_1, \lambda_2, \ldots \lambda_{i-\sigma}</m> are each of them equal to <m>\cos\theta</m>, and <m>\lambda_{i-s+1} \ldots \lambda_i</m> are of the form <m>\sin\theta\cos(\phi-\beta)</m>.
+            We shall write <m>\mu</m> for <m>\cos\theta</m> and <m>\nu</m> for <m>\sin\theta</m>.
+        </p>
+        <p>
+            Also the value of <m>\mu_{jj'}</m> is unity if <m>j</m> and <m>j'</m> are both less than <m>i-\sigma</m>, zero when one is greater and the other less than this quantity, and <m>\cos n\dfrac{\pi}{\sigma}</m> when both are greater.
+        </p>
+        <p>
+            When all the poles are concentrated at the pole of the sphere, the harmonic becomes a zonal harmonic for which <m>\sigma = 0</m>.
+            As the zonal harmonic is of great importance we shall reserve for it the symbol <m>Q_i</m>.
+        </p>
+        <p>
+            We may obtain its value either from the trigonometrical expression <xref ref="part1-ch9-eq-27"/>, or more directly by differentiation, thus
+            <md>
+                <!-- Original: (28) -->
+                <mrow xml:id="part1-ch9-eq-28" number="yes">Q_i = (-1)^i\frac{r^{i+1}}{\underline{|i}}\,\frac{d^i}{dz^i}\left(\frac{1}{r}\right),</mrow>
+            </md>
+            <md>
+                <mrow>Q_i = \frac{1.3.5 \ldots (2i-1)}{1.2.3 \ldots i}\left\{\mu^i - \frac{i(i-1)}{2.(2i-1)}\mu^{i-2} + \frac{i(i-1)(i-2)(i-3)}{2.4.(2i-1)(2i-3)}\mu^{i-4} - \&amp;c.\right\}</mrow>
+                <!-- Original: (29) -->
+                <mrow xml:id="part1-ch9-eq-29" number="yes">= \Sigma_n\left\{(-1)^n\frac{\underline{|2i-2n}}{2^i\,\underline{|n}\,\underline{|i-n}\,\underline{|i-2n}}\mu^{i-2n}\right\}.</mrow>
+            </md>
+        </p>
+        <p>
+            It is often convenient to express <m>Q_i</m> as a homogeneous function of <m>\cos\theta</m> and <m>\sin\theta</m>, which we shall write <m>\mu</m> and <m>\nu</m> respectively,
+            <!-- page 164 (PDF 204) -->
+            <md>
+                <!-- The page prints the last denominator as "2 . 2 , 4 . 4", with a comma-like mark in the middle; read as points. -->
+                <mrow>Q_i = \mu^i - \frac{i(i-1)}{2.2}\mu^{i-2}\nu^2 + \frac{i(i-1)(i-2)(i-3)}{2.2.4.4}\mu^{i-4}\nu^4 - \&amp;c.</mrow>
+                <!-- Original: (30) -->
+                <mrow xml:id="part1-ch9-eq-30" number="yes">= \Sigma_n\left\{(-1)^n\frac{\underline{|i}}{2^{2n}\,\underline{|n}\,\underline{|n}\,\underline{|i-2n}}\mu^{i-2n}\nu^{2n}\right\}.</mrow>
+            </md>
+        </p>
+        <p>
+            <!-- "the coefficient of mu_i": the page prints a subscript i, not an index; kept as printed. -->
+            In this expansion the coefficient of <m>\mu_i</m> is unity, and all the other terms involve <m>\nu</m>.
+            Hence at the pole, where <m>\mu=1</m> and <m>\nu=0</m>, <m>Q_i=1</m>.
+        </p>
+        <p>
+            It is shewn in treatises on Laplace's Coefficients that <m>Q_i</m> is the coefficient of <m>h^i</m> in the expansion of <m>(1-2\mu h+h^2)^{-\frac{1}{2}}</m>.
+        </p>
+        <p>
+            The other harmonics of the symmetrical system are most conveniently obtained by the use of the imaginary coordinates given by Thomson and Tait, <pubtitle>Natural Philosophy</pubtitle>, vol. i. p. 148,
+            <md>
+                <!-- Original: (31) -->
+                <mrow xml:id="part1-ch9-eq-31" number="yes">\xi = x + \sqrt{-1}\,y, \qquad \eta = x - \sqrt{-1}\,y.</mrow>
+            </md>
+            The operation of differentiating with respect to <m>\sigma</m> axes in succession, whose directions make angles <m>\dfrac{\pi}{\sigma}</m> with each other in the plane of the equator, may then be written
+            <md>
+                <!-- Original: (32) -->
+                <mrow xml:id="part1-ch9-eq-32" number="yes">\frac{d^\sigma}{dh_1 \ldots dh_\sigma} = \frac{d^\sigma}{d\xi^\sigma} + \frac{d^\sigma}{d\eta^\sigma}.</mrow>
+            </md>
+        </p>
+        <p>
+            The surface harmonic of degree <m>i</m> and type <m>\sigma</m> is found by differentiating <m>\dfrac{1}{r}</m> with respect to <m>i</m> axes, <m>\sigma</m> of which are at equal intervals in the plane of the equator, while the remaining <m>i-\sigma</m> coincide with that of <m>z</m>, multiplying the result by <m>r^{i+1}</m> and dividing by <m>\underline{|i}</m>.
+            Hence
+            <md>
+                <!-- Original: (33) -->
+                <mrow xml:id="part1-ch9-eq-33" number="yes">Y_i^{(\sigma)} = (-1)^i\frac{r^{i+1}}{\underline{|i}}\,\frac{d^{i-\sigma}}{dz^{i-\sigma}}\left(\frac{d^\sigma}{d\xi^\sigma} + \frac{d^\sigma}{d\eta^\sigma}\right)\left(\frac{1}{r}\right),</mrow>
+                <!-- In (34) the page prints s, not sigma, in (-1)^{i-s}, |2s, 2^{2s} and |s; kept as printed. -->
+                <!-- Original: (34) -->
+                <mrow xml:id="part1-ch9-eq-34" number="yes">= (-1)^{i-s}\frac{\underline{|2s}}{2^{2s}\,\underline{|i}\,\underline{|s}}\,(\xi^\sigma + \eta^\sigma)\,r^{i+1}\,\frac{d^{i-\sigma}}{dz^{i-\sigma}}\,\frac{1}{r^{2\sigma+1}}.</mrow>
+            </md>
+            Now
+            <md>
+                <!-- Original: (35) -->
+                <mrow xml:id="part1-ch9-eq-35" number="yes">\xi^\sigma + \eta^\sigma = 2\,r^\sigma\nu^\sigma\cos(\sigma\phi+\beta),</mrow>
+            </md>
+            and
+            <md>
+                <!-- Original: (36) -->
+                <mrow xml:id="part1-ch9-eq-36" number="yes">\frac{d^{i-\sigma}}{dz^{i-\sigma}}\,\frac{1}{r^{2\sigma+1}} = (-1)^{i-\sigma}\frac{\underline{|i+\sigma}}{\underline{|2\sigma}}\,\frac{1}{r^{i+\sigma+1}}\,\vartheta_i^{(\sigma)}.</mrow>
+            </md>
+            Hence
+            <md>
+                <!-- Original: (37) -->
+                <mrow xml:id="part1-ch9-eq-37" number="yes">Y_i^{(\sigma)} = 2\frac{\underline{|i+\sigma}}{2^{2\sigma}\,\underline{|i}\,\underline{|\sigma}}\,\vartheta_i^{(\sigma)}\cos(\sigma\phi+\beta),</mrow>
+            </md>
+            where the factor 2 must be omitted when <m>\sigma = 0</m>.
+        </p>
+        <p>
+            The quantity <m>\vartheta_i^{(\sigma)}</m> is a function of <m>\theta</m>, the value of which is given in Thomson and Tait's <pubtitle>Natural Philosophy</pubtitle>, vol. i. p. 149.
+        </p>
+        <p>
+            It may be derived from <m>Q_i</m> by the equation
+            <md>
+                <!-- Original: (38) -->
+                <mrow xml:id="part1-ch9-eq-38" number="yes">\vartheta_i^{(\sigma)} = 2^\sigma\frac{\underline{|i-\sigma}\,\underline{|\sigma}}{\underline{|i+\sigma}}\,\nu^\sigma\frac{d^\sigma}{d\mu^\sigma}Q_i,</mrow>
+            </md>
+            where <m>Q_i</m> is expressed as a function of <m>\mu</m> only.
+        </p>
+        <p>
+            <!-- page 165 (PDF 205) -->
+            Performing the differentiations on <m>Q_i</m> as given in equation <xref ref="part1-ch9-eq-29"/>, we obtain
+            <md>
+                <!-- Original: (39) -->
+                <mrow xml:id="part1-ch9-eq-39" number="yes">\vartheta_i^{(\sigma)} = \nu^\sigma\,\Sigma\left\{(-1)^n\frac{\underline{|i-\sigma}\,\underline{|\sigma}\,\underline{|2i-2n}}{2^{i-\sigma}\,\underline{|i+\sigma}\,\underline{|n}\,\underline{|i-n}\,\underline{|i-\sigma-2n}}\mu^{i-\sigma-2n}\right\}.</mrow>
+            </md>
+            We may also express it as a homogeneous function of <m>\mu</m> and <m>\nu</m>,
+            <md>
+                <!-- Original: (40) -->
+                <mrow xml:id="part1-ch9-eq-40" number="yes">\vartheta_i^{(\sigma)} = \nu^\sigma\,\Sigma\left\{(-1)^n\frac{\underline{|i-\sigma}\,\underline{|\sigma}}{2^{2\sigma}\,\underline{|n}\,\underline{|\sigma+n}\,\underline{|i-\sigma-2n}}\mu^{i-\sigma-2n}\nu^{2n}\right\}.</mrow>
+            </md>
+        </p>
+        <p>
+            In this expression the coefficient of the first term is unity, and the others may be written down in order by the application of Laplace's equation.
+        </p>
+        <p>
+            The following relations will be found useful in Electrodynamics.
+            They may be deduced at once from the expansion of <m>Q_i</m>.
+            <md>
+                <!-- Original: (41) -->
+                <mrow xml:id="part1-ch9-eq-41" number="yes">\mu Q_i - Q_{i+1} = \frac{1}{i+1}\nu^2\frac{dQ_i}{d\mu} = \frac{i}{2}\nu\,\vartheta_i^1,</mrow>
+                <!-- Original: (42) -->
+                <mrow xml:id="part1-ch9-eq-42" number="yes">Q_{i-1} - \mu Q_i = \frac{1}{i}\nu^2\frac{dQ_i}{d\mu} = \frac{i+1}{2}\nu\,\vartheta_i^1.</mrow>
+            </md>
+        </p>
+    </section>
+
+    <!-- Original: Art. 133, under the subheading "On Solid Harmonics of Positive Degree." -->
+    <section xml:id="part1-ch9-art-133">
+        <title>On Solid Harmonics of Positive Degree</title>
+        <p>
+            We have hitherto considered the spherical surface harmonic <m>Y_i</m> as derived from the solid harmonic
+            <md>
+                <mrow>V_i = \underline{|i}\, M_i\frac{Y_i}{r^{i+1}}.</mrow>
+            </md>
+        </p>
+        <p>
+            This solid harmonic is a homogeneous function of the coordinates of the negative degree <m>-(i+1)</m>.
+            Its values vanish at an infinite distance and become infinite at the origin.
+        </p>
+        <p>
+            We shall now shew that to every such function there corresponds another which vanishes at the origin and has infinite values at an infinite distance, and is the corresponding solid harmonic of positive degree <m>i</m>.
+        </p>
+        <p>
+            A solid harmonic in general may be defined as a homogeneous function of <m>x</m>, <m>y</m>, and <m>z</m>, which satisfies Laplace's equation
+            <md>
+                <mrow>\frac{d^2V}{dx^2} + \frac{d^2V}{dy^2} + \frac{d^2V}{dz^2} = 0.</mrow>
+            </md>
+        </p>
+        <p>
+            Let <m>H_i</m> be a homogeneous function of the degree <m>i</m>, such that
+            <md>
+                <!-- Original: (43) -->
+                <mrow xml:id="part1-ch9-eq-43" number="yes">H_i = \underline{|i}\, M_i r^i Y_i = r^{2i+1}V_i.</mrow>
+            </md>
+            Then
+            <md>
+                <mrow>\frac{dH_i}{dx} = (2i+1)r^{2i-1}xV_i + r^{2i+1}\frac{dV_i}{dx},</mrow>
+                <!-- The + in 2(2i+1) is partly covered by a speck on the page. -->
+                <mrow>\frac{d^2H_i}{dx^2} = (2i+1)\bigl((2i-1)x^2+r^2\bigr)r^{2i-3}V_i + 2(2i+1)r^{2i-1}x\frac{dV_i}{dx} + r^{2i+1}\frac{d^2V_i}{dx^2}.</mrow>
+            </md>
+            <!-- page 166 (PDF 206) -->
+            Hence
+            <md>
+                <mrow>\frac{d^2H_i}{dx^2} + \frac{d^2H_i}{dy^2} + \frac{d^2H_i}{dz^2} = (2i+1)(2i+2)r^{2i-1}V_i</mrow>
+                <!-- Original: (44) -->
+                <mrow xml:id="part1-ch9-eq-44" number="yes">+ 2(2i+1)r^{2i-1}\left(x\frac{dV_i}{dx} + y\frac{dV_i}{dy} + z\frac{dV_i}{dz}\right) + r^{2i+1}\left(\frac{d^2V_i}{dx^2} + \frac{d^2V_i}{dy^2} + \frac{d^2V_i}{dz^2}\right).</mrow>
+            </md>
+        </p>
+        <p>
+            Now, since <m>V_i</m> is a homogeneous function of negative degree <m>i+1</m>,
+            <md>
+                <!-- Original: (45) -->
+                <mrow xml:id="part1-ch9-eq-45" number="yes">x\frac{dV_i}{dx} + y\frac{dV_i}{dy} + z\frac{dV_i}{dz} = -(i+1)V_i.</mrow>
+            </md>
+        </p>
+        <p>
+            The first two terms therefore of the right hand member of equation <xref ref="part1-ch9-eq-44"/> destroy each other, and, since <m>V_i</m> satisfies Laplace's equation, the third term is zero, so that <m>H_i</m> also satisfies Laplace's equation, and is therefore a solid harmonic of degree <m>i</m>.
+        </p>
+        <p>
+            We shall next shew that the value of <m>H_i</m> thus derived from <m>V_i</m> is of the most general form.
+        </p>
+        <p>
+            A homogeneous function of <m>x</m>, <m>y</m>, <m>z</m> of degree <m>i</m> contains
+            <md>
+                <mrow>\tfrac{1}{2}(i+1)(i+2)</mrow>
+            </md>
+            terms.
+            But
+            <md>
+                <mrow>-\nabla^2 H_i = \frac{d^2H_i}{dx^2} + \frac{d^2H_i}{dy^2} + \frac{d^2H_i}{dz^2}</mrow>
+            </md>
+            is a homogeneous function of degree <m>i-2</m>, and therefore contains <m>\frac{1}{2}i(i-1)</m> terms, and the condition <m>\nabla^2 H_i = 0</m> requires that each of these must vanish.
+            There are therefore <m>\frac{1}{2}i(i-1)</m> equations between the coefficients of the <m>\frac{1}{2}(i+1)(i+2)</m> terms of the homogeneous function, leaving <m>2i+1</m> independent constants in the most general form of <m>H_i</m>.
+        </p>
+        <p>
+            But we have seen that <m>V_i</m> has <m>2i+1</m> independent constants, therefore the value of <m>H_i</m> is of the most general form.
+        </p>
+    </section>
+
+    <!-- Original: Art. 134, under the subheading "Application of Solid Harmonics to the Theory of Electrified Spheres." -->
+    <section xml:id="part1-ch9-art-134">
+        <title>Application of Solid Harmonics to the Theory of Electrified Spheres</title>
+        <p>
+            The function <m>V_i</m> satisfies the condition of vanishing at infinity, but does not satisfy the condition of being everywhere finite, for it becomes infinite at the origin.
+        </p>
+        <p>
+            The function <m>H_i</m> satisfies the condition of being finite and continuous at finite distances from the origin, but does not satisfy the condition of vanishing at an infinite distance.
+        </p>
+        <p>
+            But if we determine a closed surface from the equation
+            <md>
+                <!-- Original: (46) -->
+                <mrow xml:id="part1-ch9-eq-46" number="yes">V_i = H_i,</mrow>
+            </md>
+            and make <m>H_i</m> the potential function within the closed surface and
+            <!-- page 167 (PDF 207) -->
+            <m>V_i</m> the potential outside it, then by making the surface-density <m>\sigma</m> satisfy the characteristic equation
+            <md>
+                <!-- Original: (47) -->
+                <mrow xml:id="part1-ch9-eq-47" number="yes">\frac{dH_i}{dr} - \frac{dV_i}{dr} + 4\pi\sigma = 0,</mrow>
+            </md>
+            we shall have a distribution of potential which satisfies all the conditions.
+        </p>
+        <p>
+            It is manifest that if <m>H_i</m> and <m>V_i</m> are derived from the same value of <m>Y_i</m>, the surface <m>H_i = V_i</m> will be a spherical surface, and the surface-density will also be derived from the same value of <m>Y_i</m>.
+        </p>
+        <p>
+            Let <m>a</m> be the radius of the sphere, and let
+            <md>
+                <!-- Original: (48) -->
+                <mrow xml:id="part1-ch9-eq-48" number="yes">H_i = Ar^iY_i, \qquad V_i = B\frac{Y_i}{r^{i+1}}, \qquad \sigma = CY_i.</mrow>
+            </md>
+        </p>
+        <p>
+            Then at the surface of the sphere, where <m>r = a</m>,
+            <md>
+                <mrow>Aa^i = \frac{B}{a^{i+1}},</mrow>
+            </md>
+            and
+            <md>
+                <mrow>\frac{dV}{dr} - \frac{dH}{dr} = -4\pi\sigma;</mrow>
+            </md>
+            or
+            <md>
+                <mrow>(i+1)\frac{B}{a^{i+2}} + ia^{i-1}A = 4\pi C;</mrow>
+            </md>
+            whence we find <m>H_i</m> and <m>V_i</m> in terms of <m>C</m>,
+            <md>
+                <!-- Original: (49) -->
+                <mrow xml:id="part1-ch9-eq-49" number="yes">H_i = \frac{4\pi C}{2i+1}\,\frac{r^i}{a^{i-1}}Y_i, \qquad V_i = \frac{4\pi C}{2i+1}\,\frac{a^{i+2}}{r^{i+1}}Y_i.</mrow>
+            </md>
+        </p>
+        <p>
+            We have now obtained an electrified system in which the potential is everywhere finite and continuous.
+            This system consists of a spherical surface of radius <m>a</m>, electrified so that the surface-density is everywhere <m>CY_i</m>, where <m>C</m> is some constant density and <m>Y_i</m> is a surface harmonic of degree <m>i</m>.
+            The potential inside this sphere, arising from this electrification, is everywhere <m>H_i</m>, and the potential outside the sphere is <m>V_i</m>.
+        </p>
+        <p>
+            These values of the potential within and without the sphere might have been obtained in any given case by direct integration, but the labour would have been great and the result applicable only to the particular case.
+        </p>
+    </section>
+
+    <!-- Original: Art. 135 -->
+    <section xml:id="part1-ch9-art-135">
+        <title/>
+        <p>
+            We shall next consider the action between a spherical surface, rigidly electrified according to a spherical harmonic, and an external electrified system which we shall call <m>E</m>.
+        </p>
+        <p>
+            Let <m>V</m> be the potential at any point due to the system <m>E</m>, and <m>V_i</m> that due to the spherical surface whose surface-density is <m>\sigma</m>.
+            <!-- page 168 (PDF 208) -->
+            Then, by Green's theorem, the potential energy of <m>E</m> on the electrified surface is equal to that of the electrified surface on <m>E</m>, or
+            <md>
+                <!-- Original: (50) -->
+                <mrow xml:id="part1-ch9-eq-50" number="yes">\iint V\sigma\, dS = \Sigma V_i\, dE,</mrow>
+            </md>
+            where the first integration is to be extended over every element <m>dS</m> of the surface of the sphere, and the summation <m>\Sigma</m> is to be extended to every part <m>dE</m> of which the electrified system <m>E</m> is composed.
+        </p>
+        <p>
+            But the same potential function <m>V_i</m> may be produced by means of a combination of <m>2^i</m> electrified points in the manner already described.
+            Let us therefore find the potential energy of <m>E</m> on such a compound point.
+        </p>
+        <p>
+            If <m>M_0</m> is the charge of a single point of degree zero, then <m>M_0V</m> is the potential energy of <m>V</m> on that point.
+        </p>
+        <p>
+            If there are two such points, a positive and a negative one, at the positive and negative ends of a line <m>h_1</m>, then the potential energy of <m>E</m> on the double point will be
+            <md>
+                <mrow>-M_0V + M_0\left(V + h_1\frac{dV}{dh_1} + \tfrac{1}{2}h^2\frac{d^2V}{dh_1^{\,2}} + \&amp;c.\right);</mrow>
+            </md>
+            and when <m>M_0</m> increases and <m>h_1</m> diminishes indefinitely, but so that
+            <md>
+                <mrow>M_0h_1 = M_1,</mrow>
+            </md>
+            the value of the potential energy will be for a point of the first degree
+            <md>
+                <mrow>M_1\frac{dV}{dh_1}.</mrow>
+            </md>
+        </p>
+        <p>
+            Similarly for a point of degree <m>i</m> the potential energy with respect to <m>E</m> will be
+            <md>
+                <mrow>M_i\frac{d^iV}{dh_1\, dh_2 \ldots dh_i}.</mrow>
+            </md>
+        </p>
+        <p>
+            This is the value of the potential energy of <m>E</m> upon the singular point of degree <m>i</m>.
+            That of the singular point on <m>E</m> is <m>\Sigma V_i\, dE</m>, and, by Green's theorem, these are equal.
+            Hence, by equation <xref ref="part1-ch9-eq-50"/>,
+            <md>
+                <mrow>\iint V\sigma\, dS = M_i\frac{d^iV}{dh_1 \ldots dh_i}.</mrow>
+            </md>
+        </p>
+        <p>
+            If <m>\sigma = CY_i</m> where <m>C</m> is a constant quantity, then, by equations <xref ref="part1-ch9-eq-49"/> and <xref ref="part1-ch9-eq-14"/>,
+            <md>
+                <!-- Original: (51) -->
+                <mrow xml:id="part1-ch9-eq-51" number="yes">M_i = \frac{4\pi C}{\underline{|i}}\,\frac{a^{i+2}}{2i+1}.</mrow>
+            </md>
+        </p>
+        <p>
+            Hence, if <m>V</m> is any potential function whatever which satisfies Laplace's equation within the spherical surface of radius <m>a</m>, then the
+            <!-- page 169 (PDF 209) -->
+            integral of <m>VY_i\, dS</m>, extended over every element <m>dS_1</m> of the surface of a sphere of radius <m>a</m>, is given by the equation
+            <md>
+                <!-- Original: (52) -->
+                <mrow xml:id="part1-ch9-eq-52" number="yes">\iint VY_i\, dS = \frac{4\pi}{\underline{|i}}\,\frac{a^{i+2}}{2i+1}\,\frac{d^iV}{dh_1 \ldots dh_i};</mrow>
+            </md>
+            where the differentiations of <m>V</m> are taken with respect to the axes of the harmonic <m>Y_i</m>, and the value of the differential coefficient is that at the centre of the sphere.
+        </p>
+    </section>
+
+    <!-- Original: Art. 136 -->
+    <section xml:id="part1-ch9-art-136">
+        <title/>
+        <p>
+            Let us now suppose that <m>V</m> is a solid harmonic of positive degree <m>j</m> of the form
+            <md>
+                <!-- Original: (53) -->
+                <mrow xml:id="part1-ch9-eq-53" number="yes">V = \frac{r^j}{a^j}Y_j.</mrow>
+            </md>
+        </p>
+        <p>
+            At the spherical surface, <m>r = a</m>, the value of <m>V</m> is the surface harmonic <m>Y_j</m>, and equation <xref ref="part1-ch9-eq-52"/> becomes
+            <md>
+                <!-- Original: (54) -->
+                <mrow xml:id="part1-ch9-eq-54" number="yes">\iint Y_iY_j\, dS = \frac{4\pi}{\underline{|i}}\,\frac{a^{i-j+2}}{2i+1}\,\frac{d^i(r^jY_j)}{dh_1 \ldots dh_i},</mrow>
+            </md>
+            where the value of the differential coefficient is that at the centre of the sphere.
+        </p>
+        <p>
+            When <m>i</m> is numerically different from <m>j</m>, the surface-integral of the product <m>Y_iY_j</m> vanishes.
+            For, when <m>i</m> is less than <m>j</m>, the result of the differentiation in the second member of <xref ref="part1-ch9-eq-54"/> is a homogeneous function of <m>x</m>, <m>y</m>, and <m>z</m>, of degree <m>j-i</m>, the value of which at the centre of the sphere is zero.
+            If <m>i</m> is equal to <m>j</m> the result is a constant, the value of which will be determined in the next article.
+            If the differentiation is carried further, the result is zero.
+            Hence the surface-integral vanishes when <m>i</m> is greater than <m>j</m>.
+        </p>
+    </section>
+
+    <!-- Original: Art. 137 -->
+    <section xml:id="part1-ch9-art-137">
+        <title/>
+        <p>
+            The most important case is that in which the harmonic <m>r^jY_j</m> is differentiated with respect to <m>i</m> new axes in succession, the numerical value of <m>j</m> being the same as that of <m>i</m>, but the directions of the axes being in general different.
+            The final result in this case is a constant quantity, each term being the product of <m>i</m> cosines of angles between the different axes taken in pairs.
+            The general form of such a product may be written symbolically
+            <md>
+                <mrow>\mu_{ii}^{\ s}\,\mu_{jj}^{\ s}\,\mu_{ij}^{\ i-2s},</mrow>
+            </md>
+            which indicates that there are <m>s</m> cosines of angles between pairs of axes of the first system and <m>s</m> between axes of the second system, the remaining <m>i-2s</m> cosines being between axes one of which belongs to the first and the other to the second system.
+        </p>
+        <p>
+            In each product the suffix of every one of the <m>2i</m> axes occurs once, and once only.
+        </p>
+        <p>
+            <!-- page 170 (PDF 210) -->
+            The number of different products for a given value of <m>s</m> is
+            <md>
+                <!-- Original: (55) -->
+                <mrow xml:id="part1-ch9-eq-55" number="yes">N = \frac{(\underline{|i})^2}{2^{2s}(\underline{|s})^2\,\underline{|i-2s}}.</mrow>
+            </md>
+        </p>
+        <p>
+            The final result is easily obtained by the successive differentiation of
+            <md>
+                <!-- The page prints r_j (a subscript j) on the left, where (56) has r^j; kept as printed. -->
+                <mrow>r_jY_j = \frac{1}{\underline{|j}}\,S\left\{(-1)^s\frac{\underline{|2j-2s}}{2^{j-s}\,\underline{|j-s}}\,r^{2s}\,\Sigma(p^{j-2s}\mu^s)\right\}.</mrow>
+            </md>
+        </p>
+        <p>
+            Differentiating this <m>i</m> times in succession with respect to the new axes, so as to obtain any given combination of the axes in pairs, we find that in differentiating <m>r^{2s}</m> with respect to <m>s</m> of the new axes, which are to be combined with other axes of the new system, we introduce the numerical factor <m>2s(2s-2)\ldots 2</m>, or <m>2^s\,\underline{|s}</m>.
+            In continuing the differentiation the <m>p</m>'s become converted into <m>\mu</m>'s, but no numerical factor is introduced.
+            Hence
+            <md>
+                <!-- Original: (56) -->
+                <mrow xml:id="part1-ch9-eq-56" number="yes">\frac{d^i}{dh_1 \ldots dh_i}r^jY_j = \frac{1}{\underline{|i}}\,S\left\{(-1)^s\frac{\underline{|2i-2s}\,\underline{|s}}{2^{i-2s}\,\underline{|i-s}}\,\Sigma(\mu_{ii}^{\ s}\,\mu_{jj}^{\ s}\,\mu_{ij}^{\ i-2s})\right\}.</mrow>
+            </md>
+        </p>
+        <p>
+            Substituting this result in equation <xref ref="part1-ch9-eq-54"/> we find for the value of the surface-integral of the product of two surface harmonics of the same degree, taken over the surface of a sphere of radius <m>a</m>,
+            <md>
+                <!-- Original: (57) -->
+                <mrow xml:id="part1-ch9-eq-57" number="yes">\iint Y_iY_j\, dS = \frac{4\pi a^2}{(2i+1)(\underline{|i})^2}\,S\left\{(-1)^s\frac{\underline{|2i-2s}\,\underline{|s}}{2^{i-2s}\,\underline{|i-s}}\,\Sigma(\mu_{ii}^{\ s}\,\mu_{jj}^{\ s}\,\mu_{ij}^{\ i-2s})\right\}.</mrow>
+            </md>
+        </p>
+        <p>
+            This quantity differs from zero only when the two harmonics are of the same degree, and even in this case, when the distribution of the axes of the one system bears a certain relation to the distribution of the axes of the other, this integral vanishes.
+            In this case, the two harmonics are said to be conjugate to each other.
+        </p>
+    </section>
+
+    <!-- Original: Art. 138, under the subheading "On Conjugate Harmonics." -->
+    <section xml:id="part1-ch9-art-138">
+        <title>On Conjugate Harmonics</title>
+        <p>
+            If one harmonic is given, the condition that a second harmonic of the same degree may be conjugate to it is expressed by equating the right hand side of equation <xref ref="part1-ch9-eq-57"/> to zero.
+        </p>
+        <p>
+            If a third harmonic is to be found conjugate to both of these there will be two equations which must be satisfied by its <m>2i</m> variables.
+        </p>
+        <p>
+            If we go on constructing new harmonics, each of which is conjugate to all the former harmonics, the variables will be continually more and more restricted, till at last the <m>(2i+1)</m>th harmonic will have all its variables determined by the <m>2i</m> equations, which must
+            <!-- page 171 (PDF 211) -->
+            be satisfied in order that it may be conjugate to the <m>2i</m> preceding harmonics.
+        </p>
+        <p>
+            Hence a system of <m>2i+1</m> harmonics of degree <m>i</m> may be constructed, each of which is conjugate to all the rest.
+            Any other harmonic of the same degree may be expressed as the sum of this system of conjugate harmonics each multiplied by a coefficient.
+        </p>
+        <p>
+            The system described in <xref ref="part1-ch9-art-132" text="custom">Art. 132</xref>, consisting of <m>2i+1</m> harmonics symmetrical about a single axis, of which the first is zonal, the next <m>i-1</m> pairs tesseral, and the last pair sectorial, is a particular case of a system of <m>2i+1</m> harmonics, all of which are conjugate to each other.
+            Sir W. Thomson has shewn how to express the conditions that <m>2i+1</m> perfectly general harmonics, each of which, however, is expressed as a linear function of the <m>2i+1</m> harmonics of this symmetrical system, may be conjugate to each other.
+            These conditions consist of <m>i(2i+1)</m> linear equations connecting the <m>(2i+1)^2</m> coefficients which enter into the expressions of the general harmonics in terms of the symmetrical harmonics.
+        </p>
+        <p>
+            Professor Clifford has also shewn how to form a conjugate system of <m>2i+1</m> sectorial harmonics having different poles.
+        </p>
+        <p>
+            Both these results were communicated to the British Association in 1871.
+        </p>
+    </section>
+
+    <!-- Original: Art. 139 -->
+    <section xml:id="part1-ch9-art-139">
+        <title/>
+        <p>
+            If we take for <m>Y_j</m> the zonal harmonic <m>Q_j</m>, we obtain a remarkable form of equation <xref ref="part1-ch9-eq-57"/>.
+        </p>
+        <p>
+            In this case all the axes of the second system coincide with each other.
+        </p>
+        <p>
+            The cosines of the form <m>\mu_{ij}</m> will assume the form <m>\lambda</m> where <m>\lambda</m> is the cosine of the angle between the common axis of <m>Q_j</m> and an axis of the first system.
+        </p>
+        <p>
+            The cosines of the form <m>\mu_{jj}</m> will all become equal to unity.
+        </p>
+        <p>
+            The number of combinations of <m>s</m> symbols, each of which is distinguished by two out of <m>i</m> suffixes, no suffix being repeated, is
+            <md>
+                <!-- Original: (58) -->
+                <mrow xml:id="part1-ch9-eq-58" number="yes">N = \frac{\underline{|i}}{2^s\,\underline{|s}\,\underline{|i-2s}};</mrow>
+            </md>
+            and when each combination is equal to unity this number represents the sum of the products of the cosines <m>\mu_{jj}</m>, or <m>\Sigma(\mu_{jj}^{\ s})</m>.
+        </p>
+        <p>
+            The number of permutations of the remaining <m>i-2s</m> symbols of the second set of axes taken all together is <m>\underline{|i-2s}</m>.
+            Hence
+            <md>
+                <!-- Original: (59) -->
+                <mrow xml:id="part1-ch9-eq-59" number="yes">\Sigma(\mu_{ij}^{\ i-2s}) = \underline{|i-2s}\,\Sigma\lambda^{i-2s}.</mrow>
+            </md>
+        </p>
+        <p>
+            Equation <xref ref="part1-ch9-eq-57"/> therefore becomes, when <m>Y_j</m> is the zonal harmonic,
+            <!-- page 172 (PDF 212) -->
+            <md>
+                <mrow>\iint Y_iQ_j\, dS = \frac{4\pi a^2}{(2i+1)\,\underline{|i}}\,S\left\{(-1)^s\frac{\underline{|2i-2s}}{2^{i-s}\,\underline{|i-s}}\,\Sigma(\lambda^{i-2s}\mu^s)\right\},</mrow>
+                <!-- Original: (60) -->
+                <mrow xml:id="part1-ch9-eq-60" number="yes">= \frac{4\pi a^2}{2i+1}Y_{i(j)};</mrow>
+            </md>
+            where <m>Y_{i(j)}</m> denotes the value of <m>Y_i</m> in equation <xref ref="part1-ch9-eq-27"/> at the common pole of all the axes of <m>Q_j</m>.
+        </p>
+    </section>
+
+    <!-- Original: Art. 140 -->
+    <section xml:id="part1-ch9-art-140">
+        <title/>
+        <p>
+            This result is a very important one in the theory of spherical harmonics, as it leads to the determination of the form of a series of spherical harmonics, which expresses a function having any arbitrarily assigned value at each point of a spherical surface.
+        </p>
+        <p>
+            For let <m>F</m> be the value of the function at any given point of the sphere, say at the centre of gravity of the element of surface <m>dS</m>, and let <m>Q_i</m> be the zonal harmonic of degree <m>i</m> whose pole is the point <m>P</m> on the sphere, then the surface-integral
+            <md>
+                <mrow>\iint FQ_i\, dS</mrow>
+            </md>
+            extended over the spherical surface will be a spherical harmonic of degree <m>i</m>, because it is the sum of a number of zonal harmonics whose poles are the various elements <m>dS</m>, each being multiplied by <m>F\,dS</m>.
+            Hence, if we make
+            <md>
+                <!-- Original: (61) -->
+                <mrow xml:id="part1-ch9-eq-61" number="yes">A_iY_i = \frac{2i+1}{4\pi a^2}\iint FQ_i\, dS,</mrow>
+            </md>
+            we may expand <m>F</m> in the form
+            <md>
+                <!-- Original: (62) -->
+                <mrow xml:id="part1-ch9-eq-62" number="yes">F = A_0Y_0 + A_1Y_1 + \&amp;c. + A_iY_i,</mrow>
+            </md>
+            or
+            <md>
+                <!-- Original: (63) -->
+                <mrow xml:id="part1-ch9-eq-63" number="yes">F = \frac{1}{4\pi a^2}\left\{\iint FQ_0\, dS + 3\iint FQ_1\, dS + \&amp;c. + (2i+1)\iint FQ_i\, dS\right\}.</mrow>
+            </md>
+        </p>
+        <p>
+            This is the celebrated formula of Laplace for the expansion in a series of spherical harmonics of any quantity distributed over the surface of a sphere.
+            In making use of it we are supposed to take a certain point <m>P</m> on the sphere as the pole of the zonal harmonic <m>Q_i</m>, and to find the surface-integral
+            <md>
+                <mrow>\iint FQ_i\, dS</mrow>
+            </md>
+            over the whole surface of the sphere.
+            The result of this operation when multiplied by <m>2i+1</m> gives the value of <m>A_iY_i</m> at the point <m>P</m>, and by making <m>P</m> travel over the surface of the sphere the value of <m>A_iY_i</m> at any other point may be found.
+        </p>
+        <p>
+            <!-- page 173 (PDF 213) -->
+            But <m>A_iY_i</m> is a general surface harmonic of degree <m>i</m>, and we wish to break it up into the sum of a series of multiples of the <m>2i+1</m> conjugate harmonics of that degree.
+        </p>
+        <p>
+            Let <m>P_i</m> be one of these conjugate harmonics of a particular type, and let <m>B_iP_i</m> be the part of <m>A_iY_i</m> belonging to this type.
+        </p>
+        <p>
+            We must first find
+            <md>
+                <!-- Original: (64) -->
+                <mrow xml:id="part1-ch9-eq-64" number="yes">M = \iint P_iP_i\, dS,</mrow>
+            </md>
+            which may be done by means of equation <xref ref="part1-ch9-eq-57"/>, making the second set of poles the same, each to each, as the first set.
+        </p>
+        <p>
+            We may then find the coefficient <m>B_i</m> from the equation
+            <md>
+                <!-- Original: (65) -->
+                <mrow xml:id="part1-ch9-eq-65" number="yes">B_i = \frac{1}{M}\iint FP_i\, dS.</mrow>
+            </md>
+        </p>
+        <p>
+            For suppose <m>F</m> expanded in terms of spherical harmonics, and let <m>B_jP_j</m> be any term of this expansion.
+            Then, if the degree of <m>P_j</m> is different from that of <m>P_i</m>, or if, the degree being the same, <m>P_j</m> is conjugate to <m>P_i</m>, the result of the surface-integration is zero.
+            Hence the result of the surface-integration is to select the coefficient of the harmonic of the same type as <m>P_i</m>.
+        </p>
+        <p>
+            The most remarkable example of the actual development of a function in a series of spherical harmonics is the calculation by Gauss of the harmonics of the first four degrees in the expansion of the magnetic potential of the earth, as deduced from observations in various parts of the world.
+        </p>
+        <p>
+            He has determined the twenty-four coefficients of the three conjugate harmonics of the first degree, the five of the second, seven of the third, and nine of the fourth, all of the symmetrical system.
+            The method of calculation is given in his <pubtitle>General Theory of Terrestrial Magnetism</pubtitle>.
+        </p>
+    </section>
+
+    <!-- Original: Art. 141 -->
+    <section xml:id="part1-ch9-art-141">
+        <title/>
+        <p>
+            When the harmonic <m>P_i</m> belongs to the symmetrical system we may determine the surface-integral of its square extended over the sphere by the following method.
+        </p>
+        <p>
+            The value of <m>r^iY_i^\sigma</m> is, by equations <xref ref="part1-ch9-eq-34"/> and <xref ref="part1-ch9-eq-36"/>,
+            <md>
+                <mrow>r^iY_i^{(\sigma)} = \frac{\underline{|i+\sigma}}{2^\sigma\,\underline{|i}\,\underline{|\sigma}}\,(\xi^\sigma + \eta^\sigma)\left(z^{i-\sigma} - \frac{(i-\sigma)(i-\sigma-1)}{4(\sigma+1)}z^{i-\sigma-2}\xi\eta + \&amp;c.\right);</mrow>
+            </md>
+            and by equations <xref ref="part1-ch9-eq-33"/> and <xref ref="part1-ch9-eq-54"/>,
+            <md>
+                <!-- The page prints r_i (a subscript i) in the last factor; kept as printed. -->
+                <mrow>\iint (Y_i^{(\sigma)})^2\, dS = \frac{4\pi}{\underline{|i}}\,\frac{a^2}{2i+1}\cdot\frac{d^{i-\sigma}}{dz^{i-\sigma}}\left(\frac{d^\sigma}{d\xi^\sigma} + \frac{d^\sigma}{d\eta^\sigma}\right)(r_iY_i^{(\sigma)}).</mrow>
+            </md>
+        </p>
+        <p>
+            Performing the differentiations, we find that the only terms which do not disappear are those which contain <m>z^{i-\sigma}</m>.
+            Hence
+            <!-- page 174 (PDF 214) -->
+            <md>
+                <!-- Original: (66) -->
+                <mrow xml:id="part1-ch9-eq-66" number="yes">\iint (Y_i^{(\sigma)})^2\, dS = \frac{8\pi a^2}{2i+1}\cdot\frac{\underline{|i+\sigma}\,\underline{|i-\sigma}}{2^{2\sigma}\,\underline{|i}\,\underline{|i}},</mrow>
+            </md>
+            except when <m>\sigma = 0</m>, in which case we have, by equation <xref ref="part1-ch9-eq-60"/>,
+            <md>
+                <!-- Original: (67) -->
+                <mrow xml:id="part1-ch9-eq-67" number="yes">\iint (Q_i)^2\, dS = \frac{4\pi a^2}{2i+1}.</mrow>
+            </md>
+        </p>
+        <p>
+            These expressions give the value of the surface-integral of the square of any surface harmonic of the symmetrical system.
+        </p>
+        <p>
+            We may deduce from this the value of the integral of the square of the function <m>\vartheta_i^{(\sigma)}</m>, given in <xref ref="part1-ch9-art-132" text="custom">Art. 132</xref>,
+            <md>
+                <!-- Original: (68) -->
+                <mrow xml:id="part1-ch9-eq-68" number="yes">\int_{-1}^{+1}(\vartheta_i^{(\sigma)})^2\, d\mu = \frac{2}{2i+1}\,\frac{2^{2\sigma}\,\underline{|i-\sigma}\,(\underline{|\sigma})^2}{\underline{|i+\sigma}}.</mrow>
+            </md>
+        </p>
+        <p>
+            This value is identical with that given by Thomson and Tait, and is true without exception for the case in which <m>\sigma = 0</m>.
+        </p>
+    </section>
+
+    <!-- Original: Art. 142 -->
+    <section xml:id="part1-ch9-art-142">
+        <title/>
+        <p>
+            The spherical harmonics which I have described are those of integral degrees.
+            To enter on the consideration of harmonics of fractional, irrational, or impossible degrees is beyond my purpose, which is to give as clear an idea as I can of what these harmonics are.
+            I have done so by referring the harmonic, not to a system of polar coordinates of latitude and longitude, or to Cartesian coordinates, but to a number of points on the sphere, which I have called the Poles of the harmonic.
+            Whatever be the type of a harmonic of the degree <m>i</m>, it is always mathematically possible to find <m>i</m> points on the sphere which are its poles.
+            The actual calculation of the position of these poles would in general involve the solution of a system of <m>2i</m> equations of the degree <m>i</m>.
+            The conception of the general harmonic, with its poles placed in any manner on the sphere, is useful rather in fixing our ideas than in making calculations.
+            For the latter purpose it is more convenient to consider the harmonic as the sum of <m>2i+1</m> conjugate harmonics of selected types, and the ordinary symmetrical system, in which polar coordinates are used, is the most convenient.
+            In this system the first type is the zonal harmonic <m>Q_i</m>, in which all the axes coincide with the axis of polar coordinates.
+            The second type is that in which <m>i-1</m> of the poles of the harmonic coincide at the pole of the sphere, and the remaining one is on the equator at the origin of longitude.
+            In the third type the remaining pole is at <m>90^\circ</m> of longitude.
+        </p>
+        <p>
+            In the same way the type in which <m>i-\sigma</m> poles coincide at the pole of the sphere, and the remaining <m>\sigma</m> are placed with their axes
+            <!-- page 175 (PDF 215) -->
+            at equal intervals <m>\dfrac{\pi}{\sigma}</m> round the equator, is the type <m>2\sigma</m>, if one of the poles is at the origin of longitude, or the type <m>2\sigma+1</m> if it is at longitude <m>\dfrac{\pi}{2\sigma}</m>.
+        </p>
+    </section>
+
+    <!-- Original: Art. 143 -->
+    <section xml:id="part1-ch9-art-143">
+        <title/>
+        <p>
+            It appears from equation <xref ref="part1-ch9-eq-60"/> that it is always possible to express a harmonic as the sum of a system of zonal harmonics of the same degree, having their poles distributed over the surface of the sphere.
+            The simplification of this system, however, does not appear easy.
+            I have however, for the sake of exhibiting to the eye some of the features of spherical harmonics, calculated the zonal harmonics of the third and fourth degrees, and drawn, by the method already described for the addition of functions, the equipotential lines on the sphere for harmonics which are the sums of two zonal harmonics.
+            See Figures VI to IX<!-- XREF: plates, Figs. VI-IX --> at the end of this volume.
+        </p>
+        <p>
+            Fig. VI<!-- XREF: plates, Fig. VI --> represents the sum of two zonal harmonics of the third degree whose axes are inclined <m>120^\circ</m> in the plane of the paper, and the sum is the harmonic of the second type in which <m>\sigma = 1</m>, the axis being perpendicular to the paper.
+        </p>
+        <p>
+            In Fig. VII<!-- XREF: plates, Fig. VII --> the harmonic is also of the third degree, but the axes of the zonal harmonics of which it is the sum are inclined <m>90^\circ</m>, and the result is not of any type of the symmetrical system.
+            One of the nodal lines is a great circle, but the other two which are intersected by it are not circles.
+        </p>
+        <p>
+            Fig. VIII<!-- XREF: plates, Fig. VIII --> represents the difference of two zonal harmonics of the fourth degree whose axes are at right angles.
+            The result is a tesseral harmonic for which <m>i = 4</m>, <m>\sigma = 2</m>.
+        </p>
+        <p>
+            Fig. IX<!-- XREF: plates, Fig. IX --> represents the sum of the same zonal harmonics.
+            The result gives some notion of one type of the more general harmonic of the fourth degree.
+            In this type the nodal line on the sphere consists of six ovals not intersecting each other.
+            Within these ovals the harmonic is positive, and in the sextuply connected part of the spherical surface which lies outside the ovals, the harmonic is negative.
+        </p>
+        <p>
+            All these figures are orthogonal projections of the spherical surface.
+        </p>
+        <p>
+            I have also drawn in Fig. V<!-- XREF: plates, Fig. V --> a plane section through the axis of a sphere, to shew the equipotential surfaces and lines of force due to a spherical surface electrified according to the values of a spherical harmonic of the first degree.
+            <!-- page 176 (PDF 216) -->
+            Within the sphere the equipotential surfaces are equidistant planes, and the lines of force are straight lines parallel to the axis, their distances from the axis being as the square roots of the natural numbers.
+            The lines outside the sphere may be taken as a representation of those which would be due to the earth's magnetism if it were distributed according to the most simple type.
+        </p>
+    </section>
+
+    <!-- Original: Art. 144 -->
+    <section xml:id="part1-ch9-art-144">
+        <title/>
+        <p>
+            It appears from equation <xref ref="part1-ch9-eq-52"/>, by making <m>i = 0</m>, that if <m>V</m> satisfies Laplace's equation throughout the space occupied by a sphere of radius <m>a</m>, then the integral
+            <md>
+                <!-- Original: (69) -->
+                <mrow xml:id="part1-ch9-eq-69" number="yes">\iint V\, dS = 4\pi a^2V_0,</mrow>
+            </md>
+            where the integral is taken over the surface of the sphere, <m>dS</m> being an element of that surface, and <m>V_0</m> is the value of <m>V</m> at the centre of the sphere.
+            This theorem may be thus expressed.
+        </p>
+        <!-- Original: unnumbered theorem, printed as a plain paragraph after "This theorem may be thus expressed." (PDF 216) -->
+        <theorem xml:id="part1-ch9-theorem-mean-value-sphere">
+            <statement>
+                <p>
+                    The value of the potential at the centre of a sphere is the mean value of the potential for all points of its surface, provided the potential be due to an electrified system, no part of which is within the sphere.
+                </p>
+            </statement>
+        </theorem>
+        <p>
+            It follows from this that if <m>V</m> satisfies Laplace's equation throughout a certain continuous region of space, and if, throughout a finite portion, however small, of that space, <m>V</m> is constant, it will be constant throughout the whole continuous region.
+        </p>
+        <p>
+            If not, let the space throughout which the potential has a constant value <m>C</m> be separated by a surface <m>S</m> from the rest of the region in which its values differ from <m>C</m>, then it will always be possible to find a finite portion of space touching <m>S</m> and outside of it in which <m>V</m> is either everywhere greater or everywhere less than <m>C</m>.
+        </p>
+        <p>
+            Now describe a sphere with its centre within <m>S</m>, and with part of its surface outside <m>S</m>, but in a region throughout which the value of <m>V</m> is everywhere greater or everywhere less than <m>C</m>.
+        </p>
+        <p>
+            Then the mean value of the potential over the surface of the sphere will be greater than its value at the centre in the first case and less in the second, and therefore Laplace's equation cannot be satisfied throughout the space occupied by the sphere, contrary to our hypothesis.
+            <!-- "of finite size": the f of "of" at the line end is broken in the print, its top missing. -->
+            It follows from this that if <m>V=C</m> throughout any portion of a connected region, <m>V=C</m> throughout the whole of the region which can be reached in any way by a body of finite size without passing through electrified matter.
+            (We suppose the body to be of finite size because a region in which <m>V</m> is constant may be separated from another region in which it is
+            <!-- page 177 (PDF 217) -->
+            variable by an electrified surface, certain points or lines of which are not electrified, so that a mere point might pass out of the region through one of these points or lines without passing through electrified matter.)
+            This remarkable theorem is due to Gauss.
+            See Thomson and Tait's <pubtitle>Natural Philosophy</pubtitle>, § 497.
+        </p>
+        <p>
+            It may be shewn in the same way that if throughout any finite portion of space the potential has a value which can be expressed by a continuous mathematical formula satisfying Laplace's equation, the potential will be expressed by the same formula throughout every part of space which can be reached without passing through electrified matter.
+        </p>
+        <p>
+            For if in any part of this space the value of the function is <m>V'</m>, different from <m>V</m>, that given by the mathematical formula, then, since both <m>V</m> and <m>V'</m> satisfy Laplace's equation, <m>U = V'-V</m> does.
+            But within a finite portion of the space <m>U = 0</m>, therefore by what we have proved <m>U = 0</m> throughout the whole space, or <m>V' = V</m>.
+        </p>
+    </section>
+
+    <!-- Original: Art. 145 -->
+    <section xml:id="part1-ch9-art-145">
+        <title/>
+        <p>
+            Let <m>Y_i</m> be a spherical harmonic of <m>i</m> degrees and of any type.
+            Let any line be taken as the axis of the sphere, and let the harmonic be turned into <m>n</m> positions round the axis, the angular distance between consecutive positions being <m>\dfrac{2\pi}{n}</m>.
+        </p>
+        <p>
+            If we take the sum of the <m>n</m> harmonics thus formed the result will be a harmonic of <m>i</m> degrees, which is a function of <m>\theta</m> and of the sines and cosines of <m>n\phi</m>.
+        </p>
+        <p>
+            If <m>n</m> is less than <m>i</m> the result will be compounded of harmonics for which <m>s</m> is zero or a multiple of <m>n</m> less than <m>i</m>, but if <m>n</m> is greater than <m>i</m> the result is a zonal harmonic.
+            Hence the following theorem:
+        </p>
+        <!-- Original: unnumbered theorem, printed as a plain paragraph introduced by "Hence the following theorem :" (PDF 217) -->
+        <theorem xml:id="part1-ch9-theorem-mean-round-circle">
+            <statement>
+                <p>
+                    Let any point be taken on the general harmonic <m>Y_i</m>, and let a small circle be described with this point for centre and radius <m>\theta</m>, and let <m>n</m> points be taken at equal distances round this circle, then if <m>Q_i</m> is the value of the zonal harmonic for an angle <m>\theta</m>, and if <m>Y_i'</m> is the value of <m>Y_i</m> at the centre of the circle, then the mean of the <m>n</m> values of <m>Y_i</m> round the circle is equal to <m>Q_iY_i'</m> provided <m>n</m> is greater than <m>i</m>.
+                </p>
+            </statement>
+        </theorem>
+        <p>
+            If <m>n</m> is greater than <m>i+s</m>, and if the value of the harmonic at each point of the circle be multiplied by <m>\sin s\phi</m> or <m>\cos s\phi</m> where <m>s</m> is less than <m>i</m>, and the arithmetical mean of these products be <m>A_s</m>, then if <m>\vartheta_i'^{(s)}</m> is the value of <m>\vartheta_i^{(s)}</m> for the angle <m>\theta</m>, the coefficient of <m>\sin s\phi</m> or <m>\cos s\phi</m> in the expansion of <m>Y_i</m> will be
+            <md>
+                <mrow>2A_s\frac{\vartheta_i^{(s)}}{\vartheta_i'^{(s)}}.</mrow>
+            </md>
+        </p>
+        <p>
+            <!-- page 178 (PDF 218) -->
+            In this way we may analyse <m>Y_i</m> into its component conjugate harmonics by means of a finite number of ascertained values at selected points on the sphere.
+        </p>
+    </section>
+
+    <!-- Original: Art. 146, under the subheading "Application of Spherical Harmonic Analysis to the Determination of the Distribution of Electricity on Spherical and nearly Spherical Conductors under the Action of known External Electrical Forces." -->
+    <section xml:id="part1-ch9-art-146">
+        <title>Application of Spherical Harmonic Analysis to the Determination of the Distribution of Electricity on Spherical and nearly Spherical Conductors under the Action of known External Electrical Forces</title>
+        <p>
+            We shall suppose that every part of the electrified system which acts on the conductor is at a greater distance from the centre of the conductor than the most distant part of the conductor itself, or, if the conductor is spherical, than the radius of the sphere.
+        </p>
+        <p>
+            Then the potential of the external system, at points within this distance, may be expanded in a series of solid harmonics of positive degree
+            <md>
+                <!-- Original: (70) -->
+                <mrow xml:id="part1-ch9-eq-70" number="yes">V = A_0 + A_1rY_1 + \&amp;c + A_iY_ir^i.</mrow>
+            </md>
+        </p>
+        <p>
+            The potential due to the conductor at points outside it may be expanded in a series of solid harmonics of the same type, but of negative degree
+            <md>
+                <!-- Original: (71) -->
+                <mrow xml:id="part1-ch9-eq-71" number="yes">U = B_0\frac{1}{r} + B_1Y_1\frac{1}{r^2} + \&amp;c. + B_iY_i\frac{1}{r^{i+1}}.</mrow>
+            </md>
+        </p>
+        <p>
+            At the surface of the conductor the potential is constant and equal, say, to <m>C</m>.
+            Let us first suppose the conductor spherical and of radius <m>a</m>.
+            Then putting <m>r = a</m>, we have <m>U+V=C</m>, or, equating the coefficients of the different degrees,
+            <md>
+                <mrow>B_0 = a(C-A_0),</mrow>
+                <!-- Original: (72) -->
+                <mrow xml:id="part1-ch9-eq-72" number="yes">B_1 = -a^3A_1,</mrow>
+                <mrow>\text{- - - - -}</mrow>
+                <mrow>B_i = -a^{2i+1}A_i.</mrow>
+            </md>
+            The total charge of electricity on the conductor is <m>B_0</m>.
+        </p>
+        <p>
+            The surface-density at any point of the sphere may be found from the equation
+            <md>
+                <mrow>4\pi\sigma = \frac{dV}{dr} - \frac{dU}{dr}</mrow>
+                <!-- Original: (73) -->
+                <mrow xml:id="part1-ch9-eq-73" number="yes">= \frac{B_0}{a^2} - 3a^3A_1rY_1 - \&amp;c. - (2i+1)a^{2i+1}A_iY_i.</mrow>
+            </md>
+        </p>
+        <paragraphs>
+            <title>Distribution of Electricity on a nearly Spherical Conductor</title>
+            <!-- Original: subheading inside Art. 146 (PDF 218), the article continuing after it. -->
+            <p>
+                Let the equation of the surface of the conductor be
+                <md>
+                    <!-- Original: (74) -->
+                    <mrow xml:id="part1-ch9-eq-74" number="yes">r = a(1+F),</mrow>
+                </md>
+                <!-- page 179 (PDF 219) -->
+                where <m>F</m> is a function of the direction of <m>r</m>, and is a numerical quantity the square of which may be neglected.
+            </p>
+            <p>
+                Let the potential due to the external electrified system be expressed, as before, in a series of solid harmonics of positive degree, and let the potential <m>U</m> be a series of solid harmonics of negative degree.
+                Then the potential at the surface of the conductor is obtained by substituting the value of <m>r</m> from equation <xref ref="part1-ch9-eq-74"/> in these series.
+            </p>
+            <p>
+                Hence, if <m>C</m> is the value of the potential of the conductor and <m>B_0</m> the charge upon it,
+                <md>
+                    <mrow>C = A_0 + A_1aY_1 + \ldots + A_ia^iY_i,</mrow>
+                    <mrow>+ A_1aFY_1 + \ldots + iA_ia^iFY_i,</mrow>
+                    <!-- The page prints a^{-j+1} (no brackets) in the last term of this line; kept as printed. -->
+                    <mrow>+ B_0\frac{1}{a} + B_1\frac{1}{a^2}Y_1 + \ldots + B_ia^{-(i+1)}Y_i + \ldots + B_ja^{-j+1}Y_j,</mrow>
+                    <mrow>- B_0\frac{1}{a}F - 2B_1\frac{1}{a^2}FY_1 + \ldots - (i+1)B_ia^{-(i+1)}FY_i + \ldots</mrow>
+                    <!-- Original: (75) -->
+                    <mrow xml:id="part1-ch9-eq-75" number="yes">\ldots - (j+1)B_ja^{-(j+1)}FY_j.</mrow>
+                </md>
+            </p>
+            <p>
+                Since <m>F</m> is very small compared with unity, we have first a set of equations of the form <xref ref="part1-ch9-eq-72"/>, with the additional equation
+                <md>
+                    <mrow>0 = -B_0\frac{1}{a}F + 3A_1aFY_1 + \&amp;c. + (i+1)A_ia^iFY_i</mrow>
+                    <!-- Original: (76) -->
+                    <mrow xml:id="part1-ch9-eq-76" number="yes">+ \Sigma(B_ja^{-(j+1)}Y_j) - \Sigma\bigl((j+1)B_ja^{-(j+1)}FY_j\bigr).</mrow>
+                </md>
+            </p>
+            <p>
+                To solve this equation we must expand <m>F, FY_1 \ldots FY_i</m> in terms of spherical harmonics.
+                If <m>F</m> can be expanded in terms of spherical harmonics of degrees lower than <m>k</m>, then <m>FY_i</m> can be expanded in spherical harmonics of degrees lower than <m>i+k</m>.
+            </p>
+            <p>
+                Let therefore
+                <md>
+                    <!-- Original: (77) -->
+                    <mrow xml:id="part1-ch9-eq-77" number="yes">B_0\frac{1}{a}F - 3A_1aFY_1 - \ldots - (2i+1)A_ia^iFY_i = \Sigma(B_ja^{-(j+1)}Y_j),</mrow>
+                </md>
+                then the coefficients <m>B_j</m> will each of them be small compared with the coefficients <m>B_0 \ldots B_i</m> on account of the smallness of <m>F</m>, and therefore the last term of equation <xref ref="part1-ch9-eq-76"/>, consisting of terms in <m>B_jF</m>, may be neglected.
+            </p>
+            <p>
+                Hence the coefficients of the form <m>B_j</m> may be found by expanding equation <xref ref="part1-ch9-eq-76"/> in spherical harmonics.
+            </p>
+            <p>
+                For example, let the body have a charge <m>B_0</m>, and be acted on by no external force.
+            </p>
+            <p>
+                Let <m>F</m> be expanded in a series of the form
+                <md>
+                    <!-- Original: (78) -->
+                    <mrow xml:id="part1-ch9-eq-78" number="yes">F = S_1Y_1 + \&amp;c. + S_kY_k.</mrow>
+                </md>
+                Then
+                <md>
+                    <!-- Original: (79) -->
+                    <mrow xml:id="part1-ch9-eq-79" number="yes">B_0\frac{1}{a}S_1Y_1 + \&amp;c. + B_0\frac{1}{a}S_kY_k = \Sigma(B_ja^{-(j+1)}Y_j),</mrow>
+                </md>
+                <!-- page 180 (PDF 220) -->
+                or the potential at any point outside the body is
+                <md>
+                    <!-- Original: (80) -->
+                    <mrow xml:id="part1-ch9-eq-80" number="yes">U = \frac{1}{a}B_0\left(\frac{a}{r} + \frac{a^2}{r^2}S_1Y_1 + \ldots + \frac{a^{k+1}}{r^{k+1}}S_kY_k\right);</mrow>
+                </md>
+                and if <m>\sigma</m> is the surface-density at any point
+                <md>
+                    <mrow>4\pi\sigma = -\frac{dU}{dr},</mrow>
+                </md>
+                or
+                <md>
+                    <!-- Original: (81) -->
+                    <mrow xml:id="part1-ch9-eq-81" number="yes">4\pi a\sigma = B_0(1 + S_2Y_2 + \ldots + (k-1)S_kY_k).</mrow>
+                </md>
+            </p>
+            <p>
+                Hence, if the surface differs from that of a sphere by a thin stratum whose depth varies according to the values of a spherical harmonic of degree <m>k</m>, the ratio of the difference of the superficial densities at any two points to their sum will be <m>k-1</m> times the ratio of the difference of the radii of the same two points to their sum.
+            </p>
+        </paragraphs>
+    </section>
 </chapter>

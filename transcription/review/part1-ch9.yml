@@ -1,0 +1,9 @@
+entry: part1-ch9
+decisions:
+  - pdf_page: 197
+    where: "opening comment of the chapter (equation range)"
+    reviewers: [claude]
+    severity: minor
+    verdict: fixed
+    note: "The internal comment said equations run (1) to (80), but the chapter prints (81) as well, and the transcription includes it; the comment now says (1) to (81). Nothing the reader sees changes."
+summary: "The single reviewer found no departures from the scan. Their one remark, that the internal opening comment gave the equation range wrongly, was fixed in the comment; nothing else in the chapter changed."
