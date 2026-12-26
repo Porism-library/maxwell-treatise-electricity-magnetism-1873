@@ -2,7 +2,583 @@
 <!-- Original: X. Confocal quadric surfaces -->
 <chapter xml:id="part1-ch10" xmlns:xi="http://www.w3.org/2001/XInclude">
     <title>Confocal quadric surfaces</title>
-    <p>
-        Not yet transcribed (printed pages 181-190).
-    </p>
+    <!-- page 181 (PDF 221) -->
+    <!-- The page opens with the heading "CHAPTER X." and the title "CONFOCAL QUADRIC SURFACES*". -->
+    <!-- The footnote marked * on the title is attached to the first words of Art. 147, since PreTeXt allows no footnote in a title. -->
+    <!-- Each numbered article ("147.]") is a section with the article's number in its Original comment.  An italic subheading printed just before an article is that article's title; a subheading printed inside an article is a titled paragraphs. -->
+    <!-- Hyperbolic functions are printed with a separate italic h ("cos h β", "sec h β"), and are written so. -->
+
+    <!-- Original: Art. 147 -->
+    <section xml:id="part1-ch10-art-147">
+        <title/>
+        <p>
+            Let the general equation of a confocal system<!-- Original: footnote * on the chapter title --><fn>This investigation is chiefly borrowed from a very interesting work,<mdash/><pubtitle>Leçons sur les Fonctions Inverses des Transcendantes et les Surfaces Isothermes</pubtitle>. Par G. Lamé. Paris, 1857.</fn> be
+            <!-- Original: (1) -->
+            <md number="yes" xml:id="part1-ch10-eq-1">
+                \frac{x^2}{\lambda^2 - a^2} + \frac{y^2}{\lambda^2 - b^2} + \frac{z^2}{\lambda^2 - c^2} = 1,
+            </md>
+            where <m>\lambda</m> is a variable parameter, which we shall distinguish by the suffix <m>\lambda_1</m> for the hyperboloids of two sheets, <m>\lambda_2</m> for the hyperboloids of one sheet, and <m>\lambda_3</m> for the ellipsoids.
+            The quantities
+            <md>
+                <mrow>a,\ \lambda_1,\ b,\ \lambda_2,\ c,\ \lambda_3</mrow>
+            </md>
+            are in ascending order of magnitude.
+            The quantity <m>a</m> is introduced for the sake of symmetry, but in our results we shall always suppose <m>a = 0</m>.
+        </p>
+        <p>
+            If we consider the three surfaces whose parameters are <m>\lambda_1, \lambda_2, \lambda_3</m>, we find, by elimination between their equations, that the value of <m>x^2</m> at their point of intersection satisfies the equation
+            <!-- Original: (2) -->
+            <md number="yes" xml:id="part1-ch10-eq-2">
+                x^2 (b^2 - a^2) (c^2 - a^2) = (\lambda_1^2 - a^2) (\lambda_2^2 - a^2) (\lambda_3^2 - a^2).
+            </md>
+            The values of <m>y^2</m> and <m>z^2</m> may be found by transposing <m>a, b, c</m> symmetrically.
+        </p>
+        <p>
+            Differentiating this equation with respect to <m>\lambda_1</m>, we find
+            <!-- Original: (3) -->
+            <md number="yes" xml:id="part1-ch10-eq-3">
+                \frac{dx}{d\lambda_1} = \frac{\lambda_1}{\lambda_1^2 - a^2}\, x.
+            </md>
+        </p>
+        <p>
+            If <m>ds_1</m> is the length of the intercept of the curve of intersection of <m>\lambda_2</m> and <m>\lambda_3</m> cut off between the surfaces <m>\lambda_1</m> and <m>\lambda_1 + d\lambda_1</m>, then
+            <!-- Original: (4).  Each square is printed with a bar over the fraction and a bar at its right, the 2 above that bar. -->
+            <md number="yes" xml:id="part1-ch10-eq-4">
+                \left.\overline{\frac{ds_1}{d\lambda_1}}\right|^2 = \left.\overline{\frac{dx}{d\lambda_1}}\right|^2 + \left.\overline{\frac{dy}{d\lambda_1}}\right|^2 + \left.\overline{\frac{dz}{d\lambda_1}}\right|^2 = \frac{\lambda_1^2 (\lambda_2^2 - \lambda_1^2) (\lambda_3^2 - \lambda_1^2)}{(\lambda_1^2 - a^2) (\lambda_1^2 - b^2) (\lambda_1^2 - c^2)}.
+            </md>
+        </p>
+        <!-- page 182 (PDF 222) -->
+        <p>
+            The denominator of this fraction is the product of the squares of the semi-axes of the surface <m>\lambda_1</m>.
+        </p>
+        <p>
+            If we put
+            <!-- Original: (5) -->
+            <md number="yes" xml:id="part1-ch10-eq-5">
+                D_1^2 = \lambda_3^2 - \lambda_2^2, \quad D_2^2 = \lambda_3^2 - \lambda_1^2, \quad \text{and} \quad D_3^2 = \lambda_2^2 - \lambda_1^2,
+            </md>
+            and if we make <m>a = 0</m>, then
+            <!-- Original: (6) -->
+            <md number="yes" xml:id="part1-ch10-eq-6">
+                \frac{ds_1}{d\lambda_1} = \frac{D_2 D_3}{\sqrt{b^2 - \lambda_1^2}\, \sqrt{c^2 - \lambda_1^2}}.
+            </md>
+        </p>
+        <p>
+            It is easy to see that <m>D_2</m> and <m>D_3</m> are the semi-axes of the central section of <m>\lambda_1</m> which is conjugate to the diameter passing through the given point, and that <m>D_2</m> is parallel to <m>ds_2</m>, and <m>D_3</m> to <m>ds_3</m>.
+        </p>
+        <p>
+            If we also substitute for the three parameters <m>\lambda_1, \lambda_2, \lambda_3</m> their values in terms of three functions <m>\alpha, \beta, \gamma</m>, defined by the equations
+            <!-- Original: (7), one number for the three lines (printed opposite the middle line) -->
+            <md>
+                <mrow>\frac{d\alpha}{d\lambda_1} = \frac{c}{\sqrt{b^2 - \lambda_1^2}\, \sqrt{c^2 - \lambda_1^2}}, \qquad \amp \lambda_1 = 0 \text{ when } \alpha = 0,</mrow>
+                <mrow number="yes" xml:id="part1-ch10-eq-7">\frac{d\beta}{d\lambda_2} = \frac{c}{\sqrt{\lambda_2^2 - b^2}\, \sqrt{c^2 - \lambda_2^2}}, \qquad \amp \lambda_2 = b \text{ when } \beta = 0,</mrow>
+                <mrow>\frac{d\gamma}{d\lambda_3} = \frac{c}{\sqrt{\lambda_3^2 - b^2}\, \sqrt{\lambda_3^2 - c^2}}, \qquad \amp \lambda_3 = c \text{ when } \gamma = 0;</mrow>
+            </md>
+            then
+            <!-- Original: (8) -->
+            <md number="yes" xml:id="part1-ch10-eq-8">
+                ds_1 = \frac{1}{c} D_2 D_3\, d\alpha, \quad ds_2 = \frac{1}{c} D_3 D_1\, d\beta, \quad ds_3 = \frac{1}{c} D_1 D_2\, d\gamma.
+            </md>
+        </p>
+    </section>
+
+    <!-- Original: Art. 148 -->
+    <section xml:id="part1-ch10-art-148">
+        <title/>
+        <p>
+            Now let <m>V</m> be the potential at any point <m>\alpha, \beta, \gamma</m>, then the resultant force in the direction of <m>ds_1</m> is
+            <!-- Original: (9) -->
+            <md number="yes" xml:id="part1-ch10-eq-9">
+                R_1 = -\frac{dV}{ds_1} = -\frac{dV}{d\alpha} \frac{d\alpha}{ds_1} = -\frac{dV}{d\alpha} \frac{c}{D_2 D_3}.
+            </md>
+        </p>
+        <p>
+            Since <m>ds_1</m>, <m>ds_2</m>, and <m>ds_3</m> are at right angles to each other, the surface-integral over the element of area <m>ds_2\, ds_3</m> is
+            <!-- Original: (10), numbered on the second line -->
+            <md>
+                <mrow>R_1\, ds_2\, ds_3 \amp = \frac{dV}{d\alpha} \frac{c}{D_2 D_3} \cdot \frac{D_3 D_1}{c} \cdot \frac{D_1 D_2}{c} \cdot d\beta\, d\gamma</mrow>
+                <mrow number="yes" xml:id="part1-ch10-eq-10">\amp = \frac{dV}{d\alpha} \frac{D_1^2}{c}\, d\beta\, d\gamma.</mrow>
+            </md>
+        </p>
+        <p>
+            Now consider the element of volume intercepted between the surfaces <m>\alpha, \beta, \gamma</m>, and <m>\alpha + d\alpha</m>, <m>\beta + d\beta</m>, <m>\gamma + d\gamma</m>.
+            There will be eight such elements, one in each octant of space.
+        </p>
+        <p>
+            We have found the surface-integral for the element of surface intercepted from the surface <m>\alpha</m> by the surfaces <m>\beta</m> and <m>\beta + d\beta</m>, <m>\gamma</m> and <m>\gamma + d\gamma</m>.
+        </p>
+        <!-- page 183 (PDF 223) -->
+        <p>
+            The surface-integral for the corresponding element of the surface <m>\alpha + d\alpha</m> will be
+            <md>
+                <mrow>\frac{dV}{d\alpha} \frac{D_1^2}{c}\, d\beta\, d\gamma + \frac{d^2 V}{d\alpha^2} \frac{D_1^2}{c}\, d\alpha\, d\beta\, d\gamma</mrow>
+            </md>
+            since <m>D_1</m> is independent of <m>\alpha</m>.
+            The surface-integral for the two opposite faces of the element of volume, taken with respect to the interior of that volume, will be the difference of these quantities, or
+            <md>
+                <mrow>\frac{d^2 V}{d\alpha^2} \frac{D_1^2}{c}\, d\alpha\, d\beta\, d\gamma.</mrow>
+            </md>
+        </p>
+        <p>
+            <!-- As printed: "forces" (faces is meant). -->
+            Similarly the surface-integrals for the other two pairs of forces will be
+            <md>
+                <mrow>\frac{d^2 V}{d\beta^2} \frac{D_2^2}{c}\, d\alpha\, d\beta\, d\gamma \quad \text{and} \quad \frac{d^2 V}{d\gamma^2} \frac{D_3^2}{c}\, d\alpha\, d\beta\, d\gamma.</mrow>
+            </md>
+        </p>
+        <p>
+            These six faces enclose an element whose volume is
+            <md>
+                <mrow>ds_1\, ds_2\, ds_3 = \frac{D_1^2 D_2^2 D_3^2}{c^3}\, d\alpha\, d\beta\, d\gamma,</mrow>
+            </md>
+            and if <m>\rho</m> is the volume-density within that element, we find by Art. 77<!-- XREF: part1-ch2, Art. 77 --> that the total surface-integral of the element, together with the quantity of electricity within it, multiplied by <m>4\pi</m> is zero, or, dividing by <m>d\alpha\, d\beta\, d\gamma</m>,
+            <!-- Original: (11) -->
+            <md number="yes" xml:id="part1-ch10-eq-11">
+                \frac{d^2 V}{d\alpha^2} D_1^2 + \frac{d^2 V}{d\beta^2} D_2^2 + \frac{d^2 V}{d\gamma^2} D_3^2 + 4\pi\rho \frac{D_1^2 D_2^2 D_3^2}{c^2} = 0,
+            </md>
+            which is the form of Poisson's extension of Laplace's equation referred to ellipsoidal coordinates.
+        </p>
+        <p>
+            If <m>\rho = 0</m> the fourth term vanishes, and the equation is equivalent to that of Laplace.
+        </p>
+        <p>
+            For the general discussion of this equation the reader is referred to the work of Lamé already mentioned.
+        </p>
+    </section>
+
+    <!-- Original: Art. 149 -->
+    <section xml:id="part1-ch10-art-149">
+        <title/>
+        <p>
+            To determine the quantities <m>\alpha, \beta, \gamma</m>, we may put them in the form of ordinary elliptic functions by introducing the auxiliary angles <m>\theta</m>, <m>\phi</m>, and <m>\psi</m>, where
+            <!-- Original: (12), (13), (14) -->
+            <md>
+                <mrow number="yes" xml:id="part1-ch10-eq-12">\lambda_1 \amp = b \sin\theta,</mrow>
+                <mrow number="yes" xml:id="part1-ch10-eq-13">\lambda_2 \amp = \sqrt{c^2 \sin^2\phi + b^2 \cos^2\phi},</mrow>
+                <mrow number="yes" xml:id="part1-ch10-eq-14">\lambda_3 \amp = \frac{c}{\sin\psi}.</mrow>
+            </md>
+        </p>
+        <p>
+            If we put <m>b = kc</m>, and <m>k^2 + k'^2 = 1</m>, we may call <m>k</m> and <m>k'</m> the two complementary moduli of the confocal system, and we find
+            <!-- Original: (15) -->
+            <md number="yes" xml:id="part1-ch10-eq-15">
+                \alpha = \int_0^\theta \frac{d\theta}{\sqrt{1 - k^2 \sin^2\theta}},
+            </md>
+            <!-- page 184 (PDF 224) -->
+            an elliptic integral of the first kind, which we may write according to the usual notation <m>F(k\theta)</m>.
+        </p>
+        <p>
+            In the same way we find
+            <!-- Original: (16) -->
+            <md number="yes" xml:id="part1-ch10-eq-16">
+                \beta = \int_0^\phi \frac{d\phi}{\sqrt{1 - k'^2 \cos^2\phi}} = F(k') - F(k'\phi),
+            </md>
+            where <m>Fk'</m> is the complete function for modulus <m>k'</m>,
+            <!-- Original: (17) -->
+            <md number="yes" xml:id="part1-ch10-eq-17">
+                \gamma = \int_0^\psi \frac{d\psi}{\sqrt{1 - k^2 \sin^2\psi}} = F(k\psi).
+            </md>
+        </p>
+        <p>
+            Here <m>\alpha</m> is represented as a function of the angle <m>\theta</m>, which is a function of the parameter <m>\lambda_1</m>, <m>\beta</m> as a function of <m>\phi</m> and thence of <m>\lambda_2</m>, and <m>\gamma</m> as a function of <m>\psi</m> and thence of <m>\lambda_3</m>.
+        </p>
+        <p>
+            But these angles and parameters may be considered as functions of <m>\alpha, \beta, \gamma</m>.
+            The properties of such inverse functions, and of those connected with them, are explained in the treatise of M. Lamé on that subject.
+        </p>
+        <p>
+            It is easy to see that since the parameters are periodic functions of the auxiliary angles, they will be periodic functions of the quantities <m>\alpha, \beta, \gamma</m>: the periods of <m>\lambda_1</m> and <m>\lambda_3</m> are <m>4\,F(k)</m> and that of <m>\lambda_2</m> is <m>2\,F(k')</m>.
+        </p>
+    </section>
+
+    <!-- Original: Art. 150, under the subheading "Particular Solutions." -->
+    <section xml:id="part1-ch10-art-150">
+        <title>Particular Solutions</title>
+        <p>
+            If <m>V</m> is a linear function of <m>\alpha</m>, <m>\beta</m>, or <m>\gamma</m>, the equation is satisfied.
+            Hence we may deduce from the equation the distribution of electricity on any two confocal surfaces of the same family maintained at given potentials, and the potential at any point between them.
+        </p>
+        <paragraphs xml:id="part1-ch10-hyperboloids-two-sheets">
+            <title>The Hyperboloids of Two Sheets</title>
+            <!-- Original: subheading inside Art. 150 (PDF 224). -->
+            <p>
+                When <m>\alpha</m> is constant the corresponding surface is a hyperboloid of two sheets.
+                Let us make the sign of <m>\alpha</m> the same as that of <m>x</m> in the sheet under consideration.
+                We shall thus be able to study one of these sheets at a time.
+            </p>
+            <p>
+                Let <m>\alpha_1</m>, <m>\alpha_2</m> be the values of <m>\alpha</m> corresponding to two single sheets, whether of different hyperboloids or of the same one, and let <m>V_1</m>, <m>V_2</m> be the potentials at which they are maintained.
+                Then, if we make
+                <!-- Original: (18) -->
+                <md number="yes" xml:id="part1-ch10-eq-18">
+                    V = \frac{\alpha_1 V_2 - \alpha_2 V_1 + \alpha (V_1 - V_2)}{\alpha_1 - \alpha_2},
+                </md>
+                the conditions will be satisfied at the two surfaces and throughout the space between them.
+                If we make <m>V</m> constant and equal to <m>V_1</m> in the space beyond the surface <m>\alpha_1</m>, and constant and equal to <m>V_2</m>
+                <!-- page 185 (PDF 225) -->
+                in the space beyond the surface <m>\alpha_2</m>, we shall have obtained the complete solution of this particular case.
+            </p>
+            <p>
+                The resultant force at any point of either sheet is
+                <!-- Original: (19) -->
+                <md number="yes" xml:id="part1-ch10-eq-19">
+                    R_1 = -\frac{dV}{ds_1} = -\frac{dV}{d\alpha} \frac{d\alpha}{ds_1},
+                </md>
+                or
+                <!-- Original: (20) -->
+                <md number="yes" xml:id="part1-ch10-eq-20">
+                    R_1 = \frac{V_1 - V_2}{\alpha_1 - \alpha_2} \frac{c}{D_2 D_3}.
+                </md>
+            </p>
+            <p>
+                If <m>p_1</m> be the perpendicular from the centre on the tangent plane at any point, and <m>P_1</m> the product of the semi-axes of the surface, then <m>p_1 D_2 D_3 = P_1</m>.
+            </p>
+            <p>
+                Hence we find
+                <!-- Original: (21) -->
+                <md number="yes" xml:id="part1-ch10-eq-21">
+                    R_1 = \frac{V_1 - V_2}{\alpha_1 - \alpha_2} \frac{c p_1}{P_1},
+                </md>
+                or the force at any point of the surface is proportional to the perpendicular from the centre on the tangent plane.
+            </p>
+            <p>
+                The surface-density <m>\sigma</m> may be found from the equation
+                <!-- Original: (22) -->
+                <md number="yes" xml:id="part1-ch10-eq-22">
+                    4\pi\sigma = R_1.
+                </md>
+            </p>
+            <p>
+                The total quantity of electricity on a segment cut off by a plane whose equation is <m>x = a</m> from one sheet of the hyperboloid is
+                <!-- Original: (23) -->
+                <md number="yes" xml:id="part1-ch10-eq-23">
+                    Q = \frac{c}{2} \frac{V_1 - V_2}{\alpha_1 - \alpha_2} \left(\frac{a}{\lambda_1} - 1\right).
+                </md>
+                The quantity on the whole infinite sheet is therefore infinite.
+            </p>
+            <p>
+                The limiting forms of the surface are :<mdash/>
+            </p>
+            <p>
+                <!-- F(k) is printed with the (k) as a subscript here and in (3) below. -->
+                (1) When <m>\alpha = F_{(k)}</m> the surface is the part of the plane of <m>xz</m> on the positive side of the positive branch of the hyperbola whose equation is
+                <!-- Original: (24) -->
+                <md number="yes" xml:id="part1-ch10-eq-24">
+                    \frac{x^2}{b^2} - \frac{z^2}{c^2} = 1.
+                </md>
+            </p>
+            <p>
+                (2) When <m>\alpha = 0</m> the surface is the plane of <m>yz</m>.
+            </p>
+            <p>
+                (3) When <m>\alpha = -F_{(k)}</m> the surface is the part of the plane of <m>xz</m> on the negative side of the negative branch of the same hyperbola.
+            </p>
+        </paragraphs>
+        <paragraphs xml:id="part1-ch10-hyperboloids-one-sheet">
+            <title>The Hyperboloids of One Sheet</title>
+            <!-- Original: subheading inside Art. 150 (PDF 225). -->
+            <p>
+                By making <m>\beta</m> constant we obtain the equation of the hyperboloid of one sheet.
+                The two surfaces which form the boundaries of the electric field must therefore belong to two different hyperboloids.
+                The investigation will in other respects be the same as for the hyperboloids of two sheets, and when the difference of potentials is given the density at any point of the surface will be proportional to the perpendicular from the centre on the tangent plane, and the whole quantity on the infinite sheet will be infinite.
+            </p>
+        </paragraphs>
+        <!-- page 186 (PDF 226) -->
+        <paragraphs xml:id="part1-ch10-limiting-forms">
+            <title>Limiting Forms</title>
+            <!-- Original: subheading inside Art. 150 (PDF 226), under the hyperboloids of one sheet. -->
+            <p>
+                (1) When <m>\beta = 0</m> the surface is the part of the plane of <m>xz</m> between the two branches of the hyperbola whose equation is written above, <xref ref="part1-ch10-eq-24"/>.
+            </p>
+            <p>
+                (2) When <m>\beta = F(k')</m> the surface is the part of the plane of <m>xy</m> which is on the outside of the focal ellipse whose equation is
+                <!-- Original: (25) -->
+                <md number="yes" xml:id="part1-ch10-eq-25">
+                    \frac{x^2}{c^2} + \frac{y^2}{c^2 - b^2} = 1.
+                </md>
+            </p>
+        </paragraphs>
+        <paragraphs xml:id="part1-ch10-ellipsoids">
+            <title>The Ellipsoids</title>
+            <!-- Original: subheading inside Art. 150 (PDF 226). -->
+            <p>
+                For any given ellipsoid <m>\gamma</m> is constant.
+                If two ellipsoids, <m>\gamma_1</m> and <m>\gamma_2</m>, be maintained at potentials <m>V_1</m> and <m>V_2</m>, then, for any point <m>\gamma</m> in the space between them, we have
+                <!-- Original: (26) -->
+                <md number="yes" xml:id="part1-ch10-eq-26">
+                    V = \frac{\gamma_1 V_2 - \gamma_2 V_1 + \gamma (V_1 - V_2)}{\gamma_1 - \gamma_2}.
+                </md>
+            </p>
+            <p>
+                The surface-density at any point is
+                <!-- Original: (27) -->
+                <md number="yes" xml:id="part1-ch10-eq-27">
+                    \sigma = -\frac{1}{4\pi} \frac{V_1 - V_2}{\gamma_1 - \gamma_2} \frac{c p_3}{P_3},
+                </md>
+                where <m>p_3</m> is the perpendicular from the centre on the tangent plane, and <m>P_3</m> is the product of the semi-axes.
+            </p>
+            <p>
+                The whole charge of electricity on either surface is
+                <!-- Original: (28) -->
+                <md number="yes" xml:id="part1-ch10-eq-28">
+                    Q_2 = c \frac{V_1 - V_2}{\gamma_1 - \gamma_2} = -Q_1,
+                </md>
+                a finite quantity.
+            </p>
+            <p>
+                When <m>\gamma = F(k)</m> the surface of the ellipsoid is at an infinite distance in all directions.
+            </p>
+            <p>
+                If we make <m>V_2 = 0</m> and <m>\gamma_2 = F(k)</m>, we find for the quantity of electricity on an ellipsoid maintained at potential <m>V</m> in an infinitely extended field,
+                <!-- Original: (29) -->
+                <md number="yes" xml:id="part1-ch10-eq-29">
+                    Q = c \frac{V}{F(k) - \gamma}.
+                </md>
+            </p>
+            <p>
+                The limiting form of the ellipsoids occurs when <m>\gamma = 0</m>, in which case the surface is the part of the plane of <m>xy</m> within the focal ellipse, whose equation is written above, <xref ref="part1-ch10-eq-25"/>.
+            </p>
+            <p>
+                The surface-density on the elliptic plate whose equation is <xref ref="part1-ch10-eq-25"/>, and whose eccentricity is <m>k</m>, is
+                <!-- Original: (30) -->
+                <md number="yes" xml:id="part1-ch10-eq-30">
+                    \sigma = \frac{V}{2\pi \sqrt{c^2 - b^2}} \frac{1}{F(k)} \frac{1}{\sqrt{1 - \dfrac{x^2}{c^2} - \dfrac{y^2}{c^2 - b^2}}},
+                </md>
+                and its charge is
+                <!-- Original: (31) -->
+                <md number="yes" xml:id="part1-ch10-eq-31">
+                    Q = c \frac{V}{F(k)}.
+                </md>
+            </p>
+        </paragraphs>
+    </section>
+
+    <!-- page 187 (PDF 227) -->
+    <!-- Original: Art. 151, under the subheading "Particular Cases." -->
+    <section xml:id="part1-ch10-art-151">
+        <title>Particular Cases</title>
+        <p>
+            If <m>k</m> is diminished till it becomes ultimately zero, the system of surfaces becomes transformed in the following manner :<mdash/>
+        </p>
+        <p>
+            The real axis and one of the imaginary axes of each of the hyperboloids of two sheets are indefinitely diminished, and the surface ultimately coincides with two planes intersecting in the axis of <m>z</m>.
+        </p>
+        <p>
+            The quantity <m>\alpha</m> becomes identical with <m>\theta</m>, and the equation of the system of meridional planes to which the first system is reduced is
+            <!-- Original: (32) -->
+            <md number="yes" xml:id="part1-ch10-eq-32">
+                \frac{x^2}{(\sin\alpha)^2} - \frac{y^2}{(\cos\alpha)^2} = 0.
+            </md>
+        </p>
+        <p>
+            The quantity <m>\beta</m> is reduced to
+            <!-- Original: (33) -->
+            <md number="yes" xml:id="part1-ch10-eq-33">
+                \beta = \int \frac{d\phi}{\sin\phi} = \log\tan\frac{\phi}{2},
+            </md>
+            whence we find
+            <!-- Original: (34) -->
+            <md number="yes" xml:id="part1-ch10-eq-34">
+                \sin\phi = \frac{2}{e^\beta + e^{-\beta}}, \qquad \cos\phi = \frac{e^\beta - e^{-\beta}}{e^\beta + e^{-\beta}}.
+            </md>
+        </p>
+        <p>
+            If we call the exponential quantity <m>\frac{1}{2}(e^\beta + e^{-\beta})</m> the hyperbolic cosine of <m>\beta</m>, or more concisely the hypocosine of <m>\beta</m>, or <m>\cos h\,\beta</m>, and if we call <m>\frac{1}{2}(e^\beta - e^{-\beta})</m> the hyposine of <m>\beta</m>, or <m>\sin h\,\beta</m>, and if by the same analogy we call
+            <md>
+                <mrow>\amp \frac{1}{\cos h\,\beta} \text{ the hyposecant of } \beta, \text{ or } \sec h\,\beta,</mrow>
+                <mrow>\amp \frac{1}{\sin h\,\beta} \text{ the hypocosecant of } \beta, \text{ or } \operatorname{cosec} h\,\beta,</mrow>
+                <mrow>\amp \frac{\sin h\,\beta}{\cos h\,\beta} \text{ the hypotangent of } \beta, \text{ or } \tan h\,\beta,</mrow>
+                <mrow>\text{and } \amp \frac{\cos h\,\beta}{\sin h\,\beta} \text{ the hypocotangent of } \beta, \text{ or } \cot h\,\beta\,;</mrow>
+            </md>
+            then <m>\lambda_2 = c \sec h\,\beta</m>, and the equation of the system of hyperboloids of one sheet is
+            <!-- Original: (35) -->
+            <md number="yes" xml:id="part1-ch10-eq-35">
+                \frac{x^2 + y^2}{(\sec h\,\beta)^2} - \frac{z^2}{(\tan h\,\beta)^2} = c^2.
+            </md>
+        </p>
+        <p>
+            The quantity <m>\gamma</m> is reduced to <m>\psi</m>, so that <m>\lambda_3 = c \operatorname{cosec}\gamma</m>, and the equation of the system of ellipsoids is
+            <!-- Original: (36) -->
+            <md number="yes" xml:id="part1-ch10-eq-36">
+                \frac{x^2 + y^2}{(\sec\gamma)^2} + \frac{z^2}{(\tan\gamma)^2} = c^2.
+            </md>
+        </p>
+        <p>
+            Ellipsoids of this kind, which are figures of revolution about their conjugate axes, are called Planetary ellipsoids.
+        </p>
+        <!-- page 188 (PDF 228) -->
+        <p>
+            The quantity of electricity on a planetary ellipsoid maintained at potential <m>V</m> in an infinite field, is
+            <!-- Original: (37) -->
+            <md number="yes" xml:id="part1-ch10-eq-37">
+                Q = c \frac{V}{\dfrac{\pi}{2} - \gamma},
+            </md>
+            where <m>c \sec\gamma</m> is the equatorial radius, and <m>c \tan\gamma</m> is the polar radius.
+        </p>
+        <p>
+            If <m>\gamma = 0</m>, the figure is a circular disk of radius <m>c</m>, and
+            <!-- Original: (38) -->
+            <md number="yes" xml:id="part1-ch10-eq-38">
+                \sigma = \frac{V}{\pi^2 \sqrt{c^2 - r^2}},
+            </md>
+            <!-- Original: (39) -->
+            <md number="yes" xml:id="part1-ch10-eq-39">
+                Q = c \frac{V}{\dfrac{\pi}{2}}.
+            </md>
+        </p>
+    </section>
+
+    <!-- Original: Art. 152 -->
+    <section xml:id="part1-ch10-art-152">
+        <title/>
+        <p>
+            <em>Second Case.</em>
+            Let <m>b = c</m>, then <m>k = 1</m> and <m>k' = 0</m>,
+            <!-- Original: (40) -->
+            <md number="yes" xml:id="part1-ch10-eq-40">
+                \alpha = \log\tan\frac{\pi - 2\theta}{4}, \text{ whence } \lambda_1 = c \tan h\,\alpha,
+            </md>
+            and the equation of the hyperboloids of revolution of two sheets becomes
+            <!-- Original: (41) -->
+            <md number="yes" xml:id="part1-ch10-eq-41">
+                \frac{x^2}{(\tan h\,\alpha)^2} - \frac{y^2 + z^2}{(\sec h\,\alpha)^2} = c^2.
+            </md>
+        </p>
+        <p>
+            The quantity <m>\beta</m> becomes reduced to <m>\phi</m>, and each of the hyperboloids of one sheet is reduced to a pair of planes intersecting in the axis of <m>x</m> whose equation is
+            <!-- Original: (42) -->
+            <md number="yes" xml:id="part1-ch10-eq-42">
+                \frac{y^2}{(\sin\beta)^2} - \frac{z^2}{(\cos\beta)^2} = 0.
+            </md>
+            This is a system of meridional planes in which <m>\beta</m> is the longitude.
+        </p>
+        <p>
+            The quantity <m>\gamma</m> becomes <m>\log\tan\dfrac{\pi - 2\psi}{4}</m>, whence <m>\lambda_3 = c \cot h\,\gamma</m>, and the equation of the family of ellipsoids is
+            <!-- Original: (43) -->
+            <md number="yes" xml:id="part1-ch10-eq-43">
+                \frac{x^2}{(\cot h\,\gamma)^2} + \frac{y^2 + z^2}{(\operatorname{cosec} h\,\gamma)^2} = c^2.
+            </md>
+        </p>
+        <p>
+            These ellipsoids, in which the transverse axis is the axis of revolution, are called Ovary ellipsoids.
+        </p>
+        <p>
+            The quantity of electricity on an ovary ellipsoid maintained at a potential <m>V</m> in an infinite field is
+            <!-- Original: (44) -->
+            <md number="yes" xml:id="part1-ch10-eq-44">
+                Q = c \frac{V}{\gamma}.
+            </md>
+        </p>
+        <p>
+            If the polar radius is <m>A = c \cot h\,\gamma</m>, and the equatorial radius is <m>B = c \operatorname{cosec} h\,\gamma</m>,
+            <!-- Original: (45).  As printed: the denominator 2B (see the notes). -->
+            <md number="yes" xml:id="part1-ch10-eq-45">
+                \gamma = \log\frac{A + \sqrt{A^2 - B^2}}{2B}.
+            </md>
+        </p>
+        <!-- page 189 (PDF 229) -->
+        <p>
+            If the equatorial radius is very small compared to the polar radius, as in a wire with rounded ends,
+            <!-- Original: (46) -->
+            <md number="yes" xml:id="part1-ch10-eq-46">
+                \gamma = \log\frac{A}{B}, \quad \text{and} \quad Q = \frac{AV}{\log A - \log B}.
+            </md>
+        </p>
+        <p>
+            When both <m>b</m> and <m>c</m> become zero, their ratio remaining finite, the system of surfaces becomes two systems of confocal cones, and a system of spherical surfaces of which the radius is inversely proportional to <m>\gamma</m>.
+        </p>
+        <p>
+            If the ratio of <m>b</m> to <m>c</m> is zero or unity, the system of surfaces becomes one system of meridian planes, one system of right cones having a common axis, and a system of concentric spherical surfaces of which the radius is inversely proportional to <m>\gamma</m>.
+            This is the ordinary system of spherical polar coordinates.
+        </p>
+    </section>
+
+    <!-- Original: Art. 153, under the subheading "Cylindric Surfaces." -->
+    <section xml:id="part1-ch10-art-153">
+        <title>Cylindric Surfaces</title>
+        <p>
+            When <m>c</m> is infinite the surfaces are cylindric, the generating lines being parallel to <m>z</m>.
+            One system of cylinders is elliptic, with the equation
+            <!-- Original: (47) -->
+            <md number="yes" xml:id="part1-ch10-eq-47">
+                \frac{x^2}{(\cos h\,\alpha)^2} + \frac{y^2}{(\sin h\,\alpha)^2} = b^2.
+            </md>
+        </p>
+        <p>
+            The other is hyperbolic, with the equation
+            <!-- Original: (48) -->
+            <md number="yes" xml:id="part1-ch10-eq-48">
+                \frac{x^2}{(\cos\beta)^2} - \frac{y^2}{(\sin\beta)^2} = b^2.
+            </md>
+        </p>
+        <p>
+            This system is represented in Fig. X<!-- XREF: plates, Fig. X -->, at the end of this volume.
+        </p>
+    </section>
+
+    <!-- Original: Art. 154, under the subheading "Confocal Paraboloids." -->
+    <section xml:id="part1-ch10-art-154">
+        <title>Confocal Paraboloids</title>
+        <p>
+            If in the general equations we transfer the origin of coordinates to a point on the axis of <m>x</m> distant <m>t</m> from the centre of the system, and if we substitute for <m>x</m>, <m>\lambda</m>, <m>b</m>, and <m>c</m>, <m>t + x</m>, <m>t + \lambda</m>, <m>t + b</m>, and <m>t + c</m> respectively, and then make <m>t</m> increase indefinitely, we obtain, in the limit, the equation of a system of paraboloids whose foci are at the points <m>x = b</m> and <m>x = c</m>,
+            <!-- Original: (49) -->
+            <md number="yes" xml:id="part1-ch10-eq-49">
+                4(x - \lambda) + \frac{y^2}{\lambda - b} + \frac{z^2}{\lambda - c} = 0.
+            </md>
+        </p>
+        <p>
+            If the variable parameter is <m>\lambda</m> for the first system of elliptic paraboloids, <m>\mu</m> for the hyperbolic paraboloids, and <m>\nu</m> for the second system of elliptic paraboloids, we have <m>\lambda, b, \mu, c, \nu</m> in ascending order of magnitude, and
+            <!-- page 190 (PDF 230) -->
+            <!-- Original: (50), one number for the three lines -->
+            <md>
+                <mrow>x \amp = \lambda + \mu + \nu - c - b,</mrow>
+                <mrow number="yes" xml:id="part1-ch10-eq-50">y^2 \amp = 4 \frac{(b - \lambda)(\mu - b)(\nu - b)}{c - b},</mrow>
+                <mrow>z^2 \amp = 4 \frac{(c - \lambda)(c - \mu)(\nu - c)}{c - b};</mrow>
+            </md>
+            <!-- Original: (51), one number for the three lines -->
+            <md>
+                <mrow>\lambda \amp = \tfrac{1}{2}(b + c) - \tfrac{1}{2}(c - b) \cos h\,\alpha,</mrow>
+                <mrow number="yes" xml:id="part1-ch10-eq-51">\mu \amp = \tfrac{1}{2}(b + c) - \tfrac{1}{2}(c - b) \cos\beta,</mrow>
+                <mrow>\nu \amp = \tfrac{1}{2}(b + c) + \tfrac{1}{2}(c - b) \cos h\,\gamma;</mrow>
+            </md>
+            <!-- Original: (52), one number for the three lines -->
+            <md>
+                <mrow>x \amp = \tfrac{1}{2}(b + c) + \tfrac{1}{2}(c - b)(\cos h\,\gamma - \cos\beta - \cos h\,\alpha),</mrow>
+                <mrow number="yes" xml:id="part1-ch10-eq-52">y \amp = 2(c - b) \sin h\frac{\alpha}{2} \sin\frac{\beta}{2} \cos h\frac{\gamma}{2},</mrow>
+                <mrow>z \amp = 2(c - b) \cos h\frac{\alpha}{2} \cos\frac{\beta}{2} \sin h\frac{\gamma}{2}.</mrow>
+            </md>
+        </p>
+        <p>
+            When <m>b = c</m> we have the case of paraboloids of revolution about the axis of <m>x</m>, and
+            <!-- Original: (53), one number for the three lines.  The factor a is an italic a; the exponents are alpha. -->
+            <md>
+                <mrow>x \amp = a(e^{2\alpha} - e^{2\gamma}),</mrow>
+                <mrow number="yes" xml:id="part1-ch10-eq-53">y \amp = 2a e^{\alpha + \gamma} \cos\beta,</mrow>
+                <mrow>z \amp = 2a e^{\alpha + \gamma} \sin\beta.</mrow>
+            </md>
+        </p>
+        <p>
+            The surfaces for which <m>\beta</m> is constant are planes through the axis, <m>\beta</m> being the angle which such a plane makes with a fixed plane through the axis.
+        </p>
+        <p>
+            The surfaces for which <m>\alpha</m> is constant are confocal paraboloids.
+            When <m>\alpha = 0</m> the paraboloid is reduced to a straight line terminating at the origin.
+        </p>
+        <p>
+            We may also find the values of <m>\alpha, \beta, \gamma</m> in terms of <m>r</m>, <m>\theta</m>, and <m>\phi</m>, the spherical polar coordinates referred to the focus as origin, and the axis of the parabolas as axis of the sphere,
+            <!-- Original: (54), one number for the three lines -->
+            <md>
+                <mrow>\alpha \amp = \log(r^{\frac{1}{2}} \cos\tfrac{1}{2}\theta),</mrow>
+                <mrow number="yes" xml:id="part1-ch10-eq-54">\beta \amp = \phi,</mrow>
+                <mrow>\gamma \amp = \log(r^{\frac{1}{2}} \sin\tfrac{1}{2}\theta).</mrow>
+            </md>
+        </p>
+        <p>
+            We may compare the case in which the potential is equal to <m>\alpha</m>, with the zonal solid harmonic <m>r_i Q_i</m>.
+            Both satisfy Laplace's equation, and are homogeneous functions of <m>x, y, z</m>, but in the case derived from the paraboloid there is a discontinuity at the axis, and <m>i</m> has a value not differing by any finite quantity from zero.
+        </p>
+        <p>
+            The surface-density on an electrified paraboloid in an infinite field (including the case of a straight line infinite in one direction) is inversely as the distance from the focus, or, in the case of the line, from the extremity of the line.
+        </p>
+    </section>
 </chapter>
