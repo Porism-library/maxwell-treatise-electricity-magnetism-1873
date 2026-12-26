@@ -2,7 +2,735 @@
 <!-- Original: X. Conduction in dielectrics -->
 <chapter xml:id="part2-ch10" xmlns:xi="http://www.w3.org/2001/XInclude">
     <title>Conduction in dielectrics</title>
-    <p>
-        Not yet transcribed (printed pages 374-387).
-    </p>
+    <!-- page 374 (PDF 414) -->
+    <!-- Each numbered article ("325.]") is a section with an empty title and the article's number in its Original comment, as in the book's other chapters.  An italic subheading printed before an article is that article's title.  Equations are numbered in runs that restart with a new subject: (1)-(12) in Arts. 325-326, (1)-(31) in Arts. 328-330, (1)-(7) in Art. 332; each equation's xml:id names the article where its run begins, and its printed number is in its Original comment. -->
+
+    <!-- Original: Art. 325 -->
+    <section xml:id="part2-ch10-art-325">
+        <title/>
+        <p>
+            <!-- PDF 414: a small mark at the line end after "consisting" has the shape of a comma; kept as a comma. -->
+            We have seen that when electromotive force acts on a dielectric medium it produces in it a state which we have called electric polarization, and which we have described as consisting, of electric displacement within the medium in a direction which, in isotropic media, coincides with that of the electromotive force, combined with a superficial charge on every element of volume into which we may suppose the dielectric divided, which is negative on the side towards which the force acts, and positive on the side from which it acts.
+        </p>
+        <p>
+            When electromotive force acts on a conducting medium it also produces what is called an electric current.
+        </p>
+        <p>
+            Now dielectric media, with very few, if any, exceptions, are also more or less imperfect conductors, and many media which are not good insulators exhibit phenomena of dielectric induction.
+            Hence we are led to study the state of a medium in which induction and conduction are going on at the same time.
+        </p>
+        <p>
+            For simplicity we shall suppose the medium isotropic at every point, but not necessarily homogeneous at different points.
+            In this case, the equation of Poisson becomes, by <xref ref="part1-ch2-art-83" text="custom">Art. 83</xref>,
+            <md>
+                <!-- Original: (1) -->
+                <mrow xml:id="part2-ch10-eq-325-1" number="yes">\frac{d}{dx}\left(K\frac{dV}{dx}\right) + \frac{d}{dy}\left(K\frac{dV}{dy}\right) + \frac{d}{dz}\left(K\frac{dV}{dz}\right) + 4\pi\rho = 0,</mrow>
+            </md>
+            where <m>K</m> is the <sq>specific inductive capacity.</sq>
+        </p>
+        <p>
+            The <sq>equation of continuity</sq> of electric currents becomes
+            <md>
+                <!-- Original: (2) -->
+                <mrow xml:id="part2-ch10-eq-325-2" number="yes">\frac{d}{dx}\left(\frac{1}{r}\frac{dV}{dx}\right) + \frac{d}{dy}\left(\frac{1}{r}\frac{dV}{dy}\right) + \frac{d}{dz}\left(\frac{1}{r}\frac{dV}{dz}\right) - \frac{d\rho}{dt} = 0,</mrow>
+            </md>
+            where <m>r</m> is the specific resistance referred to unit of volume.
+        </p>
+        <p>
+            When <m>K</m> or <m>r</m> is discontinuous, these equations must be transformed into those appropriate to surfaces of discontinuity.
+        </p>
+        <!-- page 375 (PDF 415) -->
+        <p>
+            In a strictly homogeneous medium <m>r</m> and <m>K</m> are both constant, so that we find
+            <md>
+                <!-- Original: (3) -->
+                <mrow xml:id="part2-ch10-eq-325-3" number="yes">\frac{d^2V}{dx^2} + \frac{d^2V}{dy^2} + \frac{d^2V}{dz^2} = -4\pi\frac{\rho}{K} = r\frac{d\rho}{dt},</mrow>
+            </md>
+            whence
+            <md>
+                <!-- Original: (4) -->
+                <mrow xml:id="part2-ch10-eq-325-4" number="yes">\rho = Ce^{-\frac{4\pi}{Kr}t};</mrow>
+            </md>
+            or, if we put
+            <md>
+                <!-- Original: (5) -->
+                <mrow xml:id="part2-ch10-eq-325-5" number="yes">T = \frac{Kr}{4\pi}, \qquad \rho = Ce^{-\frac{t}{T}}.</mrow>
+            </md>
+        </p>
+        <p>
+            This result shews that under the action of any external electric forces on a homogeneous medium, the interior of which is originally charged in any manner with electricity, the internal charges will die away at a rate which does not depend on the external forces, so that at length there will be no charge of electricity within the medium, after which no external forces can either produce or maintain a charge in any internal portion of the medium, provided the relation between electromotive force, electric polarization and conduction remains the same.
+            When disruptive discharge occurs these relations cease to be true, and internal charge may be produced.
+        </p>
+    </section>
+
+    <!-- Original: Art. 326, with the italic subheading "On Conduction through a Condenser." printed before it -->
+    <section xml:id="part2-ch10-art-326">
+        <title>On Conduction through a Condenser</title>
+        <p>
+            Let <m>C</m> be the capacity of a condenser, <m>R</m> its resistance, and <m>E</m> the electromotive force which acts on it, that is, the difference of potentials of the surfaces of the metallic electrodes.
+        </p>
+        <p>
+            Then the quantity of electricity on the side from which the electromotive force acts will be <m>CE</m>, and the current through the substance of the condenser in the direction of the electromotive force will be <m>\frac{E}{R}</m>.
+        </p>
+        <p>
+            If the electrification is supposed to be produced by an electromotive force <m>E</m> acting in a circuit of which the condenser forms part, and if <m>\frac{dQ}{dt}</m> represents the current in that circuit, then
+            <md>
+                <!-- Original: (6) -->
+                <mrow xml:id="part2-ch10-eq-325-6" number="yes">\frac{dQ}{dt} = \frac{E}{R} + C\frac{dE}{dt}.</mrow>
+            </md>
+        </p>
+        <p>
+            Let a battery of electromotive force <m>E_0</m> and resistance <m>r_1</m> be introduced into this circuit, then
+            <md>
+                <!-- Original: (7) -->
+                <mrow xml:id="part2-ch10-eq-325-7" number="yes">\frac{dQ}{dt} = \frac{E_0 - E}{r_1} = \frac{E}{R} + C\frac{dE}{dt}.</mrow>
+            </md>
+        </p>
+        <p>
+            Hence, at any time <m>t_1</m>,
+            <md>
+                <!-- Original: (8) -->
+                <mrow xml:id="part2-ch10-eq-325-8" number="yes">E\,(=E_1) = E_0\frac{R}{R+r_1}\left(1 - e^{-\frac{t_1}{T_1}}\right) \text{ where } T_1 = \frac{CRr_1}{R+r_1}.</mrow>
+            </md>
+        </p>
+        <!-- page 376 (PDF 416) -->
+        <p>
+            Next, let the circuit <m>r_1</m> be broken for a time <m>t_2</m>,
+            <md>
+                <!-- Original: (9) -->
+                <mrow xml:id="part2-ch10-eq-325-9" number="yes">E\,(=E_2) = E_1 e^{-\frac{t_2}{T_2}} \text{ where } T_2 = CR.</mrow>
+            </md>
+        </p>
+        <p>
+            Finally, let the surfaces of the condenser be connected by means of a wire whose resistance is <m>r_3</m> for a time <m>t_3</m>,
+            <md>
+                <!-- Original: (10) -->
+                <mrow xml:id="part2-ch10-eq-325-10" number="yes">E\,(=E_3) = E_2 e^{-\frac{t_3}{T_3}} \text{ where } T_3 = \frac{CRr_3}{R+r_3}.</mrow>
+            </md>
+        </p>
+        <p>
+            If <m>Q_3</m> is the total discharge through this wire in the time <m>t_3</m>,
+            <md>
+                <!-- Original: (11) -->
+                <mrow xml:id="part2-ch10-eq-325-11" number="yes">Q_3 = E_0\frac{CR^2}{(R+r_1)(R+r_3)}\left(1 - e^{-\frac{t_1}{T_1}}\right)e^{-\frac{t_2}{T_2}}\left(1 - e^{-\frac{t_3}{T_3}}\right).</mrow>
+            </md>
+        </p>
+        <p>
+            In this way we may find the discharge through a wire which is made to connect the surfaces of a condenser after being charged for a time <m>t_1</m>, and then insulated for a time <m>t_2</m>.
+            If the time of charging is sufficient, as it generally is, to develope the whole charge, and if the time of discharge is sufficient for a complete discharge, the discharge is
+            <md>
+                <!-- Original: (12) -->
+                <mrow xml:id="part2-ch10-eq-325-12" number="yes">Q_3 = E_0\frac{CR^2}{(R+r_1)(R+r_3)}e^{-\frac{t_2}{CR}}.</mrow>
+            </md>
+        </p>
+    </section>
+
+    <!-- Original: Art. 327 -->
+    <section xml:id="part2-ch10-art-327">
+        <title/>
+        <p>
+            In a condenser of this kind, first charged in any way, next discharged through a wire of small resistance, and then insulated, no new electrification will appear.
+            In most actual condensers, however, we find that after discharge and insulation a new charge is gradually developed, of the same kind as the original charge, but inferior in intensity.
+            This is called the residual charge.
+            To account for it we must admit that the constitution of the dielectric medium is different from that which we have just described.
+            We shall find, however, that a medium formed of a conglomeration of small pieces of different simple media would possess this property.
+        </p>
+    </section>
+
+    <!-- Original: Art. 328, with the italic subheading "Theory of a Composite Dielectric." printed before it -->
+    <section xml:id="part2-ch10-art-328">
+        <title>Theory of a Composite Dielectric</title>
+        <p>
+            We shall suppose, for the sake of simplicity, that the dielectric consists of a number of plane strata of different materials and of area unity, and that the electric forces act in the direction of the normal to the strata.
+        </p>
+        <p>
+            Let <m>a_1</m>, <m>a_2</m>, &amp;c. be the thicknesses of the different strata.
+        </p>
+        <p>
+            <m>X_1</m>, <m>X_2</m>, &amp;c. the resultant electrical force within each stratum.
+        </p>
+        <p>
+            <m>p_1</m>, <m>p_2</m>, &amp;c. the current due to conduction through each stratum.
+        </p>
+        <p>
+            <m>f_1</m>, <m>f_2</m>, &amp;c. the electric displacement.
+        </p>
+        <p>
+            <m>u_1</m>, <m>u_2</m>, &amp;c. the total current, due partly to conduction and partly to variation of displacement.
+        </p>
+        <!-- page 377 (PDF 417) -->
+        <p>
+            <m>r_1</m>, <m>r_2</m>, &amp;c. the specific resistance referred to unit of volume.
+        </p>
+        <p>
+            <m>K_1</m>, <m>K_2</m>, &amp;c. the specific inductive capacity.
+        </p>
+        <p>
+            <m>k_1</m>, <m>k_2</m>, &amp;c. the reciprocal of the specific inductive capacity.
+        </p>
+        <p>
+            <m>E</m> the electromotive force due to a voltaic battery, placed in the part of the circuit leading from the last stratum towards the first, which we shall suppose good conductors.
+        </p>
+        <p>
+            <m>Q</m> the total quantity of electricity which has passed through this part of the circuit up to the time <m>t</m>.
+        </p>
+        <p>
+            <m>R_0</m> the resistance of the battery with its connecting wires.
+        </p>
+        <p>
+            <m>\sigma_{12}</m> the surface-density of electricity on the surface which separates the first and second strata.
+        </p>
+        <p>
+            Then in the first stratum we have, by Ohm's Law,
+            <md>
+                <!-- Original: (1) -->
+                <mrow xml:id="part2-ch10-eq-328-1" number="yes">X_1 = r_1 p_1.</mrow>
+            </md>
+        </p>
+        <p>
+            By the theory of electrical displacement,
+            <md>
+                <!-- Original: (2) -->
+                <mrow xml:id="part2-ch10-eq-328-2" number="yes">X_1 = 4\pi k_1 f_1.</mrow>
+            </md>
+        </p>
+        <p>
+            By the definition of the total current,
+            <md>
+                <!-- Original: (3).  A speck sits under the equals sign (PDF 417); read as "=". -->
+                <mrow xml:id="part2-ch10-eq-328-3" number="yes">u_1 = p_1 + \frac{df_1}{dt},</mrow>
+            </md>
+            with similar equations for the other strata, in each of which the quantities have the suffix belonging to that stratum.
+        </p>
+        <p>
+            To determine the surface-density on any stratum, we have an equation of the form
+            <md>
+                <!-- Original: (4) -->
+                <mrow xml:id="part2-ch10-eq-328-4" number="yes">\sigma_{12} = f_2 - f_1,</mrow>
+            </md>
+            and to determine its variation we have
+            <md>
+                <!-- Original: (5) -->
+                <mrow xml:id="part2-ch10-eq-328-5" number="yes">\frac{d\sigma_{12}}{dt} = p_1 - p_2.</mrow>
+            </md>
+        </p>
+        <p>
+            By differentiating <xref ref="part2-ch10-eq-328-4" text="custom">(4)</xref> with respect to <m>t</m>, and equating the result to <xref ref="part2-ch10-eq-328-5" text="custom">(5)</xref>, we obtain
+            <md>
+                <!-- Original: (6) -->
+                <mrow xml:id="part2-ch10-eq-328-6" number="yes">p_1 + \frac{df_1}{dt} = p_2 + \frac{df_2}{dt} = u, \text{ say,}</mrow>
+            </md>
+            or, by taking account of <xref ref="part2-ch10-eq-328-3" text="custom">(3)</xref>,
+            <md>
+                <!-- Original: (7) -->
+                <mrow xml:id="part2-ch10-eq-328-7" number="yes">u_1 = u_2 = \text{\&amp;c.} = u.</mrow>
+            </md>
+            That is, the total current <m>u</m> is the same in all the strata, and is equal to the current through the wire and battery.
+        </p>
+        <p>
+            We have also, in virtue of equations <xref ref="part2-ch10-eq-328-1" text="custom">(1)</xref> and <xref ref="part2-ch10-eq-328-2" text="custom">(2)</xref>,
+            <md>
+                <!-- Original: (8) -->
+                <mrow xml:id="part2-ch10-eq-328-8" number="yes">u = \frac{1}{r_1}X_1 + \frac{1}{4\pi k_1}\frac{dX_1}{dt},</mrow>
+            </md>
+            from which we may find <m>X_1</m> by the inverse operation on <m>u</m>,
+            <md>
+                <!-- Original: (9).  The k in the denominator is printed without a suffix (PDF 417); kept as printed. -->
+                <mrow xml:id="part2-ch10-eq-328-9" number="yes">X_1 = \left(\frac{1}{r_1} + \frac{1}{4\pi k}\frac{d}{dt}\right)^{-1}u.</mrow>
+            </md>
+        </p>
+        <!-- page 378 (PDF 418) -->
+        <p>
+            The total electromotive force <m>E</m> is
+            <md>
+                <!-- Original: (10) -->
+                <mrow xml:id="part2-ch10-eq-328-10" number="yes">E = a_1 X_1 + a_2 X_2 + \text{\&amp;c.},</mrow>
+            </md>
+            or
+            <md>
+                <!-- Original: (11) -->
+                <mrow xml:id="part2-ch10-eq-328-11" number="yes">E = \left\{a_1\left(\frac{1}{r_1} + \frac{1}{4\pi k_1}\frac{d}{dt}\right)^{-1} + a_2\left(\frac{1}{r_2} + \frac{1}{4\pi k_2}\frac{d}{dt}\right)^{-1} + \text{\&amp;c.}\right\}u,</mrow>
+            </md>
+            an equation between <m>E</m>, the external electromotive force, and <m>u</m>, the external current.
+        </p>
+        <p>
+            If the ratio of <m>r</m> to <m>k</m> is the same in all the strata, the equation reduces itself to
+            <md>
+                <!-- Original: (12) -->
+                <mrow xml:id="part2-ch10-eq-328-12" number="yes">E + \frac{r}{4\pi k}\frac{dE}{dt} = (a_1 r_1 + a_2 r_2 + \text{\&amp;c.})\,u,</mrow>
+            </md>
+            which is the case we have already examined, and in which, as we found, no phenomenon of residual charge can take place.
+        </p>
+        <p>
+            If there are <m>n</m> substances having different ratios of <m>r</m> to <m>k</m>, the general equation <xref ref="part2-ch10-eq-328-11" text="custom">(11)</xref>, when cleared of inverse operations, will be a linear differential equation, of the <m>n</m>th order with respect to <m>E</m> and of the <m>(n-1)</m>th order with respect to <m>u</m>, <m>t</m> being the independent variable.
+        </p>
+        <p>
+            From the form of the equation it is evident that the order of the different strata is indifferent, so that if there are several strata of the same substance we may suppose them united into one without altering the phenomena.
+        </p>
+    </section>
+
+    <!-- Original: Art. 329 -->
+    <section xml:id="part2-ch10-art-329">
+        <title/>
+        <p>
+            Let us now suppose that at first <m>f_1</m>, <m>f_2</m>, &amp;c. are all zero, and that an electromotive force <m>E</m> is suddenly made to act, and let us find its instantaneous effect.
+        </p>
+        <p>
+            Integrating <xref ref="part2-ch10-eq-328-8" text="custom">(8)</xref> with respect to <m>t</m>, we find
+            <md>
+                <!-- Original: (13) -->
+                <mrow xml:id="part2-ch10-eq-328-13" number="yes">Q = \int u\,dt = \frac{1}{r_1}\int X_1\,dt + \frac{1}{4\pi k_1}X_1 + \text{const.}</mrow>
+            </md>
+        </p>
+        <p>
+            Now, since <m>X_1</m> is always in this case finite, <m>\int X_1\,dt</m> must be insensible when <m>t</m> is insensible, and therefore, since <m>X_1</m> is originally zero, the instantaneous effect will be
+            <md>
+                <!-- Original: (14) -->
+                <mrow xml:id="part2-ch10-eq-328-14" number="yes">X_1 = 4\pi k_1 Q.</mrow>
+            </md>
+        </p>
+        <p>
+            Hence, by equation <xref ref="part2-ch10-eq-328-10" text="custom">(10)</xref>,
+            <md>
+                <!-- Original: (15) -->
+                <mrow xml:id="part2-ch10-eq-328-15" number="yes">E = 4\pi(k_1 a_1 + k_2 a_2 + \text{\&amp;c.})\,Q,</mrow>
+            </md>
+            and if <m>C</m> be the electric capacity of the system as measured in this instantaneous way,
+            <md>
+                <!-- Original: (16) -->
+                <mrow xml:id="part2-ch10-eq-328-16" number="yes">C = \frac{Q}{E} = \frac{1}{4\pi(k_1 a_1 + k_2 a_2 + \text{\&amp;c.})}.</mrow>
+            </md>
+        </p>
+        <!-- page 379 (PDF 419) -->
+        <p>
+            This is the same result that we should have obtained if we had neglected the conductivity of the strata.
+        </p>
+        <p>
+            Let us next suppose that the electromotive force <m>E</m> is continued uniform for an indefinitely long time, or till a uniform current of conduction equal to <m>p</m> is established through the system.
+        </p>
+        <p>
+            We have then <m>X_1 = r_1 p</m>, and therefore
+            <md>
+                <!-- Original: (17) -->
+                <mrow xml:id="part2-ch10-eq-328-17" number="yes">E = (r_1 a_1 + r_2 a_2 + \text{\&amp;c.})\,p.</mrow>
+            </md>
+        </p>
+        <p>
+            If <m>R</m> be the total resistance of the system,
+            <md>
+                <!-- Original: (18) -->
+                <mrow xml:id="part2-ch10-eq-328-18" number="yes">R = \frac{E}{p} = r_1 a_1 + r_2 a_2 + \text{\&amp;c.}</mrow>
+            </md>
+        </p>
+        <p>
+            In this state we have by <xref ref="part2-ch10-eq-328-2" text="custom">(2)</xref>,
+            <md>
+                <!-- Original: unnumbered display, PDF 419 -->
+                <mrow>f_1 = \frac{r_1}{4\pi k_1}p,</mrow>
+            </md>
+            so that
+            <md>
+                <!-- Original: (19) -->
+                <mrow xml:id="part2-ch10-eq-328-19" number="yes">\sigma_{12} = \left(\frac{r_2}{4\pi k_2} - \frac{r_1}{4\pi k_1}\right)p.</mrow>
+            </md>
+        </p>
+        <p>
+            If we now suddenly connect the extreme strata by means of a conductor of small resistance, <m>E</m> will be suddenly changed from its original value <m>E_0</m> to zero, and a quantity <m>Q</m> of electricity will pass through the conductor.
+        </p>
+        <p>
+            To determine <m>Q</m> we observe that if <m>X_1'</m> be the new value of <m>X_1</m>, then by <xref ref="part2-ch10-eq-328-13" text="custom">(13)</xref>,
+            <md>
+                <!-- Original: (20) -->
+                <mrow xml:id="part2-ch10-eq-328-20" number="yes">X_1' = X_1 + 4\pi k_1 Q.</mrow>
+            </md>
+        </p>
+        <p>
+            Hence, by <xref ref="part2-ch10-eq-328-10" text="custom">(10)</xref>, putting <m>E = 0</m>,
+            <md>
+                <!-- Original: (21) -->
+                <mrow xml:id="part2-ch10-eq-328-21" number="yes">0 = a_1 X_1 + \text{\&amp;c.} + 4\pi(a_1 k_1 + a_2 k_2 + \text{\&amp;c.})\,Q,</mrow>
+            </md>
+            or
+            <md>
+                <!-- Original: (22) -->
+                <mrow xml:id="part2-ch10-eq-328-22" number="yes">0 = E_0 + \frac{1}{C}Q.</mrow>
+            </md>
+        </p>
+        <p>
+            Hence <m>Q = -CE_0</m> where <m>C</m> is the capacity, as given by equation <xref ref="part2-ch10-eq-328-16" text="custom">(16)</xref>.
+            The instantaneous discharge is therefore equal to the instantaneous charge.
+        </p>
+        <p>
+            Let us next suppose the connexion broken immediately after this discharge.
+            We shall then have <m>u = 0</m>, so that by equation <xref ref="part2-ch10-eq-328-8" text="custom">(8)</xref>,
+            <md>
+                <!-- Original: (23) -->
+                <mrow xml:id="part2-ch10-eq-328-23" number="yes">X_1 = X'e^{-\frac{4\pi k_1}{r_1}t},</mrow>
+            </md>
+            where <m>X'</m> is the initial value after the discharge.
+        </p>
+        <p>
+            Hence, at any time <m>t</m>,
+            <md>
+                <!-- Original: unnumbered display, PDF 419 -->
+                <mrow>X_1 = E_0\left\{\frac{r_1}{R} - 4\pi k_1 C\right\}e^{-\frac{4\pi k_1}{r_1}t}.</mrow>
+            </md>
+        </p>
+        <p>
+            The value of <m>E</m> at any time is therefore
+            <md>
+                <!-- Original: (24).  Printed on one line, running into the left margin; set here on two lines (a typographic change). -->
+                <mrow>E = E_0\left\{\left(\frac{a_1 r_1}{R} - 4\pi a_1 k_1 C\right)e^{-\frac{4\pi k_1}{r_1}t}\right.</mrow>
+                <mrow xml:id="part2-ch10-eq-328-24" number="yes">\qquad\left.{} + \left(\frac{a_2 r_2}{R} - 4\pi a_2 k_2 C\right)e^{-\frac{4\pi k_2}{r_2}t} + \text{\&amp;c.}\right\},</mrow>
+            </md>
+            <!-- page 380 (PDF 420) -->
+            and the instantaneous discharge after any time <m>t</m> is <m>EC</m>.
+            This is called the residual discharge.
+        </p>
+        <p>
+            If the ratio of <m>r</m> to <m>k</m> is the same for all the strata, the value of <m>E</m> will be reduced to zero.
+            If, however, this ratio is not the same, let the terms be arranged according to the values of this ratio in descending order of magnitude.
+        </p>
+        <p>
+            The sum of all the coefficients is evidently zero, so that when <m>t = 0</m>, <m>E = 0</m>.
+            The coefficients are also in descending order of magnitude, and so are the exponential terms when <m>t</m> is positive.
+            Hence, when <m>t</m> is positive, <m>E</m> will be positive, so that the residual discharge is always of the same sign as the primary discharge.
+        </p>
+        <p>
+            When <m>t</m> is indefinitely great all the terms disappear unless any of the strata are perfect insulators, in which case <m>r_1</m> is infinite for that stratum, and <m>R</m> is infinite for the whole system, and the final value of <m>E</m> is not zero but
+            <md>
+                <!-- Original: (25) -->
+                <mrow xml:id="part2-ch10-eq-328-25" number="yes">E = E_0(1 - 4\pi a_1 k_1 C).</mrow>
+            </md>
+            Hence, when some, but not all, of the strata are perfect insulators, a residual discharge may be permanently preserved in the system.
+        </p>
+    </section>
+
+    <!-- Original: Art. 330 -->
+    <section xml:id="part2-ch10-art-330">
+        <title/>
+        <p>
+            We shall next determine the total discharge through a wire of resistance <m>R_0</m> kept permanently in connexion with the extreme strata of the system, supposing the system first charged by means of a long-continued application of the electromotive force <m>E</m>.
+        </p>
+        <p>
+            At any instant we have
+            <md>
+                <!-- Original: (26) -->
+                <mrow xml:id="part2-ch10-eq-328-26" number="yes">E = a_1 r_1 p_1 + a_2 r_2 p_2 + \text{\&amp;c.} + R_0 u = 0,</mrow>
+            </md>
+            and also, by <xref ref="part2-ch10-eq-328-3" text="custom">(3)</xref>,
+            <md>
+                <!-- Original: (27) -->
+                <mrow xml:id="part2-ch10-eq-328-27" number="yes">u = p_1 + \frac{df_1}{dt}.</mrow>
+            </md>
+        </p>
+        <p>
+            Hence
+            <md>
+                <!-- Original: (28) -->
+                <mrow xml:id="part2-ch10-eq-328-28" number="yes">(R + R_0)\,u = a_1 r_1\frac{df_1}{dt} + a_2 r_2\frac{df_2}{dt} + \text{\&amp;c.}</mrow>
+            </md>
+        </p>
+        <p>
+            Integrating with respect to <m>t</m> in order to find <m>Q</m>, we get
+            <md>
+                <!-- Original: (29) -->
+                <mrow xml:id="part2-ch10-eq-328-29" number="yes">(R + R_0)\,Q = a_1 r_1(f_1' - f_1) + a_2 r_2(f_2' - f_2) + \text{\&amp;c.},</mrow>
+            </md>
+            where <m>f_1</m> is the initial, and <m>f_1'</m> the final value of <m>f_1</m>.
+        </p>
+        <p>
+            In this case <m>f_1' = 0</m>, and <m>f_1 = E_0\left(\frac{r_1}{4\pi k_1 R} - C\right)</m>.
+        </p>
+        <p>
+            Hence
+            <md>
+                <!-- Original: (30) -->
+                <mrow xml:id="part2-ch10-eq-328-30" number="yes">(R + R_0)\,Q \amp = \frac{E_0}{4\pi R}\left(\frac{a_1 r_1^2}{k_1} + \frac{a_2 r_2^2}{k_2} + \text{\&amp;c.}\right) - E_0 CR,</mrow>
+                <!-- Original: (31) -->
+                <mrow xml:id="part2-ch10-eq-328-31" number="yes">\amp = -\frac{CE_0}{R}\,\Sigma\Sigma\left[a_1 a_2 k_1 k_2\left(\frac{r_1}{k_1} - \frac{r_2}{k_2}\right)^2\right],</mrow>
+            </md>
+            where the summation is extended to all quantities of this form belonging to every pair of strata.
+        </p>
+        <!-- page 381 (PDF 421) -->
+        <p>
+            It appears from this that <m>Q</m> is always negative, that is to say, in the opposite direction to that of the current employed in charging the system.
+        </p>
+        <p>
+            This investigation shews that a dielectric composed of strata of different kinds may exhibit the phenomena known as electric absorption and residual discharge, although none of the substances of which it is made exhibit these phenomena when alone.
+            An investigation of the cases in which the materials are arranged otherwise than in strata would lead to similar results, though the calculations would be more complicated, so that we may conclude that the phenomena of electric absorption may be expected in the case of substances composed of parts of different kinds, even though these individual parts should be microscopically small.
+        </p>
+        <p>
+            It by no means follows that every substance which exhibits this phenomenon is so composed, for it may indicate a new kind of electric polarization of which a homogeneous substance may be capable, and this in some cases may perhaps resemble electrochemical polarization much more than dielectric polarization.
+        </p>
+        <p>
+            The object of the investigation is merely to point out the true mathematical character of the so-called electric absorption, and to shew how fundamentally it differs from the phenomena of heat which seem at first sight analogous.
+        </p>
+    </section>
+
+    <!-- Original: Art. 331 -->
+    <section xml:id="part2-ch10-art-331">
+        <title/>
+        <p>
+            If we take a thick plate of any substance and heat it on one side, so as to produce a flow of heat through it, and if we then suddenly cool the heated side to the same temperature as the other, and leave the plate to itself, the heated side of the plate will again become hotter than the other by conduction from within.
+        </p>
+        <p>
+            Now an electrical phenomenon exactly analogous to this can be produced, and actually occurs in telegraph cables, but its mathematical laws, though exactly agreeing with those of heat, differ entirely from those of the stratified condenser.
+        </p>
+        <p>
+            In the case of heat there is true absorption of the heat into the substance with the result of making it hot.
+            To produce a truly analogous phenomenon in electricity is impossible, but we may imitate it in the following way in the form of a lecture-room experiment.
+        </p>
+        <p>
+            Let <m>A_1</m>, <m>A_2</m>, &amp;c. be the inner conducting surfaces of a series of condensers, of which <m>B_0</m>, <m>B_1</m>, <m>B_2</m>, &amp;c. are the outer surfaces.
+        </p>
+        <p>
+            Let <m>A_1</m>, <m>A_2</m>, &amp;c. be connected in series by connexions of resistance
+            <!-- page 382 (PDF 422) -->
+            <m>R</m>, and let a current be passed along this series from left to right.
+        </p>
+        <p>
+            Let us first suppose the plates <m>B_0</m>, <m>B_1</m>, <m>B_2</m>, each insulated and free from charge.
+            Then the total quantity of electricity on each of the plates <m>B</m> must remain zero, and since the electricity on the plates <m>A</m> is in each case equal and opposite to that of the opposed surface they will not be electrified, and no alteration of the current will be observed.
+        </p>
+        <!-- Original: Fig. 25, set in the middle of the paragraph above (PDF 422) -->
+        <figure xml:id="part2-ch10-figure-25">
+            <caption/>
+            <image source="part2-ch10-figure-1" width="60%">
+                <description>
+                    <p>
+                        A row of nine vertical plates, labelled from left to right B sub 0, A sub 1, B sub 1, A sub 2, B sub 2, A sub 3, B sub 3, A sub 4, B sub 4.
+                        A wire marked Q sub 0, with an arrow pointing to the right, comes in from the upper left to the top of A sub 1, and a wire leaves the top of A sub 4 towards the upper right.
+                        Coiled connexions marked R sub 1, R sub 2, R sub 3 join the tops of A sub 1 and A sub 2, A sub 2 and A sub 3, A sub 3 and A sub 4.
+                        Further coiled connexions join the bottoms of the B plates in turn, from B sub 0 to B sub 4.
+                    </p>
+                </description>
+            </image>
+        </figure>
+        <p>
+            But let the plates <m>B</m> be all connected together, or let each be connected with the earth.
+            Then, since the potential of <m>A_1</m> is positive, while that of the plates <m>B</m> is zero, <m>A_1</m> will be positively electrified and <m>B_1</m> negatively.
+        </p>
+        <p>
+            If <m>P_1</m>, <m>P_2</m>, &amp;c. are the potentials of the plates <m>A_1</m>, <m>A_2</m>, &amp;c., and <m>C</m> the capacity of each, and if we suppose that a quantity of electricity equal to <m>Q_0</m> passes through the wire on the left, <m>Q_1</m> through the connexion <m>R_1</m>, and so on, then the quantity which exists on the plate <m>A_1</m> is <m>Q_0 - Q_1</m>, and we have
+            <md>
+                <mrow>Q_0 - Q_1 = C_1 P_1.</mrow>
+            </md>
+            Similarly
+            <md>
+                <mrow>Q_1 - Q_2 = C_2 P_2,</mrow>
+            </md>
+            and so on.
+        </p>
+        <p>
+            But by Ohm's Law we have
+            <md>
+                <mrow>P_1 - P_2 \amp = R_1\frac{dQ_1}{dt},</mrow>
+                <mrow>P_2 - P_3 \amp = R_2\frac{dQ_2}{dt}.</mrow>
+            </md>
+        </p>
+        <p>
+            If we suppose the values of <m>C</m> the same for each plate, and those of <m>R</m> the same for each wire, we shall have a series of equations of the form
+            <!-- page 383 (PDF 423) -->
+            <md>
+                <mrow>Q_0 - 2Q_1 + Q_2 \amp = RC\frac{dQ_1}{dt},</mrow>
+                <mrow>Q_1 - 2Q_2 + Q_3 \amp = RC\frac{dQ_2}{dt}.</mrow>
+            </md>
+        </p>
+        <p>
+            If there are <m>n</m> quantities of electricity to be determined, and if either the total electromotive force, or some other equivalent conditions be given, the differential equation for determining any one of them will be linear and of the <m>n</m>th order.
+        </p>
+        <p>
+            By an apparatus arranged in this way, Mr. Varley succeeded in imitating the electrical action of a cable 12,000 miles long.
+        </p>
+        <p>
+            When an electromotive force is made to act along the wire on the left hand, the electricity which flows into the system is at first principally occupied in charging the different condensers beginning with <m>A_1</m>, and only a very small fraction of the current appears at the right hand till a considerable time has elapsed.
+            If galvanometers be placed in circuit at <m>R_1</m>, <m>R_2</m>, &amp;c. they will be affected by the current one after another, the interval between the times of equal indications being greater as we proceed to the right.
+        </p>
+    </section>
+
+    <!-- Original: Art. 332 -->
+    <section xml:id="part2-ch10-art-332">
+        <title/>
+        <p>
+            In the case of a telegraph cable the conducting wire is separated from conductors outside by a cylindrical sheath of gutta-percha, or other insulating material.
+            Each portion of the cable thus becomes a condenser, the outer surface of which is always at potential zero.
+            Hence, in a given portion of the cable, the quantity of free electricity at the surface of the conducting wire is equal to the product of the potential into the capacity of the portion of the cable considered as a condenser.
+        </p>
+        <p>
+            If <m>a_1</m>, <m>a_2</m> are the outer and inner radii of the insulating sheath, and if <m>K</m> is its specific dielectric capacity, the capacity of unit of length of the cable is, by Art. 126<!-- XREF: part1-ch8, Art. 126 -->,
+            <md>
+                <!-- Original: (1) -->
+                <mrow xml:id="part2-ch10-eq-332-1" number="yes">c = \frac{K}{2\log\frac{a_1}{a_2}}.</mrow>
+            </md>
+        </p>
+        <p>
+            Let <m>v</m> be the potential at any point of the wire, which we may consider as the same at every part of the same section.
+        </p>
+        <p>
+            Let <m>Q</m> be the total quantity of electricity which has passed through that section since the beginning of the current.
+            Then the quantity which at the time <m>t</m> exists between sections at <m>x</m> and at <m>x+\delta x</m>, is
+            <md>
+                <mrow>Q - \left(Q + \frac{dQ}{dx}\delta x\right), \quad\text{or}\quad -\frac{dQ}{dx}\delta x,</mrow>
+            </md>
+            and this is, by what we have said, equal to <m>cv\,\delta x</m>.
+        </p>
+        <!-- page 384 (PDF 424) -->
+        <p>
+            Hence
+            <md>
+                <!-- Original: (2) -->
+                <mrow xml:id="part2-ch10-eq-332-2" number="yes">cv = -\frac{dQ}{dx}.</mrow>
+            </md>
+        </p>
+        <p>
+            Again, the electromotive force at any section is <m>-\frac{dv}{dx}</m>, and by Ohm's Law,
+            <md>
+                <!-- Original: (3) -->
+                <mrow xml:id="part2-ch10-eq-332-3" number="yes">-\frac{dv}{dx} = k\frac{dQ}{dt},</mrow>
+            </md>
+            where <m>k</m> is the resistance of unit of length of the conductor, and <m>\frac{dQ}{dt}</m> is the strength of the current.
+            Eliminating <m>Q</m> between <xref ref="part2-ch10-eq-332-2" text="custom">(2)</xref> and <xref ref="part2-ch10-eq-332-3" text="custom">(3)</xref>, we find
+            <md>
+                <!-- Original: (4) -->
+                <mrow xml:id="part2-ch10-eq-332-4" number="yes">ck\frac{dv}{dt} = \frac{d^2v}{dx^2}.</mrow>
+            </md>
+        </p>
+        <p>
+            This is the partial differential equation which must be solved in order to obtain the potential at any instant at any point of the cable.
+            It is identical with that which Fourier gives to determine the temperature at any point of a stratum through which heat is flowing in a direction normal to the stratum.
+            In the case of heat <m>c</m> represents the capacity of unit of volume, or what Fourier calls <m>CD</m>, and <m>k</m> represents the reciprocal of the conductivity.
+        </p>
+        <p>
+            If the sheath is not a perfect insulator, and if <m>k_1</m> is the resistance of unit of length of the sheath to conduction through it in a radial direction, then if <m>\rho_1</m> is the specific resistance of the insulating material,
+            <md>
+                <!-- Original: (5).  The radii are printed r_1, r_2 here, where (1) has a_1, a_2 (PDF 424); kept as printed. -->
+                <mrow xml:id="part2-ch10-eq-332-5" number="yes">k_1 = 2\rho_1\log_e\frac{r_1}{r_2}.</mrow>
+            </md>
+        </p>
+        <p>
+            The equation <xref ref="part2-ch10-eq-332-2" text="custom">(2)</xref> will no longer be true, for the electricity is expended not only in charging the wire to the extent represented by <m>cv</m>, but in escaping at a rate represented by <m>\frac{v}{k_1}</m>.
+            Hence the rate of expenditure of electricity will be
+            <md>
+                <!-- Original: (6) -->
+                <mrow xml:id="part2-ch10-eq-332-6" number="yes">-\frac{d^2Q}{dx\,dt} = c\frac{dv}{dt} + \frac{1}{k_1}v,</mrow>
+            </md>
+            whence, by comparison with <xref ref="part2-ch10-eq-332-3" text="custom">(3)</xref>, we get
+            <md>
+                <!-- Original: (7) -->
+                <mrow xml:id="part2-ch10-eq-332-7" number="yes">ck\frac{dv}{dt} = \frac{d^2v}{dx^2} - \frac{k}{k_1}v,</mrow>
+            </md>
+            and this is the equation of conduction of heat in a rod or ring as given by Fourier<!-- Original: footnote * --><fn xml:id="part2-ch10-fn-fourier"><pubtitle>Théorie de la Chaleur</pubtitle>, art. 105.</fn>.
+        </p>
+    </section>
+
+    <!-- Original: Art. 333 -->
+    <section xml:id="part2-ch10-art-333">
+        <title/>
+        <p>
+            If we had supposed that a body when raised to a high potential becomes electrified throughout its substance as if electricity were compressed into it, we should have arrived at equations of this very form.
+            It is remarkable that Ohm himself,
+            <!-- page 385 (PDF 425) -->
+            misled by the analogy between electricity and heat, entertained an opinion of this kind, and was thus, by means of an erroneous opinion, led to employ the equations of Fourier to express the true laws of conduction of electricity through a long wire, long before the real reason of the appropriateness of these equations had been suspected.
+        </p>
+    </section>
+
+    <!-- Original: Art. 334, with the italic subheading "Mechanical Illustration of the Properties of a Dielectric." printed before it -->
+    <section xml:id="part2-ch10-art-334">
+        <title>Mechanical Illustration of the Properties of a Dielectric</title>
+        <p>
+            Five tubes of equal sectional area <m>A</m>, <m>B</m>, <m>C</m>, <m>D</m> and <m>P</m> are arranged in circuit as in the figure.
+            <m>A</m>, <m>B</m>, <m>C</m> and <m>D</m> are vertical and equal, and <m>P</m> is horizontal.
+        </p>
+        <!-- Original: Fig. 26, set to the right of the text of Art. 334 (PDF 425) -->
+        <figure xml:id="part2-ch10-figure-26">
+            <caption/>
+            <image source="part2-ch10-figure-2" width="35%">
+                <description>
+                    <p>
+                        A closed system of tubes drawn as nested U-shapes.
+                        An outer tube runs round the whole figure; across its top a horizontal stretch is marked at three places P sub 0, P sub 2, P sub 1 (from left to right), the positions of the piston.
+                        Inside are four vertical tubes side by side, A, B, C, D from left to right: A and D are the outer limbs and B and C the inner limbs of the U-shapes, joined at the bottom by a short cross-tube with the stopcock Q at its middle.
+                        Levels are marked on each tube by short ticks: A sub 1, A sub 2, A sub 0 from the top down on A; B sub 2, B sub 0, B sub 1 on B; C sub 1, C sub 0, C sub 2 on C; D sub 0, D sub 2, D sub 1 on D.
+                    </p>
+                </description>
+            </image>
+        </figure>
+        <p>
+            The lower halves of <m>A</m>, <m>B</m>, <m>C</m>, <m>D</m> are filled with mercury, their upper halves and the horizontal tube <m>P</m> are filled with water.
+        </p>
+        <p>
+            A tube with a stopcock <m>Q</m> connects the lower part of <m>A</m> and <m>B</m> with that of <m>C</m> and <m>D</m>, and a piston <m>P</m> is made to slide in the horizontal tube.
+        </p>
+        <p>
+            Let us begin by supposing that the level of the mercury in the four tubes is the same, and that it is indicated by <m>A_0</m>, <m>B_0</m>, <m>C_0</m>, <m>D_0</m>, that the piston is at <m>P_0</m>, and that the stopcock <m>Q</m> is shut.
+        </p>
+        <p>
+            Now let the piston be moved from <m>P_0</m> to <m>P_1</m>, a distance <m>a</m>.
+            Then, since the sections of all the tubes are equal, the level of the mercury in <m>A</m> and <m>C</m> will rise a distance <m>a</m>, or to <m>A_1</m> and <m>C_1</m>, and the mercury in <m>B</m> and <m>D</m> will sink an equal distance <m>a</m>, or to <m>B_1</m> and <m>D_1</m>.
+        </p>
+        <p>
+            The difference of pressure on the two sides of the piston will be represented by <m>4a</m>.
+        </p>
+        <p>
+            This arrangement may serve to represent the state of a dielectric acted on by an electromotive force <m>4a</m>.
+        </p>
+        <p>
+            The excess of water in the tube <m>D</m> may be taken to represent a positive charge of electricity on one side of the dielectric, and the excess of mercury in the tube <m>A</m> may represent the negative charge on the other side.
+            The excess of pressure in the tube <m>P</m> on the side of the piston next <m>D</m> will then represent the excess of potential on the positive side of the dielectric.
+        </p>
+        <!-- page 386 (PDF 426) -->
+        <p>
+            If the piston is free to move it will move back to <m>P_0</m> and be in equilibrium there.
+            This represents the complete discharge of the dielectric.
+        </p>
+        <p>
+            During the discharge there is a reversed motion of the liquids throughout the whole tube, and this represents that change of electric displacement which we have supposed to take place in a dielectric.
+        </p>
+        <p>
+            I have supposed every part of the system of tubes filled with incompressible liquids, in order to represent the property of all electric displacement that there is no real accumulation of electricity at any place.
+        </p>
+        <p>
+            Let us now consider the effect of opening the stopcock <m>Q</m> while the piston <m>P</m> is at <m>P_1</m>.
+        </p>
+        <p>
+            The level of <m>A_1</m> and <m>D_1</m> will remain unchanged, but that of <m>B</m> and <m>C</m> will become the same, and will coincide with <m>B_0</m> and <m>C_0</m>.
+        </p>
+        <p>
+            The opening of the stopcock <m>Q</m> corresponds to the existence of a part of the dielectric which has a slight conducting power, but which does not extend through the whole dielectric so as to form an open channel.
+        </p>
+        <p>
+            The charges on the opposite sides of the dielectric remain insulated, but their difference of potential diminishes.
+        </p>
+        <p>
+            In fact, the difference of pressure on the two sides of the piston sinks from <m>4a</m> to <m>2a</m> during the passage of the fluid through <m>Q</m>.
+        </p>
+        <p>
+            If we now shut the stopcock <m>Q</m> and allow the piston <m>P</m> to move freely, it will come to equilibrium at a point <m>P_2</m>, and the discharge will be apparently only half of the charge.
+        </p>
+        <p>
+            The level of the mercury in <m>A</m> and <m>B</m> will be <m>\frac{1}{2}a</m> above its original level, and the level in the tubes <m>C</m> and <m>D</m> will be <m>\frac{1}{2}a</m> below its original level.
+            This is indicated by the levels <m>A_2</m>, <m>B_2</m>, <m>C_2</m>, <m>D_2</m>.
+        </p>
+        <p>
+            If the piston is now fixed and the stopcock opened, mercury will flow from <m>B</m> to <m>C</m> till the level in the two tubes is again at <m>B_0</m> and <m>C_0</m>.
+            There will then be a difference of pressure <m>= a</m> on the two sides of the piston <m>P</m>.
+            If the stopcock is then closed and the piston <m>P</m> left free to move, it will again come to equilibrium at a point <m>P_3</m>, half way between <m>P_2</m> and <m>P_0</m>.
+            This corresponds to the residual charge which is observed when a charged dielectric is first discharged and then left to itself.
+            It gradually recovers part of its charge, and if this is again discharged a third charge is formed, the successive charges diminishing in quantity.
+            In the case of the illustrative experiment each charge is half of the preceding, and the
+            <!-- page 387 (PDF 427) -->
+            discharges, which are <m>\frac{1}{2}</m>, <m>\frac{1}{4}</m>, &amp;c. of the original charge, form a series whose sum is equal to the original charge.
+        </p>
+        <p>
+            If, instead of opening and closing the stopcock, we had allowed it to remain nearly, but not quite, closed during the whole experiment, we should have had a case resembling that of the electrification of a dielectric which is a perfect insulator and yet exhibits the phenomenon called <sq>electric absorption.</sq>
+        </p>
+        <p>
+            To represent the case in which there is true conduction through the dielectric we must either make the piston leaky, or we must establish a communication between the top of the tube <m>A</m> and the top of the tube <m>D</m>.
+        </p>
+        <p>
+            In this way we may construct a mechanical illustration of the properties of a dielectric of any kind, in which the two electricities are represented by two real fluids, and the electric potential is represented by fluid pressure.
+            Charge and discharge are represented by the motion of the piston <m>P</m>, and electromotive force by the resultant force on the piston.
+        </p>
+    </section>
 </chapter>
