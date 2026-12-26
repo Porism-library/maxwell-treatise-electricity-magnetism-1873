@@ -2,7 +2,340 @@
 <!-- Original: VII. Conduction in three dimensions -->
 <chapter xml:id="part2-ch7" xmlns:xi="http://www.w3.org/2001/XInclude">
     <title>Conduction in three dimensions</title>
-    <p>
-        Not yet transcribed (printed pages 338-344).
-    </p>
+    <!-- page 338 (PDF 378) -->
+    <!-- The page opens with "CHAPTER VII." and "CONDUCTION IN THREE DIMENSIONS."; it prints no page number. -->
+    <!-- Each numbered article ("285.]") is a section with the article's number in its Original comment, as in the other chapters.  An italic subheading printed just before an article is that article's title. -->
+    <!-- The equations (1) to (19) run straight through the chapter; each is numbered by PreTeXt, with its printed label in an Original comment, and cited by its printed label. -->
+
+    <!-- Original: Art. 285, under the italic subheading "Notation of Electric Currents." -->
+    <section xml:id="part2-ch7-art-285">
+        <title>Notation of Electric Currents</title>
+        <p>
+            At any point let an element of area <m>dS</m> be taken normal to the axis of <m>x</m>, and let <m>Q</m> units of electricity pass across this area from the negative to the positive side in unit of time, then, if <m>\frac{Q}{dS}</m> becomes ultimately equal to <m>u</m> when <m>dS</m> is indefinitely diminished, <m>u</m> is said to be the Component of the electric current in the direction of <m>x</m> at the given point.
+        </p>
+        <p>
+            In the same way we may determine <m>v</m> and <m>w</m>, the components of the current in the directions of <m>y</m> and <m>z</m> respectively.
+        </p>
+    </section>
+
+    <!-- Original: Art. 286 -->
+    <section xml:id="part2-ch7-art-286">
+        <title/>
+        <p>
+            To determine the component of the current in any other direction <m>OR</m> through the given point <m>O</m>.
+        </p>
+        <p>
+            Let <m>l</m>, <m>m</m>, <m>n</m> be the direction-cosines of <m>OR</m>, then cutting off from the axes of <m>x</m>, <m>y</m>, <m>z</m> portions equal to
+            <md>
+                <mrow>\frac{r}{l}, \quad \frac{r}{m}, \quad \text{and} \quad \frac{r}{n}</mrow>
+            </md>
+            respectively at <m>A</m>, <m>B</m> and <m>C</m>, the triangle <m>ABC</m> will be normal to <m>OR</m>.
+        </p>
+        <!-- Original: Fig. 22 (printed label "Fig. 22." under the drawing, no caption; set at the left of the text of Art. 286) -->
+        <figure xml:id="part2-ch7-fig-22">
+            <caption/>
+            <image source="part2-ch7-figure-1" width="25%">
+                <description><p>Three coordinate axes drawn from a point O at the lower left: z rising vertically, y running to the right and slightly downward, and x running up to the right. A point C is marked on the z axis (with the small label r n beside it), B on the y axis (label r m), and A on the x axis (label r l), standing for the lengths r over n, r over m and r over l cut off from the axes. The triangle ABC is drawn, with lines joining O to A and C to B; a line from O runs up through the triangle to a point R at the top, the direction OR normal to the triangle.</p></description>
+            </image>
+        </figure>
+        <p>
+            The area of this triangle <m>ABC</m> will be
+            <md>
+                <mrow>dS = \tfrac{1}{2}\frac{r^2}{lmn},</mrow>
+            </md>
+            and by diminishing <m>r</m> this area may be diminished without limit.
+        </p>
+        <p>
+            The quantity of electricity which leaves the tetrahedron <m>ABCO</m> by the triangle <m>ABC</m> must be equal to that which enters it through the three triangles <m>OBC</m>, <m>OCA</m>, and <m>OAB</m>.
+        </p>
+        <p>
+            The area of the triangle <m>OBC</m> is <m>\tfrac{1}{2}\frac{r^2}{mn}</m>, and the component of
+            <!-- page 339 (PDF 379) -->
+            the current normal to its plane is <m>u</m>, so that the quantity which enters through this triangle is <m>\tfrac{1}{2}r^2\frac{u}{mn}</m>.
+        </p>
+        <p>
+            The quantities which enter through the triangles <m>OCA</m> and <m>OAB</m> respectively are
+            <md>
+                <mrow>\tfrac{1}{2}r^2\frac{v}{nl}, \quad \text{and} \quad \tfrac{1}{2}r^2\frac{w}{lm}.</mrow>
+            </md>
+        </p>
+        <p>
+            If <m>\gamma</m> is the component of the velocity in the direction <m>OR</m>, then the quantity which leaves the tetrahedron through <m>ABC</m> is
+            <md>
+                <!-- As printed: r, not r^2 (checked at 600 dpi) -->
+                <mrow>\tfrac{1}{2}r\frac{\gamma}{lmn}.</mrow>
+            </md>
+            Since this is equal to the quantity which enters through the three other triangles,
+            <md>
+                <mrow>\tfrac{1}{2}\frac{r^2\gamma}{lmn} = \tfrac{1}{2}r^2\left\{\frac{u}{mn} + \frac{v}{nl} + \frac{w}{lm}\right\};</mrow>
+            </md>
+            multiplying by <m>\frac{2lmn}{r^2}</m>, we get
+            <md>
+                <!-- Original: (1) -->
+                <mrow xml:id="part2-ch7-eq-1" number="yes">\gamma = lu + mv + nw.</mrow>
+            </md>
+        </p>
+        <p>
+            If we put
+            <md>
+                <mrow>u^2 + v^2 + w^2 = \Gamma^2,</mrow>
+            </md>
+            and make <m>l'</m>, <m>m'</m>, <m>n'</m> such that
+            <md>
+                <mrow>u = l'\Gamma, \qquad v = m'\Gamma, \quad \text{and} \quad w = n'\Gamma;</mrow>
+            </md>
+            then
+            <md>
+                <!-- Original: (2) -->
+                <mrow xml:id="part2-ch7-eq-2" number="yes">\gamma = \Gamma(ll' + mm' + nn').</mrow>
+            </md>
+        </p>
+        <p>
+            Hence, if we define the resultant current as a vector whose magnitude is <m>\Gamma</m>, and whose direction-cosines are <m>l'</m>, <m>m'</m>, <m>n'</m>, and if <m>\gamma</m> denotes the current resolved in a direction making an angle <m>\theta</m> with that of the resultant current, then
+            <md>
+                <!-- Original: (3) -->
+                <mrow xml:id="part2-ch7-eq-3" number="yes">\gamma = \Gamma\cos\theta;</mrow>
+            </md>
+            shewing that the law of resolution of currents is the same as that of velocities, forces, and all other vectors.
+        </p>
+    </section>
+
+    <!-- Original: Art. 287 -->
+    <section xml:id="part2-ch7-art-287">
+        <title/>
+        <p>
+            To determine the condition that a given surface may be a surface of flow.
+        </p>
+        <p>
+            Let
+            <md>
+                <!-- Original: (4) -->
+                <mrow xml:id="part2-ch7-eq-4" number="yes">F(x, y, z) = \lambda</mrow>
+            </md>
+            be the equation of a family of surfaces any one of which is given by making <m>\lambda</m> constant, then, if we make
+            <md>
+                <!-- Original: (5); the old notation for the square of a derivative, a bar over the fraction and a vertical rule at its right, before the index -->
+                <mrow xml:id="part2-ch7-eq-5" number="yes">\left.\overline{\frac{d\lambda}{dx}}\right|^2 + \left.\overline{\frac{d\lambda}{dy}}\right|^2 + \left.\overline{\frac{d\lambda}{dz}}\right|^2 = \frac{1}{N^2},</mrow>
+            </md>
+            the direction-cosines of the normal, reckoned in the direction in which <m>\lambda</m> increases, are
+            <md>
+                <!-- Original: (6) -->
+                <mrow xml:id="part2-ch7-eq-6" number="yes">l = N\frac{d\lambda}{dx}, \qquad m = N\frac{d\lambda}{dy}, \qquad n = N\frac{d\lambda}{dz}.</mrow>
+            </md>
+        </p>
+        <p>
+            <!-- page 340 (PDF 380) -->
+            Hence, if <m>\gamma</m> is the component of the current normal to the surface,
+            <md>
+                <!-- Original: (7) -->
+                <mrow xml:id="part2-ch7-eq-7" number="yes">\gamma = N\left\{u\frac{d\lambda}{dx} + v\frac{d\lambda}{dy} + w\frac{d\lambda}{dz}\right\}.</mrow>
+            </md>
+        </p>
+        <p>
+            If <m>\gamma = 0</m> there will be no current through the surface, and the surface may be called a Surface of Flow, because the lines of motion are in the surface.
+        </p>
+    </section>
+
+    <!-- Original: Art. 288 -->
+    <section xml:id="part2-ch7-art-288">
+        <title/>
+        <p>
+            The equation of a surface of flow is therefore
+            <md>
+                <!-- Original: (8); the label's 8 is broken in the print and looks like a 3 or an epsilon -->
+                <mrow xml:id="part2-ch7-eq-8" number="yes">u\frac{d\lambda}{dx} + v\frac{d\lambda}{dy} + w\frac{d\lambda}{dz} = 0.</mrow>
+            </md>
+            If this equation is true for all values of <m>\lambda</m>, all the surfaces of the family will be surfaces of flow.
+        </p>
+    </section>
+
+    <!-- Original: Art. 289 -->
+    <section xml:id="part2-ch7-art-289">
+        <title/>
+        <p>
+            Let there be another family of surfaces, whose parameter is <m>\lambda'</m>, then, if these are also surfaces of flow, we shall have
+            <md>
+                <!-- Original: (9) -->
+                <mrow xml:id="part2-ch7-eq-9" number="yes">u\frac{d\lambda'}{dx} + v\frac{d\lambda'}{dy} + w\frac{d\lambda'}{dz} = 0.</mrow>
+            </md>
+        </p>
+        <p>
+            If there is a third family of surfaces of flow, whose parameter is <m>\lambda''</m>, then
+            <md>
+                <!-- Original: (10) -->
+                <mrow xml:id="part2-ch7-eq-10" number="yes">u\frac{d\lambda''}{dx} + v\frac{d\lambda''}{dy} + w\frac{d\lambda''}{dz} = 0.</mrow>
+            </md>
+        </p>
+        <p>
+            Eliminating between these three equations, <m>u</m>, <m>v</m>, and <m>w</m> disappear together, and we find
+            <md>
+                <!-- Original: (11) -->
+                <mrow xml:id="part2-ch7-eq-11" number="yes">\begin{vmatrix} \frac{d\lambda}{dx}, \amp \frac{d\lambda}{dy}, \amp \frac{d\lambda}{dz} \\[1ex] \frac{d\lambda'}{dx}, \amp \frac{d\lambda'}{dy}, \amp \frac{d\lambda'}{dz} \\[1ex] \frac{d\lambda''}{dx}, \amp \frac{d\lambda''}{dy}, \amp \frac{d\lambda''}{dz} \end{vmatrix} = 0;</mrow>
+            </md>
+            or
+            <md>
+                <!-- Original: (12) -->
+                <mrow xml:id="part2-ch7-eq-12" number="yes">\lambda'' = \phi(\lambda, \lambda');</mrow>
+            </md>
+            that is, <m>\lambda''</m> is some function of <m>\lambda</m> and <m>\lambda'</m>.
+        </p>
+    </section>
+
+    <!-- Original: Art. 290 -->
+    <section xml:id="part2-ch7-art-290">
+        <title/>
+        <p>
+            Now consider the four surfaces whose parameters are <m>\lambda</m>, <m>\lambda + \delta\lambda</m>, <m>\lambda'</m>, and <m>\lambda' + \delta\lambda'</m>.
+            These four surfaces enclose a quadrilateral tube, which we may call the tube <m>\delta\lambda.\delta\lambda'</m>.
+            Since this tube is bounded by surfaces across which there is no flow, we may call it a Tube of Flow.
+            If we take any two sections across the tube, the quantity which enters the tube at one section must be equal to the quantity which leaves it at the other, and since this quantity is therefore the same for every section of the tube, let us call it <m>L\,\delta\lambda.\delta\lambda'</m> where <m>L</m> is a function of <m>\lambda</m> and <m>\lambda'</m>, the parameters which determine the particular tube.
+        </p>
+    </section>
+
+    <!-- page 341 (PDF 381) -->
+    <!-- Original: Art. 291 -->
+    <section xml:id="part2-ch7-art-291">
+        <title/>
+        <p>
+            If <m>\delta S</m> denotes the section of a tube of flow by a plane normal to <m>x</m>, we have by the theory of the change of the independent variables,
+            <md>
+                <!-- Original: (13) -->
+                <mrow xml:id="part2-ch7-eq-13" number="yes">\delta\lambda.\delta\lambda' = \delta S\left(\frac{d\lambda}{dy}\frac{d\lambda'}{dz} - \frac{d\lambda}{dz}\frac{d\lambda'}{dy}\right),</mrow>
+            </md>
+            and by the definition of the components of the current
+            <md>
+                <!-- Original: (14) -->
+                <mrow xml:id="part2-ch7-eq-14" number="yes">u\,\delta S = L\,\delta\lambda.\delta\lambda'.</mrow>
+            </md>
+            <md>
+                <!-- Original: (15), one label for the three lines, joined by a brace at the right; "Hence" and "Similarly" are printed at the left of the first two lines -->
+                <mrow xml:id="part2-ch7-eq-15" number="yes">\left.\begin{aligned} \text{Hence} \qquad u \amp = L\left(\frac{d\lambda}{dy}\frac{d\lambda'}{dz} - \frac{d\lambda}{dz}\frac{d\lambda'}{dy}\right). \\ \text{Similarly} \qquad v \amp = L\left(\frac{d\lambda}{dz}\frac{d\lambda'}{dx} - \frac{d\lambda}{dx}\frac{d\lambda'}{dz}\right), \\ w \amp = L\left(\frac{d\lambda}{dx}\frac{d\lambda'}{dy} - \frac{d\lambda}{dy}\frac{d\lambda'}{dx}\right). \end{aligned}\right\}</mrow>
+            </md>
+        </p>
+    </section>
+
+    <!-- Original: Art. 292 -->
+    <section xml:id="part2-ch7-art-292">
+        <title/>
+        <p>
+            It is always possible when one of the functions <m>\lambda</m> or <m>\lambda'</m> is known, to determine the other so that <m>L</m> may be equal to unity.
+            For instance, let us take the plane of <m>yz</m>, and draw upon it a series of equidistant lines parallel to <m>y</m>, to represent the sections of the family <m>\lambda'</m> by this plane.
+            In other words, let the function <m>\lambda'</m> be determined by the condition that when <m>x = 0</m> <m>\lambda' = z</m>.
+            If we then make <m>L = 1</m>, and therefore (when <m>x = 0</m>)
+            <md>
+                <mrow>\lambda = \int u\,dy;</mrow>
+            </md>
+            then in the plane (<m>x = 0</m>) the amount of electricity which passes through any portion will be
+            <md>
+                <!-- Original: (16) -->
+                <mrow xml:id="part2-ch7-eq-16" number="yes">\iint u\,dy\,dz = \iint d\lambda\,d\lambda'.</mrow>
+            </md>
+        </p>
+        <p>
+            Having determined the nature of the sections of the surfaces of flow by the plane of <m>yz</m>, the form of the surfaces elsewhere is determined by the conditions <xref ref="part2-ch7-eq-8" text="custom">(8)</xref> and <xref ref="part2-ch7-eq-9" text="custom">(9)</xref>.
+            The two functions <m>\lambda</m> and <m>\lambda'</m> thus determined are sufficient to determine the current at every point by equations <xref ref="part2-ch7-eq-15" text="custom">(15)</xref>, unity being substituted for <m>L</m>.
+        </p>
+    </section>
+
+    <!-- Original: Art. 293, under the italic subheading "On Lines of Flow." -->
+    <section xml:id="part2-ch7-art-293">
+        <title>On Lines of Flow</title>
+        <p>
+            Let a series of values of <m>\lambda</m> and of <m>\lambda'</m> be chosen, the successive differences in each series being unity.
+            The two series of surfaces defined by these values will divide space into a system of quadrilateral tubes through each of which there will be a unit current.
+            By assuming the unit sufficiently small, the details of the current may be expressed by these tubes with any desired amount of minuteness.
+            Then if any surface be drawn cutting the
+            <!-- page 342 (PDF 382) -->
+            system of tubes, the quantity of the current which passes through this surface will be expressed by the <em>number</em> of tubes which cut it, since each tube carries unity of current.
+        </p>
+        <p>
+            The actual intersections of the surfaces may be called Lines of Flow.
+            When the unit is taken sufficiently small, the number of lines of flow which cut a surface is approximately equal to the number of tubes of flow which cut it, so that we may consider the lines of flow as expressing not only the <em>direction</em> of the current but its <em>strength</em>, since each line of flow through a given section corresponds to a unit current.
+        </p>
+    </section>
+
+    <!-- Original: Art. 294, under the italic subheading "On Current-Sheets and Current-Functions." -->
+    <section xml:id="part2-ch7-art-294">
+        <title>On Current-Sheets and Current-Functions</title>
+        <p>
+            A stratum of a conductor contained between two consecutive surfaces of flow of one system, say that of <m>\lambda'</m>, is called a Current-Sheet.
+            The tubes of flow within this sheet are determined by the function <m>\lambda</m>.
+            If <m>\lambda_A</m> and <m>\lambda_P</m> denote the values of <m>\lambda</m> at the points <m>A</m> and <m>P</m> respectively, then the current from right to left across any line drawn on the sheet from <m>A</m> to <m>P</m> is <m>\lambda_P - \lambda_A</m>.
+            If <m>AP</m> be an element, <m>ds</m>, of a curve drawn on the sheet, the current which crosses this element from right to left is
+            <md>
+                <mrow>\frac{d\lambda}{ds}\,ds.</mrow>
+            </md>
+        </p>
+        <p>
+            This function <m>\lambda</m>, from which the distribution of the current in the sheet can be completely determined, is called the Current-Function.
+        </p>
+        <p>
+            Any thin sheet of metal or conducting matter bounded on both sides by air or some other non-conducting medium may be treated as a current-sheet, in which the distribution of the current may be expressed by means of a current-function.
+            See Art. 647<!-- XREF: Volume II, Art. 647, not in this book -->.
+        </p>
+    </section>
+
+    <!-- Original: Art. 295, under the italic subheading "Equation of 'Continuity.'" (the heading's closing period, inside the quotation mark, left out as in the other titles) -->
+    <section xml:id="part2-ch7-art-295">
+        <title>Equation of <sq>Continuity</sq></title>
+        <p>
+            If we differentiate the three equations <xref ref="part2-ch7-eq-15" text="custom">(15)</xref> with respect to <m>x</m>, <m>y</m>, <m>z</m> respectively, remembering that <m>L</m> is a function of <m>\lambda</m> and <m>\lambda'</m>, we find
+            <md>
+                <!-- Original: (17) -->
+                <mrow xml:id="part2-ch7-eq-17" number="yes">\frac{du}{dx} + \frac{dv}{dy} + \frac{dw}{dz} = 0.</mrow>
+            </md>
+        </p>
+        <p>
+            The corresponding equation in Hydrodynamics is called the Equation of <sq>Continuity.</sq>
+            The continuity which it expresses is the continuity of existence, that is, the fact that a material substance cannot leave one part of space and arrive at another, without going through the space between.
+            It cannot simply vanish in the
+            <!-- page 343 (PDF 383) -->
+            one place and appear in the other, but it must travel along a continuous path, so that if a closed surface be drawn, including the one place and excluding the other, a material substance in passing from the one place to the other must go through the closed surface.
+            The most general form of the equation in hydrodynamics is
+            <md>
+                <!-- Original: (18) -->
+                <mrow xml:id="part2-ch7-eq-18" number="yes">\frac{d(\rho u)}{dx} + \frac{d(\rho v)}{dy} + \frac{d(\rho w)}{dz} + \frac{d\rho}{dt} = 0;</mrow>
+            </md>
+            where <m>\rho</m> signifies the ratio of the quantity of the substance to the volume it occupies, that volume being in this case the differential element of volume, and <m>(\rho u)</m>, <m>(\rho v)</m>, and <m>(\rho w)</m> signify the ratio of the quantity of the substance which crosses an element of area in unit of time to that area, these areas being normal to the axes of <m>x</m>, <m>y</m>, and <m>z</m> respectively.
+            Thus understood, the equation is applicable to any material substance, solid or fluid, whether the motion be continuous or discontinuous, provided the existence of the parts of that substance is continuous.
+            If anything, though not a substance, is subject to the condition of continuous existence in time and space, the equation will express this condition.
+            In other parts of Physical Science, as, for instance, in the theory of electric and magnetic quantities, equations of a similar form occur.
+            We shall call such equations <sq>equations of continuity</sq> to indicate their form, though we may not attribute to these quantities the properties of matter, or even continuous existence in time and space.
+        </p>
+        <p>
+            The equation <xref ref="part2-ch7-eq-17" text="custom">(17)</xref>, which we have arrived at in the case of electric currents, is identical with <xref ref="part2-ch7-eq-18" text="custom">(18)</xref> if we make <m>\rho = 1</m>, that is, if we suppose the substance homogeneous and incompressible.
+            The equation, in the case of fluids, may also be established by either of the modes of proof given in treatises on Hydrodynamics.
+            In one of these we trace the course and the deformation of a certain element of the fluid as it moves along.
+            In the other, we fix our attention on an element of space, and take account of all that enters or leaves it.
+            The former of these methods cannot be applied to electric currents, as we do not know the velocity with which the electricity passes through the body, or even whether it moves in the positive or the negative direction of the current.
+            All that we know is the algebraical value of the quantity which crosses unit of area in unit of time, a quantity corresponding to <m>(\rho u)</m> in the equation <xref ref="part2-ch7-eq-18" text="custom">(18)</xref>.
+            We have no means of ascertaining the value of either of the factors <m>\rho</m> or <m>u</m>, and therefore we cannot follow a particular portion of electricity in its course through the body.
+            The other method of investigation, in which we consider what passes
+            <!-- page 344 (PDF 384) -->
+            through the walls of an element of volume, is applicable to electric currents, and is perhaps preferable in point of form to that which we have given, but as it may be found in any treatise on Hydrodynamics we need not repeat it here.
+        </p>
+    </section>
+
+    <!-- Original: Art. 296, under the italic subheading "Quantity of Electricity which passes through a given Surface." -->
+    <section xml:id="part2-ch7-art-296">
+        <title>Quantity of Electricity which passes through a given Surface</title>
+        <p>
+            Let <m>\Gamma</m> be the resultant current at any point of the surface.
+            Let <m>dS</m> be an element of the surface, and let <m>\epsilon</m> be the angle between <m>\Gamma</m> and the normal to the surface, then the total current through the surface will be
+            <md>
+                <mrow>\iint \Gamma\cos\epsilon\,dS,</mrow>
+            </md>
+            the integration being extended over the surface.
+        </p>
+        <p>
+            As in <xref ref="preliminary-measurement-art-21" text="custom">Art. 21</xref>, we may transform this integral into the form
+            <md>
+                <!-- Original: (19) -->
+                <mrow xml:id="part2-ch7-eq-19" number="yes">\iint \Gamma\cos\epsilon\,dS = \iiint \left(\frac{du}{dx} + \frac{dv}{dy} + \frac{dw}{dz}\right)dx\,dy\,dz</mrow>
+            </md>
+            in the case of any closed surface, the limits of the triple integration being those included by the surface.
+            This is the expression for the total efflux from the closed surface.
+            Since in all cases of steady currents this must be zero whatever the limits of the integration, the quantity under the integral sign must vanish, and we obtain in this way the equation of continuity <xref ref="part2-ch7-eq-17" text="custom">(17)</xref>.
+        </p>
+    </section>
 </chapter>
