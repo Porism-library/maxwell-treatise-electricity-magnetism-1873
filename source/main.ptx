@@ -1,0 +1,102 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Transcribed from: James Clerk Maxwell, A treatise on electricity and magnetism, Oxford, Clarendon Press, 1873. -->
+<!-- Catalog record: books/maxwell-treatise-electricity-magnetism-1873.yml.  Scan: internet-archive electricandmagne01maxwrich. -->
+<!-- Each entry is its own file in entries/, written by one entry job; the working papers are in ../transcription. -->
+<pretext xml:lang="en-GB" xmlns:xi="http://www.w3.org/2001/XInclude">
+    <docinfo>
+        <directories external="../assets"/>
+        <!-- Macros for the whole book, in forms MathJax accepts.  An entry job adds the -->
+        <!-- ones its entry needs, one per line, and never changes or removes another's.  -->
+        <macros>
+        </macros>
+    </docinfo>
+
+    <book xml:id="book-maxwell-treatise-electricity-magnetism-1873">
+        <title>A treatise on electricity and magnetism</title>
+
+        <frontmatter>
+            <!-- The authors and the colophon's text, kept up to date by the catalog. -->
+            <xi:include href="bibinfo.ptx"/>
+            <titlepage>
+                <titlepage-items/>
+            </titlepage>
+            <colophon xml:id="porism-colophon">
+                <colophon-items/>
+            </colophon>
+            <!-- Original: Preface, printed pages v-xiv -->
+            <xi:include href="entries/preface.ptx"/>
+            <!-- Original: Errata. Vol. I., printed pages ? -->
+            <xi:include href="entries/errata.ptx"/>
+        </frontmatter>
+
+        <!-- Original: Preliminary -->
+        <part xml:id="preliminary">
+            <title>Preliminary</title>
+            <!-- Original: On the measurement of quantities, printed pages 1-29 -->
+            <xi:include href="entries/preliminary-measurement.ptx"/>
+        </part>
+        <!-- Original: I. Electrostatics -->
+        <part xml:id="part1">
+            <title>Electrostatics</title>
+            <!-- Original: I. Description of phenomena, printed pages 30-65 -->
+            <xi:include href="entries/part1-ch1.ptx"/>
+            <!-- Original: II. Elementary mathematical theory of statical electricity, printed pages 66-87 -->
+            <xi:include href="entries/part1-ch2.ptx"/>
+            <!-- Original: III. Systems of conductors, printed pages 88-97 -->
+            <xi:include href="entries/part1-ch3.ptx"/>
+            <!-- Original: IV. General theorems, printed pages 98-118 -->
+            <xi:include href="entries/part1-ch4.ptx"/>
+            <!-- Original: V. Mechanical action between electrified bodies, printed pages 119-134 -->
+            <xi:include href="entries/part1-ch5.ptx"/>
+            <!-- Original: VI. On points and lines of equilibrium, printed pages 135-141 -->
+            <xi:include href="entries/part1-ch6.ptx"/>
+            <!-- Original: VII. Forms of the equipotential surfaces and lines of induction in simple cases, printed pages 142-149 -->
+            <xi:include href="entries/part1-ch7.ptx"/>
+            <!-- Original: VIII. Simple cases of electrification, printed pages 150-156 -->
+            <xi:include href="entries/part1-ch8.ptx"/>
+            <!-- Original: IX. Spherical harmonics, printed pages 157-180 -->
+            <xi:include href="entries/part1-ch9.ptx"/>
+            <!-- Original: X. Confocal quadric surfaces, printed pages 181-190 -->
+            <xi:include href="entries/part1-ch10.ptx"/>
+            <!-- Original: XI. Theory of electric images and electric inversion, printed pages 191-225 -->
+            <xi:include href="entries/part1-ch11.ptx"/>
+            <!-- Original: XII. Theory of conjugate functions in two dimensions, printed pages 226-253 -->
+            <xi:include href="entries/part1-ch12.ptx"/>
+            <!-- Original: XIII. Electrostatic instruments, printed pages 254-287 -->
+            <xi:include href="entries/part1-ch13.ptx"/>
+        </part>
+        <!-- Original: II. Electrokinematics -->
+        <part xml:id="part2">
+            <title>Electrokinematics</title>
+            <!-- Original: I. The electric current, printed pages 288-294 -->
+            <xi:include href="entries/part2-ch1.ptx"/>
+            <!-- Original: II. Conduction and resistance, printed pages 295-298 -->
+            <xi:include href="entries/part2-ch2.ptx"/>
+            <!-- Original: III. Electromotive force between bodies in contact, printed pages 299-306 -->
+            <xi:include href="entries/part2-ch3.ptx"/>
+            <!-- Original: IV. Electrolysis, printed pages 307-317 -->
+            <xi:include href="entries/part2-ch4.ptx"/>
+            <!-- Original: V. Electrolytic polarization, printed pages 318-328 -->
+            <xi:include href="entries/part2-ch5.ptx"/>
+            <!-- Original: VI. Linear electric currents, printed pages 329-337 -->
+            <xi:include href="entries/part2-ch6.ptx"/>
+            <!-- Original: VII. Conduction in three dimensions, printed pages 338-344 -->
+            <xi:include href="entries/part2-ch7.ptx"/>
+            <!-- Original: VIII. Resistance and conductivity in three dimensions, printed pages 345-359 -->
+            <xi:include href="entries/part2-ch8.ptx"/>
+            <!-- Original: IX. Conduction through heterogeneous media, printed pages 360-373 -->
+            <xi:include href="entries/part2-ch9.ptx"/>
+            <!-- Original: X. Conduction in dielectrics, printed pages 374-387 -->
+            <xi:include href="entries/part2-ch10.ptx"/>
+            <!-- Original: XI. The measurement of electric resistance, printed pages 388-414 -->
+            <xi:include href="entries/part2-ch11.ptx"/>
+            <!-- Original: XII. On the electric resistance of substances, printed pages 415-425 -->
+            <xi:include href="entries/part2-ch12.ptx"/>
+        </part>
+
+        <backmatter>
+            <!-- Original: Plates, printed pages ? -->
+            <xi:include href="entries/plates.ptx"/>
+        </backmatter>
+    </book>
+</pretext>
