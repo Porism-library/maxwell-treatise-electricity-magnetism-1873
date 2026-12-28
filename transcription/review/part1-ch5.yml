@@ -14,4 +14,50 @@ decisions:
     verdict: rejected
     cause: pretext-limit
     note: "The quotation runs over two paragraphs, with an opening mark on each and a closing mark only at the end. A PreTeXt q cannot span paragraphs, so a blockquote is the faithful rendering. The existing comment records the printed marks."
+  - pdf_page: 162
+    where: 'p. 124, the second term'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: errata
+    printed: '<mrow>e_1 + e_1 = 0.</mrow>'
+    corrected: '<mrow>e_1 + e_2 = 0.</mrow>'
+    note: 'From the list of errata printed in the book itself; checked on the page.'
+  - pdf_page: 163
+    where: 'p. 125'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: errata
+    printed: 'within the surface <m>S_1</m> is constant and equal to <m>C_1</m>, and without the'
+    corrected: 'without the surface <m>S_1</m> is constant and equal to <m>C_1</m>, and within the'
+    note: 'From the list of errata printed in the book itself; checked on the page.'
+  - pdf_page: 163
+    where: 'p. 125'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: errata
+    printed: 'that the derivatives of <m>\nu</m> are to be'
+    corrected: 'that the derivatives of <m>V</m> are to be'
+    note: 'From the list of errata printed in the book itself; checked on the page.'
+  - pdf_page: 163
+    where: 'p. 125'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: errata
+    printed: 'direction-cosines of <m>V</m>, the normal'
+    corrected: 'direction-cosines of <m>\nu</m>, the normal'
+    note: 'From the list of errata printed in the book itself; checked on the page.'
+  - pdf_page: 166
+    where: 'p. 128'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: errata
+    printed: '<m>l\,dy\,dx</m>, and the whole tension upon it will be <m>p\,l\,dy\,dx</m>, and since there is no action on the sides of the prism, which are normal to <m>p</m>, the force on the base <m>dy\,dz</m> must be equivalent to the force <m>p\,l\,dy\,dx</m>'
+    corrected: '<m>l\,dy\,dz</m>, and the whole tension upon it will be <m>p\,l\,dy\,dz</m>, and since there is no action on the sides of the prism, which are normal to <m>p</m>, the force on the base <m>dy\,dz</m> must be equivalent to the force <m>p\,l\,dy\,dz</m>'
+    note: 'From the list of errata printed in the book itself; checked on the page.'
 summary: "One real error fixed: the colon before the dash introducing Faraday's quotation on PDF 169. The blockquote for that two-paragraph quotation is kept, because PreTeXt quotation elements cannot span paragraphs."
+corrections: "2026-12-28: 5 apparent misprints, until then kept as printed, now corrected with a note at each (the library's transcription policy)."

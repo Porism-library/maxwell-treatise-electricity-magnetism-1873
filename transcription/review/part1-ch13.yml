@@ -1,3 +1,76 @@
 entry: part1-ch13
-decisions: []
+decisions:
+  - pdf_page: 298
+    where: 'p. 258'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: 'let the potential of <m>A</m> and <m>O</m> be'
+    corrected: 'let the potential of <m>A</m> and <m>D</m> be'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 298
+    where: 'p. 258'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: 'let the charge on <m>A</m> and <m>C</m> be'
+    corrected: 'let the charge on <m>A</m> and <m>D</m> be'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 298
+    where: 'p. 258'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: 'carried a charge <m>-QV</m> from'
+    corrected: 'carried a charge <m>-Q''V</m> from'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 298
+    where: 'p. 258'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: 'potential of <m>A</m> and <m>O</m> from <m>U</m>'
+    corrected: 'potential of <m>A</m> and <m>D</m> from <m>U</m>'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 301
+    where: 'p. 261'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: 'comes within <m>C</m> its coefficient of induction on <m>C</m> is <m>-C''</m>'
+    corrected: 'comes within <m>C''</m> its coefficient of induction on <m>C''</m> is <m>-C''</m>'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 305
+    where: 'p. 265'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: 'the two spheres are <m>E_1</m> and <m>E_2</m>'
+    corrected: 'the two spheres are <m>E</m> and <m>E_1</m>'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 325
+    where: 'p. 285, step (3)'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: 'and <m>A''</m> from <m>B''</m> and <m>C''</m>.'
+    corrected: 'and <m>A''</m> from <m>B''</m> and <m>C</m>.'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 320
+    where: 'p. 280'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: 'considerably less than <m>\alpha</m>'
+    corrected: 'considerably less than <m>a</m>'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
 summary: "The single reviewer (claude) checked all 34 pages (PDF 294-327) and reported no findings; there were no checks findings either, so nothing needed settling and the transcription is unchanged."
+corrections: "2026-12-28: 8 apparent misprints, until then kept as printed, now corrected with a note at each (the library's transcription policy)."

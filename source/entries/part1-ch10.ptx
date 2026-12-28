@@ -120,8 +120,7 @@
             </md>
         </p>
         <p>
-            <!-- As printed: "forces" (faces is meant). -->
-            Similarly the surface-integrals for the other two pairs of forces will be
+            Similarly the surface-integrals for the other two pairs of faces will be<fn xml:id="part1-ch10-corrected-1">The original prints <q>forces</q>, an apparent typo. The two opposite faces of the element come just before.</fn>
             <md>
                 <mrow>\frac{d^2 V}{d\beta^2} \frac{D_2^2}{c}\, d\alpha\, d\beta\, d\gamma \quad \text{and} \quad \frac{d^2 V}{d\gamma^2} \frac{D_3^2}{c}\, d\alpha\, d\beta\, d\gamma.</mrow>
             </md>
@@ -261,10 +260,10 @@
             </p>
             <p>
                 <!-- F(k) is printed with the (k) as a subscript here and in (3) below. -->
-                (1) When <m>\alpha = F_{(k)}</m> the surface is the part of the plane of <m>xz</m> on the positive side of the positive branch of the hyperbola whose equation is
+                (1) When <m>\alpha = F_{(k)}</m> the surface is the part of the plane of <m>xz</m> on the positive side of the positive branch of the hyperbola whose equation is<fn xml:id="part1-ch10-corrected-2">The original prints <m>c^2</m> in equation (24). The author's own list of errata corrects it.</fn>
                 <!-- Original: (24) -->
                 <md number="yes" xml:id="part1-ch10-eq-24">
-                    \frac{x^2}{b^2} - \frac{z^2}{c^2} = 1.
+                    \frac{x^2}{b^2} - \frac{z^2}{c^2 - b^2} = 1.
                 </md>
             </p>
             <p>
@@ -339,10 +338,10 @@
                 The limiting form of the ellipsoids occurs when <m>\gamma = 0</m>, in which case the surface is the part of the plane of <m>xy</m> within the focal ellipse, whose equation is written above, <xref ref="part1-ch10-eq-25"/>.
             </p>
             <p>
-                The surface-density on the elliptic plate whose equation is <xref ref="part1-ch10-eq-25"/>, and whose eccentricity is <m>k</m>, is
+                The surface-density on either side of the elliptic plate whose<fn xml:id="part1-ch10-corrected-3">The original prints <q>on the elliptic</q>. The author's own list of errata corrects it.</fn> equation is <xref ref="part1-ch10-eq-25"/>, and whose eccentricity is <m>k</m>, is<fn xml:id="part1-ch10-corrected-4">The original prints <m>2\pi</m> in equation (30). The author's own list of errata corrects it.</fn>
                 <!-- Original: (30) -->
                 <md number="yes" xml:id="part1-ch10-eq-30">
-                    \sigma = \frac{V}{2\pi \sqrt{c^2 - b^2}} \frac{1}{F(k)} \frac{1}{\sqrt{1 - \dfrac{x^2}{c^2} - \dfrac{y^2}{c^2 - b^2}}},
+                    \sigma = \frac{V}{4\pi \sqrt{c^2 - b^2}} \frac{1}{F(k)} \frac{1}{\sqrt{1 - \dfrac{x^2}{c^2} - \dfrac{y^2}{c^2 - b^2}}},
                 </md>
                 and its charge is
                 <!-- Original: (31) -->
@@ -416,10 +415,10 @@
             where <m>c \sec\gamma</m> is the equatorial radius, and <m>c \tan\gamma</m> is the polar radius.
         </p>
         <p>
-            If <m>\gamma = 0</m>, the figure is a circular disk of radius <m>c</m>, and
+            If <m>\gamma = 0</m>, the figure is a circular disk of radius <m>c</m>, and<fn xml:id="part1-ch10-corrected-5">The original prints <m>\pi^2</m> in equation (38). The author's own list of errata corrects it.</fn>
             <!-- Original: (38) -->
             <md number="yes" xml:id="part1-ch10-eq-38">
-                \sigma = \frac{V}{\pi^2 \sqrt{c^2 - r^2}},
+                \sigma = \frac{V}{2\pi^2 \sqrt{c^2 - r^2}},
             </md>
             <!-- Original: (39) -->
             <md number="yes" xml:id="part1-ch10-eq-39">

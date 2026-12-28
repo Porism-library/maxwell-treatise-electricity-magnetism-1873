@@ -7,4 +7,95 @@ decisions:
     verdict: rejected
     cause: misread
     note: "Zoomed to 300 dpi, these letters are round closed bowls with a short tail and no top hook. That is the same glyph as α in 'u(Q_s) = 2α − u − 2sϖ' lower on the page, in 'cos h(2α − u − 2sϖ)' on PDF 255 and in 'a sin hα' on PDF 258. They are not the hooked italic a of 'a and b are constant' (PDF 258). By the conventions' settled shape rule they are α, so the transcription is right."
+  - pdf_page: 236
+    where: 'p. 196'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: errata
+    printed: '<mrow>-e\frac{a}{f_1},\quad -e\frac{a}{f_2} \text{ \&amp;c,}</mrow>'
+    corrected: '<mrow>-e_1\frac{a}{f_1},\quad -e_2\frac{a}{f_2} \text{ \&amp;c,}</mrow>'
+    note: 'From the list of errata printed in the book itself; checked on the page.'
+  - pdf_page: 237
+    where: 'p. 197, equation (10)'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: errata
+    printed: 'number="yes">M = e\left(\frac{Va}{f} - \frac{ea}{f^2 - a^2}\right) = \frac{e}{f}\left(E - \frac{e^2 a^3}{f(f^2 - a^2)}\right),</mrow>'
+    corrected: 'number="yes">M = \frac{Ee}{f} - \tfrac{1}{2}\frac{e^2a^3}{f^2(f^2 - a^2)},</mrow>'
+    note: 'From the list of errata printed in the book itself; checked on the page.'
+  - pdf_page: 244
+    where: 'p. 204'
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    source: errata
+    printed: 'we may either make use'
+    corrected: 'we may make use'
+    note: 'From the list of errata printed in the book itself; checked on the page.'
+  - pdf_page: 255
+    where: 'p. 215, the numerator'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: errata
+    printed: '\frac{\sqrt{2k}}{\sqrt{\cos hu - \cos v}}</mrow>'
+    corrected: '\frac{\sqrt{2}k}{\sqrt{\cos hu - \cos v}}</mrow>'
+    note: 'From the list of errata printed in the book itself; checked on the page.'
+  - pdf_page: 239
+    where: 'p. 199'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: 'so that <m>DB = AB</m>, and'
+    corrected: 'so that <m>DB = AD</m>, and'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 249
+    where: 'p. 209'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '<mrow>AC : CB :: \alpha''^2 : \beta''^2.'
+    corrected: '<mrow>A''C'' : C''B'' :: \alpha''^2 : \beta''^2.'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 249
+    where: 'p. 209, the radical on the left'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '<mrow>-\frac{\alpha''\beta''}{\sqrt{\alpha^2 + \beta^2}}\,\frac{1}{c''}'
+    corrected: '<mrow>-\frac{\alpha''\beta''}{\sqrt{\alpha''^2 + \beta''^2}}\,\frac{1}{c''}'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 252
+    where: 'p. 212, the last value'
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    source: page
+    printed: '\amp Q_s'' \amp = Pe^{s\varpi - u}.'
+    corrected: '\amp Q_s'' \amp = -Pe^{s\varpi - u}.'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 254
+    where: 'p. 214'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: 'u(Q_0) = \log\frac{O''Q}{OQ} = 2\alpha'
+    corrected: 'u(Q_0) = \log\frac{O''Q_0}{OQ_0} = 2\alpha'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 263
+    where: 'p. 223'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: 'V = \frac{2\pi\rho''}{f}.'
+    corrected: 'V = 2\pi\rho''f.'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
 summary: "The reviewer raised one finding: possible Latin a for α on PDF 254. The page image shows that the transcription is right, so I rejected it. The file is unchanged."
+corrections: "2026-12-28: 10 apparent misprints, until then kept as printed, now corrected with a note at each (the library's transcription policy)."

@@ -7,4 +7,23 @@ decisions:
     verdict: fixed
     cause: mended
     note: "The page prints Σ P_p Q_q, a misprint for Σ P_p Q_p (display (23)). The transcription had corrected it without saying so. It is now kept as printed, with an XML comment noting the misprint."
+  - pdf_page: 374
+    where: 'p. 334, the second bracket of equation (6)'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '\qquad + (K_{pq}E_{p1} +'
+    corrected: '\qquad + (K_{p1}E_{p1} +'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 377
+    where: 'p. 337'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: 'equivalent to <m>\Sigma P_p Q_q</m>'
+    corrected: 'equivalent to <m>\Sigma P_p Q_p</m>'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
 summary: "The single finding was confirmed on the page image: a misprinted subscript (Q_q for Q_p) in the last paragraph of Art. 284 had been silently corrected. It is now kept as printed, with a comment. No other changes were made."
+corrections: "2026-12-28: 2 apparent misprints, until then kept as printed, now corrected with a note at each (the library's transcription policy)."

@@ -283,11 +283,11 @@
             </md>
         </p>
         <p>
-            Substituting the values of the currents in terms of equation <xref ref="part2-ch6-eq-280-1" text="custom">(1)</xref>, this becomes
+            Substituting the values of the currents in terms of equation <xref ref="part2-ch6-eq-280-1" text="custom">(1)</xref>, this becomes<fn xml:id="part2-ch6-corrected-1">The original prints <m>K_{pq}</m> in the second bracket of equation (6), an apparent misprint.</fn>
             <md>
                 <!-- Original: (6), on the second line.  The first term of the second bracket is printed K_pq E_p1. -->
                 <mrow>Q_p = (K_{p1} + K_{p2} + \text{\&amp;c.} + K_{pn})P_p - (K_{p1}P_1 + K_{p2}P_2 + \text{\&amp;c.} + K_{pn}P_n)</mrow>
-                <mrow xml:id="part2-ch6-eq-280-6" number="yes">\qquad + (K_{pq}E_{p1} + \text{\&amp;c.} + K_{pn}E_{pn}).</mrow>
+                <mrow xml:id="part2-ch6-eq-280-6" number="yes">\qquad + (K_{p1}E_{p1} + \text{\&amp;c.} + K_{pn}E_{pn}).</mrow>
             </md>
         </p>
         <p>
@@ -529,8 +529,7 @@
             </statement>
         </theorem>
         <p>
-            <!-- Misprint kept as printed: the page has Sigma P_p Q_q here, where display (23) of Art. 283 has Sigma P_p Q_p. -->
-            The heat actually generated when Ohm's Law is fulfilled is mechanically equivalent to <m>\Sigma P_p Q_q</m>, that is, to the sum of the products of the quantities of electricity supplied at the different external electrodes, each multiplied by the potential at which it is supplied.
+            The heat actually generated when Ohm's Law is fulfilled is mechanically equivalent to <m>\Sigma P_p Q_p</m><fn xml:id="part2-ch6-corrected-2">The original prints <m>Q_q</m>, an apparent misprint. Equation (23) has <m>\Sigma P_pQ_p</m>.</fn>, that is, to the sum of the products of the quantities of electricity supplied at the different external electrodes, each multiplied by the potential at which it is supplied.
         </p>
     </section>
 </chapter>

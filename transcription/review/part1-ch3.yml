@@ -1,3 +1,22 @@
 entry: part1-ch3
-decisions: []
+decisions:
+  - pdf_page: 131
+    where: 'p. 93'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: 'which issue from <m>A_r</m> is <m>p_{rr}</m>'
+    corrected: 'which issue from <m>A_r</m> is <m>q_{rr}</m>'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 132
+    where: 'p. 94'
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    source: page
+    printed: 'let <m>\Phi</m> be the the component'
+    corrected: 'let <m>\Phi</m> be the component'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
 summary: "The single reviewer (claude) checked all ten pages (PDF 126-135) and reported no findings, and I have no error of my own to add, so the transcription is left unchanged."
+corrections: "2026-12-28: 2 apparent misprints, until then kept as printed, now corrected with a note at each (the library's transcription policy)."

@@ -60,10 +60,9 @@
             </md>
         </p>
         <p>
-            If <m>\gamma</m> is the component of the velocity in the direction <m>OR</m>, then the quantity which leaves the tetrahedron through <m>ABC</m> is
+            If <m>\gamma</m> is the component of the velocity in the direction <m>OR</m>, then the quantity which leaves the tetrahedron through <m>ABC</m> is<fn xml:id="part2-ch7-corrected-1">The original prints <m>r</m>, an apparent misprint. The next display has <m>r^2</m>.</fn>
             <md>
-                <!-- As printed: r, not r^2 (checked at 600 dpi) -->
-                <mrow>\tfrac{1}{2}r\frac{\gamma}{lmn}.</mrow>
+                <mrow>\tfrac{1}{2}r^2\frac{\gamma}{lmn}.</mrow>
             </md>
             Since this is equal to the quantity which enters through the three other triangles,
             <md>

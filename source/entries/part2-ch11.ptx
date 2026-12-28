@@ -182,7 +182,7 @@
     <section xml:id="part2-ch11-art-343">
         <title/>
         <p>
-            There are various arrangements by which resistance coils may beeasily<!-- Printed "beeasily", with no space between the words; kept. --> introduced into a circuit.
+            There are various arrangements by which resistance coils may be easily<fn xml:id="part2-ch11-corrected-1">The original prints <q>beeasily</q>, an apparent typo.</fn> introduced into a circuit.
         </p>
         <p>
             For instance, a series of coils of which the resistances are 1, 2, 4, 8, 16, &amp;c., arranged according to the powers of 2, may be placed in a box in series.
@@ -381,12 +381,11 @@
             To find the actual degree of precision we must estimate the smallest deflexion which could not escape observation, and compare it with the deflexion due to an error of one per cent.
         </p>
         <p>
-            <!-- The footnote mark * is printed at the head of the paragraph, before "If". --><!-- Original: footnote * --><fn>This investigation is taken from Weber's treatise on Galvanometry.  <pubtitle>Göttingen Transactions</pubtitle>, x. p. 65.</fn>If the comparison is to be made between <m>A</m> and <m>B</m>, and if the positions of <m>A</m> and <m>B</m> are exchanged, then the second equation becomes
+            <!-- The footnote mark * is printed at the head of the paragraph, before "If". --><!-- Original: footnote * --><fn>This investigation is taken from Weber's treatise on Galvanometry.  <pubtitle>Göttingen Transactions</pubtitle>, x. p. 65.</fn>If the comparison is to be made between <m>A</m> and <m>B</m>, and if the positions of <m>A</m> and <m>B</m> are exchanged, then the second equation becomes<fn xml:id="part2-ch11-corrected-2">The original prints <m>E</m> in the right side. The author's own list of errata corrects it.</fn>
             <!-- page 397 (PDF 437) -->
             <md>
-                <mrow>m(A + \beta) - n(B + \alpha) = \frac{D'}{E}\,\delta',</mrow>
+                <mrow>m(A + \beta) - n(B + \alpha) = \frac{D'}{E'}\,\delta',</mrow>
             </md>
-            <!-- The denominator is printed E, without the accent it has in the corresponding equation on PDF 436 and in the next line; kept. -->
             whence
             <md>
                 <mrow>(m + n)(B - A) = \frac{D}{E}\,\delta - \frac{D'}{E'}\,\delta'.</mrow>
@@ -1160,7 +1159,7 @@
         <p>
             In this method of measuring the resistance of the battery, the current in the battery is not in any way interfered with during the operation, so that we may ascertain its resistance for any given
             <!-- page 413 (PDF 453) -->
-            strength of current, so as to determine how the strength of current effects the resistance.
+            strength of current, so as to determine how the strength of current affects the resistance<fn xml:id="part2-ch11-corrected-3">The original prints <q>effects</q>, an apparent typo.</fn>.
         </p>
         <p>
             If <m>y</m> is the current in the galvanometer, the actual current through the battery is <m>x_0</m> with the key down and <m>x_1</m> with the key up, where

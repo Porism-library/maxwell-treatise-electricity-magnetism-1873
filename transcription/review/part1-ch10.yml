@@ -1,3 +1,49 @@
 entry: part1-ch10
-decisions: []
+decisions:
+  - pdf_page: 225
+    where: 'p. 185, equation (24)'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: errata
+    printed: '\frac{x^2}{b^2} - \frac{z^2}{c^2} = 1'
+    corrected: '\frac{x^2}{b^2} - \frac{z^2}{c^2 - b^2} = 1'
+    note: 'From the list of errata printed in the book itself; checked on the page.'
+  - pdf_page: 226
+    where: 'p. 186'
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    source: errata
+    printed: 'The surface-density on the elliptic plate whose'
+    corrected: 'The surface-density on either side of the elliptic plate whose'
+    note: 'From the list of errata printed in the book itself; checked on the page.'
+  - pdf_page: 226
+    where: 'p. 186, equation (30)'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: errata
+    printed: '\sigma = \frac{V}{2\pi \sqrt{c^2 - b^2}}'
+    corrected: '\sigma = \frac{V}{4\pi \sqrt{c^2 - b^2}}'
+    note: 'From the list of errata printed in the book itself; checked on the page.'
+  - pdf_page: 228
+    where: 'p. 188, equation (38)'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: errata
+    printed: '\sigma = \frac{V}{\pi^2 \sqrt{c^2 - r^2}}'
+    corrected: '\sigma = \frac{V}{2\pi^2 \sqrt{c^2 - r^2}}'
+    note: 'From the list of errata printed in the book itself; checked on the page.'
+  - pdf_page: 223
+    where: 'p. 183'
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    source: page
+    printed: 'for the other two pairs of forces will be'
+    corrected: 'for the other two pairs of faces will be'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
 summary: "The single reviewer (claude) reported no findings for pages 221-230, and I have nothing to add; the transcription is left unchanged."
+corrections: "2026-12-28: 5 apparent misprints, until then kept as printed, now corrected with a note at each (the library's transcription policy)."

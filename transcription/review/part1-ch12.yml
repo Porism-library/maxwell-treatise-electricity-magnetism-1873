@@ -1,3 +1,85 @@
 entry: part1-ch12
-decisions: []
+decisions:
+  - pdf_page: 274
+    where: 'p. 234, equation (13)'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: errata
+    printed: 'Q = 2E(\beta_1 - \beta_2)'
+    corrected: 'Q = \frac{E}{2\pi}(\beta_1 - \beta_2)'
+    note: 'From the list of errata printed in the book itself; checked on the page.'
+  - pdf_page: 268
+    where: 'p. 228'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: 'or <m>x + x''''</m> and'
+    corrected: 'or <m>x'' + x''''</m> and'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 271
+    where: 'p. 231, the second coefficient'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '\right)^2\right) + \frac{dV}{dy''^2}\left(\left('
+    corrected: '\right)^2\right) + \frac{d^2V}{dy''^2}\left(\left('
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 273
+    where: 'p. 233'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: 'surface-densities, <m>\rho''</m> and <m>\rho''</m> volume'
+    corrected: 'surface-densities, <m>\rho</m> and <m>\rho''</m> volume'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 274
+    where: 'p. 234, the exponent in the first line'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '2e^{-\rho^0}e^{\rho}\cos'
+    corrected: '2e^{-\rho_0}e^{\rho}\cos'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 277
+    where: 'p. 237'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '<m>x</m> and <m>y</m> will be conjugate functions of <m>\phi</m> and <m>\psi</m>.'
+    corrected: '<m>x_1</m> and <m>y_1</m> will be conjugate functions of <m>\phi</m> and <m>\psi</m>.'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 281
+    where: 'p. 241, the numerator of equation (20)'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '\frac{e^{\frac{x}{b}}}{\sqrt{e^{\frac{2x''}{b}} + 1}}'
+    corrected: '\frac{e^{\frac{x''}{b}}}{\sqrt{e^{\frac{2x''}{b}} + 1}}'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 284
+    where: 'p. 244'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '-\infty</m> to <m>x = +\infty</m>'
+    corrected: '-\infty</m> to <m>x'' = +\infty</m>'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 293
+    where: 'p. 253, the second term'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '(\alpha - \gamma)(b_1 + b_2) + \beta_1\beta_2 - 4\alpha\gamma'
+    corrected: '(\alpha - \gamma)(b_1 + b_2) + b_1b_2 - 4\alpha\gamma'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
 summary: "The single reviewer (claude) checked all 28 pages (PDF 266-293) and reported no findings; I have nothing to add, so the transcription is left unchanged."
+corrections: "2026-12-28: 9 apparent misprints, until then kept as printed, now corrected with a note at each (the library's transcription policy)."

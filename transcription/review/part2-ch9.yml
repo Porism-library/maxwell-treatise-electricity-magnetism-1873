@@ -1,3 +1,103 @@
 entry: part2-ch9
-decisions: []
+decisions:
+  - pdf_page: 405
+    where: 'p. 365, equation (12)'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: errata
+    printed: 'V = \left(A + nB\frac{1}{r^2}'
+    corrected: 'V = \left(Ar + nB\frac{1}{r^2}'
+    note: 'From the list of errata printed in the book itself; checked on the page.'
+  - pdf_page: 405
+    where: 'p. 365, equation (15)'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: errata
+    printed: 'V = \left(A + pa_2^3'
+    corrected: 'V = \left(Ar + pa_2^3'
+    note: 'From the list of errata printed in the book itself; checked on the page.'
+  - pdf_page: 405
+    where: 'p. 365, equation (16)'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: errata
+    printed: 'V = \left\{A + a_2^3'
+    corrected: 'V = \left\{Ar + a_2^3'
+    note: 'From the list of errata printed in the book itself; checked on the page.'
+  - pdf_page: 406
+    where: 'p. 366, equation (3)'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: errata
+    printed: '\frac{E}{r_1} + \frac{E_2}{r_1}'
+    corrected: '\frac{E}{r_1} + \frac{E_2}{r_2}'
+    note: 'From the list of errata printed in the book itself; checked on the page.'
+  - pdf_page: 407
+    where: 'p. 367'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: errata
+    printed: '\frac{2k_1 S}{(k_1 + k_2)}'
+    corrected: '\frac{2k_2 S}{(k_1 + k_2)}'
+    note: 'From the list of errata printed in the book itself; checked on the page.'
+  - pdf_page: 408
+    where: 'p. 368, equation (14)'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: errata
+    printed: 'number="yes">J_2'' = \frac{k_3 - k_2}{k_3 + k_2}J_1'''
+    corrected: 'number="yes">I_2'' = \frac{k_3 - k_2}{k_3 + k_2}J_1'''
+    note: 'From the list of errata printed in the book itself; checked on the page.'
+  - pdf_page: 403
+    where: 'p. 363'
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    source: page
+    printed: 'the coefficient of one these, of'
+    corrected: 'the coefficient of one of these, of'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 406
+    where: 'p. 366'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: 'and a charge <m>E_1</m> at <m>I</m>'
+    corrected: 'and a charge <m>E_2</m> at <m>I</m>'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 407
+    where: 'p. 367'
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    source: page
+    printed: 'equal and opposite to the course at'
+    corrected: 'equal and opposite to the source at'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 408
+    where: 'p. 368, equation (12)'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: 'E'''' = \frac{2k_3}{k_2 + k_1}E'''
+    corrected: 'E'''' = \frac{2k_3}{k_2 + k_3}E'''
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 410
+    where: 'p. 370'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '<m>v''</m> and <m>z''</m>.'
+    corrected: '<m>v''</m> and <m>Z''</m>.'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
 summary: "The single reviewer (claude) reported no findings on PDF pages 400-413, and none were added; the transcription is left unchanged, with its printed misprints kept as on the page."
+corrections: "2026-12-28: 11 apparent misprints, until then kept as printed, now corrected with a note at each (the library's transcription policy)."
