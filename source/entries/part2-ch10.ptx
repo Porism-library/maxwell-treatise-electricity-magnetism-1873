@@ -620,7 +620,7 @@
                 <!-- Original: (7) -->
                 <mrow xml:id="part2-ch10-eq-332-7" number="yes">ck\frac{dv}{dt} = \frac{d^2v}{dx^2} - \frac{k}{k_1}v,</mrow>
             </md>
-            and this is the equation of conduction of heat in a rod or ring as given by Fourier<!-- Original: footnote * --><fn xml:id="part2-ch10-fn-fourier"><pubtitle>Théorie de la Chaleur</pubtitle>, art. 105.</fn>.
+            and this is the equation of conduction of heat in a rod or ring as given by Fourier<!-- Original: footnote * --><fn xml:id="part2-ch10-fn-fourier"><url href="https://porism-library.org/fourier-theorie-analytique-chaleur-1822/ch2-sec-1.html#ch2-art-105" visual=""><pubtitle>Théorie de la Chaleur</pubtitle>, art. 105</url>.</fn>.
         </p>
     </section>
 
