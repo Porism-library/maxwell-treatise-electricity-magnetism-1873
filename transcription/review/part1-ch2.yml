@@ -1,3 +1,148 @@
 entry: part1-ch2
-decisions: []
+decisions:
+  - pdf_page: 118
+    where: 'p. 80, equation (3)'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: errata
+    printed: 'number="yes">R^2 = \left(\frac{dF}{dx}\right)^2'
+    corrected: 'number="yes">N^2 = \left(\frac{dF}{dx}\right)^2'
+    note: 'From the list of errata printed in the book itself; checked on the page.'
+  - pdf_page: 118
+    where: 'p. 80, equation (4)'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: errata
+    printed: 'number="yes">Rl = \frac{dF}{dx}, \qquad Rm = \frac{dF}{dy}, \qquad Rn = \frac{dF}{dz}'
+    corrected: 'number="yes">Nl = \frac{dF}{dx}, \qquad Nm = \frac{dF}{dy}, \qquad Nn = \frac{dF}{dz}'
+    note: 'From the list of errata printed in the book itself; checked on the page.'
+  - pdf_page: 119
+    where: 'p. 81, equation (6)'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: errata
+    printed: 'a + h = a + \nu R + \text'
+    corrected: 'a + h = a + \nu N + \text'
+    note: 'From the list of errata printed in the book itself; checked on the page.'
+  - pdf_page: 119
+    where: 'p. 81, equation (8)'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: errata
+    printed: 'V_2 - V_1 = \frac{h}{R}\frac'
+    corrected: 'V_2 - V_1 = \frac{h}{N}\frac'
+    note: 'From the list of errata printed in the book itself; checked on the page.'
+  - pdf_page: 120
+    where: 'p. 82'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: errata
+    printed: 'Multiplying by <m>Rl</m>, and'
+    corrected: 'Multiplying by <m>Nl</m>, and'
+    note: 'From the list of errata printed in the book itself; checked on the page.'
+  - pdf_page: 120
+    where: 'p. 82, equation (17)'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: errata
+    printed: 'number="yes">Rl\, dx = h'
+    corrected: 'number="yes">Nl\, dx = h'
+    note: 'From the list of errata printed in the book itself; checked on the page.'
+  - pdf_page: 120
+    where: 'p. 82, equation (18)'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: errata
+    printed: '\frac{d^2V''}{dx^2}\, h = CRl^2'
+    corrected: '\frac{d^2V''}{dx^2}\, h = CNl^2'
+    note: 'From the list of errata printed in the book itself; checked on the page.'
+  - pdf_page: 120
+    where: 'p. 82, equation (19)'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: errata
+    printed: '\frac{d^2V''}{dy^2}\, h = CRm^2'
+    corrected: '\frac{d^2V''}{dy^2}\, h = CNm^2'
+    note: 'From the list of errata printed in the book itself; checked on the page.'
+  - pdf_page: 120
+    where: 'p. 82, equation (20)'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: errata
+    printed: '\frac{d^2V''}{dz^2}\, h = CRn^2'
+    corrected: '\frac{d^2V''}{dz^2}\, h = CNn^2'
+    note: 'From the list of errata printed in the book itself; checked on the page.'
+  - pdf_page: 120
+    where: 'p. 82, equation (21)'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: errata
+    printed: '\frac{d^2V''}{dz^2}\right) h = CR;'
+    corrected: '\frac{d^2V''}{dz^2}\right) h = CN;'
+    note: 'From the list of errata printed in the book itself; checked on the page.'
+  - pdf_page: 120
+    where: 'p. 82, equation (22)'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: errata
+    printed: '\quad\text{and}\quad h = \nu R;'
+    corrected: '\quad\text{and}\quad h = \nu N;'
+    note: 'From the list of errata printed in the book itself; checked on the page.'
+  - pdf_page: 121
+    where: 'p. 83, equation (28)'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: errata
+    printed: '\frac{dV}{dx} = \frac{dV_1}{dx} + \nu\frac{d^2V_1}{dx^2} + \text'
+    corrected: '\frac{dV}{dx} = \frac{dV_1}{dx} + \nu\frac{d^2V''}{dx\,d\nu} + \text'
+    note: 'From the list of errata printed in the book itself; checked on the page.'
+  - pdf_page: 121
+    where: 'p. 83, equation (29)'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: errata
+    printed: 'X = \iiint \left(\frac{dV_1}{dx} + \nu\frac{d^2V_1}{dx^2}'
+    corrected: 'X = -\iiint \left(\frac{dV_1}{dx} + \nu\frac{d^2V''}{dx\,d\nu}'
+    note: 'From the list of errata printed in the book itself; checked on the page.'
+  - pdf_page: 121
+    where: 'p. 83, equation (30)'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: errata
+    printed: '\frac{\nu^2}{2}\frac{d^2V_1}{dx^2} + \text'
+    corrected: '\frac{\nu^2}{2}\frac{d^2V''}{dx\,d\nu} + \text'
+    note: 'From the list of errata printed in the book itself; checked on the page.'
+  - pdf_page: 121
+    where: 'p. 83, equation (31)'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: errata
+    printed: '\frac{dV_2}{dx} = \frac{dV_1}{dx} + \nu\frac{d^2V''}{dx^2} + \text'
+    corrected: '\frac{dV_2}{dx} = \frac{dV_1}{dx} + \nu\frac{d^2V''}{dx\,d\nu} + \text'
+    note: 'From the list of errata printed in the book itself; checked on the page.'
+  - pdf_page: 115
+    where: 'p. 77'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '\iint R\cos e\, dS = \iiint'
+    corrected: '\iint R\cos \epsilon\, dS = \iiint'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
 summary: "The single reviewer (claude) checked PDF pages 104-125 and reported no findings; there was nothing to settle and the transcription is left unchanged."
+corrections: "2026-12-28: 16 apparent misprints, until then kept as printed, now corrected with a note at each (the library's transcription policy)."

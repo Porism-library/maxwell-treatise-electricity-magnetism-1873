@@ -1,3 +1,103 @@
 entry: part1-ch4
-decisions: []
+decisions:
+  - pdf_page: 146
+    where: 'p. 108, equation (1)'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: errata
+    printed: 'K\frac{dU}{dz} = -4\pi\rho,</mrow>'
+    corrected: 'K\frac{dU}{dz} = -4\pi\rho'',</mrow>'
+    note: 'From the list of errata printed in the book itself; checked on the page.'
+  - pdf_page: 146
+    where: 'p. 108, equation (2)'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: errata
+    printed: 'K\frac{dV}{dz} = -4\pi\rho'',</mrow>'
+    corrected: 'K\frac{dV}{dz} = -4\pi\rho,</mrow>'
+    note: 'From the list of errata printed in the book itself; checked on the page.'
+  - pdf_page: 146
+    where: 'p. 108, equation (3)'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: errata
+    printed: 'nK\frac{dU}{dz} = 4\pi\sigma,</mrow>'
+    corrected: 'nK\frac{dU}{dz} = 4\pi\sigma'',</mrow>'
+    note: 'From the list of errata printed in the book itself; checked on the page.'
+  - pdf_page: 146
+    where: 'p. 108, equation (4)'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: errata
+    printed: 'nK\frac{dV}{dz} = 4\pi\sigma'',</mrow>'
+    corrected: 'nK\frac{dV}{dz} = 4\pi\sigma,</mrow>'
+    note: 'From the list of errata printed in the book itself; checked on the page.'
+  - pdf_page: 151
+    where: 'p. 113'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: errata
+    printed: 'inductive capacity, then <m>KR</m> will'
+    corrected: 'inductive capacity, then <m>\frac{1}{4\pi}KR</m> will'
+    note: 'From the list of errata printed in the book itself; checked on the page.'
+  - pdf_page: 151
+    where: 'p. 113'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: errata
+    printed: 'and the product <m>KRR''\cos\epsilon</m> will represent'
+    corrected: 'and the product <m>\frac{1}{4\pi}KRR''\cos\epsilon</m> will represent'
+    note: 'From the list of errata printed in the book itself; checked on the page.'
+  - pdf_page: 139
+    where: 'p. 101'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: 'are the values of <m>u</m> and <m>v</m> at the points'
+    corrected: 'are the values of <m>u</m> and <m>V</m> at the points'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 146
+    where: 'p. 108, the first operator'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: 'number="yes">\frac{d}{dy}K\frac{dV}{dx} + \frac{d}{dy}K'
+    corrected: 'number="yes">\frac{d}{dx}K\frac{dV}{dx} + \frac{d}{dy}K'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 148
+    where: 'p. 110, the volume-integral'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '\frac{dU}{dz}\frac{dV}{dz}\right)</mrow>'
+    corrected: '\frac{dU}{dz}\frac{dV}{dz}\right) dx\, dy\, dz</mrow>'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 154
+    where: 'p. 116'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: 'But at the surfaces <m>S</m>, &amp;c. <m>U = 0</m>'
+    corrected: 'But at the surfaces <m>S_1</m>, &amp;c. <m>U = 0</m>'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 143
+    where: 'p. 105, equation (13)'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: errata
+    printed: '<mrow>Q \amp = \iiint K'
+    corrected: '<mrow>8\pi Q \amp = \iiint K'
+    note: 'From the list of errata printed in the book itself; checked on the page.'
 summary: "The single reviewer (claude) checked PDF pages 136-156 and reported no findings; there was nothing to settle and no change was made to the transcription."
+corrections: "2026-12-28: 11 apparent misprints, until then kept as printed, now corrected with a note at each (the library's transcription policy)."

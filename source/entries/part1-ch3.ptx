@@ -335,7 +335,7 @@
             For let <m>A_r</m> be maintained at potential unity while all the other conductors are kept at potential zero, then the charge on <m>A_r</m> is <m>q_{rr}</m>, and that on any other conductor <m>A_s</m> is <m>q_{rs}</m>.
         </p>
         <p>
-            The number of lines of force which issue from <m>A_r</m> is <m>p_{rr}</m><!-- As printed: p_rr (the charge just named is q_rr). -->.
+            The number of lines of force which issue from <m>A_r</m> is <m>q_{rr}</m><fn xml:id="part1-ch3-corrected-1">The original prints <m>p_{rr}</m>, an apparent misprint. The charge just named is <m>q_{rr}</m>.</fn>.
             Of these some terminate in the other conductors, and some may proceed to infinity, but no lines of force can pass between any of the other conductors or from them to infinity, because they are all at potential zero.
         </p>
         <p>
@@ -359,7 +359,7 @@
     <section xml:id="part1-ch3-art-92">
         <title>Resultant Mechanical Force on any Conductor in terms of the Charges</title>
         <p>
-            Let <m>\delta\phi</m> be any mechanical displacement of the conductor, and let <m>\Phi</m> be the the component of the force tending to produce that displacement, then <m>\Phi\, \delta\phi</m> is the work done by the force during the displacement.
+            Let <m>\delta\phi</m> be any mechanical displacement of the conductor, and let <m>\Phi</m> be the component<fn xml:id="part1-ch3-corrected-2">The original prints <q>the the</q>, an apparent typo.</fn> of the force tending to produce that displacement, then <m>\Phi\, \delta\phi</m> is the work done by the force during the displacement.
             If this work is derived from the electrification of the system, then if <m>Q</m> is the electric energy of the system,
             <md>
                 <!-- Original: (3) -->

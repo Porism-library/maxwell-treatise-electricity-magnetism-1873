@@ -7,4 +7,14 @@ decisions:
     verdict: fixed
     cause: mended
     note: "Zoomed at 300 dpi, the page prints 'equpotential': e-q-u-p, with no i stem and no room for one, and a stray dot over the u. The transcription had quietly set it right to 'equipotential'. Now kept as printed, with a comment that marks it as a misprint for 'equipotential'."
+  - pdf_page: 189
+    where: 'p. 149'
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    source: errata
+    printed: 'equpotential'
+    corrected: 'equipotential'
+    note: 'From the list of errata printed in the book itself; checked on the page.'
 summary: "The only finding is right: the misprint 'equpotential' on p. 149 had been quietly corrected. It is now kept as printed, with a comment. I made no other changes."
+corrections: "2026-12-28: 1 apparent misprint, until then kept as printed, now corrected with a note at each (the library's transcription policy)."

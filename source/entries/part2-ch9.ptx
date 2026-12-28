@@ -197,7 +197,7 @@
         </p>
         <p>
             Hence the potential due to the external electromotive forces must be expanded in a series of solid harmonics of positive degree.
-            Let <m>A_3</m> be the coefficient of one these, of the form
+            Let <m>A_3</m> be the coefficient of one of these, of<fn xml:id="part2-ch9-corrected-1">The original prints <q>one these</q>, an apparent typo.</fn> the form
             <md>
                 <mrow>A_3 S_i r^i.</mrow>
             </md>
@@ -268,10 +268,10 @@
     <section xml:id="part2-ch9-art-314">
         <title/>
         <p>
-            If there are <m>n</m> spheres of radius <m>a_1</m> and resistance <m>k_1</m>, placed in a medium whose resistance is <m>k_2</m>, at such distances from each other that their effects in disturbing the course of the current may be taken as independent of each other, then if these spheres are all contained within a sphere of radius <m>a_2</m>, the potential at a great distance from the centre of this sphere will be of the form
+            If there are <m>n</m> spheres of radius <m>a_1</m> and resistance <m>k_1</m>, placed in a medium whose resistance is <m>k_2</m>, at such distances from each other that their effects in disturbing the course of the current may be taken as independent of each other, then if these spheres are all contained within a sphere of radius <m>a_2</m>, the potential at a great distance from the centre of this sphere will be of the form<fn xml:id="part2-ch9-corrected-2">The original prints <m>A</m> in equation (12). The author's own list of errata corrects it.</fn>
             <md>
                 <!-- Original: (12) -->
-                <mrow xml:id="part2-ch9-eq-311-12" number="yes">V = \left(A + nB\frac{1}{r^2}\right)\cos\theta,</mrow>
+                <mrow xml:id="part2-ch9-eq-311-12" number="yes">V = \left(Ar + nB\frac{1}{r^2}\right)\cos\theta,</mrow>
             </md>
             where the value of <m>B</m> is
             <md>
@@ -287,17 +287,17 @@
             </md>
         </p>
         <p>
-            The value of the potential at a great distance from the sphere may therefore be written
+            The value of the potential at a great distance from the sphere may therefore be written<fn xml:id="part2-ch9-corrected-3">The original prints <m>A</m> in equation (15). The author's own list of errata corrects it.</fn>
             <md>
                 <!-- Original: (15) -->
-                <mrow xml:id="part2-ch9-eq-311-15" number="yes">V = \left(A + pa_2^3\frac{k_1 - k_2}{2k_1 + k_2}\frac{1}{r^2}\right)\cos\theta.</mrow>
+                <mrow xml:id="part2-ch9-eq-311-15" number="yes">V = \left(Ar + pa_2^3\frac{k_1 - k_2}{2k_1 + k_2}\frac{1}{r^2}\right)\cos\theta.</mrow>
             </md>
         </p>
         <p>
-            Now if the whole sphere of radius <m>a_2</m> had been made of a material of specific resistance <m>K</m>, we should have had
+            Now if the whole sphere of radius <m>a_2</m> had been made of a material of specific resistance <m>K</m>, we should have had<fn xml:id="part2-ch9-corrected-4">The original prints <m>A</m> in equation (16). The author's own list of errata corrects it.</fn>
             <md>
                 <!-- Original: (16) -->
-                <mrow xml:id="part2-ch9-eq-311-16" number="yes">V = \left\{A + a_2^3\frac{K - k_2}{2K + k_2}\frac{1}{r^2}\right\}\cos\theta.</mrow>
+                <mrow xml:id="part2-ch9-eq-311-16" number="yes">V = \left\{Ar + a_2^3\frac{K - k_2}{2K + k_2}\frac{1}{r^2}\right\}\cos\theta.</mrow>
             </md>
         </p>
         <p>
@@ -340,10 +340,10 @@
             </md>
         </p>
         <p>
-            Let the potential <m>V_1</m> at any point in the first medium be that due to a quantity of electricity <m>E</m> placed at <m>S</m>, together with an imaginary quantity <m>E_2</m> at <m>I</m>, and let the potential <m>V_2</m> at any point of the second medium be that due to an imaginary quantity <m>E_1</m> at <m>S</m>, then if
+            Let the potential <m>V_1</m> at any point in the first medium be that due to a quantity of electricity <m>E</m> placed at <m>S</m>, together with an imaginary quantity <m>E_2</m> at <m>I</m>, and let the potential <m>V_2</m> at any point of the second medium be that due to an imaginary quantity <m>E_1</m> at <m>S</m>, then if<fn xml:id="part2-ch9-corrected-5">The original prints <m>r_1</m> in equation (3). The author's own list of errata corrects it.</fn>
             <md>
                 <!-- Original: (3) -->
-                <mrow xml:id="part2-ch9-eq-315-3" number="yes">V_1 = \frac{E}{r_1} + \frac{E_2}{r_1} \quad\text{and}\quad V_2 = \frac{E_1}{r_1},</mrow>
+                <mrow xml:id="part2-ch9-eq-315-3" number="yes">V_1 = \frac{E}{r_1} + \frac{E_2}{r_2} \quad\text{and}\quad V_2 = \frac{E_1}{r_1},</mrow>
             </md>
             the superficial condition <m>V_1 = V_2</m> gives
             <md>
@@ -367,18 +367,18 @@
             </md>
         </p>
         <p>
-            The potential in the first medium is therefore the same as would be produced in air by a charge <m>E</m> placed at <m>S</m>, and a charge <m>E_1</m> at <m>I</m> on the electrostatic theory, and the potential in the second medium is the same as that which would be produced in air by a charge <m>E_1</m> at <m>S</m>.
+            The potential in the first medium is therefore the same as would be produced in air by a charge <m>E</m> placed at <m>S</m>, and a charge <m>E_2</m> at <m>I</m><fn xml:id="part2-ch9-corrected-6">The original prints <m>E_1</m>, an apparent misprint. The text above calls the charge at <m>I</m> <m>E_2</m>.</fn> on the electrostatic theory, and the potential in the second medium is the same as that which would be produced in air by a charge <m>E_1</m> at <m>S</m>.
         </p>
         <!-- page 367 (PDF 407) -->
         <p>
-            The current at any point of the first medium is the same as would have been produced by the source <m>S</m> together with a source <m>\frac{k_2 - k_1}{k_1 + k_2}S</m> placed at <m>I</m> if the first medium had been infinite, and the current at any point of the second medium is the same as would have been produced by a source <m>\frac{2k_1 S}{(k_1 + k_2)}</m> placed at <m>S</m> if the second medium had been infinite.
+            The current at any point of the first medium is the same as would have been produced by the source <m>S</m> together with a source <m>\frac{k_2 - k_1}{k_1 + k_2}S</m> placed at <m>I</m> if the first medium had been infinite, and the current at any point of the second medium is the same as would have been produced by a source <m>\frac{2k_2 S}{(k_1 + k_2)}</m><fn xml:id="part2-ch9-corrected-7">The original prints <m>2k_1</m>. The author's own list of errata corrects it.</fn> placed at <m>S</m> if the second medium had been infinite.
         </p>
         <p>
             We have thus a complete theory of electrical images in the case of two media separated by a plane boundary.
             Whatever be the nature of the electromotive forces in the first medium, the potential they produce in the first medium may be found by combining their direct effect with the effect of their image.
         </p>
         <p>
-            If we suppose the second medium a perfect conductor, then <m>k_2 = 0</m>, and the image at <m>I</m> is equal and opposite to the course at <m>S</m>.
+            If we suppose the second medium a perfect conductor, then <m>k_2 = 0</m>, and the image at <m>I</m> is equal and opposite to the source at<fn xml:id="part2-ch9-corrected-8">The original prints <q>course</q>, an apparent typo.</fn> <m>S</m>.
             This is the case of electric images, as in Thomson's theory in electrostatics.
         </p>
         <p>
@@ -460,10 +460,10 @@
             </md>
         </p>
         <p>
-            For the surface through <m>B</m> we find
+            For the surface through <m>B</m> we find<fn xml:id="part2-ch9-corrected-9">The original prints <m>k_2 + k_1</m> in equation (12), an apparent misprint. Equation (11) gives this form for the surface between <m>k_2</m> and <m>k_3</m>.</fn>
             <md>
                 <!-- Original: (12) -->
-                <mrow xml:id="part2-ch9-eq-315-12" number="yes">I_1' = \frac{k_3 - k_2}{k_3 + k_2}E', \qquad E'' = \frac{2k_3}{k_2 + k_1}E'.</mrow>
+                <mrow xml:id="part2-ch9-eq-315-12" number="yes">I_1' = \frac{k_3 - k_2}{k_3 + k_2}E', \qquad E'' = \frac{2k_3}{k_2 + k_3}E'.</mrow>
             </md>
         </p>
         <p>
@@ -472,10 +472,10 @@
                 <!-- Original: (13) -->
                 <mrow xml:id="part2-ch9-eq-315-13" number="yes">J_1' = \frac{k_1 - k_2}{k_1 + k_2}I_1', \qquad I_1 = \frac{2k_1}{k_1 + k_2}I_1',</mrow>
             </md>
-            and for the surface through <m>B</m>,
+            and for the surface through <m>B</m>,<fn xml:id="part2-ch9-corrected-10">The original prints <m>J_2'</m> in equation (14). The author's own list of errata corrects it.</fn>
             <md>
                 <!-- Original: (14) -->
-                <mrow xml:id="part2-ch9-eq-315-14" number="yes">J_2' = \frac{k_3 - k_2}{k_3 + k_2}J_1', \qquad J_1 = \frac{2k_3}{k_3 + k_2}J_1'.</mrow>
+                <mrow xml:id="part2-ch9-eq-315-14" number="yes">I_2' = \frac{k_3 - k_2}{k_3 + k_2}J_1', \qquad J_1 = \frac{2k_3}{k_3 + k_2}J_1'.</mrow>
             </md>
         </p>
         <p>
@@ -551,7 +551,7 @@
             </md>
         </p>
         <p>
-            Similar equations with the symbols accented give the values of <m>u'</m>, <m>v'</m> and <m>z'</m>.
+            Similar equations with the symbols accented give the values of <m>u'</m>, <m>v'</m> and <m>Z'</m>.<fn xml:id="part2-ch9-corrected-11">The original prints <m>z'</m>, an apparent misprint. The three equations are for <m>u</m>, <m>v</m> and <m>Z</m>.</fn>
             Having found <m>\overline{u}</m>, <m>\overline{v}</m> and <m>\overline{w}</m> in terms of <m>\overline{X}</m>, <m>\overline{Y}</m> and <m>\overline{Z}</m>, we may write down the equations of conductivity of the stratified conductor.
             If we make <m>h = \frac{c}{r_3}</m> and <m>h' = \frac{c'}{r_3'}</m>, we find
             <md>

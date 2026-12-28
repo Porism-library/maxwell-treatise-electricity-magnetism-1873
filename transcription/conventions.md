@@ -14,3 +14,13 @@ The places in the scan these rules were read from are pictured in the catalog: `
 - **Fraktur capitals (vectors)**: Vectors are German black-letter capitals; \mathfrak{D} (displacement) and \mathfrak{E} (electromotive force) are the commonest. Read each letter by its Fraktur shape (C and E look alike: \mathfrak{E} has the middle bar) and write \mathfrak{...}. Write: `\mathfrak{D}, \mathfrak{E}`. (see PDF 108, 171)
 - **factorial sign**: The factorial of i is printed with the old sign, a vertical bar at the left of the number and a rule under it. Write it with the macro `\lfact` of `source/main.ptx`, which draws the bar and the rule as one corner (`\lfact{i}`, `\lfact{i-2s}`); do not change it to i!. Write: `\lfact{i}`. (see PDF 201, 202)
 - **points for multiplication**: a point between numbers means "times" (1.3.5, 2.2.4.4), with space around it. Write: `1\mathbin{.}3\mathbin{.}5`. Points between subscripts (A_{i.0}) only separate them and stay plain. (see PDF 203, 204)
+
+## Corrected misprints
+
+- An apparent misprint is corrected in the text, with a footnote at the spot (`xml:id="…-corrected-k"`,
+  shown as "corrected") that gives what the original prints (the library's transcription policy). This is
+  done only where the page is clear, only one correction works, the surrounding text or mathematics forces
+  it and nothing else has to change, and only when a second reviewer who is not shown the correction
+  arrives at it too.
+- Everything else stays as printed, with a comment: unusual or inconsistent notation, old spelling, slips
+  of punctuation, and anything that may be an error of the author's mathematics rather than of the printing.

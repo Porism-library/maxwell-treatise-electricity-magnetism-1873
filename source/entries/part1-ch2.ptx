@@ -509,10 +509,9 @@
             <md>
                 <mrow>\iint R\cos\epsilon\, dS,</mrow>
             </md>
-            and it appears by <xref ref="preliminary-measurement-art-21" text="custom">Art. 21</xref>, that if <m>X</m>, <m>Y</m>, <m>Z</m> are the components of <m>R</m>, and if these quantities are continuous within a region bounded by a closed surface <m>S</m>, the induction reckoned from within outwards is
-            <!-- The page prints an italic e, not the epsilon of the line above, after "cos" on the left of this display: kept as printed. -->
+            and it appears by <xref ref="preliminary-measurement-art-21" text="custom">Art. 21</xref>, that if <m>X</m>, <m>Y</m>, <m>Z</m> are the components of <m>R</m>, and if these quantities are continuous within a region bounded by a closed surface <m>S</m>, the induction reckoned from within outwards is<fn xml:id="part1-ch2-corrected-1">The original prints <m>e</m>, an apparent misprint. The display above has <m>\epsilon</m>.</fn>
             <md>
-                <mrow>\iint R\cos e\, dS = \iiint \left(\frac{dX}{dx} + \frac{dY}{dy} + \frac{dZ}{dz}\right) dx\, dy\, dz,</mrow>
+                <mrow>\iint R\cos \epsilon\, dS = \iiint \left(\frac{dX}{dx} + \frac{dY}{dy} + \frac{dZ}{dz}\right) dx\, dy\, dz,</mrow>
             </md>
             the integration being extended through the whole space within the surface.
         </p>
@@ -660,15 +659,15 @@
                 <!-- Original: (2) -->
                 <mrow xml:id="part1-ch2-eq-78-2" number="yes">F = a + h.</mrow>
             </md>
-            If we put
+            If we put<fn xml:id="part1-ch2-corrected-2">The original prints <m>R</m> in equation (3). The author's own list of errata corrects it.</fn>
             <md>
                 <!-- Original: (3).  The squares are printed with the old vinculum (a bar over each fraction and a rule at its right); written with parentheses. -->
-                <mrow xml:id="part1-ch2-eq-78-3" number="yes">R^2 = \left(\frac{dF}{dx}\right)^2 + \left(\frac{dF}{dy}\right)^2 + \left(\frac{dF}{dz}\right)^2,</mrow>
+                <mrow xml:id="part1-ch2-eq-78-3" number="yes">N^2 = \left(\frac{dF}{dx}\right)^2 + \left(\frac{dF}{dy}\right)^2 + \left(\frac{dF}{dz}\right)^2,</mrow>
             </md>
-            and if <m>l, m, n</m> are the direction-cosines of the normal to the surface,
+            and if <m>l, m, n</m> are the direction-cosines of the normal to the surface,<fn xml:id="part1-ch2-corrected-3">The original prints <m>R</m> three times in equation (4). The author's own list of errata corrects it.</fn>
             <md>
                 <!-- Original: (4) -->
-                <mrow xml:id="part1-ch2-eq-78-4" number="yes">Rl = \frac{dF}{dx}, \qquad Rm = \frac{dF}{dy}, \qquad Rn = \frac{dF}{dz}.</mrow>
+                <mrow xml:id="part1-ch2-eq-78-4" number="yes">Nl = \frac{dF}{dx}, \qquad Nm = \frac{dF}{dy}, \qquad Nn = \frac{dF}{dz}.</mrow>
             </md>
         </p>
         <p>
@@ -686,20 +685,20 @@
                 <!-- Original: (5) -->
                 <mrow xml:id="part1-ch2-eq-78-5" number="yes">a + \nu\left(l\frac{dF}{dx} + m\frac{dF}{dy} + n\frac{dF}{dz}\right) + \text{\&amp;c.},</mrow>
             </md>
-            or
+            or<fn xml:id="part1-ch2-corrected-4">The original prints <m>R</m> in equation (6). The author's own list of errata corrects it.</fn>
             <md>
                 <!-- Original: (6) -->
-                <mrow xml:id="part1-ch2-eq-78-6" number="yes">a + h = a + \nu R + \text{\&amp;c.}</mrow>
+                <mrow xml:id="part1-ch2-eq-78-6" number="yes">a + h = a + \nu N + \text{\&amp;c.}</mrow>
             </md>
             The value of <m>V</m> at the same point is
             <md>
                 <!-- Original: (7) -->
                 <mrow xml:id="part1-ch2-eq-78-7" number="yes">V_2 = V_1 + \nu\left(l\frac{dV'}{dx} + m\frac{dV'}{dy} + n\frac{dV'}{dz}\right) + \text{\&amp;c.},</mrow>
             </md>
-            or
+            or<fn xml:id="part1-ch2-corrected-5">The original prints <m>R</m> in equation (8). The author's own list of errata corrects it.</fn>
             <md>
                 <!-- Original: (8) -->
-                <mrow xml:id="part1-ch2-eq-78-8" number="yes">V_2 - V_1 = \frac{h}{R}\frac{dV'}{d\nu} + \text{\&amp;c.}</mrow>
+                <mrow xml:id="part1-ch2-eq-78-8" number="yes">V_2 - V_1 = \frac{h}{N}\frac{dV'}{d\nu} + \text{\&amp;c.}</mrow>
             </md>
         </p>
         <p>
@@ -752,35 +751,35 @@
             by the first of equations <xref ref="part1-ch2-eq-78-12" text="custom">(12)</xref>.
         </p>
         <p>
-            Multiplying by <m>Rl</m>, and remembering that at the second surface
+            Multiplying by <m>Nl</m>, and<fn xml:id="part1-ch2-corrected-6">The original prints <m>Rl</m>. The author's own list of errata corrects it.</fn> remembering that at the second surface<fn xml:id="part1-ch2-corrected-7">The original prints <m>Rl</m> in equation (17). The author's own list of errata corrects it.</fn>
             <md>
                 <!-- Original: (17) -->
-                <mrow xml:id="part1-ch2-eq-78-17" number="yes">Rl\, dx = h</mrow>
+                <mrow xml:id="part1-ch2-eq-78-17" number="yes">Nl\, dx = h</mrow>
             </md>
-            we find
+            we find<fn xml:id="part1-ch2-corrected-8">The original prints <m>R</m> in equation (18). The author's own list of errata corrects it.</fn>
             <md>
                 <!-- Original: (18) -->
-                <mrow xml:id="part1-ch2-eq-78-18" number="yes">\frac{d^2V'}{dx^2}\, h = CRl^2.</mrow>
+                <mrow xml:id="part1-ch2-eq-78-18" number="yes">\frac{d^2V'}{dx^2}\, h = CNl^2.</mrow>
             </md>
-            Similarly
+            Similarly<fn xml:id="part1-ch2-corrected-9">The original prints <m>R</m> in equation (19). The author's own list of errata corrects it.</fn>
             <md>
                 <!-- Original: (19) -->
-                <mrow xml:id="part1-ch2-eq-78-19" number="yes">\frac{d^2V'}{dy^2}\, h = CRm^2;</mrow>
+                <mrow xml:id="part1-ch2-eq-78-19" number="yes">\frac{d^2V'}{dy^2}\, h = CNm^2;</mrow>
             </md>
-            and
+            and<fn xml:id="part1-ch2-corrected-10">The original prints <m>R</m> in equation (20). The author's own list of errata corrects it.</fn>
             <md>
                 <!-- Original: (20) -->
-                <mrow xml:id="part1-ch2-eq-78-20" number="yes">\frac{d^2V'}{dz^2}\, h = CRn^2.</mrow>
+                <mrow xml:id="part1-ch2-eq-78-20" number="yes">\frac{d^2V'}{dz^2}\, h = CNn^2.</mrow>
             </md>
-            Adding
+            Adding<fn xml:id="part1-ch2-corrected-11">The original prints <m>R</m> in equation (21). The author's own list of errata corrects it.</fn>
             <md>
                 <!-- Original: (21) -->
-                <mrow xml:id="part1-ch2-eq-78-21" number="yes">\left(\frac{d^2V'}{dx^2} + \frac{d^2V'}{dy^2} + \frac{d^2V'}{dz^2}\right) h = CR;</mrow>
+                <mrow xml:id="part1-ch2-eq-78-21" number="yes">\left(\frac{d^2V'}{dx^2} + \frac{d^2V'}{dy^2} + \frac{d^2V'}{dz^2}\right) h = CN;</mrow>
             </md>
-            but
+            but<fn xml:id="part1-ch2-corrected-12">The original prints <m>R</m> in equation (22). The author's own list of errata corrects it.</fn>
             <md>
                 <!-- Original: (22) -->
-                <mrow xml:id="part1-ch2-eq-78-22" number="yes">\frac{d^2V'}{dx^2} + \frac{d^2V'}{dy^2} + \frac{d^2V'}{dz^2} = -4\pi\rho' \quad\text{and}\quad h = \nu R;</mrow>
+                <mrow xml:id="part1-ch2-eq-78-22" number="yes">\frac{d^2V'}{dx^2} + \frac{d^2V'}{dy^2} + \frac{d^2V'}{dz^2} = -4\pi\rho' \quad\text{and}\quad h = \nu N;</mrow>
             </md>
             hence
             <md>
@@ -827,25 +826,25 @@
         </p>
         <!-- page 83 (PDF 121) -->
         <p>
-            In the present case we have for any point on the normal <m>\nu</m>
+            In the present case we have for any point on the normal <m>\nu</m><fn xml:id="part1-ch2-corrected-13">The original prints <m>\frac{d^2V_1}{dx^2}</m> in equation (28). The author's own list of errata corrects it.</fn>
             <md>
                 <!-- Original: (28) -->
-                <mrow xml:id="part1-ch2-eq-78-28" number="yes">\frac{dV}{dx} = \frac{dV_1}{dx} + \nu\frac{d^2V_1}{dx^2} + \text{\&amp;c.};</mrow>
+                <mrow xml:id="part1-ch2-eq-78-28" number="yes">\frac{dV}{dx} = \frac{dV_1}{dx} + \nu\frac{d^2V'}{dx\,d\nu} + \text{\&amp;c.};</mrow>
             </md>
-            also, if the element of surface is <m>dS</m>, that of the volume of the element of the stratum may be written <m>dS\, d\nu</m>; and if <m>X</m> is the whole force on a stratum of thickness <m>\nu</m>,
+            also, if the element of surface is <m>dS</m>, that of the volume of the element of the stratum may be written <m>dS\, d\nu</m>; and if <m>X</m> is the whole force on a stratum of thickness <m>\nu</m>,<fn xml:id="part1-ch2-corrected-14">The original prints <m>\frac{d^2V_1}{dx^2}</m>, and no minus sign before the integral in equation (29). The author's own list of errata corrects it.</fn>
             <md>
                 <!-- Original: (29) -->
-                <mrow xml:id="part1-ch2-eq-78-29" number="yes">X = \iiint \left(\frac{dV_1}{dx} + \nu\frac{d^2V_1}{dx^2} + \text{\&amp;c.}\right)\rho'\, dS\, d\nu.</mrow>
+                <mrow xml:id="part1-ch2-eq-78-29" number="yes">X = -\iiint \left(\frac{dV_1}{dx} + \nu\frac{d^2V'}{dx\,d\nu} + \text{\&amp;c.}\right)\rho'\, dS\, d\nu.</mrow>
             </md>
-            Integrating with respect to <m>\nu</m>, we find
+            Integrating with respect to <m>\nu</m>, we find<fn xml:id="part1-ch2-corrected-15">The original prints <m>\frac{d^2V_1}{dx^2}</m> in equation (30). The author's own list of errata corrects it.</fn>
             <md>
                 <!-- Original: (30) -->
-                <mrow xml:id="part1-ch2-eq-78-30" number="yes">X = -\iint \rho'\, dS\left(\nu\frac{dV_1}{dx} + \frac{\nu^2}{2}\frac{d^2V_1}{dx^2} + \text{\&amp;c.}\right);</mrow>
+                <mrow xml:id="part1-ch2-eq-78-30" number="yes">X = -\iint \rho'\, dS\left(\nu\frac{dV_1}{dx} + \frac{\nu^2}{2}\frac{d^2V'}{dx\,d\nu} + \text{\&amp;c.}\right);</mrow>
             </md>
-            or, since
+            or, since<fn xml:id="part1-ch2-corrected-16">The original prints <m>\frac{d^2V'}{dx^2}</m> in equation (31). The author's own list of errata corrects it.</fn>
             <md>
                 <!-- Original: (31) -->
-                <mrow xml:id="part1-ch2-eq-78-31" number="yes">\frac{dV_2}{dx} = \frac{dV_1}{dx} + \nu\frac{d^2V'}{dx^2} + \text{\&amp;c.};</mrow>
+                <mrow xml:id="part1-ch2-eq-78-31" number="yes">\frac{dV_2}{dx} = \frac{dV_1}{dx} + \nu\frac{d^2V'}{dx\,d\nu} + \text{\&amp;c.};</mrow>
                 <!-- Original: (32) -->
                 <mrow xml:id="part1-ch2-eq-78-32" number="yes">X = -\iint \tfrac{1}{2}\rho'\nu\, dS\left(\frac{dV_1}{dx} + \frac{dV_2}{dx}\right) + \text{\&amp;c.}</mrow>
             </md>

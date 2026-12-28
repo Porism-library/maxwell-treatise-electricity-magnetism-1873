@@ -6,4 +6,86 @@ decisions:
     severity: minor
     verdict: fixed
     note: "The internal comment said equations run (1) to (80), but the chapter prints (81) as well, and the transcription includes it; the comment now says (1) to (81). Nothing the reader sees changes."
+  - pdf_page: 199
+    where: 'p. 159, the second line'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: errata
+    printed: '\frac{d}{dh} F(x, y, z) + \text{terms'
+    corrected: '\frac{d}{dh} f(x, y, z) + \text{terms'
+    note: 'From the list of errata printed in the book itself; checked on the page.'
+  - pdf_page: 203
+    where: 'p. 163'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: errata
+    printed: '\lambda_{i-s+1} \ldots \lambda_i'
+    corrected: '\lambda_{i-\sigma+1} \ldots \lambda_i'
+    note: 'From the list of errata printed in the book itself; checked on the page.'
+  - pdf_page: 204
+    where: 'p. 164, equation (34)'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: errata
+    printed: 'number="yes">= (-1)^{i-s}\frac{\lfact{2s}}{2^{2s}\lfact{i}\lfact{s}}\,(\xi^\sigma'
+    corrected: 'number="yes">= (-1)^{i-\sigma}\frac{\lfact{2\sigma}}{2^{2\sigma}\lfact{i}\lfact{\sigma}}\,(\xi^\sigma'
+    note: 'From the list of errata printed in the book itself; checked on the page.'
+  - pdf_page: 219
+    where: 'p. 179, equation (76)'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: errata
+    printed: '3A_1aFY_1 + \&amp;c. + (i+1)A_ia^iFY_i'
+    corrected: '3A_1aFY_1 + \&amp;c. + (2i+1)A_ia^iFY_i'
+    note: 'From the list of errata printed in the book itself; checked on the page.'
+  - pdf_page: 204
+    where: 'p. 164'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: 'the coefficient of <m>\mu_i</m> is unity'
+    corrected: 'the coefficient of <m>\mu^i</m> is unity'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 210
+    where: 'p. 170, the left side'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '<mrow>r_jY_j = \frac{1}{\lfact{j}}'
+    corrected: '<mrow>r^jY_j = \frac{1}{\lfact{j}}'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 213
+    where: 'p. 173, the last factor'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '(r_iY_i^{(\sigma)}).</mrow>'
+    corrected: '(r^iY_i^{(\sigma)}).</mrow>'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 219
+    where: 'p. 179, the last term of the third line'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: 'B_ja^{-j+1}Y_j,</mrow>'
+    corrected: 'B_ja^{-(j+1)}Y_j,</mrow>'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 199
+    where: 'p. 159, the second line of (12)'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: errata
+    printed: '<mrow>= M\frac{d^2}{dh_1\, dh_2}'
+    corrected: '<mrow>= M_2\frac{d^2}{dh_1\, dh_2}'
+    note: 'From the list of errata printed in the book itself; checked on the page.'
 summary: "The single reviewer found no departures from the scan. Their one remark, that the internal opening comment gave the equation range wrongly, was fixed in the comment; nothing else in the chapter changed."
+corrections: "2026-12-28: 9 apparent misprints, until then kept as printed, now corrected with a note at each (the library's transcription policy)."

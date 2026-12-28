@@ -162,10 +162,9 @@
             <md>
                 <mrow>\frac{d^2V}{dr^2} + \frac{1}{r}\frac{dV}{dr} + \frac{1}{r^2}\frac{d^2V}{d\theta^2} = 0;</mrow>
             </md>
-            the solution of which equation in ascending powers of <m>r</m> is
-            <!-- The first phase constant is printed alpha with no subscript, against alpha_2 and alpha_i after it: kept as printed. -->
+            the solution of which equation in ascending powers of <m>r</m> is<fn xml:id="part1-ch6-corrected-1">The original prints <m>\alpha</m> in the first phase, an apparent misprint.</fn>
             <md>
-                <mrow>V = V_0 + A_1 r\cos(\theta + \alpha) + A_2 r^2\cos(2\theta + \alpha_2) + \&amp;\text{c.} + A_i r^i\cos(i\theta + \alpha_i).</mrow>
+                <mrow>V = V_0 + A_1 r\cos(\theta + \alpha_1) + A_2 r^2\cos(2\theta + \alpha_2) + \&amp;\text{c.} + A_i r^i\cos(i\theta + \alpha_i).</mrow>
             </md>
             <!-- page 139 (PDF 177) -->
             At a point of equilibrium <m>A_1</m> is zero.

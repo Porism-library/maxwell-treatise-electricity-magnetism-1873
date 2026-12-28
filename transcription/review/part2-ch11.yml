@@ -8,4 +8,32 @@ decisions:
     cause: glyph
     glyphs: ["a", "\\alpha"]
     note: "Zoomed at 300 dpi, the letter after 'c +' is the round, stemless α, the same shape as in (α + γ) and α/γ and unlike the hooked a in 'cγ − aα'. The factor is (c + α), which matches the companion formula on PDF 453 with (c + β)."
+  - pdf_page: 453
+    where: 'p. 413'
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    source: page
+    printed: 'strength of current effects the resistance'
+    corrected: 'strength of current affects the resistance'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 432
+    where: 'p. 392'
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    source: page
+    printed: 'beeasily'
+    corrected: 'be easily'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 437
+    where: 'p. 397, the right side'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: errata
+    printed: 'n(B + \alpha) = \frac{D''}{E}\,\delta'''
+    corrected: 'n(B + \alpha) = \frac{D''}{E''}\,\delta'''
+    note: 'From the list of errata printed in the book itself; checked on the page.'
 summary: "There was one finding. It was confirmed on the scan and fixed: in Art. 357 (PDF 452) the denominator factor (c + a) is now (c + α). No other changes were made."
+corrections: "2026-12-28: 3 apparent misprints, until then kept as printed, now corrected with a note at each (the library's transcription policy)."

@@ -260,9 +260,9 @@
             If a system in which the distribution of electricity is known is placed in the neighbourhood of a conducting sphere of radius <m>a</m>, which is maintained at potential zero by connexion with the earth, then the electrifications due to the several parts of the system will be superposed.
         </p>
         <p>
-            Let <m>A_1</m>, <m>A_2</m>, &amp;c. be the electrified points of the system, <m>f_1</m>, <m>f_2</m>, &amp;c. their distances from the centre of the sphere, <m>e_1</m>, <m>e_2</m>, &amp;c. their charges, then the images <m>B_1</m>, <m>B_2</m>, &amp;c. of these points will be in the same radii as the points themselves, and at distances <m>\dfrac{a^2}{f_1}</m>, <m>\dfrac{a^2}{f_2}</m> &amp;c. from the centre of the sphere, and their charges will be
+            Let <m>A_1</m>, <m>A_2</m>, &amp;c. be the electrified points of the system, <m>f_1</m>, <m>f_2</m>, &amp;c. their distances from the centre of the sphere, <m>e_1</m>, <m>e_2</m>, &amp;c. their charges, then the images <m>B_1</m>, <m>B_2</m>, &amp;c. of these points will be in the same radii as the points themselves, and at distances <m>\dfrac{a^2}{f_1}</m>, <m>\dfrac{a^2}{f_2}</m> &amp;c. from the centre of the sphere, and their charges will be<fn xml:id="part1-ch11-corrected-1">The original prints <m>e</m> twice. The author's own list of errata corrects it.</fn>
             <md>
-                <mrow>-e\frac{a}{f_1},\quad -e\frac{a}{f_2} \text{ \&amp;c,}</mrow>
+                <mrow>-e_1\frac{a}{f_1},\quad -e_2\frac{a}{f_2} \text{ \&amp;c,}</mrow>
             </md>
         </p>
         <p>
@@ -297,10 +297,10 @@
     <section xml:id="part1-ch11-art-160">
         <title/>
         <p>
-            The energy due to the mutual action between an electrified point <m>e</m>, at a distance <m>f</m> from the centre of the sphere greater than <m>a</m> the radius, and the electrification of the spherical surface due to the influence of the electrified point and the charge of the sphere, is
+            The energy due to the mutual action between an electrified point <m>e</m>, at a distance <m>f</m> from the centre of the sphere greater than <m>a</m> the radius, and the electrification of the spherical surface due to the influence of the electrified point and the charge of the sphere, is<fn xml:id="part1-ch11-corrected-2">The original prints <m>M = e\left(\frac{Va}{f} - \frac{ea}{f^2 - a^2}\right) = \frac{e}{f}\left(E - \frac{e^2 a^3}{f(f^2 - a^2)}\right)</m> in equation (10). The author's own list of errata corrects it.</fn>
             <!-- Original: (10) -->
             <md>
-                <mrow xml:id="part1-ch11-eq-160-10" number="yes">M = e\left(\frac{Va}{f} - \frac{ea}{f^2 - a^2}\right) = \frac{e}{f}\left(E - \frac{e^2 a^3}{f(f^2 - a^2)}\right),</mrow>
+                <mrow xml:id="part1-ch11-eq-160-10" number="yes">M = \frac{Ee}{f} - \tfrac{1}{2}\frac{e^2a^3}{f^2(f^2 - a^2)},</mrow>
             </md>
             where <m>V</m> is the potential, and <m>E</m> the charge of the sphere.
         </p>
@@ -379,8 +379,7 @@
         </p>
         <!-- page 199 (PDF 239) -->
         <p>
-            Hence, if <m>A</m> be an electrified point whose charge is <m>e</m>, and <m>AD</m> a perpendicular on the plane, produce <m>AD</m> to <m>B</m> so that <m>DB = AB</m>, and place at <m>B</m> a charge equal to <m>-e</m>, then this charge at <m>B</m> will be the image of <m>A</m>, and will produce at all points on the same side of the plane as <m>A</m>, an effect equal to that of the actual electrification of the plane.
-            <!-- "DB = AB" is printed so (the sense requires DB = AD); kept. -->
+            Hence, if <m>A</m> be an electrified point whose charge is <m>e</m>, and <m>AD</m> a perpendicular on the plane, produce <m>AD</m> to <m>B</m> so that <m>DB = AD</m>, and<fn xml:id="part1-ch11-corrected-3">The original prints <m>AB</m>, an apparent misprint. The image is as far behind the plane as <m>A</m> is before it.</fn> place at <m>B</m> a charge equal to <m>-e</m>, then this charge at <m>B</m> will be the image of <m>A</m>, and will produce at all points on the same side of the plane as <m>A</m>, an effect equal to that of the actual electrification of the plane.
             For the potential on the side of <m>A</m> due to <m>A</m> and <m>B</m> fulfils the conditions that <m>\nabla^2 V = 0</m> everywhere except at <m>A</m>, and that <m>V = 0</m> at the plane, and there is only one form of <m>V</m> which can fulfil these conditions.
         </p>
         <!-- Original: Fig. 8 (set beside the text, no caption) -->
@@ -643,7 +642,7 @@
             The successive images lie on the circle which passes through <m>P</m> and intersects both spheres at right angles.
         </p>
         <p>
-            To find the position of the images we may either make use of the principle that a point and its image are in the same radius of the sphere, and draw successive chords of the circle beginning at <m>P</m> and passing through the centres of the two spheres alternately.
+            To find the position of the images we may make use<fn xml:id="part1-ch11-corrected-4">The original prints <q>we may either make use</q>. The author's own list of errata corrects it.</fn> of the principle that a point and its image are in the same radius of the sphere, and draw successive chords of the circle beginning at <m>P</m> and passing through the centres of the two spheres alternately.
         </p>
         <p>
             To find the charge which must be attributed to each image, take any point in the circle of intersection, then the charge of each image is proportional to its distance from this point, and its sign is positive or negative according as it belongs to the first or the second system.
@@ -866,9 +865,9 @@
             To find the total charge induced on the conductor by the electrified point at <m>O</m>, let us examine the inverted system.
         </p>
         <p>
-            In the inverted system we have a charge <m>\alpha'</m> at <m>A'</m>, and <m>\beta'</m> at <m>B'</m>, and a negative charge <m>\dfrac{\alpha'\beta'}{\sqrt{\alpha'^2 + \beta'^2}}</m> at a point <m>C'</m> in the line <m>A'B'</m>, such that
+            In the inverted system we have a charge <m>\alpha'</m> at <m>A'</m>, and <m>\beta'</m> at <m>B'</m>, and a negative charge <m>\dfrac{\alpha'\beta'}{\sqrt{\alpha'^2 + \beta'^2}}</m> at a point <m>C'</m> in the line <m>A'B'</m>, such that<fn xml:id="part1-ch11-corrected-5">The original prints <m>AC : CB</m>, an apparent misprint. The point <m>C'</m> lies on the line <m>A'B'</m>.</fn>
             <md>
-                <mrow>AC : CB :: \alpha'^2 : \beta'^2.</mrow>
+                <mrow>A'C' : C'B' :: \alpha'^2 : \beta'^2.</mrow>
             </md>
             If <m>OA' = a'</m>, <m>OB' = b'</m>, <m>OC' = c'</m>, we find
             <md>
@@ -880,11 +879,10 @@
             <md>
                 <mrow>\frac{\alpha'}{a'} = \frac{\alpha}{a}, \quad \frac{\beta'}{b'} = \frac{\beta}{b};</mrow>
             </md>
-            and
+            and<fn xml:id="part1-ch11-corrected-6">The original prints <m>\alpha^2 + \beta^2</m> in the radical on the left, an apparent misprint.</fn>
             <md>
-                <mrow>-\frac{\alpha'\beta'}{\sqrt{\alpha^2 + \beta^2}}\,\frac{1}{c'} = -\frac{\alpha\beta}{\sqrt{a^2\beta^2 + b^2\alpha^2 - \alpha^2\beta^2}}.</mrow>
+                <mrow>-\frac{\alpha'\beta'}{\sqrt{\alpha'^2 + \beta'^2}}\,\frac{1}{c'} = -\frac{\alpha\beta}{\sqrt{a^2\beta^2 + b^2\alpha^2 - \alpha^2\beta^2}}.</mrow>
             </md>
-            <!-- The radical on the left is printed without primes, sqrt(alpha^2 + beta^2); kept. -->
         </p>
         <p>
             Hence the whole charge on the conductor due to a unit of negative electricity at <m>O</m> is
@@ -1034,14 +1032,13 @@
             </md>
         </p>
         <p>
-            Next, let <m>Q_1'</m> be the image of <m>P</m> in the second sphere, <m>P_1'</m> that of <m>Q_1'</m> in the first, &amp;c.,
+            Next, let <m>Q_1'</m> be the image of <m>P</m> in the second sphere, <m>P_1'</m> that of <m>Q_1'</m> in the first, &amp;c.,<fn xml:id="part1-ch11-corrected-7">The original prints no minus sign in the last value, an apparent typo. The charges <m>Q</m> are all negative, as the next sentence says.</fn>
             <md>
                 <mrow>OQ_1' \amp = be^{2\varpi - u}, \amp OP_1' \amp = be^{u - 2\varpi},</mrow>
                 <mrow>OQ_2' \amp = be^{4\varpi - u}, \amp OP_2' \amp = be^{u - 4\varpi};</mrow>
                 <mrow>OP_s' \amp = be^{u - 2s\varpi}, \amp OQ_s' \amp = be^{2s\varpi - u},</mrow>
-                <mrow>P_s' \amp = Pe^{-s\varpi}, \amp Q_s' \amp = Pe^{s\varpi - u}.</mrow>
+                <mrow>P_s' \amp = Pe^{-s\varpi}, \amp Q_s' \amp = -Pe^{s\varpi - u}.</mrow>
             </md>
-            <!-- "Q_s' = Pe^{s varpi - u}" is printed without a minus sign, though the text calls the Q's negative; kept. -->
         </p>
         <p>
             Of these images all the <m>P</m><rsq/>s are positive, and all the <m>Q</m><rsq/>s negative, all the <m>P'</m>s and <m>Q</m><rsq/>s belong to the first sphere, and all the <m>P</m><rsq/>s and <m>Q'</m>s to the second.
@@ -1111,9 +1108,9 @@
             Then all the successive images of <m>P</m> will lie on the arc <m>OAPBO'</m>.
         </p>
         <p>
-            The position of the image of <m>P</m> in <m>A</m> is <m>Q_0</m> where
+            The position of the image of <m>P</m> in <m>A</m> is <m>Q_0</m> where<fn xml:id="part1-ch11-corrected-8">The original prints <m>Q</m> twice, without the suffix, an apparent misprint.</fn>
             <md>
-                <mrow>u(Q_0) = \log\frac{O'Q}{OQ} = 2\alpha - u.</mrow>
+                <mrow>u(Q_0) = \log\frac{O'Q_0}{OQ_0} = 2\alpha - u.</mrow>
             </md>
         </p>
         <p>
@@ -1161,14 +1158,14 @@
             then
             <md>
                 <mrow>x = -\frac{k\sin hu}{\cos hu - \cos v}, \qquad y = \frac{k\sin v}{\cos hu - \cos v};</mrow>
-            </md>
+            </md><fn xml:id="part1-ch11-corrected-9">The original prints <m>\sqrt{2k}</m> in the numerator. The author's own list of errata corrects it.</fn>
             <!-- page 215 (PDF 255) -->
             <md>
                 <mrow>x^2 + (y - k\cot v)^2 \amp = k^2\operatorname{cosec}^2 v,</mrow>
                 <mrow>(x + k\cot hu)^2 + y^2 \amp = k^2\operatorname{cosec} h^2 u,</mrow>
                 <mrow>\cot v = \frac{x^2 + y^2 - k^2}{2ky}, \amp\quad \cot hu = -\frac{x^2 + y^2 + k^2}{2kx};</mrow>
-                <mrow>\xi \amp = \frac{\sqrt{2k}}{\sqrt{\cos hu - \cos v}}</mrow>
-            </md><!-- Original: footnote *, its mark printed after the last line of the display, before the full stop --><fn>In these expressions we must remember that <m>2\cos hu = e^u + e^{-u}</m>, <m>2\sin hu = e^u - e^{-u}</m>, and the other functions of <m>u</m> are derived from these by the same definitions as the corresponding trigonometrical functions. <!-- The footnote is printed in two paragraphs, the first with its two formulae on a line of their own; a PreTeXt fn holds one paragraph and no display, so they are run together here. -->The method of applying dipolar coordinates to this case was given by Thomson in <pubtitle>Liouville<rsq/>s Journal</pubtitle> for 1847. See Thomson<rsq/>s reprint of <pubtitle>Electrical Papers</pubtitle>, § 211, 212. In the text I have made use of the investigation of Prof. Betti, <pubtitle>Nuovo Cimento</pubtitle>, vol. xx, for the analytical method, but I have retained the idea of electrical images as used by Thomson in his original investigation, <pubtitle>Phil. Mag.</pubtitle>, 1853.</fn>.
+                <mrow>\xi \amp = \frac{\sqrt{2}k}{\sqrt{\cos hu - \cos v}}</mrow>
+            </md><!-- Original: footnote *, its mark printed after the last line of the display, before the full stop --><fn>In these expressions we must remember that <m>2\cos hu = e^u + e^{-u}</m>, <m>2\sin hu = e^u - e^{-u}</m>, and the other functions of <m>u</m> are derived from these by the same definitions as the corresponding trigonometrical functions. The method of applying dipolar coordinates to this case was given by Thomson in <pubtitle>Liouville<rsq/>s Journal</pubtitle> for 1847. See Thomson<rsq/>s reprint of <pubtitle>Electrical Papers</pubtitle>, § 211, 212. In the text I have made use of the investigation of Prof. Betti, <pubtitle>Nuovo Cimento</pubtitle>, vol. xx, for the analytical method, but I have retained the idea of electrical images as used by Thomson in his original investigation, <pubtitle>Phil. Mag.</pubtitle>, 1853.</fn>.
         </p>
         <p>
             Since the charge of each image is proportional to its parameter, <m>\xi</m>, and is to be taken positively or negatively according as it is of the form <m>P</m> or <m>Q</m>, we find
@@ -1543,11 +1540,10 @@
             Now let the whole system be insulated and placed within a sphere of diameter <m>f</m>, and let this sphere be uniformly and rigidly electrified so that its surface-density is <m>\rho'</m>.
         </p>
         <p>
-            There will be no resultant force within this sphere, and therefore the distribution of electricity on the bowl will be unaltered, but the potential of all points within the sphere will be increased by a quantity <m>V</m> where
+            There will be no resultant force within this sphere, and therefore the distribution of electricity on the bowl will be unaltered, but the potential of all points within the sphere will be increased by a quantity <m>V</m> where<fn xml:id="part1-ch11-corrected-10">The original prints <m>f</m> in the denominator, an apparent misprint. The potential within a sphere of diameter <m>f</m> and surface-density <m>\rho'</m> is <m>2\pi\rho'f</m>.</fn>
             <md>
-                <mrow>V = \frac{2\pi\rho'}{f}.</mrow>
+                <mrow>V = 2\pi\rho'f.</mrow>
             </md>
-            <!-- Printed with f in the denominator (the sense requires V = 2 pi rho' f); kept. -->
             Hence the potential at every point of the bowl will now be <m>V</m>.
         </p>
         <p>

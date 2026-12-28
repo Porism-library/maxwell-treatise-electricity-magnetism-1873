@@ -1,3 +1,13 @@
 entry: part2-ch7
-decisions: []
+decisions:
+  - pdf_page: 379
+    where: 'p. 339'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '<mrow>\tfrac{1}{2}r\frac{\gamma}{lmn}.</mrow>'
+    corrected: '<mrow>\tfrac{1}{2}r^2\frac{\gamma}{lmn}.</mrow>'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
 summary: "The single reviewer (claude) reported no findings for PDF pages 378-384, and no further error was noticed on reading the transcription; the file is left unchanged."
+corrections: "2026-12-28: 1 apparent misprint, until then kept as printed, now corrected with a note at each (the library's transcription policy)."

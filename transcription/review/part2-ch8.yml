@@ -1,3 +1,49 @@
 entry: part2-ch8
-decisions: []
+decisions:
+  - pdf_page: 391
+    where: 'p. 351, the second integral'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: errata
+    printed: '\iiint \{ R_1^2 u^2 + R_2^2 v^2 + R_3^2 w^2</mrow>'
+    corrected: '\iiint \{ R_1 u^2 + R_2 v^2 + R_3 w^2</mrow>'
+    note: 'From the list of errata printed in the book itself; checked on the page.'
+  - pdf_page: 391
+    where: 'p. 351, the last integral'
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    source: errata
+    printed: 'number="yes">\qquad {} + \iiint \left(u \frac{dV}{dx}'
+    corrected: 'number="yes">\qquad {} + 2\iiint \left(u \frac{dV}{dx}'
+    note: 'From the list of errata printed in the book itself; checked on the page.'
+  - pdf_page: 395
+    where: 'p. 355'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: errata
+    printed: 'where <m>S''</m> is the transverse'
+    corrected: 'where <m>S</m> is the transverse'
+    note: 'From the list of errata printed in the book itself; checked on the page.'
+  - pdf_page: 396
+    where: 'p. 356, equation (12)'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: errata
+    printed: '\psi \left(\frac{db}{d}\right)^2'
+    corrected: '\psi \left(\frac{db}{dx}\right)^2'
+    note: 'From the list of errata printed in the book itself; checked on the page.'
+  - pdf_page: 395
+    where: 'p. 355, equation (8)'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: 'number="yes">dR_1 = \int \frac{\rho\, ds}{S}'
+    corrected: 'number="yes">R_1 = \int \frac{\rho\, ds}{S}'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
 summary: "The single reviewer (claude) checked all fifteen pages (PDF 385-399) and reported no findings; I found nothing to add, so the transcription is left unchanged."
+corrections: "2026-12-28: 5 apparent misprints, until then kept as printed, now corrected with a note at each (the library's transcription policy)."
