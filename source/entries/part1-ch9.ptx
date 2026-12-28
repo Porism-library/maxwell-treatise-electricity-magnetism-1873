@@ -180,7 +180,7 @@
             The result of the operation is of the form
             <md>
                 <!-- Original: (14) -->
-                <mrow xml:id="part1-ch9-eq-14" number="yes">V_i = \underline{|i}\, M_i\frac{Y_i}{r^{i+1}},</mrow>
+                <mrow xml:id="part1-ch9-eq-14" number="yes">V_i = \lfact{i}\, M_i\frac{Y_i}{r^{i+1}},</mrow>
             </md>
             where <m>Y_i</m>, which is called the Surface Harmonic, is a function of the <m>i</m> cosines, <m>\lambda_1 \ldots \lambda_i</m> of the angles between <m>r</m> and the <m>i</m> axes, and of the <m>\frac{1}{2}i(i-1)</m> cosines, <m>\mu_{12}</m>, &amp;c. of the angles between the different axes themselves.
             In what follows we shall suppose the moment <m>M_i</m> unity.
@@ -200,15 +200,15 @@
             The number of different products of <m>s</m> cosines with double suffixes, and <m>i-2s</m> cosines with single suffixes, is
             <md>
                 <!-- Original: (15) -->
-                <mrow xml:id="part1-ch9-eq-15" number="yes">N = \frac{\underline{|i}}{2^s\,\underline{|s}\,\underline{|i-2s}}.</mrow>
+                <mrow xml:id="part1-ch9-eq-15" number="yes">N = \frac{\lfact{i}}{2^s\lfact{s}\lfact{i-2s}}.</mrow>
             </md>
         </p>
         <p>
             For if we take any one of the <m>N</m> different terms we can form from it <m>2^s</m> arrangements by altering the order of the suffixes of the cosines with double suffixes.
-            From any one of these, again, we can form <m>\underline{|s}</m> arrangements by altering the order of these cosines, and from any one of these we can form <m>\underline{|i-2s}</m> arrangements by altering the order of the cosines with single suffixes.
-            Hence, without altering the value of the term we may write it in <m>2^s\,\underline{|s}\,\underline{|i-2s}</m>
+            From any one of these, again, we can form <m>\lfact{s}</m> arrangements by altering the order of these cosines, and from any one of these we can form <m>\lfact{i-2s}</m> arrangements by altering the order of the cosines with single suffixes.
+            Hence, without altering the value of the term we may write it in <m>2^s\lfact{s}\lfact{i-2s}</m>
             <!-- page 161 (PDF 201) -->
-            different ways, and if we do so to all the terms, we shall obtain the whole permutations of <m>i</m> symbols, the number of which is <m>\underline{|i}</m>.
+            different ways, and if we do so to all the terms, we shall obtain the whole permutations of <m>i</m> symbols, the number of which is <m>\lfact{i}</m>.
         </p>
         <p>
             Let the sum of all terms of this kind be written in the abbreviated form
@@ -242,17 +242,17 @@
             where <m>S</m> indicates a summation in which all values of <m>s</m> not greater than <m>\frac{1}{2}i</m> are to be taken.
         </p>
         <p>
-            Multiplying by <m>\underline{|i}\, r^{-(i+1)}</m>, and remembering that <m>p_i = r\lambda_i</m>, we obtain by <xref ref="part1-ch9-eq-14"/>, for the value of the solid harmonic of negative degree, and moment unity,
+            Multiplying by <m>\lfact{i}\, r^{-(i+1)}</m>, and remembering that <m>p_i = r\lambda_i</m>, we obtain by <xref ref="part1-ch9-eq-14"/>, for the value of the solid harmonic of negative degree, and moment unity,
             <md>
                 <!-- The suffix of A is printed with a comma in (19)-(22) and (26), with a point in (17), (18), (24) and in A_{i+1.s}; kept as printed. -->
                 <!-- Original: (19) -->
-                <mrow xml:id="part1-ch9-eq-19" number="yes">V_i = \underline{|i}\, S\{A_{i,s}\,r^{2s-2i-1}\,\Sigma(p^{i-2s}\mu^s)\}.</mrow>
+                <mrow xml:id="part1-ch9-eq-19" number="yes">V_i = \lfact{i}\, S\{A_{i,s}\,r^{2s-2i-1}\,\Sigma(p^{i-2s}\mu^s)\}.</mrow>
             </md>
         </p>
         <p>
             Differentiating <m>V_i</m> with respect to a new axis whose symbol is <m>j</m>, we should obtain <m>V_{i+1}</m> with its sign reversed,
             <md>
-                <mrow>-V_{i+1} = \underline{|i}\, S\{A_{i,s}(2s-2i-1)\,r^{2s-2i-3}\,\Sigma(p_j^{\,i-2s+1}\mu^s)</mrow>
+                <mrow>-V_{i+1} = \lfact{i}\, S\{A_{i,s}(2s-2i-1)\,r^{2s-2i-3}\,\Sigma(p_j^{\,i-2s+1}\mu^s)</mrow>
                 <!-- Original: (20) -->
                 <mrow xml:id="part1-ch9-eq-20" number="yes">+ A_{i,s}\,r^{2s-2i-1}\,\Sigma(p^{i-2s-1}\mu_j^{\,s+1})\}.</mrow>
             </md>
@@ -260,7 +260,7 @@
         <p>
             If we wish to obtain the terms containing <m>s</m> cosines with double suffixes we must diminish <m>s</m> by unity in the second term, and we find
             <md>
-                <mrow>-V_{i+1} = \underline{|i}\, S\{r^{2s-2i-3}\,[A_{i,s}(2s-2i-1)\,\Sigma(p_j^{\,i-2s+1}\mu^s)</mrow>
+                <mrow>-V_{i+1} = \lfact{i}\, S\{r^{2s-2i-3}\,[A_{i,s}(2s-2i-1)\,\Sigma(p_j^{\,i-2s+1}\mu^s)</mrow>
                 <!-- Original: (21) -->
                 <mrow xml:id="part1-ch9-eq-21" number="yes">+ A_{i,s-1}\,\Sigma(p^{i-2s+1}\mu_j^{\,s})]\}.</mrow>
             </md>
@@ -274,7 +274,7 @@
             then
             <md>
                 <!-- Original: (23) -->
-                <mrow xml:id="part1-ch9-eq-23" number="yes">V_{i+1} = \underline{|i+1}\, S\{A_{i+1.s}\,r^{2s-2(i+1)-1}\,\Sigma(p^{i+1-2s}\mu^s)\},</mrow>
+                <mrow xml:id="part1-ch9-eq-23" number="yes">V_{i+1} = \lfact{i+1}\, S\{A_{i+1.s}\,r^{2s-2(i+1)-1}\,\Sigma(p^{i+1-2s}\mu^s)\},</mrow>
             </md>
             and this value of <m>V_{i+1}</m> is the same as that obtained by changing <m>i</m>
             <!-- page 162 (PDF 202) -->
@@ -290,17 +290,17 @@
             and therefore, since <m>A_{1.0}</m> is unity,
             <md>
                 <!-- Original: (25) -->
-                <mrow xml:id="part1-ch9-eq-25" number="yes">A_{i.0} = \frac{\underline{|2i}}{2^i\,\underline{|i}\,\underline{|i}};</mrow>
+                <mrow xml:id="part1-ch9-eq-25" number="yes">A_{i.0} = \frac{\lfact{2i}}{2^i\lfact{i}\lfact{i}};</mrow>
             </md>
             and from this we obtain, by equation <xref ref="part1-ch9-eq-22"/>, for the general value of the coefficient
             <md>
                 <!-- Original: (26) -->
-                <mrow xml:id="part1-ch9-eq-26" number="yes">A_{i,s} = (-1)^s\frac{\underline{|2i-2s}}{2^{i-s}\,\underline{|i}\,\underline{|i-s}};</mrow>
+                <mrow xml:id="part1-ch9-eq-26" number="yes">A_{i,s} = (-1)^s\frac{\lfact{2i-2s}}{2^{i-s}\lfact{i}\lfact{i-s}};</mrow>
             </md>
             and finally, the value of the trigonometrical expression for <m>Y_i</m> is
             <md>
                 <!-- Original: (27) -->
-                <mrow xml:id="part1-ch9-eq-27" number="yes">Y_i = S\left\{(-1)^s\frac{\underline{|2i-2s}}{2^{i-s}\,\underline{|i}\,\underline{|i-s}}\,\Sigma(\lambda^{i-2s}\mu^s)\right\}.</mrow>
+                <mrow xml:id="part1-ch9-eq-27" number="yes">Y_i = S\left\{(-1)^s\frac{\lfact{2i-2s}}{2^{i-s}\lfact{i}\lfact{i-s}}\,\Sigma(\lambda^{i-2s}\mu^s)\right\}.</mrow>
             </md>
         </p>
         <p>
@@ -359,12 +359,12 @@
             We may obtain its value either from the trigonometrical expression <xref ref="part1-ch9-eq-27"/>, or more directly by differentiation, thus
             <md>
                 <!-- Original: (28) -->
-                <mrow xml:id="part1-ch9-eq-28" number="yes">Q_i = (-1)^i\frac{r^{i+1}}{\underline{|i}}\,\frac{d^i}{dz^i}\left(\frac{1}{r}\right),</mrow>
+                <mrow xml:id="part1-ch9-eq-28" number="yes">Q_i = (-1)^i\frac{r^{i+1}}{\lfact{i}}\,\frac{d^i}{dz^i}\left(\frac{1}{r}\right),</mrow>
             </md>
             <md>
-                <mrow>Q_i = \frac{1.3.5 \ldots (2i-1)}{1.2.3 \ldots i}\left\{\mu^i - \frac{i(i-1)}{2.(2i-1)}\mu^{i-2} + \frac{i(i-1)(i-2)(i-3)}{2.4.(2i-1)(2i-3)}\mu^{i-4} - \&amp;c.\right\}</mrow>
+                <mrow>Q_i = \frac{1\mathbin{.}3\mathbin{.}5 \ldots (2i-1)}{1\mathbin{.}2\mathbin{.}3 \ldots i}\left\{\mu^i - \frac{i(i-1)}{2\mathbin{.}(2i-1)}\mu^{i-2} + \frac{i(i-1)(i-2)(i-3)}{2\mathbin{.}4\mathbin{.}(2i-1)(2i-3)}\mu^{i-4} - \&amp;c.\right\}</mrow>
                 <!-- Original: (29) -->
-                <mrow xml:id="part1-ch9-eq-29" number="yes">= \Sigma_n\left\{(-1)^n\frac{\underline{|2i-2n}}{2^i\,\underline{|n}\,\underline{|i-n}\,\underline{|i-2n}}\mu^{i-2n}\right\}.</mrow>
+                <mrow xml:id="part1-ch9-eq-29" number="yes">= \Sigma_n\left\{(-1)^n\frac{\lfact{2i-2n}}{2^i\lfact{n}\lfact{i-n}\lfact{i-2n}}\mu^{i-2n}\right\}.</mrow>
             </md>
         </p>
         <p>
@@ -372,9 +372,9 @@
             <!-- page 164 (PDF 204) -->
             <md>
                 <!-- The page prints the last denominator as "2 . 2 , 4 . 4", with a comma-like mark in the middle; read as points. -->
-                <mrow>Q_i = \mu^i - \frac{i(i-1)}{2.2}\mu^{i-2}\nu^2 + \frac{i(i-1)(i-2)(i-3)}{2.2.4.4}\mu^{i-4}\nu^4 - \&amp;c.</mrow>
+                <mrow>Q_i = \mu^i - \frac{i(i-1)}{2\mathbin{.}2}\mu^{i-2}\nu^2 + \frac{i(i-1)(i-2)(i-3)}{2\mathbin{.}2\mathbin{.}4\mathbin{.}4}\mu^{i-4}\nu^4 - \&amp;c.</mrow>
                 <!-- Original: (30) -->
-                <mrow xml:id="part1-ch9-eq-30" number="yes">= \Sigma_n\left\{(-1)^n\frac{\underline{|i}}{2^{2n}\,\underline{|n}\,\underline{|n}\,\underline{|i-2n}}\mu^{i-2n}\nu^{2n}\right\}.</mrow>
+                <mrow xml:id="part1-ch9-eq-30" number="yes">= \Sigma_n\left\{(-1)^n\frac{\lfact{i}}{2^{2n}\lfact{n}\lfact{n}\lfact{i-2n}}\mu^{i-2n}\nu^{2n}\right\}.</mrow>
             </md>
         </p>
         <p>
@@ -398,14 +398,14 @@
             </md>
         </p>
         <p>
-            The surface harmonic of degree <m>i</m> and type <m>\sigma</m> is found by differentiating <m>\dfrac{1}{r}</m> with respect to <m>i</m> axes, <m>\sigma</m> of which are at equal intervals in the plane of the equator, while the remaining <m>i-\sigma</m> coincide with that of <m>z</m>, multiplying the result by <m>r^{i+1}</m> and dividing by <m>\underline{|i}</m>.
+            The surface harmonic of degree <m>i</m> and type <m>\sigma</m> is found by differentiating <m>\dfrac{1}{r}</m> with respect to <m>i</m> axes, <m>\sigma</m> of which are at equal intervals in the plane of the equator, while the remaining <m>i-\sigma</m> coincide with that of <m>z</m>, multiplying the result by <m>r^{i+1}</m> and dividing by <m>\lfact{i}</m>.
             Hence
             <md>
                 <!-- Original: (33) -->
-                <mrow xml:id="part1-ch9-eq-33" number="yes">Y_i^{(\sigma)} = (-1)^i\frac{r^{i+1}}{\underline{|i}}\,\frac{d^{i-\sigma}}{dz^{i-\sigma}}\left(\frac{d^\sigma}{d\xi^\sigma} + \frac{d^\sigma}{d\eta^\sigma}\right)\left(\frac{1}{r}\right),</mrow>
+                <mrow xml:id="part1-ch9-eq-33" number="yes">Y_i^{(\sigma)} = (-1)^i\frac{r^{i+1}}{\lfact{i}}\,\frac{d^{i-\sigma}}{dz^{i-\sigma}}\left(\frac{d^\sigma}{d\xi^\sigma} + \frac{d^\sigma}{d\eta^\sigma}\right)\left(\frac{1}{r}\right),</mrow>
                 <!-- In (34) the page prints s, not sigma, in (-1)^{i-s}, |2s, 2^{2s} and |s; kept as printed. -->
                 <!-- Original: (34) -->
-                <mrow xml:id="part1-ch9-eq-34" number="yes">= (-1)^{i-s}\frac{\underline{|2s}}{2^{2s}\,\underline{|i}\,\underline{|s}}\,(\xi^\sigma + \eta^\sigma)\,r^{i+1}\,\frac{d^{i-\sigma}}{dz^{i-\sigma}}\,\frac{1}{r^{2\sigma+1}}.</mrow>
+                <mrow xml:id="part1-ch9-eq-34" number="yes">= (-1)^{i-s}\frac{\lfact{2s}}{2^{2s}\lfact{i}\lfact{s}}\,(\xi^\sigma + \eta^\sigma)\,r^{i+1}\,\frac{d^{i-\sigma}}{dz^{i-\sigma}}\,\frac{1}{r^{2\sigma+1}}.</mrow>
             </md>
             Now
             <md>
@@ -415,12 +415,12 @@
             and
             <md>
                 <!-- Original: (36) -->
-                <mrow xml:id="part1-ch9-eq-36" number="yes">\frac{d^{i-\sigma}}{dz^{i-\sigma}}\,\frac{1}{r^{2\sigma+1}} = (-1)^{i-\sigma}\frac{\underline{|i+\sigma}}{\underline{|2\sigma}}\,\frac{1}{r^{i+\sigma+1}}\,\vartheta_i^{(\sigma)}.</mrow>
+                <mrow xml:id="part1-ch9-eq-36" number="yes">\frac{d^{i-\sigma}}{dz^{i-\sigma}}\,\frac{1}{r^{2\sigma+1}} = (-1)^{i-\sigma}\frac{\lfact{i+\sigma}}{\lfact{2\sigma}}\,\frac{1}{r^{i+\sigma+1}}\,\vartheta_i^{(\sigma)}.</mrow>
             </md>
             Hence
             <md>
                 <!-- Original: (37) -->
-                <mrow xml:id="part1-ch9-eq-37" number="yes">Y_i^{(\sigma)} = 2\frac{\underline{|i+\sigma}}{2^{2\sigma}\,\underline{|i}\,\underline{|\sigma}}\,\vartheta_i^{(\sigma)}\cos(\sigma\phi+\beta),</mrow>
+                <mrow xml:id="part1-ch9-eq-37" number="yes">Y_i^{(\sigma)} = 2\frac{\lfact{i+\sigma}}{2^{2\sigma}\lfact{i}\lfact{\sigma}}\,\vartheta_i^{(\sigma)}\cos(\sigma\phi+\beta),</mrow>
             </md>
             where the factor 2 must be omitted when <m>\sigma = 0</m>.
         </p>
@@ -431,7 +431,7 @@
             It may be derived from <m>Q_i</m> by the equation
             <md>
                 <!-- Original: (38) -->
-                <mrow xml:id="part1-ch9-eq-38" number="yes">\vartheta_i^{(\sigma)} = 2^\sigma\frac{\underline{|i-\sigma}\,\underline{|\sigma}}{\underline{|i+\sigma}}\,\nu^\sigma\frac{d^\sigma}{d\mu^\sigma}Q_i,</mrow>
+                <mrow xml:id="part1-ch9-eq-38" number="yes">\vartheta_i^{(\sigma)} = 2^\sigma\frac{\lfact{i-\sigma}\lfact{\sigma}}{\lfact{i+\sigma}}\,\nu^\sigma\frac{d^\sigma}{d\mu^\sigma}Q_i,</mrow>
             </md>
             where <m>Q_i</m> is expressed as a function of <m>\mu</m> only.
         </p>
@@ -440,12 +440,12 @@
             Performing the differentiations on <m>Q_i</m> as given in equation <xref ref="part1-ch9-eq-29"/>, we obtain
             <md>
                 <!-- Original: (39) -->
-                <mrow xml:id="part1-ch9-eq-39" number="yes">\vartheta_i^{(\sigma)} = \nu^\sigma\,\Sigma\left\{(-1)^n\frac{\underline{|i-\sigma}\,\underline{|\sigma}\,\underline{|2i-2n}}{2^{i-\sigma}\,\underline{|i+\sigma}\,\underline{|n}\,\underline{|i-n}\,\underline{|i-\sigma-2n}}\mu^{i-\sigma-2n}\right\}.</mrow>
+                <mrow xml:id="part1-ch9-eq-39" number="yes">\vartheta_i^{(\sigma)} = \nu^\sigma\,\Sigma\left\{(-1)^n\frac{\lfact{i-\sigma}\lfact{\sigma}\lfact{2i-2n}}{2^{i-\sigma}\lfact{i+\sigma}\lfact{n}\lfact{i-n}\lfact{i-\sigma-2n}}\mu^{i-\sigma-2n}\right\}.</mrow>
             </md>
             We may also express it as a homogeneous function of <m>\mu</m> and <m>\nu</m>,
             <md>
                 <!-- Original: (40) -->
-                <mrow xml:id="part1-ch9-eq-40" number="yes">\vartheta_i^{(\sigma)} = \nu^\sigma\,\Sigma\left\{(-1)^n\frac{\underline{|i-\sigma}\,\underline{|\sigma}}{2^{2\sigma}\,\underline{|n}\,\underline{|\sigma+n}\,\underline{|i-\sigma-2n}}\mu^{i-\sigma-2n}\nu^{2n}\right\}.</mrow>
+                <mrow xml:id="part1-ch9-eq-40" number="yes">\vartheta_i^{(\sigma)} = \nu^\sigma\,\Sigma\left\{(-1)^n\frac{\lfact{i-\sigma}\lfact{\sigma}}{2^{2\sigma}\lfact{n}\lfact{\sigma+n}\lfact{i-\sigma-2n}}\mu^{i-\sigma-2n}\nu^{2n}\right\}.</mrow>
             </md>
         </p>
         <p>
@@ -469,7 +469,7 @@
         <p>
             We have hitherto considered the spherical surface harmonic <m>Y_i</m> as derived from the solid harmonic
             <md>
-                <mrow>V_i = \underline{|i}\, M_i\frac{Y_i}{r^{i+1}}.</mrow>
+                <mrow>V_i = \lfact{i}\, M_i\frac{Y_i}{r^{i+1}}.</mrow>
             </md>
         </p>
         <p>
@@ -489,7 +489,7 @@
             Let <m>H_i</m> be a homogeneous function of the degree <m>i</m>, such that
             <md>
                 <!-- Original: (43) -->
-                <mrow xml:id="part1-ch9-eq-43" number="yes">H_i = \underline{|i}\, M_i r^i Y_i = r^{2i+1}V_i.</mrow>
+                <mrow xml:id="part1-ch9-eq-43" number="yes">H_i = \lfact{i}\, M_i r^i Y_i = r^{2i+1}V_i.</mrow>
             </md>
             Then
             <md>
@@ -654,7 +654,7 @@
             If <m>\sigma = CY_i</m> where <m>C</m> is a constant quantity, then, by equations <xref ref="part1-ch9-eq-49"/> and <xref ref="part1-ch9-eq-14"/>,
             <md>
                 <!-- Original: (51) -->
-                <mrow xml:id="part1-ch9-eq-51" number="yes">M_i = \frac{4\pi C}{\underline{|i}}\,\frac{a^{i+2}}{2i+1}.</mrow>
+                <mrow xml:id="part1-ch9-eq-51" number="yes">M_i = \frac{4\pi C}{\lfact{i}}\,\frac{a^{i+2}}{2i+1}.</mrow>
             </md>
         </p>
         <p>
@@ -663,7 +663,7 @@
             integral of <m>VY_i\, dS</m>, extended over every element <m>dS_1</m> of the surface of a sphere of radius <m>a</m>, is given by the equation
             <md>
                 <!-- Original: (52) -->
-                <mrow xml:id="part1-ch9-eq-52" number="yes">\iint VY_i\, dS = \frac{4\pi}{\underline{|i}}\,\frac{a^{i+2}}{2i+1}\,\frac{d^iV}{dh_1 \ldots dh_i};</mrow>
+                <mrow xml:id="part1-ch9-eq-52" number="yes">\iint VY_i\, dS = \frac{4\pi}{\lfact{i}}\,\frac{a^{i+2}}{2i+1}\,\frac{d^iV}{dh_1 \ldots dh_i};</mrow>
             </md>
             where the differentiations of <m>V</m> are taken with respect to the axes of the harmonic <m>Y_i</m>, and the value of the differential coefficient is that at the centre of the sphere.
         </p>
@@ -683,7 +683,7 @@
             At the spherical surface, <m>r = a</m>, the value of <m>V</m> is the surface harmonic <m>Y_j</m>, and equation <xref ref="part1-ch9-eq-52"/> becomes
             <md>
                 <!-- Original: (54) -->
-                <mrow xml:id="part1-ch9-eq-54" number="yes">\iint Y_iY_j\, dS = \frac{4\pi}{\underline{|i}}\,\frac{a^{i-j+2}}{2i+1}\,\frac{d^i(r^jY_j)}{dh_1 \ldots dh_i},</mrow>
+                <mrow xml:id="part1-ch9-eq-54" number="yes">\iint Y_iY_j\, dS = \frac{4\pi}{\lfact{i}}\,\frac{a^{i-j+2}}{2i+1}\,\frac{d^i(r^jY_j)}{dh_1 \ldots dh_i},</mrow>
             </md>
             where the value of the differential coefficient is that at the centre of the sphere.
         </p>
@@ -716,30 +716,30 @@
             The number of different products for a given value of <m>s</m> is
             <md>
                 <!-- Original: (55) -->
-                <mrow xml:id="part1-ch9-eq-55" number="yes">N = \frac{(\underline{|i})^2}{2^{2s}(\underline{|s})^2\,\underline{|i-2s}}.</mrow>
+                <mrow xml:id="part1-ch9-eq-55" number="yes">N = \frac{(\lfact{i})^2}{2^{2s}(\lfact{s})^2\lfact{i-2s}}.</mrow>
             </md>
         </p>
         <p>
             The final result is easily obtained by the successive differentiation of
             <md>
                 <!-- The page prints r_j (a subscript j) on the left, where (56) has r^j; kept as printed. -->
-                <mrow>r_jY_j = \frac{1}{\underline{|j}}\,S\left\{(-1)^s\frac{\underline{|2j-2s}}{2^{j-s}\,\underline{|j-s}}\,r^{2s}\,\Sigma(p^{j-2s}\mu^s)\right\}.</mrow>
+                <mrow>r_jY_j = \frac{1}{\lfact{j}}\,S\left\{(-1)^s\frac{\lfact{2j-2s}}{2^{j-s}\lfact{j-s}}\,r^{2s}\,\Sigma(p^{j-2s}\mu^s)\right\}.</mrow>
             </md>
         </p>
         <p>
-            Differentiating this <m>i</m> times in succession with respect to the new axes, so as to obtain any given combination of the axes in pairs, we find that in differentiating <m>r^{2s}</m> with respect to <m>s</m> of the new axes, which are to be combined with other axes of the new system, we introduce the numerical factor <m>2s(2s-2)\ldots 2</m>, or <m>2^s\,\underline{|s}</m>.
+            Differentiating this <m>i</m> times in succession with respect to the new axes, so as to obtain any given combination of the axes in pairs, we find that in differentiating <m>r^{2s}</m> with respect to <m>s</m> of the new axes, which are to be combined with other axes of the new system, we introduce the numerical factor <m>2s(2s-2)\ldots 2</m>, or <m>2^s\lfact{s}</m>.
             In continuing the differentiation the <m>p</m>'s become converted into <m>\mu</m>'s, but no numerical factor is introduced.
             Hence
             <md>
                 <!-- Original: (56) -->
-                <mrow xml:id="part1-ch9-eq-56" number="yes">\frac{d^i}{dh_1 \ldots dh_i}r^jY_j = \frac{1}{\underline{|i}}\,S\left\{(-1)^s\frac{\underline{|2i-2s}\,\underline{|s}}{2^{i-2s}\,\underline{|i-s}}\,\Sigma(\mu_{ii}^{\ s}\,\mu_{jj}^{\ s}\,\mu_{ij}^{\ i-2s})\right\}.</mrow>
+                <mrow xml:id="part1-ch9-eq-56" number="yes">\frac{d^i}{dh_1 \ldots dh_i}r^jY_j = \frac{1}{\lfact{i}}\,S\left\{(-1)^s\frac{\lfact{2i-2s}\lfact{s}}{2^{i-2s}\lfact{i-s}}\,\Sigma(\mu_{ii}^{\ s}\,\mu_{jj}^{\ s}\,\mu_{ij}^{\ i-2s})\right\}.</mrow>
             </md>
         </p>
         <p>
             Substituting this result in equation <xref ref="part1-ch9-eq-54"/> we find for the value of the surface-integral of the product of two surface harmonics of the same degree, taken over the surface of a sphere of radius <m>a</m>,
             <md>
                 <!-- Original: (57) -->
-                <mrow xml:id="part1-ch9-eq-57" number="yes">\iint Y_iY_j\, dS = \frac{4\pi a^2}{(2i+1)(\underline{|i})^2}\,S\left\{(-1)^s\frac{\underline{|2i-2s}\,\underline{|s}}{2^{i-2s}\,\underline{|i-s}}\,\Sigma(\mu_{ii}^{\ s}\,\mu_{jj}^{\ s}\,\mu_{ij}^{\ i-2s})\right\}.</mrow>
+                <mrow xml:id="part1-ch9-eq-57" number="yes">\iint Y_iY_j\, dS = \frac{4\pi a^2}{(2i+1)(\lfact{i})^2}\,S\left\{(-1)^s\frac{\lfact{2i-2s}\lfact{s}}{2^{i-2s}\lfact{i-s}}\,\Sigma(\mu_{ii}^{\ s}\,\mu_{jj}^{\ s}\,\mu_{ij}^{\ i-2s})\right\}.</mrow>
             </md>
         </p>
         <p>
@@ -798,23 +798,23 @@
             The number of combinations of <m>s</m> symbols, each of which is distinguished by two out of <m>i</m> suffixes, no suffix being repeated, is
             <md>
                 <!-- Original: (58) -->
-                <mrow xml:id="part1-ch9-eq-58" number="yes">N = \frac{\underline{|i}}{2^s\,\underline{|s}\,\underline{|i-2s}};</mrow>
+                <mrow xml:id="part1-ch9-eq-58" number="yes">N = \frac{\lfact{i}}{2^s\lfact{s}\lfact{i-2s}};</mrow>
             </md>
             and when each combination is equal to unity this number represents the sum of the products of the cosines <m>\mu_{jj}</m>, or <m>\Sigma(\mu_{jj}^{\ s})</m>.
         </p>
         <p>
-            The number of permutations of the remaining <m>i-2s</m> symbols of the second set of axes taken all together is <m>\underline{|i-2s}</m>.
+            The number of permutations of the remaining <m>i-2s</m> symbols of the second set of axes taken all together is <m>\lfact{i-2s}</m>.
             Hence
             <md>
                 <!-- Original: (59) -->
-                <mrow xml:id="part1-ch9-eq-59" number="yes">\Sigma(\mu_{ij}^{\ i-2s}) = \underline{|i-2s}\,\Sigma\lambda^{i-2s}.</mrow>
+                <mrow xml:id="part1-ch9-eq-59" number="yes">\Sigma(\mu_{ij}^{\ i-2s}) = \lfact{i-2s}\,\Sigma\lambda^{i-2s}.</mrow>
             </md>
         </p>
         <p>
             Equation <xref ref="part1-ch9-eq-57"/> therefore becomes, when <m>Y_j</m> is the zonal harmonic,
             <!-- page 172 (PDF 212) -->
             <md>
-                <mrow>\iint Y_iQ_j\, dS = \frac{4\pi a^2}{(2i+1)\,\underline{|i}}\,S\left\{(-1)^s\frac{\underline{|2i-2s}}{2^{i-s}\,\underline{|i-s}}\,\Sigma(\lambda^{i-2s}\mu^s)\right\},</mrow>
+                <mrow>\iint Y_iQ_j\, dS = \frac{4\pi a^2}{(2i+1)\lfact{i}}\,S\left\{(-1)^s\frac{\lfact{2i-2s}}{2^{i-s}\lfact{i-s}}\,\Sigma(\lambda^{i-2s}\mu^s)\right\},</mrow>
                 <!-- Original: (60) -->
                 <mrow xml:id="part1-ch9-eq-60" number="yes">= \frac{4\pi a^2}{2i+1}Y_{i(j)};</mrow>
             </md>
@@ -904,12 +904,12 @@
         <p>
             The value of <m>r^iY_i^\sigma</m> is, by equations <xref ref="part1-ch9-eq-34"/> and <xref ref="part1-ch9-eq-36"/>,
             <md>
-                <mrow>r^iY_i^{(\sigma)} = \frac{\underline{|i+\sigma}}{2^\sigma\,\underline{|i}\,\underline{|\sigma}}\,(\xi^\sigma + \eta^\sigma)\left(z^{i-\sigma} - \frac{(i-\sigma)(i-\sigma-1)}{4(\sigma+1)}z^{i-\sigma-2}\xi\eta + \&amp;c.\right);</mrow>
+                <mrow>r^iY_i^{(\sigma)} = \frac{\lfact{i+\sigma}}{2^\sigma\lfact{i}\lfact{\sigma}}\,(\xi^\sigma + \eta^\sigma)\left(z^{i-\sigma} - \frac{(i-\sigma)(i-\sigma-1)}{4(\sigma+1)}z^{i-\sigma-2}\xi\eta + \&amp;c.\right);</mrow>
             </md>
             and by equations <xref ref="part1-ch9-eq-33"/> and <xref ref="part1-ch9-eq-54"/>,
             <md>
                 <!-- The page prints r_i (a subscript i) in the last factor; kept as printed. -->
-                <mrow>\iint (Y_i^{(\sigma)})^2\, dS = \frac{4\pi}{\underline{|i}}\,\frac{a^2}{2i+1}\cdot\frac{d^{i-\sigma}}{dz^{i-\sigma}}\left(\frac{d^\sigma}{d\xi^\sigma} + \frac{d^\sigma}{d\eta^\sigma}\right)(r_iY_i^{(\sigma)}).</mrow>
+                <mrow>\iint (Y_i^{(\sigma)})^2\, dS = \frac{4\pi}{\lfact{i}}\,\frac{a^2}{2i+1}\cdot\frac{d^{i-\sigma}}{dz^{i-\sigma}}\left(\frac{d^\sigma}{d\xi^\sigma} + \frac{d^\sigma}{d\eta^\sigma}\right)(r_iY_i^{(\sigma)}).</mrow>
             </md>
         </p>
         <p>
@@ -918,7 +918,7 @@
             <!-- page 174 (PDF 214) -->
             <md>
                 <!-- Original: (66) -->
-                <mrow xml:id="part1-ch9-eq-66" number="yes">\iint (Y_i^{(\sigma)})^2\, dS = \frac{8\pi a^2}{2i+1}\cdot\frac{\underline{|i+\sigma}\,\underline{|i-\sigma}}{2^{2\sigma}\,\underline{|i}\,\underline{|i}},</mrow>
+                <mrow xml:id="part1-ch9-eq-66" number="yes">\iint (Y_i^{(\sigma)})^2\, dS = \frac{8\pi a^2}{2i+1}\cdot\frac{\lfact{i+\sigma}\lfact{i-\sigma}}{2^{2\sigma}\lfact{i}\lfact{i}},</mrow>
             </md>
             except when <m>\sigma = 0</m>, in which case we have, by equation <xref ref="part1-ch9-eq-60"/>,
             <md>
@@ -933,7 +933,7 @@
             We may deduce from this the value of the integral of the square of the function <m>\vartheta_i^{(\sigma)}</m>, given in <xref ref="part1-ch9-art-132" text="custom">Art. 132</xref>,
             <md>
                 <!-- Original: (68) -->
-                <mrow xml:id="part1-ch9-eq-68" number="yes">\int_{-1}^{+1}(\vartheta_i^{(\sigma)})^2\, d\mu = \frac{2}{2i+1}\,\frac{2^{2\sigma}\,\underline{|i-\sigma}\,(\underline{|\sigma})^2}{\underline{|i+\sigma}}.</mrow>
+                <mrow xml:id="part1-ch9-eq-68" number="yes">\int_{-1}^{+1}(\vartheta_i^{(\sigma)})^2\, d\mu = \frac{2}{2i+1}\,\frac{2^{2\sigma}\lfact{i-\sigma}\,(\lfact{\sigma})^2}{\lfact{i+\sigma}}.</mrow>
             </md>
         </p>
         <p>

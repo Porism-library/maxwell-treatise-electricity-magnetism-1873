@@ -106,7 +106,7 @@
         <xref ref="part1-ch9-art-132" text="custom">p. 163</xref>, l. 20, <em>for</em> <m>\lambda_{i-s+1}</m> <em>read</em> <m>\lambda_{i-\sigma+1}</m>.
     </p>
     <p>
-        <xref ref="part1-ch9-art-132" text="custom">p. 164</xref>, <xref ref="part1-ch9-eq-34" text="custom">equation (34)</xref>, <em>for</em> <m>(-1)^{i-s}\dfrac{\underline{|2s}}{2^{2s}\underline{|i}\,\underline{|s}}</m> <em>read</em> <m>(-1)^{i-\sigma}\dfrac{\underline{|2\sigma}}{2^{2\sigma}\underline{|i}\,\underline{|\sigma}}</m>.
+        <xref ref="part1-ch9-art-132" text="custom">p. 164</xref>, <xref ref="part1-ch9-eq-34" text="custom">equation (34)</xref>, <em>for</em> <m>(-1)^{i-s}\dfrac{\lfact{2s}}{2^{2s}\lfact{i}\lfact{s}}</m> <em>read</em> <m>(-1)^{i-\sigma}\dfrac{\lfact{2\sigma}}{2^{2\sigma}\lfact{i}\lfact{\sigma}}</m>.
     </p>
     <p>
         <xref ref="part1-ch9-art-146" text="custom">p. 179</xref>, <xref ref="part1-ch9-eq-76" text="custom">equation (76)</xref>, <em>for</em> <m>i+1</m> <em>read</em> <m>2i+1</m>.
