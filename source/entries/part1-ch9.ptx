@@ -112,7 +112,7 @@
                 <mrow>Mf\bigl((x-lh), (y-mh), (z-nh)\bigr);</mrow>
             </md>
             <!-- page 159 (PDF 199) -->
-            and if a point in all respects equal and of opposite sign be placed at the origin, the potential due to the pair of points will be<fn xml:id="part1-ch9-corrected-1">The original prints <m>F</m> in the second line. The author's own list of errata corrects it.</fn>
+            and if a point in all respects equal and of opposite sign be placed at the origin, the potential due to the pair of points will be<fn xml:id="part1-ch9-corrected-1">The original prints <m>F</m> in the second line. The author's own list of errata corrects it to <m>f</m>.</fn>
             <md>
                 <mrow>V = Mf\{(x-lh), (y-mh), (z-nh)\} - Mf(x, y, z),</mrow>
                 <mrow>= -Mh\frac{d}{dh} f(x, y, z) + \text{terms containing } h^2.</mrow>
@@ -148,7 +148,7 @@
             A point of the first degree may therefore be called a Double point.
         </p>
         <p>
-            By placing two equal and opposite points of the first degree at the extremities of the second axis <m>h_2</m>, and making <m>M_1 h_2 = M_2</m>, we get by the same process a point of the second degree whose potential is<fn xml:id="part1-ch9-corrected-2">The original prints <m>M</m> in the second line of (12). The author's own list of errata corrects it.</fn>
+            By placing two equal and opposite points of the first degree at the extremities of the second axis <m>h_2</m>, and making <m>M_1 h_2 = M_2</m>, we get by the same process a point of the second degree whose potential is<fn xml:id="part1-ch9-corrected-2">The original prints <m>M</m> in the second line of (12). The author's own list of errata corrects it to <m>M_2</m>.</fn>
             <md>
                 <mrow>V_2 = -h_2\frac{d}{dh_2}V_1,</mrow>
                 <mrow>= M_2\frac{d^2}{dh_1\, dh_2}\frac{1}{r},</mrow>
@@ -344,7 +344,7 @@
             The particular forms of harmonics to which it is usual to refer all others are deduced from the general harmonic by placing <m>i-\sigma</m> of the poles at one point, which we shall call the Positive Pole of the sphere, and the remaining <m>\sigma</m> poles at equal distances round one half of the equator.
         </p>
         <p>
-            In this case <m>\lambda_1, \lambda_2, \ldots \lambda_{i-\sigma}</m> are each of them equal to <m>\cos\theta</m>, and <m>\lambda_{i-\sigma+1} \ldots \lambda_i</m><fn xml:id="part1-ch9-corrected-3">The original prints <m>s</m>. The author's own list of errata corrects it.</fn> are of the form <m>\sin\theta\cos(\phi-\beta)</m>.
+            In this case <m>\lambda_1, \lambda_2, \ldots \lambda_{i-\sigma}</m> are each of them equal to <m>\cos\theta</m>, and <m>\lambda_{i-\sigma+1} \ldots \lambda_i</m><fn xml:id="part1-ch9-corrected-3">The original prints <m>s</m>. The author's own list of errata corrects it to <m>\sigma</m>.</fn> are of the form <m>\sin\theta\cos(\phi-\beta)</m>.
             We shall write <m>\mu</m> for <m>\cos\theta</m> and <m>\nu</m> for <m>\sin\theta</m>.
         </p>
         <p>
@@ -377,7 +377,7 @@
             </md>
         </p>
         <p>
-            In this expansion the coefficient of <m>\mu^i</m> is unity<fn xml:id="part1-ch9-corrected-4">The original prints <m>\mu_i</m>, an apparent misprint.</fn>, and all the other terms involve <m>\nu</m>.
+            In this expansion the coefficient of <m>\mu^i</m> is unity<fn xml:id="part1-ch9-corrected-4">The original prints <m>\mu_i</m>, an apparent misprint for <m>\mu^i</m>.</fn>, and all the other terms involve <m>\nu</m>.
             Hence at the pole, where <m>\mu=1</m> and <m>\nu=0</m>, <m>Q_i=1</m>.
         </p>
         <p>
@@ -397,7 +397,7 @@
         </p>
         <p>
             The surface harmonic of degree <m>i</m> and type <m>\sigma</m> is found by differentiating <m>\dfrac{1}{r}</m> with respect to <m>i</m> axes, <m>\sigma</m> of which are at equal intervals in the plane of the equator, while the remaining <m>i-\sigma</m> coincide with that of <m>z</m>, multiplying the result by <m>r^{i+1}</m> and dividing by <m>i!</m>.
-            Hence<fn xml:id="part1-ch9-corrected-5">The original prints <m>s</m> four times in the first factors, in equation (34). The author's own list of errata corrects it.</fn>
+            Hence<fn xml:id="part1-ch9-corrected-5">The original prints <m>s</m> four times in the first factors, in equation (34). The author's own list of errata corrects it to <m>\sigma</m>.</fn>
             <md>
                 <!-- Original: (33) -->
                 <mrow xml:id="part1-ch9-eq-33" number="yes">Y_i^{(\sigma)} = (-1)^i\frac{r^{i+1}}{i!}\,\frac{d^{i-\sigma}}{dz^{i-\sigma}}\left(\frac{d^\sigma}{d\xi^\sigma} + \frac{d^\sigma}{d\eta^\sigma}\right)\left(\frac{1}{r}\right),</mrow>
@@ -717,7 +717,7 @@
             </md>
         </p>
         <p>
-            The final result is easily obtained by the successive differentiation of<fn xml:id="part1-ch9-corrected-6">The original prints <m>r_j</m> in the left side, an apparent misprint. Equation (56) has <m>r^jY_j</m>.</fn>
+            The final result is easily obtained by the successive differentiation of<fn xml:id="part1-ch9-corrected-6">The original prints <m>r_j</m> in the left side, an apparent misprint for <m>r^j</m>. Equation (56) has <m>r^jY_j</m>.</fn>
             <md>
                 <mrow>r^jY_j = \frac{1}{j!}\,S\left\{(-1)^s\frac{(2j-2s)!}{2^{j-s}(j-s)!}\,r^{2s}\,\Sigma(p^{j-2s}\mu^s)\right\}.</mrow>
             </md>
@@ -902,7 +902,7 @@
             <md>
                 <mrow>r^iY_i^{(\sigma)} = \frac{(i+\sigma)!}{2^\sigma i!\,\sigma!}\,(\xi^\sigma + \eta^\sigma)\left(z^{i-\sigma} - \frac{(i-\sigma)(i-\sigma-1)}{4(\sigma+1)}z^{i-\sigma-2}\xi\eta + \&amp;c.\right);</mrow>
             </md>
-            and by equations <xref ref="part1-ch9-eq-33"/> and <xref ref="part1-ch9-eq-54"/>,<fn xml:id="part1-ch9-corrected-7">The original prints <m>r_i</m> in the last factor, an apparent misprint. The formula before it is for <m>r^iY_i^{(\sigma)}</m>.</fn>
+            and by equations <xref ref="part1-ch9-eq-33"/> and <xref ref="part1-ch9-eq-54"/>,<fn xml:id="part1-ch9-corrected-7">The original prints <m>r_i</m> in the last factor, an apparent misprint for <m>r^i</m>. The formula before it is for <m>r^iY_i^{(\sigma)}</m>.</fn>
             <md>
                 <mrow>\iint (Y_i^{(\sigma)})^2\, dS = \frac{4\pi}{i!}\,\frac{a^2}{2i+1}\cdot\frac{d^{i-\sigma}}{dz^{i-\sigma}}\left(\frac{d^\sigma}{d\xi^\sigma} + \frac{d^\sigma}{d\eta^\sigma}\right)(r^iY_i^{(\sigma)}).</mrow>
             </md>
@@ -1135,7 +1135,7 @@
                 Then the potential at the surface of the conductor is obtained by substituting the value of <m>r</m> from equation <xref ref="part1-ch9-eq-74"/> in these series.
             </p>
             <p>
-                Hence, if <m>C</m> is the value of the potential of the conductor and <m>B_0</m> the charge upon it,<fn xml:id="part1-ch9-corrected-8">The original prints <m>-j+1</m> in the last term of the third line, an apparent misprint.</fn>
+                Hence, if <m>C</m> is the value of the potential of the conductor and <m>B_0</m> the charge upon it,<fn xml:id="part1-ch9-corrected-8">The original prints <m>-j+1</m> in the last term of the third line, an apparent misprint for <m>-(j+1)</m>.</fn>
                 <md>
                     <mrow>C = A_0 + A_1aY_1 + \ldots + A_ia^iY_i,</mrow>
                     <mrow>+ A_1aFY_1 + \ldots + iA_ia^iFY_i,</mrow>
@@ -1146,7 +1146,7 @@
                 </md>
             </p>
             <p>
-                Since <m>F</m> is very small compared with unity, we have first a set of equations of the form <xref ref="part1-ch9-eq-72"/>, with the additional equation<fn xml:id="part1-ch9-corrected-9">The original prints <m>i+1</m> in equation (76). The author's own list of errata corrects it.</fn>
+                Since <m>F</m> is very small compared with unity, we have first a set of equations of the form <xref ref="part1-ch9-eq-72"/>, with the additional equation<fn xml:id="part1-ch9-corrected-9">The original prints <m>i+1</m> in equation (76). The author's own list of errata corrects it to <m>2i+1</m>.</fn>
                 <md>
                     <mrow>0 = -B_0\frac{1}{a}F + 3A_1aFY_1 + \&amp;c. + (2i+1)A_ia^iFY_i</mrow>
                     <!-- Original: (76) -->

@@ -175,7 +175,7 @@
             <md>
                 <mrow>\Sigma(uV) = u_1 V_1 - u_2 V_2 + u_3 V_3 - u_4 V_4 + \text{\&amp;c.};</mrow>
             </md>
-            and where <m>u_1 V_1</m>, <m>u_2 V_2</m>, &amp;c. are the values of <m>u</m> and <m>V</m> at the points<fn xml:id="part1-ch4-corrected-1">The original prints <m>v</m>, an apparent misprint.</fn> whose coordinates are <m>(x_1, y, z)</m>, <m>(x_2, y, z)</m>, &amp;c., <m>x_1</m>, <m>x_2</m>, &amp;c. being the values of <m>x</m> where the ordinate cuts the bounding surface or surfaces, arranged in descending order of magnitude.
+            and where <m>u_1 V_1</m>, <m>u_2 V_2</m>, &amp;c. are the values of <m>u</m> and <m>V</m> at the points<fn xml:id="part1-ch4-corrected-1">The original prints <m>v</m>, an apparent misprint for <m>V</m>.</fn> whose coordinates are <m>(x_1, y, z)</m>, <m>(x_2, y, z)</m>, &amp;c., <m>x_1</m>, <m>x_2</m>, &amp;c. being the values of <m>x</m> where the ordinate cuts the bounding surface or surfaces, arranged in descending order of magnitude.
         </p>
         <p>
             Adding the two other terms of the integral <m>M</m>, we find
@@ -354,7 +354,7 @@
                 </p>
                 <p>
                     <!-- page 105 (PDF 143) -->
-                    We may now express <m>Q</m> in terms of <m>u, v, w</m> and <m>V</m>,<fn xml:id="part1-ch4-corrected-2">The original prints <m>Q</m> in equation (13). The author's own list of errata corrects it.</fn>
+                    We may now express <m>Q</m> in terms of <m>u, v, w</m> and <m>V</m>,<fn xml:id="part1-ch4-corrected-2">The original prints <m>Q</m> in equation (13). The author's own list of errata corrects it to <m>8\pi Q</m>.</fn>
                     <md>
                         <!-- The "8 pi" before Q in this scan is a reader's pencil. -->
                         <mrow>8\pi Q \amp = \iiint K\left(\left(\frac{dV}{dx}\right)^2 + \left(\frac{dV}{dy}\right)^2 + \left(\frac{dV}{dz}\right)^2\right) dx\, dy\, dz</mrow>
@@ -535,12 +535,12 @@
             We shall suppose that <m>U</m> and <m>V</m> are two functions of <m>x, y, z</m>, which, with their first derivatives, are finite and continuous within the space bounded by the closed surface <m>S</m>.
         </p>
         <p>
-            We shall also put for conciseness<fn xml:id="part1-ch4-corrected-3">The original prints <m>\rho</m> in equation (1). The author's own list of errata corrects it.</fn>
+            We shall also put for conciseness<fn xml:id="part1-ch4-corrected-3">The original prints <m>\rho</m> in equation (1). The author's own list of errata corrects it to <m>\rho'</m>.</fn>
             <md>
                 <!-- Original: (1) -->
                 <mrow xml:id="part1-ch4-eq-100-1" number="yes">\frac{d}{dx}K\frac{dU}{dx} + \frac{d}{dy}K\frac{dU}{dy} + \frac{d}{dz}K\frac{dU}{dz} = -4\pi\rho',</mrow>
             </md>
-            and<fn xml:id="part1-ch4-corrected-4">The original prints <m>\frac{d}{dy}</m> in the first operator, an apparent misprint. Equation (1) has <m>\frac{d}{dx}</m>.</fn><fn xml:id="part1-ch4-corrected-5">The original prints <m>\rho'</m> in equation (2). The author's own list of errata corrects it.</fn>
+            and<fn xml:id="part1-ch4-corrected-4">The original prints <m>\frac{d}{dy}</m> in the first operator, an apparent misprint for <m>\frac{d}{dx}</m>. Equation (1) has <m>\frac{d}{dx}</m>.</fn><fn xml:id="part1-ch4-corrected-5">The original prints <m>\rho'</m> in equation (2). The author's own list of errata corrects it to <m>\rho</m>.</fn>
             <md>
                 <!-- Original: (2).  As printed: the first operator is d/dy (d/dx in (1)). -->
                 <mrow xml:id="part1-ch4-eq-100-2" number="yes">\frac{d}{dx}K\frac{dV}{dx} + \frac{d}{dy}K\frac{dV}{dy} + \frac{d}{dz}K\frac{dV}{dz} = -4\pi\rho,</mrow>
@@ -549,12 +549,12 @@
             The quantities <m>\rho</m> and <m>\rho'</m> correspond to volume-densities in the theory of potentials, but in this investigation they are to be considered simply as abbreviations for the functions of <m>U</m> and <m>V</m> to which they are here equated.
         </p>
         <p>
-            In the same way we may put<fn xml:id="part1-ch4-corrected-6">The original prints <m>\sigma</m> in equation (3). The author's own list of errata corrects it.</fn>
+            In the same way we may put<fn xml:id="part1-ch4-corrected-6">The original prints <m>\sigma</m> in equation (3). The author's own list of errata corrects it to <m>\sigma'</m>.</fn>
             <md>
                 <!-- Original: (3) -->
                 <mrow xml:id="part1-ch4-eq-100-3" number="yes">lK\frac{dU}{dx} + mK\frac{dU}{dy} + nK\frac{dU}{dz} = 4\pi\sigma',</mrow>
             </md>
-            and<fn xml:id="part1-ch4-corrected-7">The original prints <m>\sigma'</m> in equation (4). The author's own list of errata corrects it.</fn>
+            and<fn xml:id="part1-ch4-corrected-7">The original prints <m>\sigma'</m> in equation (4). The author's own list of errata corrects it to <m>\sigma</m>.</fn>
             <md>
                 <!-- Original: (4) -->
                 <mrow xml:id="part1-ch4-eq-100-4" number="yes">lK\frac{dV}{dx} + mK\frac{dV}{dy} + nK\frac{dV}{dz} = 4\pi\sigma,</mrow>
@@ -726,7 +726,7 @@
             </p>
             <p>
                 <!-- A reader's pencil marks on this page (carets before KR and KRR' cos e, "1/4 pi" in the margin) are not transcribed. -->
-                Now if <m>K</m> is what we have called the coefficient of electric inductive capacity, then <m>\frac{1}{4\pi}KR</m> will<fn xml:id="part1-ch4-corrected-9">The original prints <m>KR</m>. The author's own list of errata corrects it.</fn> be the electric displacement due to the electromotive force <m>R</m>, and the product <m>\frac{1}{4\pi}KRR'\cos\epsilon</m> will represent<fn xml:id="part1-ch4-corrected-10">The original prints <m>KRR'\cos\epsilon</m>. The author's own list of errata corrects it.</fn> the work done by the force <m>R'</m> on account of the displacement caused by the force <m>R</m>, or in other words, the amount of intrinsic energy in that part of the field due to the mutual action of <m>R</m> and <m>R'</m>.
+                Now if <m>K</m> is what we have called the coefficient of electric inductive capacity, then <m>\frac{1}{4\pi}KR</m> will<fn xml:id="part1-ch4-corrected-9">The original prints <m>KR</m>. The author's own list of errata corrects it to <m>\frac{1}{4\pi}KR</m>.</fn> be the electric displacement due to the electromotive force <m>R</m>, and the product <m>\frac{1}{4\pi}KRR'\cos\epsilon</m> will represent<fn xml:id="part1-ch4-corrected-10">The original prints <m>KRR'\cos\epsilon</m>. The author's own list of errata corrects it to <m>\frac{1}{4\pi}KRR'\cos\epsilon</m>.</fn> the work done by the force <m>R'</m> on account of the displacement caused by the force <m>R</m>, or in other words, the amount of intrinsic energy in that part of the field due to the mutual action of <m>R</m> and <m>R'</m>.
             </p>
             <p>
                 We therefore conclude that the physical interpretation of Green's theorem is as follows:
@@ -901,7 +901,7 @@
                 <mrow xml:id="part1-ch4-eq-102-8" number="yes">\frac{dU}{dx} = \frac{dU}{dy} = \frac{dU}{dz} = 0,</mrow>
             </md>
             or when <m>U</m> is a constant.
-            But at the surfaces <m>S_1</m>, &amp;c. <m>U = 0</m><fn xml:id="part1-ch4-corrected-11">The original prints <m>S</m>, an apparent misprint.</fn>.
+            But at the surfaces <m>S_1</m>, &amp;c. <m>U = 0</m><fn xml:id="part1-ch4-corrected-11">The original prints <m>S</m>, an apparent misprint for <m>S_1</m>.</fn>.
             Hence <m>U = 0</m> everywhere, and <m>V_0</m> gives the unique minimum value of <m>Q</m>.
         </p>
         <!-- Original: italic subheading "Calculation of a Superior Limit of the Coefficients of Capacity." -->

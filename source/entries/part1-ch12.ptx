@@ -127,7 +127,7 @@
                 <intertext>therefore</intertext>
                 <mrow>\amp \frac{d(x' + x'')}{dy} = -\frac{d(y' + y'')}{dx};</mrow>
             </md>
-            or <m>x' + x''</m> and<fn xml:id="part1-ch12-corrected-1">The original prints <m>x</m>, an apparent misprint.</fn> <m>y' + y''</m> are conjugate with respect to <m>x</m> and <m>y</m>.
+            or <m>x' + x''</m> and<fn xml:id="part1-ch12-corrected-1">The original prints <m>x</m>, an apparent misprint for <m>x'</m>.</fn> <m>y' + y''</m> are conjugate with respect to <m>x</m> and <m>y</m>.
         </p>
         <!-- page 229 (PDF 269) -->
         <!-- Original: subheading "Graphic Representation of a Function which is the Sum of Two Given Functions.", inside Art. 184 -->
@@ -239,7 +239,7 @@
             </md>
         </p>
         <p>
-            Adding the last two equations, and remembering the conditions of conjugate functions <xref ref="part1-ch12-eq-183-1" text="custom">(1)</xref>, we find<fn xml:id="part1-ch12-corrected-2">The original prints <m>dV</m> in the second coefficient, an apparent misprint.</fn>
+            Adding the last two equations, and remembering the conditions of conjugate functions <xref ref="part1-ch12-eq-183-1" text="custom">(1)</xref>, we find<fn xml:id="part1-ch12-corrected-2">The original prints <m>dV</m> in the second coefficient, an apparent misprint for <m>d^2V</m>.</fn>
             <md>
                 <mrow>\frac{d^2V}{dx^2} + \frac{d^2V}{dy^2} \amp = \frac{d^2V}{dx'^2}\left(\left(\frac{dx'}{dx}\right)^2 + \left(\frac{dx'}{dy}\right)^2\right) + \frac{d^2V}{dy'^2}\left(\left(\frac{dy'}{dx}\right)^2 + \left(\frac{dy'}{dy}\right)^2\right),</mrow>
                 <mrow>\amp = \left(\frac{d^2V}{dx'^2} + \frac{d^2V}{dy'^2}\right)\left(\frac{dx'}{dx}\frac{dy'}{dy} - \frac{dx'}{dy}\frac{dy'}{dx}\right).</mrow>
@@ -337,7 +337,7 @@
             <p>
                 In this case if <m>r</m> and <m>r'</m> represent the distances of corresponding
                 <!-- page 233 (PDF 273) -->
-                points from <m>O</m>, <m>e</m> and <m>e'</m> the total electrification of a body, <m>S</m> and <m>S'</m> superficial elements, <m>V</m> and <m>V'</m> solid elements, <m>\sigma</m> and <m>\sigma'</m> surface-densities, <m>\rho</m> and <m>\rho'</m> volume<fn xml:id="part1-ch12-corrected-3">The original prints <m>\rho'</m>, an apparent misprint.</fn> densities, <m>\phi</m> and <m>\phi'</m> corresponding potentials,
+                points from <m>O</m>, <m>e</m> and <m>e'</m> the total electrification of a body, <m>S</m> and <m>S'</m> superficial elements, <m>V</m> and <m>V'</m> solid elements, <m>\sigma</m> and <m>\sigma'</m> surface-densities, <m>\rho</m> and <m>\rho'</m> volume<fn xml:id="part1-ch12-corrected-3">The original prints <m>\rho'</m>, an apparent misprint for <m>\rho</m>.</fn> densities, <m>\phi</m> and <m>\phi'</m> corresponding potentials,
                 <md>
                     <!-- Original: (7), three lines joined by a brace -->
                     <mrow xml:id="part1-ch12-eq-188-7" number="yes">\left.\begin{gathered} \frac{r'}{r} = \frac{S'}{S} = \frac{a^2}{r^2} = \frac{r'^2}{a^2}, \qquad \frac{V'}{V} = \frac{a^4}{r^4} = \frac{r'^4}{a^4}, \\ \frac{e'}{e} = 1, \qquad \frac{\sigma'}{\sigma} = \frac{r^2}{a^2} = \frac{a^2}{r'^2}, \qquad \frac{\rho'}{\rho} = \frac{r^4}{a^4} = \frac{a^4}{r'^4}, \\ \frac{\phi'}{\phi} = 1. \end{gathered}\right\}</mrow>
@@ -406,7 +406,7 @@
                 <mrow xml:id="part1-ch12-eq-189-10" number="yes">AP' = be^{\rho}, \qquad AA' = be^{\rho_0}, \qquad AO = be^{-\rho_0};</mrow>
             </md>
             <!-- page 234 (PDF 274) -->
-            and the potential at the point <m>(\rho, \theta)</m> is<fn xml:id="part1-ch12-corrected-4">The original prints <m>\rho^0</m> in the exponent in the first line, an apparent misprint.</fn>
+            and the potential at the point <m>(\rho, \theta)</m> is<fn xml:id="part1-ch12-corrected-4">The original prints <m>\rho^0</m> in the exponent in the first line, an apparent misprint for <m>\rho_0</m>.</fn>
             <md>
                 <mrow>\phi \amp = E\log(e^{-2\rho_0} - 2e^{-\rho_0}e^{\rho}\cos\theta + e^{2\rho})</mrow>
                 <!-- Original: (11) -->
@@ -445,7 +445,7 @@
                 <!-- Original: (12) -->
                 <mrow xml:id="part1-ch12-eq-190-12" number="yes">\phi = 2E(\alpha - \alpha_0),</mrow>
             </md>
-            and for the quantity of electricity on any part of the curve <m>\alpha_0</m> between the points corresponding to <m>\beta_1</m> and <m>\beta_2</m>,<fn xml:id="part1-ch12-corrected-5">The original prints <m>2E</m> in equation (13). The author's own list of errata corrects it.</fn>
+            and for the quantity of electricity on any part of the curve <m>\alpha_0</m> between the points corresponding to <m>\beta_1</m> and <m>\beta_2</m>,<fn xml:id="part1-ch12-corrected-5">The original prints <m>2E</m> in equation (13). The author's own list of errata corrects it to <m>\frac{E}{2\pi}</m>.</fn>
             <md>
                 <!-- Original: (13) -->
                 <mrow xml:id="part1-ch12-eq-190-13" number="yes">Q = \frac{E}{2\pi}(\beta_1 - \beta_2).</mrow>
@@ -588,7 +588,7 @@
                 <!-- Original: (1) -->
                 <mrow xml:id="part1-ch12-eq-192-1" number="yes">x_1 = e^{\phi}\cos\psi, \qquad y_1 = e^{\phi}\sin\psi,</mrow>
             </md>
-            <m>x_1</m> and <m>y_1</m> will be conjugate functions of <m>\phi</m> and <m>\psi</m>.<fn xml:id="part1-ch12-corrected-6">The original prints <m>x</m> and <m>y</m>, an apparent misprint. Equation (1) defines <m>x_1</m> and <m>y_1</m>.</fn>
+            <m>x_1</m> and <m>y_1</m> will be conjugate functions of <m>\phi</m> and <m>\psi</m>.<fn xml:id="part1-ch12-corrected-6">The original prints <m>x</m> and <m>y</m>, an apparent misprint for <m>x_1</m> and <m>y_1</m>. Equation (1) defines <m>x_1</m> and <m>y_1</m>.</fn>
         </p>
         <p>
             Also, if
@@ -825,7 +825,7 @@
                 The quantity within brackets rapidly approaches unity as <m>x'</m> increases, so that at a distance from the boundary equal to <m>n</m> times the breadth of the strip <m>\alpha</m>, the actual density is greater than the normal density by about <m>\frac{1}{2^{2n+1}}</m> of the normal density.
             </p>
             <p>
-                In like manner we may calculate the density on the infinite planes<fn xml:id="part1-ch12-corrected-7">The original prints <m>x</m> in the numerator of equation (20), an apparent misprint.</fn>
+                In like manner we may calculate the density on the infinite planes<fn xml:id="part1-ch12-corrected-7">The original prints <m>x</m> in the numerator of equation (20), an apparent misprint for <m>x'</m>.</fn>
                 <md>
                     <!-- Original: (20) -->
                     <mrow xml:id="part1-ch12-eq-196-20" number="yes">= \frac{1}{4\pi b}\,\frac{e^{\frac{x'}{b}}}{\sqrt{e^{\frac{2x'}{b}} + 1}}.</mrow>
@@ -995,7 +995,7 @@
             Now from this figure it is manifest that <m>\frac{d\phi}{dy'}</m> is generally very small except near the boundaries of the plates, so that the new distribution may be approximately represented by what actually exists, namely a certain superficial distribution near the edges of the plates.
         </p>
         <p>
-            If therefore we integrate <m>\iint\rho\, dx'\, dy'</m> between the limits <m>y' = 0</m> and <m>y' = \frac{\pi}{2}b</m>, and from <m>x' = -\infty</m> to <m>x' = +\infty</m><fn xml:id="part1-ch12-corrected-8">The original prints <m>x</m>, an apparent misprint.</fn>, we shall find the whole additional charge on one side of the plates due to the curvature.
+            If therefore we integrate <m>\iint\rho\, dx'\, dy'</m> between the limits <m>y' = 0</m> and <m>y' = \frac{\pi}{2}b</m>, and from <m>x' = -\infty</m> to <m>x' = +\infty</m><fn xml:id="part1-ch12-corrected-8">The original prints <m>x</m>, an apparent misprint for <m>x'</m>.</fn>, we shall find the whole additional charge on one side of the plates due to the curvature.
         </p>
         <!-- page 245 (PDF 285) -->
         <p>
@@ -1430,7 +1430,7 @@
         </p>
         <!-- page 253 (PDF 293) -->
         <p>
-            The quantity of electricity induced on one of the planes protected by the grating, the other plane being at a given difference of potential, will be the same as if the plates had been at a distance<fn xml:id="part1-ch12-corrected-9">The original prints <m>\beta_1\beta_2</m> in the second term, an apparent misprint.</fn>
+            The quantity of electricity induced on one of the planes protected by the grating, the other plane being at a given difference of potential, will be the same as if the plates had been at a distance<fn xml:id="part1-ch12-corrected-9">The original prints <m>\beta_1\beta_2</m> in the second term, an apparent misprint for <m>b_1b_2</m>.</fn>
             <md>
                 <mrow>\frac{(\alpha - \gamma)(b_1 + b_2) + b_1b_2 - 4\alpha\gamma}{\alpha + \gamma} \text{ instead of } b_1 + b_2.</mrow>
             </md>

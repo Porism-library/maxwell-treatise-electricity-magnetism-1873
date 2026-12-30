@@ -145,12 +145,12 @@
             But by putting the inductor <m>A</m> in communication with the receiver <m>D</m>, and the inductor <m>C</m> with the receiver <m>B</m>, the potentials of the inductors will be continually increased, and the quantity of electricity communicated to the receivers in each revolution will continually increase.
         </p>
         <p>
-            For instance, let the potential of <m>A</m> and <m>D</m> be<fn xml:id="part1-ch13-corrected-1">The original prints <m>O</m>, an apparent misprint. <m>A</m> is in communication with <m>D</m>.</fn> <m>U</m>, and that of <m>B</m> and <m>C</m>, <m>V</m>, and when the carrier is within <m>A</m> let the charge on <m>A</m> and <m>D</m> be<fn xml:id="part1-ch13-corrected-2">The original prints <m>C</m>, an apparent misprint.</fn> <m>x</m>, and that on the carrier <m>z</m>, then, since the potential of the carrier is zero, being in contact with earth, its charge is <m>z = -QU</m>.
+            For instance, let the potential of <m>A</m> and <m>D</m> be<fn xml:id="part1-ch13-corrected-1">The original prints <m>O</m>, an apparent misprint for <m>D</m>. <m>A</m> is in communication with <m>D</m>.</fn> <m>U</m>, and that of <m>B</m> and <m>C</m>, <m>V</m>, and when the carrier is within <m>A</m> let the charge on <m>A</m> and <m>D</m> be<fn xml:id="part1-ch13-corrected-2">The original prints <m>C</m>, an apparent misprint for <m>D</m>.</fn> <m>x</m>, and that on the carrier <m>z</m>, then, since the potential of the carrier is zero, being in contact with earth, its charge is <m>z = -QU</m>.
             The carrier enters <m>B</m> with this charge and communicates it to <m>B</m>.
             If the capacity of <m>B</m> and <m>C</m> is <m>B</m>, their potential will be changed from <m>V</m> to <m>V - \frac{Q}{B}\,U</m>.
         </p>
         <p>
-            If the other carrier has at the same time carried a charge <m>-Q'V</m> from<fn xml:id="part1-ch13-corrected-3">The original prints <m>Q</m>, an apparent misprint. The coefficient of induction between this carrier and <m>C</m> is <m>Q'</m>.</fn> <m>C</m> to <m>D</m>, it will change the potential of <m>A</m> and <m>D</m> from <m>U</m><fn xml:id="part1-ch13-corrected-4">The original prints <m>O</m>, an apparent misprint.</fn> to <m>U - \frac{Q'}{A}\,V</m>, if <m>Q'</m> is the coefficient of induction between the carrier and <m>C</m>, and <m>A</m> the capacity of <m>A</m> and <m>D</m>.
+            If the other carrier has at the same time carried a charge <m>-Q'V</m> from<fn xml:id="part1-ch13-corrected-3">The original prints <m>Q</m>, an apparent misprint for <m>Q'</m>. The coefficient of induction between this carrier and <m>C</m> is <m>Q'</m>.</fn> <m>C</m> to <m>D</m>, it will change the potential of <m>A</m> and <m>D</m> from <m>U</m><fn xml:id="part1-ch13-corrected-4">The original prints <m>O</m>, an apparent misprint for <m>D</m>.</fn> to <m>U - \frac{Q'}{A}\,V</m>, if <m>Q'</m> is the coefficient of induction between the carrier and <m>C</m>, and <m>A</m> the capacity of <m>A</m> and <m>D</m>.
             If, therefore, <m>U_n</m> and <m>V_n</m> be the potentials of the two inductors after <m>n</m> half revolutions, and <m>U_{n+1}</m> and <m>V_{n+1}</m> after <m>n+1</m> half revolutions,
             <md>
                 <mrow>U_{n+1} \amp = U_n - \frac{Q'}{A}\,V_n,</mrow>
@@ -286,7 +286,7 @@
             As <m>P</m> leaves <m>A</m> its potential diminishes, and it diminishes still more when it comes within the influence of <m>C'</m>, which is negatively electrified.
         </p>
         <p>
-            If when <m>P</m> comes within <m>C'</m> its coefficient of induction on <m>C'</m> is <m>-C'</m><fn xml:id="part1-ch13-corrected-5">The original prints <m>C</m> twice, an apparent misprint. The carrier has just come within the influence of <m>C'</m>.</fn>, and its capacity is <m>C' + c'</m>, then, if <m>U</m> is the potential of <m>P</m> the charge on <m>P</m> is
+            If when <m>P</m> comes within <m>C'</m> its coefficient of induction on <m>C'</m> is <m>-C'</m><fn xml:id="part1-ch13-corrected-5">The original prints <m>C</m> twice, an apparent misprint for <m>C'</m>. The carrier has just come within the influence of <m>C'</m>.</fn>, and its capacity is <m>C' + c'</m>, then, if <m>U</m> is the potential of <m>P</m> the charge on <m>P</m> is
             <md>
                 <mrow>(C' + c')U + C'V' = aV.</mrow>
             </md>
@@ -438,7 +438,7 @@
             In this way we may avoid any indefiniteness due to the action of the case.
         </p>
         <p>
-            To illustrate this by an example in which we can calculate all the effects, let us suppose that the case is a sphere of radius <m>b</m>, that the centre of motion of the torsion-arm coincides with the centre of the sphere and that its radius is <m>a</m>; that the charges on the two spheres are <m>E</m> and <m>E_1</m><fn xml:id="part1-ch13-corrected-6">The original prints <m>E_1</m> and <m>E_2</m>, an apparent misprint. The formulas that follow have <m>E</m> and <m>E_1</m>.</fn>, and that the angle between their positions is <m>\theta</m>; that the fixed sphere is at a distance <m>a_1</m> from the centre, and that <m>r</m> is the distance between the two small spheres.
+            To illustrate this by an example in which we can calculate all the effects, let us suppose that the case is a sphere of radius <m>b</m>, that the centre of motion of the torsion-arm coincides with the centre of the sphere and that its radius is <m>a</m>; that the charges on the two spheres are <m>E</m> and <m>E_1</m><fn xml:id="part1-ch13-corrected-6">The original prints <m>E_1</m> and <m>E_2</m>, an apparent misprint for <m>E</m> and <m>E_1</m>. The formulas that follow have <m>E</m> and <m>E_1</m>.</fn>, and that the angle between their positions is <m>\theta</m>; that the fixed sphere is at a distance <m>a_1</m> from the centre, and that <m>r</m> is the distance between the two small spheres.
         </p>
         <p>
             Neglecting for the present the effect of induction on the distribution of electricity on the small spheres, the force between them will be a repulsion
@@ -1005,7 +1005,7 @@
             </md>
         </p>
         <p>
-            Hence, for values of <m>r</m> considerably less than <m>a</m><fn xml:id="part1-ch13-corrected-7">The original prints <m>\alpha</m>, an apparent misprint. The radius is <m>a</m> in the paragraph above.</fn>, the equation of the zero equipotential surface is
+            Hence, for values of <m>r</m> considerably less than <m>a</m><fn xml:id="part1-ch13-corrected-7">The original prints <m>\alpha</m>, an apparent misprint for <m>a</m>. The radius is <m>a</m> in the paragraph above.</fn>, the equation of the zero equipotential surface is
             <md>
                 <mrow>0 \amp = -4\pi\sigma z + 2\pi\sigma'c - 2\pi\sigma'\frac{zc}{a} + \text{\&amp;c.};</mrow>
                 <intertext>or</intertext>
@@ -1230,7 +1230,7 @@
             <ol marker="(1)">
                 <li>Let <m>A</m> be connected with <m>B</m> and <m>C'</m> and with <m>J</m>, the electrode of a Leyden jar, and let <m>A'</m> be connected with <m>B'</m> and <m>C</m> and with the earth.</li>
                 <li>Let <m>A</m>, <m>B</m>, and <m>C'</m> be insulated from <m>J</m>.</li>
-                <li>Let <m>A</m> be insulated from <m>B</m> and <m>C'</m>, and <m>A'</m> from <m>B'</m> and <m>C</m>.<fn xml:id="part1-ch13-corrected-8">The original prints <m>C'</m>, an apparent misprint. In step (1) <m>A'</m> was connected with <m>B'</m> and <m>C</m>.</fn></li>
+                <li>Let <m>A</m> be insulated from <m>B</m> and <m>C'</m>, and <m>A'</m> from <m>B'</m> and <m>C</m>.<fn xml:id="part1-ch13-corrected-8">The original prints <m>C'</m>, an apparent misprint for <m>C</m>. In step (1) <m>A'</m> was connected with <m>B'</m> and <m>C</m>.</fn></li>
                 <li>Let <m>B</m> and <m>C'</m> be connected with <m>B'</m> and <m>C</m> and with the earth.</li>
                 <li>Let <m>A</m> be connected with <m>A'</m>.</li>
                 <!-- page 286 (PDF 326) -->

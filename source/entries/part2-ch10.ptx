@@ -233,7 +233,7 @@
                 <!-- Original: (8) -->
                 <mrow xml:id="part2-ch10-eq-328-8" number="yes">u = \frac{1}{r_1}X_1 + \frac{1}{4\pi k_1}\frac{dX_1}{dt},</mrow>
             </md>
-            from which we may find <m>X_1</m> by the inverse operation on <m>u</m>,<fn xml:id="part2-ch10-corrected-1">The original prints <m>k</m> in equation (9), an apparent misprint. Equation (8) has <m>k_1</m>.</fn>
+            from which we may find <m>X_1</m> by the inverse operation on <m>u</m>,<fn xml:id="part2-ch10-corrected-1">The original prints <m>k</m> in equation (9), an apparent misprint for <m>k_1</m>. Equation (8) has <m>k_1</m>.</fn>
             <md>
                 <!-- Original: (9).  The k in the denominator is printed without a suffix (PDF 417); kept as printed. -->
                 <mrow xml:id="part2-ch10-eq-328-9" number="yes">X_1 = \left(\frac{1}{r_1} + \frac{1}{4\pi k_1}\frac{d}{dt}\right)^{-1}u.</mrow>
