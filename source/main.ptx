@@ -8,8 +8,6 @@
         <!-- Macros for the whole book, in forms MathJax accepts.  An entry job adds the -->
         <!-- ones its entry needs, one per line, and never changes or removes another's.  -->
         <macros>
-            <!-- The old factorial sign: a bar at the left of the number, joined to a rule under it. -->
-            \newcommand{\lfact}[1]{\,\begin{array}{|@{\,}c@{\,}}#1\\\hline\end{array}\rule[-0.55em]{0em}{0.6em}}
         </macros>
     </docinfo>
 
