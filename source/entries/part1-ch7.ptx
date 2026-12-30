@@ -261,7 +261,7 @@
             The continuous curves on the left hand side of <xref ref="part1-ch7-figure-6" text="custom">Fig. 6</xref> represent the lines of force due to the two electrified points acting at once.
         </p>
         <p>
-            After the equipotential surfaces and lines of force have been constructed by this method the accuracy of the drawing may be tested by observing whether the two systems of lines are everywhere orthogonal, and whether the distance between consecutive equipotential<fn xml:id="part1-ch7-corrected-1">The original prints <q>equpotential</q>. The author's own list of errata corrects it.</fn> surfaces is to the distance between consecutive lines of force as half the distance from the axis is to the assumed unit of length.
+            After the equipotential surfaces and lines of force have been constructed by this method the accuracy of the drawing may be tested by observing whether the two systems of lines are everywhere orthogonal, and whether the distance between consecutive equipotential<fn xml:id="part1-ch7-corrected-1">The original prints <q>equpotential</q>. The author's own list of errata corrects it to <q>equipotential</q>.</fn> surfaces is to the distance between consecutive lines of force as half the distance from the axis is to the assumed unit of length.
         </p>
         <p>
             In the case of any such system of finite dimensions the line of force whose index number is <m>\Psi</m> has an asymptote which passes through the centre of gravity of the system, and is inclined to the axis at an angle whose cosine is <m>1 - 2\frac{\Psi}{E}</m>, where <m>E</m> is the total electrification of the system, provided <m>\Psi</m> is less than <m>E</m>.

@@ -494,12 +494,12 @@
                 <!-- Original: (7) -->
                 <mrow xml:id="part2-ch8-eq-306-7" number="yes">dR_1 = \frac{\rho\, ds}{S},</mrow>
             </md>
-            and that of the whole wire of length <m>s</m> is<fn xml:id="part2-ch8-corrected-3">The original prints <m>dR_1</m> in equation (8), an apparent misprint. This is the whole resistance, not that of a stratum.</fn>
+            and that of the whole wire of length <m>s</m> is<fn xml:id="part2-ch8-corrected-3">The original prints <m>dR_1</m> in equation (8), an apparent misprint for <m>R_1</m>. This is the whole resistance, not that of a stratum.</fn>
             <md>
                 <!-- Original: (8).  "dR_1" on the left, as printed (compare (6) and (7)). -->
                 <mrow xml:id="part2-ch8-eq-306-8" number="yes">R_1 = \int \frac{\rho\, ds}{S},</mrow>
             </md>
-            where <m>S</m> is the transverse<fn xml:id="part2-ch8-corrected-4">The original prints <m>S'</m>. The author's own list of errata corrects it.</fn> section and is a function of <m>s</m>.
+            where <m>S</m> is the transverse<fn xml:id="part2-ch8-corrected-4">The original prints <m>S'</m>. The author's own list of errata corrects it to <m>S</m>.</fn> section and is a function of <m>s</m>.
         </p>
         <!-- page 356 (PDF 396) -->
         <p>
@@ -550,7 +550,7 @@
             <md>
                 <mrow>\tfrac{1}{2} b^2\, d\psi\, d\phi \cos\theta,</mrow>
             </md>
-            so that its resistance is<fn xml:id="part2-ch8-corrected-5">The original prints <m>d</m> in equation (12). The author's own list of errata corrects it.</fn>
+            so that its resistance is<fn xml:id="part2-ch8-corrected-5">The original prints <m>d</m> in equation (12). The author's own list of errata corrects it to <m>dx</m>.</fn>
             <md>
                 <!-- Original: (12).  The square is printed with the old vinculum and rule, written here with parentheses.  The denominator of the fraction inside the brackets is printed "d" alone (compare (13)); kept as printed. -->
                 <mrow xml:id="part2-ch8-eq-306-12" number="yes">2\rho \frac{dx}{b^2\, d\psi\, d\phi} \sec^2\theta = 2\rho \frac{dx}{b^2\, d\psi\, d\phi} \left(1 + \psi \left(\frac{db}{dx}\right)^2\right).</mrow>

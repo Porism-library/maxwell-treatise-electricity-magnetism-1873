@@ -335,7 +335,7 @@
             For let <m>A_r</m> be maintained at potential unity while all the other conductors are kept at potential zero, then the charge on <m>A_r</m> is <m>q_{rr}</m>, and that on any other conductor <m>A_s</m> is <m>q_{rs}</m>.
         </p>
         <p>
-            The number of lines of force which issue from <m>A_r</m> is <m>q_{rr}</m><fn xml:id="part1-ch3-corrected-1">The original prints <m>p_{rr}</m>, an apparent misprint. The charge just named is <m>q_{rr}</m>.</fn>.
+            The number of lines of force which issue from <m>A_r</m> is <m>q_{rr}</m><fn xml:id="part1-ch3-corrected-1">The original prints <m>p_{rr}</m>, an apparent misprint for <m>q_{rr}</m>. The charge just named is <m>q_{rr}</m>.</fn>.
             Of these some terminate in the other conductors, and some may proceed to infinity, but no lines of force can pass between any of the other conductors or from them to infinity, because they are all at potential zero.
         </p>
         <p>

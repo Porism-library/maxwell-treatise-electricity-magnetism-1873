@@ -214,7 +214,7 @@
             <md>
                 <mrow>e_2 = \frac{1}{4\pi}R_2\,dS_2</mrow>
             </md>
-            on the second equipotential surface, with the condition<fn xml:id="part1-ch5-corrected-1">The original prints <m>e_1</m> in the second term. The author's own list of errata corrects it.</fn>
+            on the second equipotential surface, with the condition<fn xml:id="part1-ch5-corrected-1">The original prints <m>e_1</m> in the second term. The author's own list of errata corrects it to <m>e_2</m>.</fn>
             <md>
                 <mrow>e_1 + e_2 = 0.</mrow>
             </md>
@@ -224,7 +224,7 @@
             Let us next consider the resultant force due to the action of the electrified systems on these small electrified surfaces.
         </p>
         <p>
-            The potential without the surface <m>S_1</m> is constant and equal to <m>C_1</m>, and within the<fn xml:id="part1-ch5-corrected-2">The original prints <q>within</q> before <q>the surface <m>S_1</m></q> and <q>without</q> before <q>the surface <m>S_2</m></q>. The author's own list of errata corrects it.</fn> surface <m>S_2</m> it is constant and equal to <m>C_2</m>.
+            The potential without the surface <m>S_1</m> is constant and equal to <m>C_1</m>, and within the<fn xml:id="part1-ch5-corrected-2">The original prints <q>within</q> before <q>the surface <m>S_1</m></q> and <q>without</q> before <q>the surface <m>S_2</m></q>. The author's own list of errata corrects it to <q>without</q> and <q>within</q>.</fn> surface <m>S_2</m> it is constant and equal to <m>C_2</m>.
             In the shell between these surfaces it is continuous from <m>C_1</m> to <m>C_2</m>.
         </p>
         <p>
@@ -238,10 +238,10 @@
             <md>
                 <mrow>X\,dS\,d\nu = -\tfrac{1}{2}\left(e_1\frac{dV_1}{dx} + e_2\frac{dV_2}{dx}\right),</mrow>
             </md>
-            where the suffixes denote that the derivatives of <m>V</m> are to be<fn xml:id="part1-ch5-corrected-3">The original prints <m>\nu</m>. The author's own list of errata corrects it.</fn> taken at <m>dS_1</m> and <m>dS_2</m> respectively.
+            where the suffixes denote that the derivatives of <m>V</m> are to be<fn xml:id="part1-ch5-corrected-3">The original prints <m>\nu</m>. The author's own list of errata corrects it to <m>V</m>.</fn> taken at <m>dS_1</m> and <m>dS_2</m> respectively.
         </p>
         <p>
-            Let <m>l, m, n</m> be the direction-cosines of <m>\nu</m>, the normal<fn xml:id="part1-ch5-corrected-4">The original prints <m>V</m>. The author's own list of errata corrects it.</fn> to the equipotential surface, then making
+            Let <m>l, m, n</m> be the direction-cosines of <m>\nu</m>, the normal<fn xml:id="part1-ch5-corrected-4">The original prints <m>V</m>. The author's own list of errata corrects it to <m>\nu</m>.</fn> to the equipotential surface, then making
             <md>
                 <mrow>dx = l\,d\nu, \quad dy = m\,d\nu, \quad\text{and}\quad dz = n\,d\nu,</mrow>
             </md>
@@ -371,7 +371,7 @@
             From every point of the boundary of the element <m>dy\,dz</m> let lines be drawn parallel to the direction of the tension <m>p</m>, forming a prism whose axis is in the line of tension, and let this prism be cut by a plane normal to its axis.
         </p>
         <p>
-            The area of this section will be <m>l\,dy\,dz</m>, and the whole tension upon it will be <m>p\,l\,dy\,dz</m>, and since there is no action on the sides of the prism, which are normal to <m>p</m>, the force on the base <m>dy\,dz</m> must be equivalent to the force <m>p\,l\,dy\,dz</m><fn xml:id="part1-ch5-corrected-5">The original prints <m>dy\,dx</m> three times in this sentence. The author's own list of errata corrects it.</fn> acting in the direction <m>(l, m, n)</m>.
+            The area of this section will be <m>l\,dy\,dz</m>, and the whole tension upon it will be <m>p\,l\,dy\,dz</m>, and since there is no action on the sides of the prism, which are normal to <m>p</m>, the force on the base <m>dy\,dz</m> must be equivalent to the force <m>p\,l\,dy\,dz</m><fn xml:id="part1-ch5-corrected-5">The original prints <m>dy\,dx</m> three times in this sentence. The author's own list of errata corrects it to <m>dy\,dz</m>.</fn> acting in the direction <m>(l, m, n)</m>.
             Hence the component in the direction of <m>x</m>,
             <md>
                 <mrow>p_{xx}\,dy\,dz = pl^2\,dy\,dz; \quad\text{or}</mrow>

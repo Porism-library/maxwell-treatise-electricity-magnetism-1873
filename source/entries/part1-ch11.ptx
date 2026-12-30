@@ -260,7 +260,7 @@
             If a system in which the distribution of electricity is known is placed in the neighbourhood of a conducting sphere of radius <m>a</m>, which is maintained at potential zero by connexion with the earth, then the electrifications due to the several parts of the system will be superposed.
         </p>
         <p>
-            Let <m>A_1</m>, <m>A_2</m>, &amp;c. be the electrified points of the system, <m>f_1</m>, <m>f_2</m>, &amp;c. their distances from the centre of the sphere, <m>e_1</m>, <m>e_2</m>, &amp;c. their charges, then the images <m>B_1</m>, <m>B_2</m>, &amp;c. of these points will be in the same radii as the points themselves, and at distances <m>\dfrac{a^2}{f_1}</m>, <m>\dfrac{a^2}{f_2}</m> &amp;c. from the centre of the sphere, and their charges will be<fn xml:id="part1-ch11-corrected-1">The original prints <m>e</m> twice. The author's own list of errata corrects it.</fn>
+            Let <m>A_1</m>, <m>A_2</m>, &amp;c. be the electrified points of the system, <m>f_1</m>, <m>f_2</m>, &amp;c. their distances from the centre of the sphere, <m>e_1</m>, <m>e_2</m>, &amp;c. their charges, then the images <m>B_1</m>, <m>B_2</m>, &amp;c. of these points will be in the same radii as the points themselves, and at distances <m>\dfrac{a^2}{f_1}</m>, <m>\dfrac{a^2}{f_2}</m> &amp;c. from the centre of the sphere, and their charges will be<fn xml:id="part1-ch11-corrected-1">The original prints <m>e</m> twice. The author's own list of errata corrects it to <m>e_1</m> and <m>e_2</m>.</fn>
             <md>
                 <mrow>-e_1\frac{a}{f_1},\quad -e_2\frac{a}{f_2} \text{ \&amp;c,}</mrow>
             </md>
@@ -297,7 +297,7 @@
     <section xml:id="part1-ch11-art-160">
         <title/>
         <p>
-            The energy due to the mutual action between an electrified point <m>e</m>, at a distance <m>f</m> from the centre of the sphere greater than <m>a</m> the radius, and the electrification of the spherical surface due to the influence of the electrified point and the charge of the sphere, is<fn xml:id="part1-ch11-corrected-2">The original prints <m>M = e\left(\frac{Va}{f} - \frac{ea}{f^2 - a^2}\right) = \frac{e}{f}\left(E - \frac{e^2 a^3}{f(f^2 - a^2)}\right)</m> in equation (10). The author's own list of errata corrects it.</fn>
+            The energy due to the mutual action between an electrified point <m>e</m>, at a distance <m>f</m> from the centre of the sphere greater than <m>a</m> the radius, and the electrification of the spherical surface due to the influence of the electrified point and the charge of the sphere, is<fn xml:id="part1-ch11-corrected-2">The original prints <m>M = e\left(\frac{Va}{f} - \frac{ea}{f^2 - a^2}\right) = \frac{e}{f}\left(E - \frac{e^2 a^3}{f(f^2 - a^2)}\right)</m> in equation (10). The author's own list of errata corrects it to <m>M = \frac{Ee}{f} - \tfrac{1}{2}\frac{e^2a^3}{f^2(f^2 - a^2)}</m>.</fn>
             <!-- Original: (10) -->
             <md>
                 <mrow xml:id="part1-ch11-eq-160-10" number="yes">M = \frac{Ee}{f} - \tfrac{1}{2}\frac{e^2a^3}{f^2(f^2 - a^2)},</mrow>
@@ -379,7 +379,7 @@
         </p>
         <!-- page 199 (PDF 239) -->
         <p>
-            Hence, if <m>A</m> be an electrified point whose charge is <m>e</m>, and <m>AD</m> a perpendicular on the plane, produce <m>AD</m> to <m>B</m> so that <m>DB = AD</m>, and<fn xml:id="part1-ch11-corrected-3">The original prints <m>AB</m>, an apparent misprint. The image is as far behind the plane as <m>A</m> is before it.</fn> place at <m>B</m> a charge equal to <m>-e</m>, then this charge at <m>B</m> will be the image of <m>A</m>, and will produce at all points on the same side of the plane as <m>A</m>, an effect equal to that of the actual electrification of the plane.
+            Hence, if <m>A</m> be an electrified point whose charge is <m>e</m>, and <m>AD</m> a perpendicular on the plane, produce <m>AD</m> to <m>B</m> so that <m>DB = AD</m>, and<fn xml:id="part1-ch11-corrected-3">The original prints <m>AB</m>, an apparent misprint for <m>AD</m>. The image is as far behind the plane as <m>A</m> is before it.</fn> place at <m>B</m> a charge equal to <m>-e</m>, then this charge at <m>B</m> will be the image of <m>A</m>, and will produce at all points on the same side of the plane as <m>A</m>, an effect equal to that of the actual electrification of the plane.
             For the potential on the side of <m>A</m> due to <m>A</m> and <m>B</m> fulfils the conditions that <m>\nabla^2 V = 0</m> everywhere except at <m>A</m>, and that <m>V = 0</m> at the plane, and there is only one form of <m>V</m> which can fulfil these conditions.
         </p>
         <!-- Original: Fig. 8 (set beside the text, no caption) -->
@@ -642,7 +642,7 @@
             The successive images lie on the circle which passes through <m>P</m> and intersects both spheres at right angles.
         </p>
         <p>
-            To find the position of the images we may make use<fn xml:id="part1-ch11-corrected-4">The original prints <q>we may either make use</q>. The author's own list of errata corrects it.</fn> of the principle that a point and its image are in the same radius of the sphere, and draw successive chords of the circle beginning at <m>P</m> and passing through the centres of the two spheres alternately.
+            To find the position of the images we may make use<fn xml:id="part1-ch11-corrected-4">The original prints <q>we may either make use</q>. The author's own list of errata corrects it to <q>we may make use</q>.</fn> of the principle that a point and its image are in the same radius of the sphere, and draw successive chords of the circle beginning at <m>P</m> and passing through the centres of the two spheres alternately.
         </p>
         <p>
             To find the charge which must be attributed to each image, take any point in the circle of intersection, then the charge of each image is proportional to its distance from this point, and its sign is positive or negative according as it belongs to the first or the second system.
@@ -865,7 +865,7 @@
             To find the total charge induced on the conductor by the electrified point at <m>O</m>, let us examine the inverted system.
         </p>
         <p>
-            In the inverted system we have a charge <m>\alpha'</m> at <m>A'</m>, and <m>\beta'</m> at <m>B'</m>, and a negative charge <m>\dfrac{\alpha'\beta'}{\sqrt{\alpha'^2 + \beta'^2}}</m> at a point <m>C'</m> in the line <m>A'B'</m>, such that<fn xml:id="part1-ch11-corrected-5">The original prints <m>AC : CB</m>, an apparent misprint. The point <m>C'</m> lies on the line <m>A'B'</m>.</fn>
+            In the inverted system we have a charge <m>\alpha'</m> at <m>A'</m>, and <m>\beta'</m> at <m>B'</m>, and a negative charge <m>\dfrac{\alpha'\beta'}{\sqrt{\alpha'^2 + \beta'^2}}</m> at a point <m>C'</m> in the line <m>A'B'</m>, such that<fn xml:id="part1-ch11-corrected-5">The original prints <m>AC : CB</m>, an apparent misprint for <m>A'C' : C'B'</m>. The point <m>C'</m> lies on the line <m>A'B'</m>.</fn>
             <md>
                 <mrow>A'C' : C'B' :: \alpha'^2 : \beta'^2.</mrow>
             </md>
@@ -879,7 +879,7 @@
             <md>
                 <mrow>\frac{\alpha'}{a'} = \frac{\alpha}{a}, \quad \frac{\beta'}{b'} = \frac{\beta}{b};</mrow>
             </md>
-            and<fn xml:id="part1-ch11-corrected-6">The original prints <m>\alpha^2 + \beta^2</m> in the radical on the left, an apparent misprint.</fn>
+            and<fn xml:id="part1-ch11-corrected-6">The original prints <m>\alpha^2 + \beta^2</m> in the radical on the left, an apparent misprint for <m>\alpha'^2 + \beta'^2</m>.</fn>
             <md>
                 <mrow>-\frac{\alpha'\beta'}{\sqrt{\alpha'^2 + \beta'^2}}\,\frac{1}{c'} = -\frac{\alpha\beta}{\sqrt{a^2\beta^2 + b^2\alpha^2 - \alpha^2\beta^2}}.</mrow>
             </md>
@@ -1108,7 +1108,7 @@
             Then all the successive images of <m>P</m> will lie on the arc <m>OAPBO'</m>.
         </p>
         <p>
-            The position of the image of <m>P</m> in <m>A</m> is <m>Q_0</m> where<fn xml:id="part1-ch11-corrected-8">The original prints <m>Q</m> twice, without the suffix, an apparent misprint.</fn>
+            The position of the image of <m>P</m> in <m>A</m> is <m>Q_0</m> where<fn xml:id="part1-ch11-corrected-8">The original prints <m>Q</m> twice, without the suffix, an apparent misprint for <m>Q_0</m>.</fn>
             <md>
                 <mrow>u(Q_0) = \log\frac{O'Q_0}{OQ_0} = 2\alpha - u.</mrow>
             </md>
@@ -1158,7 +1158,7 @@
             then
             <md>
                 <mrow>x = -\frac{k\sin hu}{\cos hu - \cos v}, \qquad y = \frac{k\sin v}{\cos hu - \cos v};</mrow>
-            </md><fn xml:id="part1-ch11-corrected-9">The original prints <m>\sqrt{2k}</m> in the numerator. The author's own list of errata corrects it.</fn>
+            </md><fn xml:id="part1-ch11-corrected-9">The original prints <m>\sqrt{2k}</m> in the numerator. The author's own list of errata corrects it to <m>\sqrt{2}k</m>.</fn>
             <!-- page 215 (PDF 255) -->
             <md>
                 <mrow>x^2 + (y - k\cot v)^2 \amp = k^2\operatorname{cosec}^2 v,</mrow>
